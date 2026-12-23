@@ -2,7 +2,7 @@
 
 # 🧩 Hukuk ve Yapay Zeka Etiği — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,20 @@ Biçimlendirilmiş etik ikilemler içeren tramvay problemi orijinal olarak iki m
 
 İnsanların %90’ı kolu çevirip bir kişinin ölmesini tercih etse de, bu bir kişi sevdikleri akraba veya romantik partner ise bu sayı ciddi şekilde azaldı.
 
+### 🔎 Eleştiriler
+
+2014’te yayımlanan bir Social and Personality Psychology Compass makalesinde araştırmacılar tramvay probleminin aşırıya kaçtığını, işe yaraması veya eğitimde kullanılması içinse gerçek hayattaki ahlaki ikilemlerden fazla uzak olduğunu savundular.
+
+Current Affairs'da ise Brianna Rennix ve Nathan J. Robinson ikilisi ise tramvay probleminin işlevsiz olmasından öte insan psikolojisine zararlı olduğunu söylediler. Kendi rızam olmadan ölümün kaçınılmaz olduğu iki senaryodan birini seçmem istendiği zaman seçimim ne kadar etik olabilir ki? diye de eklediler.
+
+### 🔎 İnsansız araçlar
+
+Tramvay Probleminin yayılmasından itibaren insansız araçların yazılımlarına kime veya neye, azınlığa veya çoğunluğa çarparken vereceği kararların yazılıma nasıl ekleneceği büyük ses getirdi.
+
+Moral Machine adındaki sitenin amacı ise toplumun, insansız araçların tramvay problemi benzeri olaylarda nasıl kararlar alması gerektiği hakkındaki düşüncelerini toplamaktı. Bu anketin sonucunda ülkeden ülkeye seçimlerin farklılık gösterdiği anlaşıldı. Örnek olarak varlıklı ülkelerden gelen anket cevaplarında, insanların yayalardan önce sürücüleri kurtardığı fark edildi. Yaş, cinsiyet, ülke farketmeksizin çoğu insanın, insanlar yerine hayvanların ölmesini tercih ettiği görüldü.
+
+"İnsansız araçların tramvay problemi benzeri olaylarda alacağı kararlarla alakalı bir yasa bulunmalı mı? Yoksa insansız aracın sahibi aracın etik değerlerini kendi mi belirlemeli?" soruları da dikkat çekti.
+
 **Maddenin ana başlıkları:** Doctrine Of Double Effect · Şişman Adam · Eleştiriler · İnsansız araçlar
 
 **Komşu kavramlar:**
@@ -65,6 +79,12 @@ Otonom arabalar; radar, yapay zekâ, bilgisayar görüşü, mekatronik, çoklu a
 Potansiyel faydalar arasında azaltılmış maliyetler, artırılmış güvenlik, artırılmış mobilite, artırılmış müşteri memnuniyeti ve azaltılmış suç sayılabilir. Güvenlik avantajları arasında trafik çarpışmalarında azalma, bunun sonucunda azalan yaralanmalar ve sigorta dahil olmak üzere diğer maliyetler bulunmaktadır.
 
 Otomatik araçların trafik akışını arttırması beklenirken; çocuklar, yaşlılar, engelli ve yoksullar için daha fazla hareketlilik sağlamak; yolcuları sürüş ve navigasyon işlerinden kurtarmak; aracın yakıt verimliliğini artırmak; park yeri gereksinimlerini önemli ölçüde azaltmak; suçu azaltmak; ve özellikle paylaşım ekonomisi yoluyla bir hizmet olarak ulaşım için iş modellerini kolaylaştırmak gibi çeşitli biçimlerde yararları olmaktadır.
+
+### 🔎 Daha fazlası için
+
+http://www.acikbilim.com/2012/02/dosyalar/surucusuz-arabalar.html19 Mart 2015 tarihinde Wayback Machine sitesinde arşivlendi.
+
+http://www.elektrikport.com/teknik-kutuphane/otonom-(surucusuz)-araclar-nedir/88362 Temmuz 2015 tarihinde Wayback Machine sitesinde arşivlendi.
 
 **Maddenin ana başlıkları:** Otonom araba örnekleri · Daha fazlası için
 
@@ -91,6 +111,14 @@ Yüz tanıma, Biyometri kişilerin fiziksel ve davranışsal özelliklerini göz
 - Kişi doğrulama: Belirli bir kimlik savıyla başvuran kişinin savının doğru olup olmadığını anlamak.
 
 - Kişi onaylama: Kişinin önceden kayıtlı kişi olup olmadığını, kayıtlı ise bu kaydın güncellenmesini sağlamak.
+
+### 🔎 Yüz tanıma sisteminin ana yapıtaşları
+
+Tipik bir yüz tanıma sisteminin ana yapıtaşları şöyle sıralanır:
+
+- Devşirilme ve kayıt: Kişiler, bir ya da birden fazla Zaman diliminde bir ya da daha fazla fiziksel/davranışsal özelliklerini ölçtürerek sisteme kayıt olurlar.
+
+- Veri işleme: Ölçülen yüz özellikleri süzgeçlenir, gürültüden arıtılmaya çalışılır, veriler istatistiksel olarak değerlendirilir, veri sınıflandırıcılar alıştırma döneminden geçirilir, birden fazla veri parçası veya karar mekanizması tümleştirilmeye çalışılır. Mesela, yüz imgelerini ele alalım. Yüz imgeleri, ısıl kamera, derinlik kamerası, ışık kamerası, stereo kamera veya video kamerası ile elde edilir. Ham veriler, poz kestirimi, ışıklandırma kaynaklı etkilerin giderimi, farklı ölçekteki yüzlerin aynı boya getirilmesi gibi önişlemlere tabi tutulur.
 
 **Maddenin ana başlıkları:** Yüz tanıma sisteminin ana yapıtaşları
 
@@ -129,4 +157,5 @@ Yüz tanıma, Biyometri kişilerin fiziksel ve davranışsal özelliklerini göz
 - [Lisansüstü ve Akademik Kariyer — Hukuk ve Yapay Zeka Etiği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Hukuk ve Yapay Zeka Etiği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Sağlık ve Tıbbi Güvenlik — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -60,6 +60,16 @@ A biosafety level (BSL), or pathogen/protection level, is a set of biocontainmen
 
 At the lowest level of biosafety, precautions may consist of regular hand-washing, other hygienic practices, and minimal protective equipment. At higher biosafety levels, precautions may include airflow systems, multiple containment rooms, sealed containers, positive pressure personnel suits, in-lab sterilization or containment equipment, established protocols for all procedures, extensive personnel training, and high levels of security to control access to the facility. Health Canada reports that world-wide until 1999 there were recorded over 5,000 cases of accidental laboratory infections and 190 deaths.
 
+### 🔎 History
+
+The first prototype Class III (maximum containment) biosafety cabinet was fashioned in 1943 by Hubert Kaempf Jr., then a U.S. Army soldier, under the direction of Arnold G. Wedum, Director (1944–1969) of Industrial Health and Safety at the United States Army Biological Warfare Laboratories, Camp Detrick, Maryland. Kaempf was tired of his MP duties at Detrick and was able to transfer to the sheet metal department working with the contractor, the H.K. Ferguson Co.
+
+On 18 April 1955, fourteen representatives met at Camp Detrick in Frederick, Maryland. The meeting was to share knowledge and experiences regarding biosafety, chemical, radiological, and industrial safety issues that were common to the operations at the three principal biological warfare (BW) laboratories of the U.S. Army.
+
+### 🔎 Levels
+
+Biosafety level 1 (BSL-1) is suitable for work with well-characterized agents which do not cause disease in healthy humans. In general, these agents should pose minimal potential hazard to laboratory personnel and the environment. At this level, precautions are limited relative to other levels. Laboratory personnel must wash their hands upon entering and exiting the lab. Research with these agents may be performed on standard open laboratory benches without the use of special containment equipment. However, eating and drinking are generally prohibited in laboratory areas. Potentially infectious material must be decontaminated before disposal, either by adding a chemical such as bleach or isopropanol or by packaging for decontamination elsewhere in the facility. Personal protective equipment is only required for circumstances where personnel might be exposed to hazardous material.
+
 **Maddenin ana başlıkları:** History · Levels · Safety concerns · Global Growth of BSL-3 and BSL-4 facilities
 
 **Komşu kavramlar:**
@@ -98,6 +108,24 @@ COVID-19 pandemisi, Aralık 2019'da başlamış, Çin'in Hubei bölgesinin başk
 
 Kolera - 19. yüzyıl boyunca tam altı kez pandemi ilan edilmiştir.
 
+### 🔎 Tanım
+
+WHO (Dünya Sağlık Örgütü) tanımlamasına göre bir pandemi ancak aşağıdaki 3 koşulu sağladığında başlamış sayılır:
+
+Nüfusun daha önce maruz kalmadığı bir hastalığın ortaya çıkışı
+
+Hastalığa sebep olan etmenin insanlara bulaşması ve tehlikeli bir hastalığa yol açması
+
+Hastalık etmeninin insanlar arasında kolayca ve devamlı olarak yayılması
+
+Bir hastalık veya tıbbi durum sadece yaygın olması ve çok sayıda insanın ölümüne yol açması nedeniyle pandemi olarak nitelendirilemez, aynı zamanda bulaşıcı olması gereklidir. Örneğin kanser, insanlarda çok sayıda ölüme sebep olan bir hastalık olmasına rağmen bulaşıcı olmadığı için pandemi olarak adlandırılmamaktadır (Bazı kanser türlerinin bulaşıcı etmenler tarafından ortaya çıkabildiği unutulmamalıdır).
+
+### 🔎 Devam eden pandemiler
+
+AIDS küresel bir pandemidir. 2014 yılı itibarıyla, dünyada yaklaşık 36,9 milyon insan HIV virüsüne sahiptir. 2012 yılında, yaklaşık 17,2 milyon erkek, 16,8 milyon kadın ve 3,4 milyon 15 yaşından küçük çocuk AIDS hastasıydı. 2010 yılında 1,8 milyon insan AIDS nedeniyle öldü, bu sayı 2005 yılında 2,2 milyondu.
+
+COVID-19 pandemisi, Aralık 2019'da başlamış, Çin'in Hubei bölgesinin başkenti olan Vuhan kökenli SARS-CoV-2 olarak adlandırılan yeni bir koronavirüsün neden olduğu pandemidir. İlerleyen zamanlarda Avrupa, Kuzey Amerika ve Asya-Pasifik'te yer alan çeşitli ülkelere yayılmış olan salgın, 11 Mart 2020'de Dünya Sağlık Örgütü tarafından pandemi ilan edildi.
+
 **Maddenin ana başlıkları:** Etimoloji · Tanım · Devam eden pandemiler · Tarihi pandemi ve epidemiler
 
 **Komşu kavramlar:**
@@ -131,4 +159,5 @@ Kolera - 19. yüzyıl boyunca tam altı kez pandemi ilan edilmiştir.
 - [Lisansüstü ve Akademik Kariyer — Sağlık ve Tıbbi Güvenlik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Sağlık ve Tıbbi Güvenlik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

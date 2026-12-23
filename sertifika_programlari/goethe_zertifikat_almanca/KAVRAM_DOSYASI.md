@@ -2,7 +2,7 @@
 
 # 🧩 Goethe-Zertifikat Almanca — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -45,6 +45,12 @@ Almanca, eski dönemlerde Türkçede Slav dilleri ile benzer şekilde Nemçece o
 Yaklaşık 120 milyon konuşura sahip Almanca, dünyada en çok konuşulan 12. dildir. Konuşur nüfuslarına göre sırasıyla Almanya, Avusturya, Lihtenştayn, Lüksemburg, İsviçre'de çoğunluk dilini oluşturmaktadır. Buna ek olarak İtalya'nın Güney Tirol bölümü, Belçika'nın doğu kantonları, Polonya ve Romanya'nın kimi bölgeleri ve Fransa'nın Alsas-Loren bölgesinde Almanca çeşitli azınlıkların anadili olmaktadır. Türkiye'de 25.000 kadar Alman ikâmet etmektedir. Bu grup eski tâbiriyle "Bosporus-Deutsche" ("Boğaziçi Almanları") ve Akdeniz Bölgesinde yaşayan Alman vatandaşlarından oluşmaktadır.
 
 Almanya'nın geçmişte sömürgesi olan bazı ülkelerde (örneğin Namibya ve Güney Afrika) dikkate değer ölçüde Almanca konuşan nüfusa rastlanır. Çeşitli Doğu Avrupa ülkelerinde Almanca konuşan azınlıklar bulunmaktadır. Bunların arasında Rusya, Macaristan ve Slovenya sayılabilir. Ayrıca Kuzey Amerika'nın (özellikle ABD), Latin Amerika'da Arjantin ve Brezilya'nın kimi bölgelerinde Almanca konuşulmaktadır.
+
+### 🔎 Coğrafi dağılım
+
+Yaklaşık 120 milyon konuşura sahip Almanca, dünyada en çok konuşulan 12. dildir. Konuşur nüfuslarına göre sırasıyla Almanya, Avusturya, Lihtenştayn, Lüksemburg, İsviçre'de çoğunluk dilini oluşturmaktadır. Buna ek olarak İtalya'nın Güney Tirol bölümü, Belçika'nın doğu kantonları, Polonya ve Romanya'nın kimi bölgeleri ve Fransa'nın Alsas-Loren bölgesinde Almanca çeşitli azınlıkların anadili olmaktadır. Türkiye'de 25.000 kadar Alman ikâmet etmektedir. Bu grup eski tâbiriyle "Bosporus-Deutsche" ("Boğaziçi Almanları") ve Akdeniz Bölgesinde yaşayan Alman vatandaşlarından oluşmaktadır.
+
+Almanya'nın geçmişte sömürgesi olan bazı ülkelerde (örneğin Namibya ve Güney Afrika) dikkate değer ölçüde Almanca konuşan nüfusa rastlanır. Çeşitli Doğu Avrupa ülkelerinde Almanca konuşan azınlıklar bulunmaktadır. Bunların arasında Rusya, Macaristan ve Slovenya sayılabilir.
 
 **Maddenin ana başlıkları:** Etimoloji · Coğrafi dağılım · Alman alfabesi ve telaffuzu
 
@@ -91,6 +97,14 @@ Brandenburg Kapısı, şehir merkezinin batı kesiminde, Mitte bölgesinde, Unte
 
 Brandenburg Kapısı, varlığı boyunca sıklıkla önemli tarihi olaylara sahne olmuştur. II. Dünya Savaşı'ndan sonra ve Soğuk Savaş sırasında, 1989'daki yıkılışına kadar, Berlin Duvarı kapıyı engellemiş ve neredeyse otuz yıl boyunca şehrin bölünmüşlüğünün bir simgesi olmuştur.
 
+### 🔎 Plan
+
+Brandenburg Kapısı on iki sütuna, altı giriş kapısına ve altı çıkış kapısına sahiptir. Sütunlar, toplam beş yol oluşturur, vatandaşların sadece dıştaki iki kapıyı kullanma hakları vardı. Ortadaki yol ise kraliyete ve önemli trafik geçişlerine ayrılmıştı. Kapının en üstünde Quadriga vardır.
+
+1806'dan sonra, Napolyon, Jena-Auerstedt Muharebesi'nde Prusya'yı yenince Quadriga'yı yerinden söktürdü ve Paris'e götürdü. 1814 yılında Prusyalı General Ernst von Pfuel Napolyon'u yenip Paris'i ele geçirince Quadriga'yı geri aldı ve Berlin'e geri getirdi; Quadriga'daki zeytin dalı, Demir Haç ile değiştirildi.
+
+Naziler iktidara gelince, kapıyı sembol olarak kullanmaya başladılar. II. Dünya Savaşı boyunca kapı tahrip oldu ama tamamen yıkılmadı. Doğu ve Batı Berlin hükûmetleri kapıyı restore ettiler fakat kapı 1961'e, Berlin Duvarı yapılana kadar açılmadı.
+
 **Maddenin ana başlıkları:** Plan
 
 **Komşu kavramlar:**
@@ -116,6 +130,36 @@ The Duden (German pronunciation: [ˈduːdn̩] ) is a dictionary of the Standard 
 The Duden is updated regularly with new editions appearing every four or five years. As of December 2024, it is in its 29th edition. It is printed as twelve volumes, with each volume covering different aspects of the German language such as loanwords, etymology, pronunciation, synonyms, etc.
 
 The first of these volumes, Die deutsche Rechtschreibung (English: The German orthography), has long been the prescriptive source for Standard High German spelling. The Duden has become the most widely used language resource of the Standard High German language, stating the rules regarding grammar, spelling and use of Standard High German language. In Austria, the Österreichisches Wörterbuch takes that role.
+
+### 🔎 History
+
+In 1872, Konrad Duden, then headmaster of a Gymnasium (secondary school), had his treatise Die deutsche Orthoschrift ("German orthography") published by B.G. Teubner in Leipzig. That book included both a dictionary and spelling rules for school use. Often known as the Schleizer Duden—the author was then the headmaster of a Gymnasium (secondary school) in Schleiz, now in Thuringia—the work significantly influenced a debate about German spelling and became the template for subsequent dictionaries.
+
+Eight years later, having moved to a grammar school in Hersfeld as headmaster, Konrad Duden's main work was published, considerably expanded from the Schleizer Duden.
+
+In 1902, the Bundesrat confirmed the Duden as the official standard for German spelling; Austria-Hungary and Switzerland soon followed suit.
+
+### 🔎 Volumes
+
+Die deutsche Rechtschreibung – The German Orthography (spelling dictionary)
+
+Das Stilwörterbuch – The Dictionary of Style
+
+Das Bildwörterbuch – The Pictorial Dictionary
+
+Das Fremdwörterbuch – The Dictionary of Foreign Words
+
+Das Aussprachewörterbuch – The Pronouncing Dictionary
+
+Das Herkunftswörterbuch – The Etymological Dictionary
+
+Das Synonymwörterbuch – The Synonym-Dictionary (Thesaurus)
+
+Richtiges und gutes Deutsch – Correct and Good German (guide to usage)
+
+Das Bedeutungswörterbuch – The Meaning-Dictionary (definitions)
+
+Zitate und Aussprüche – Quotations and Sayings
 
 **Maddenin ana başlıkları:** History · Volumes
 
@@ -156,4 +200,5 @@ The first of these volumes, Die deutsche Rechtschreibung (English: The German or
 - [Lisansüstü ve Akademik Kariyer — Goethe-Zertifikat Almanca: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Goethe-Zertifikat Almanca: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

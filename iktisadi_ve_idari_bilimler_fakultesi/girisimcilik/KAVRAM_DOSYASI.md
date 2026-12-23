@@ -2,7 +2,7 @@
 
 # 🧩 Girişimcilik — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -48,6 +48,22 @@ Girişimcilik tanımları, bir start-up kurmanın getirdiği yüksek riskler ned
 
 Ekonomi alanında, girişimci terimi, buluşları veya teknolojileri ürün ve hizmetlere dönüştürme yeteneğine sahip bir varlık için kullanılır. Bu anlamda girişimcilik, hem kurulu firmaların hem de yeni işletmelerin faaliyetlerini tanımlar.
 
+### 🔎 Girişimciliğe bakış açıları
+
+21. yüzyılda ulus devletlerin hükûmetleri, ekonomik büyümeyi ve rekabeti iyileştireceği veya teşvik edeceği umuduyla girişimciliği ve girişim kültürünü desteklemeye çalıştı. Arz yönlü ekonominin sona ermesinden sonra, girişimciliğin ekonomiyi canlandırması gerekiyordu.
+
+Akademik bir alan olarak girişimcilik farklı düşünce okullarını bünyesinde barındırır. Yönetim, ekonomi, sosyoloji ve ekonomi tarihi gibi disiplinler içinde incelenir. Bazıları girişimciliğin girişimciye tahsis edildiğini düşünür. Bu akademisyenler girişimcinin ne yaptığına ve girişimcinin hangi özelliklere sahip olduğuna odaklanma eğilimindedir. Buna bazen girişimciliğe işlevsel yaklaşım denir. Diğerleri, girişimcilik sürecine ışık tutmak ve faaliyet ve bağlam arasındaki etkileşime dalmak için bireysel bakış açısından saparlar. Bu yaklaşıma bazen süreçsel yaklaşım veya girişimciliğe bağlamsal dönüş/yaklaşım denir.
+
+### 🔎 Öğeler
+
+Girişimcilik, ekonomik değer yaratmayı veya çıkarmayı içerir.
+
+Girişimcilik, risk ve inisiyatifle kar elde etmeye çalışan işletmenin sahibi veya yöneticisi olma eylemidir. Girişimciler yönetici olarak hareket eder ve bir girişimin başlatılmasını ve büyümesini denetler. Girişimcilik, bir bireyin veya ekibin bir iş fırsatını tanımladığı ve bunun kullanılması için gerekli kaynakları edindiği ve dağıttığı süreçtir.
+
+19. yüzyılın başlarında Fransız iktisatçı Jean-Baptiste Say, "ekonomik kaynakları daha düşük bir alandan daha yüksek üretkenlik ve daha fazla verim alanına kaydırdığını" söyleyerek girişimciliğin geniş bir tanımını yaptı. Girişimciler yeni ve benzersiz bir şey yaratırlar; değeri değiştirirler veya dönüştürürler.
+
+Firma büyüklüğü büyük ya da küçük fark etmeksizin girişimcilik fırsatlarında yer alabilir. Girişimci olmak için dört kriter vardır.
+
 **Maddenin ana başlıkları:** Girişimciliğe bakış açıları · Öğeler · Girişimcilik fırsatları · Tarihçe · Girişimciliğin İçeriği · Girişimci davranışlar
 
 **Komşu kavramlar:**
@@ -67,6 +83,18 @@ Ekonomi alanında, girişimci terimi, buluşları veya teknolojileri ürün ve h
 ![Girişim şirketi](../../assets/lessons/startup_company.webp)
 
 Girişim (startup veya girişim şirketi) bir pazar ihtiyacını giderme amacı taşıyan yenilikçi bir ürün, süreç veya servis sunan, genel olarak yeni kurulmuş ve hızlı büyüme gösteren bir müessesedir. Bir girişim genellikle hızlı bir şekilde ölçeklenebilir bir iş modeli ortaya çıkarmak için kurulan küçük bir işletme, ortaklık veya organizasyondur. Girişimler çoğu zaman internet, e-ticaret, bilgisayar, telekomünikasyon veya robotik gibi alanlarda yeni teknolojiler ortaya koyarlar. Tüm girişimler derin teknoloji alanında faaliyet göstermeseler de, "girişim" terimi 1990'lı yılların sonunda çok sayıda internet tabanlı şirketin kurulduğu Dot Com Balonu zamanında uluslararası yayılıma kavuşmuştur.
+
+### 🔎 Tanım
+
+Startup'lar genellikle bir kurucu veya kurucu ortaklar tarafından başlar. Bir startup'ın kurucusu, iş modellerini geliştirmek ve doğrulamak için sorun görüşmesi, çözüm görüşmesi ve minimum uygulanabilir ürün (MVP), yani bir kavram (konsept) ve prototip oluşturarak pazar doğrulamasını yapacaktır.
+
+Girişim olarak sunulan startup'ların arkasındaki modeller genellikle tasarım bilimiyle ilişkilendirilir. Tasarım bilimi, şirketin omurgasını tasarlamak ve inşa etmek için tutarlı bir dizi normatif fikir ve öneri olarak kabul edilen tasarım ilkelerini kullanır.
+
+"Girişimcilik" teriminin tam tanımı yaygın olarak tartışılmaktadır. Ancak tüm tanımlar temelde U.S. Small Business Administration'un "genel olarak teknoloji odaklı ve yüksek büyüme potansiyeli barındıran işletme" tanımına uyarlar.
+
+### 🔎 Gelişim
+
+Girişimler her şekilde ve boyutta olabilirler. Önemli olan aşamalardan bir tanesi girişim için gerekli olan anahtar yetenekleri, uzmanlıkları, finansal kaynakları ve hedef pazarda araştırma yapmak için gerekli diğer elementleri sağlama almak üzere bir kurucu ortak ekibi kurmaktır. Bir girişim genellikle yeni fikirler veya iş konseptleri geliştirmek, doğrulamak veya hesaplamak için bir "en yalın ürün" veya bir prototip üretmek ile başlar. Ek olarak girişimin kurucuları fikirleri, teknolojileri, iş konseptlerini ve kendilerinin ticari potansiyellerini daha iyi anlayabilmek için araştırma yaparlar. Kurucuların ve yatırımcıların sahipliğini, katılımlarını ve bağlılıklarını onaylamak için ilk aşamalarda Ortaklar Sözleşmesi yapılır. Bu sözleşme ile girişim tarafından üretilecek olan fikri haklar ve varlıklar hakkında haklar da belirlenir.
 
 **Maddenin ana başlıkları:** Tanım · Gelişim · İş ortaklığı · Kültür · Kurucu ortaklar · Girişim yatırımı · Kurum içi girişimcilik · Sürekli girişimciler
 
@@ -90,6 +118,18 @@ The business model canvas is a strategic management template that is used for de
 
 The nine "building blocks" of the business model design template that came to be called the business model canvas were initially proposed in 2005 by Alexander Osterwalder, based on his PhD work supervised by Yves Pigneur on business model ontology. Since the release of Osterwalder's work around 2008, the authors have developed related tools such as the Value Proposition Canvas and the Culture Map, and new canvases for specific niches have also appeared.
 
+### 🔎 Description
+
+Formal descriptions of a business become the building blocks for its activities. Many different business conceptualizations exist; Osterwalder's 2004 thesis and co-authored 2010 book propose a single reference model based on the similarities of a wide range of business model conceptualizations. With his business model design template, an enterprise can easily describe its business model.
+
+Osterwalder's canvas has nine boxes: customer segments, value propositions, channels, customer relationships, revenue streams, key resources, key activities, key partnerships, and cost structure. Descriptions below are based largely on the 2010 book Business Model Generation.
+
+Key activities: The most important activities in executing a company's value proposition. An example for Bic, the pen manufacturer, would be creating an efficient supply chain to drive down costs.
+
+### 🔎 Application
+
+The business model canvas can be printed out on a large surface so that groups of people can jointly start sketching and discussing business model elements with post-it notes or board markers. It is a hands-on tool that aims to foster understanding, discussion, creativity, and analysis. It is distributed under a Creative Commons license from Strategyzer AG and can be used without any restrictions for modeling businesses. It is also available in web-based software format.
+
 **Maddenin ana başlıkları:** Description · Application · Alternative forms · Criticism
 
 **Komşu kavramlar:**
@@ -109,6 +149,14 @@ The nine "building blocks" of the business model design template that came to be
 ![Girişim sermayesi](../../assets/lessons/venture_capital.webp)
 
 Girişim sermayesi veya risk sermayesi (İngilizce venture capital kökenli yaygın kısaltmasıyla VC); bu amaçla kurulan şirketler veya fonlar tarafından yüksek büyüme potansiyeline sahip olduğu düşünülen veya çalışan sayısı, yıllık gelir, faaliyet ölçeği gibi ölçütlerle yüksek büyüme sergileyen, yeni kurulan, erken aşamadaki ve gelişmekte olan şirketlere sağlanan bir özel sermaye finansmanı biçimidir. Girişim sermayesi şirketleri veya fonları, bu erken aşamadaki şirketlere özsermaye veya mülkiyet hissesi karşılığında yatırım yapar. Sermayedarlar, başarılı olmaları beklentisiyle riskli girişim şirketlerini finanse etme riskini üstlenir. Bu şirketler yüksek belirsizlikle karşı karşıya olduğundan, girişim sermayesi yatırımlarının başarısızlık oranları yüksektir. Girişim şirketleri, yenilikçi bir teknolojiye veya iş modeline dayanır ve genellikle bilgi teknolojisi, temiz teknoloji veya biyoteknoloji gibi yüksek teknoloji alanlarındadır.
+
+### 🔎 Popüler kültür
+
+Mark Coggins'in Vulture Capital (2002) adlı romanı, yatırım yaptığı bir biyoteknoloji firmasındaki baş bilim insanının ortadan kaybolmasını araştıran bir risk sermayedarı kahramanı konu alır. Kitabın yazarı Coggins ayrıca bu sektörde çalıştı ve bir dot-com girişiminin kurucu ortağıydı.
+
+Matt Richtel, New York Times'ta teknoloji haberlerini yapan muhabir olarak edindiği deneyimden yararlanarak, ana karakterin Silikon Vadisi girişim sermayedarı olan ve ölen kız arkadaşının eylemlerinin, olay örgüsünde önemli bir rol oynadığı Hooked (2007) romanını üretti.
+
+Dilbert çizgi romanında sıkça "Vijay, Dünyanın En Çaresiz Girişim Sermayedarı" adlı bir karakter görünür ve çok küçük de olsa bir potansiyeli olan herkese çantalar dolusu para verir.
 
 **Maddenin ana başlıkları:** Popüler kültür
 
@@ -150,4 +198,5 @@ Girişim sermayesi veya risk sermayesi (İngilizce venture capital kökenli yayg
 - [Lisansüstü ve Akademik Kariyer — Girişimcilik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Girişimcilik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

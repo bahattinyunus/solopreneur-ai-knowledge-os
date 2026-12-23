@@ -2,7 +2,7 @@
 
 # 🧩 Savunma Yönetimi ve Lojistik — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -85,6 +85,18 @@ Lockheed C-130 Hercules, Lockheed (günümüzde Lockheed Martin) tarafından tas
 
 C-130, 1956 yılında ABD'de hizmete girdi ve kısa süre sonra Avustralya başta olmak üzere birçok ülke tarafından kullanılmaya başlandı. Hizmet verdiği yıllar boyunca Hercules, çok sayıda askerî, sivil ve insani yardım operasyonuna katıldı. 2007 yılında orijinal müşterisi olan ABD Hava Kuvvetleri'ne 50 yıl kesintisiz hizmet veren beşinci uçak oldu. 2024 itibarıyla 70 yıllık üretim süresine ulaşarak en uzun süre kesintisiz üretilen askerî uçak olma özelliğini korumaktadır.
 
+### 🔎 Geliştirilmesi
+
+1950 yılında başlayan Kore Savaşı'nda C-119 Flying Boxcars, C-46 Commandos ve C-47 Skytrains gibi II. Dünya Savaşı nakliye platformlarının o gününün muharebe sahası ihtiyaçlarını karşılamada yetersiz kaldığını gören ABD Hava Kuvvetleri, 1951 yılında Boeing, Douglas, Fairchild, Lockheed, Martin, Chase Aircraft, North American, Northrop ve Airlifts firmalarına bir Genel Harekât İhtiyacı (GOR) bildirisi yayınlayarak yeni bir nakliye uçağı ihtiyacı olduğunu belirtti.
+
+Bu yeni nakliye uçağının acele ile hazırlanmış ham pistlerden hareket edebilmesi, 92 yolcu / 72 tam teşekküllü asker / 64 paraşütçü kapasiteli olması, asgari 2,000 km uçuş menziline sahip olması ve bir motoru dursa dahi uçuşa devam edebilmesi istenmekteydi.
+
+### 🔎 Üretimi
+
+Nakliye, havada yakıt ikmali, arama ve kurtarma, deniz karakol, silah platformu, yangın söndürme, kutup araştırmaları, meteoroloji, haritacılık, hedef çekici, füze izleyici, uzay kapsülü kurtarma, STOL araştırma, insansız hava aracı kumanda, VIP ve komuta kontrol gibi değişik görevlere yönelik 40'tan fazla versiyonda 2.300'den fazla C-130 Hercules üretilmiştir. Bunlara ilaveten uzatılmış gövdeli sivil kargo versiyonu da (L-100) vardır.
+
+C-130 Hercules, her biri 4.508 beygir gücünde dört adet Allison T56-A15 propjet motoru ile güçlendirilmiştir. T56-A15 motorları uçağa sürat, kısa kalkış ve düşük bakım giderleri sağlamıştır. Hamilton Standart tarafından yapılan pervaneler motor başına dört adettir. Uçuşta pervaneler sabit hızla döner ve uçuş için gerekli kaldırmayı, yerde ise frenleme ve hareketi sağlar. Pervane kanatlarının uzunluğu bir uçtan bir uca 4,11 metredir.
+
 **Maddenin ana başlıkları:** Geliştirilmesi · Üretimi · Türk Hava Kuvvetlerinde C-130 Hercules · Kullanıcılar · Teknik özellikler (C-130H Hercules)
 
 **Komşu kavramlar:**
@@ -137,4 +149,5 @@ Konvoy, karşılıklı destek ve koruma için birlikte seyahat eden, genellikle 
 - [Lisansüstü ve Akademik Kariyer — Savunma Yönetimi ve Lojistik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Savunma Yönetimi ve Lojistik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

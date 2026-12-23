@@ -2,7 +2,7 @@
 
 # 🧩 Resim-İş Öğretmenliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,16 @@ flowchart LR
 Visual arts education is the area of learning that is based upon visual art forms such as—drawing, painting, sculpture, printmaking. Within these forms of art may be designs in jewelry, pottery, weaving, fabrics, and design applied to more practical fields such as commercial graphics and home furnishings. Contemporary topics include photography, video, film, design, and computer art.
 
 Overall, Art education focuses on students creating art, on learning to criticize or appreciate art, or some combination of the two. The key components of teaching art is different among different groups of people, depending on their teaching style, culture, or even the country that they live in. Visual Arts education has been adapted in many ways, even to those members of special education
+
+### 🔎 Approaches
+
+Art is often taught through drawing, painting, sculpture, installation, and mark making. Drawing is viewed as an empirical activity which involves seeing, interpreting and discovering appropriate marks to demonstrate an object, place, or thing based on an observation. Drawing instruction has been a component of formal education in the West since the Hellenistic period. In East Asia, arts education for nonprofessional artists typically focused on brushwork; calligraphy was numbered among the Six Arts of gentlemen in the Chinese Zhou dynasty, and calligraphy and Chinese painting were numbered among the four arts of scholar-officials in imperial China.
+
+An alternative approach to art education involves an emphasis on imagination, both in interpreting and creating art. Many educators require student analysis and peer critique on artwork.
+
+### 🔎 By country
+
+The leading country in the development of the arts in Latin America, in 1875 created the National Society for the Stimulus of the Arts (Sociedad Nacional para Estímulo de las Artes), founded by painters Eduardo Schiaffino, Eduardo Sívori, and other artists. In 1905, their guild was rechartered as the National Academy of Fine Arts (Academia Nacional de Bellas Artes), then in 1923, on the initiative of painter and academic Ernesto de la Cárcova, became a department in the University of Buenos Aires, under the name of Superior Art School of the Nation (Escuela Superior Nacional de Bellas Artes). Currently, the country's leading educational organization for the arts is the UNA Universidad Nacional de las Artes.
 
 **Maddenin ana başlıkları:** Approaches · By country · Special education · Current trends in theory and scholarship
 
@@ -88,6 +98,20 @@ A color wheel or color circle is an abstract illustrative organization of color 
 
 Some sources use the terms color wheel and color circle interchangeably; however, one term or the other may be more prevalent in certain fields or certain versions as mentioned above. For instance, some reserve the term color wheel for mechanical rotating devices, such as color tops, filter wheels or the Newton disc. Others classify various color wheels as color disc, color chart, and color scale varieties.
 
+### 🔎 History
+
+The color wheel dates back to Isaac Newton's work on color and light. In his book Opticks, Newton presented a color circle to illustrate the relations between these colors. The original color circle of Isaac Newton showed only the spectral hues and was provided to illustrate a rule for the color of mixtures of lights, that these could be approximately predicted from the center of gravity of the numbers of "rays" of each spectral color present (represented in his diagram by small circles). The divisions of Newton's circle are of unequal size, being based on the intervals of a Dorian musical scale. Most later color circles include the purples, however, between red and violet, and have equal-sized hue divisions.
+
+Thomas Young postulated that the eye contains receptors that respond to three different primary sensations, or spectra of light.
+
+### 🔎 Colors of the color wheel
+
+Most color wheels are based on three primary colors, three secondary colors, and the six intermediates formed by mixing a primary with a secondary, known as tertiary colors, for a total of 12 main divisions; some add more intermediates, for 24 named colors. They make use of the trichromatic model of color.
+
+The typical artists' paint or pigment color wheel includes the blue, red, and yellow primary colors. The corresponding secondary colors are green, orange, and violet, or purple. The tertiary colors are green-yellow, yellow-orange, orange-red, red-violet/purple, purple/violet-blue and blue-green.
+
+Non-digital visual artists typically use red, yellow, and blue primaries (RYB color model) arranged at three equally spaced points around their color wheel. Printers and others who use modern subtractive color methods and terminology use cyan, magenta, and yellow as subtractive primaries.
+
 **Maddenin ana başlıkları:** History · Colors of the color wheel · The color circle and color vision · Color wheels and paint color mixing · Color schemes
 
 **Komşu kavramlar:**
@@ -107,6 +131,18 @@ Some sources use the terms color wheel and color circle interchangeably; however
 ![Suluboya](../../assets/lessons/watercolor_painting.webp)
 
 Sulu boya ya da sulu boya resim, bir boya türünü ve resim tekniğini anlatan terim. Sulu boya çeşitlerinde pigmentler su-bazlı bir solüsyon içerisinde bulunur. Sulu boya resim tekniğinde ise ıslatılmış fırça bir palette boya ile karıştırılır ve kâğıt ya da başka bir yüzey üzerinde uygulanır. Açık ve koyu tonlar, fırça az ya da çok ıslatılarak elde edilir.
+
+Boya, kutu içerisinde kuru ve yaş olarak iki şekilde bulunur.
+
+Kuru boyalar, her renk ayrı ayrı kalıplara dökülmüş (tablet) biçimdedir.
+
+Yaş sulu boyalar ise havası alınmış madeni (kurşun) tüpler içinde satılır.
+
+Kolay eriyen boyalar genellikle daha kalitelidir.
+
+Sulu boya resim, diğer tekniklere göre daha çabuk çalışmayı gerektirir.
+
+### 🔎 Sulu boya resimde kullanılan araç-gereçler
 
 Boya, kutu içerisinde kuru ve yaş olarak iki şekilde bulunur.
 
@@ -157,4 +193,5 @@ Sulu boya resim, diğer tekniklere göre daha çabuk çalışmayı gerektirir.
 - [Lisansüstü ve Akademik Kariyer — Resim-İş Öğretmenliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Resim-İş Öğretmenliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

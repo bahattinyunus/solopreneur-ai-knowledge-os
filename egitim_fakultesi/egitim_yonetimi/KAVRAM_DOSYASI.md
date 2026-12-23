@@ -2,7 +2,7 @@
 
 # 🧩 Eğitim Yönetimi — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,16 @@ Okul öncesi eğitim veya anaokulu, çok küçük çocuklara (genellikle 3-5 ya�
 
 Tüm dünyada okulların büyük bir kısmı devlet okulu'dur. Özel okullar olarak da bilinen bağımsız okullar, hükûmetin yeterli veya belirli eğitim ihtiyaçlarını karşılamadığı durumlarda gerekli olabilir. Yetişkinler için okullar, eğitim ve geliştirme okulları, askerî öğretim ve eğitim ve işletme okulu içerir.
 
+### 🔎 Etimoloji
+
+Okul sözcüğü Türkçe "okumak" kökünden, muhtemelen Fransızca école 22 Ekim 2011 tarihinde Wayback Machine sitesinde arşivlendi. (ekol) sözcüğüne benzetilerek, serbest çağrışım yöntemiyle türetilmiştir. Fransızca école sözcüğünün kökeni Yunanca σχολή 20 Aralık 2011 tarihinde Wayback Machine sitesinde arşivlendi. (skholế) kelimesidir ve "felsefe ve ders yeri" anlamına gelir. Türkçede Arapça kökenli mektep kelimesi de okul anlamında kullanılır.
+
+### 🔎 Eğitim-öğretim
+
+Okul sadece bilimsel bilginin verildiği mekanlar değil aynı zamanda kültür, sanat, siyaset gibi öznel kaynaklı derslerin de verildiği eğitim kurumlarıdır.
+
+Okullarda çeşitli düzeylerde genellikle toplu, bazı alanlarda da bireysel eğitim verilir. Okul eğitimindeki temel amaç, öğrencilerin zihinsel, bedensel ve ahlaksal açıdan gelişmesini sağlamaktır. Ayrıca okullarda demokrasi anlayışının benimsetilmesi için sınıf başkanlığı, öğrenci temsilciliği gibi konumlar için seçimler yapılır.
+
 **Maddenin ana başlıkları:** Etimoloji · Eğitim-öğretim · Bina ve tesisler · Butik okul
 
 **Komşu kavramlar:**
@@ -64,6 +74,16 @@ Tüm dünyada okulların büyük bir kısmı devlet okulu'dur. Özel okullar ola
 
 Üniversiteler akademik yönetim sistemine sahiptir. İdari olarak en üst düzey yetkilileri rektör ve rektör yardımcısı'dır. Fakülte, üniversite içindeki ayrı bölümlerdir. Fakültelerin başındaki en üst düzey görevli dekandır. Bir akademik bölüm (kafedra), belirli bir akademik disipline ayrılmış bir üniversite fakültesinin bir bölümüdür. Bir eğitim yılı genellikle iki sömestr'den (akademik yıl) oluşur. Eğitim genellikle 4 yıllık (bakalavr) ve 2 yıllık (magister) eğitimdir, bölümüne göre 5 ya da 6 yıllık olabilir. Başarılı mezunlara eğitimin tamamında diploma veya diplom verilir. Diploma ve derecesi almanın son adımı olarak tez savunması yapılır. Modern zamanda üniversiteler lisans derecesi, yüksek lisans, önlisans derecesi, magister derecesi, lisansüstü diploması, uzmanlık derecesi, doktoranturo, aspiranturo, bakalorya, lisantiat, doktora dereceleri vermektedir.
 
+### 🔎 Tanım
+
+Orijinal Latince universitas kelimesi genel olarak "tek bir vücut, bir toplum, şirket, topluluk, lonca, şirket vb. ile ilişkili bir dizi kişiyi" ifade eder. Kentsel yaşamın ve Orta Çağ loncalarının baş gösterdiği sırada, "prensler, papazlar veya bulundukları kasabalar tarafından verilen tüzüklerle genellikle güvence altına alınan toplu yasal haklara sahip öğrenci ve öğretmen dernekleri " ortaya çıktı. Dolayısıyla kelime anlamı buradan gelmektedir.
+
+Modern kullanımda kelime, "Esas olarak mesleki olmayan konularda ders veren ve tipik olarak derece verme gücüne sahip bir yüksek öğretim kurumu" anlamına gelmektedir ve daha önceki vurgu, tarihsel olarak Orta Çağ'a uygulandığı düşünülen kurumsal organizasyonuna vurgu yapmaktadır.
+
+### 🔎 Etimoloji
+
+Orta Çağ Latince'sinde universitas terimi bir konu etrafında birleşen herhangi topluluk ya da kurum için kullanılırken, üniversite kelimesinin modern anlamı günümüzdeki kurumların temelini oluşturan kurumların oluşmaya başlamasıyla onları tanımlamak için kullanılan universitas magistrorum et scholarium yani kabaca "öğrenciler ve öğretmenler topluluğu" anlamına gelen deyişten türemiştir. Osmanlı döneminde üniversite kavramı dârülfünun sözcüğü ile ifade edilmekteydi. Öz Türkçeciler tarafından university sözcüğüne yapılan yanlış bir kökenlemeye (universe "evren" + city "kent") dayalı olarak "üniversite" anlamında evrenkent sözcüğünün kullanıldığı da görülmektedir. Bazı sözlüklerde "üniversite" anlamında Latince universitas gibi "birlik" anlamına gelen birdem sözcüğü de kayıtlıdır.
+
 **Maddenin ana başlıkları:** Tanım · Etimoloji · Tarihi · Dünyada üniversiteler · Üniversite veya kolej türleri
 
 **Komşu kavramlar:**
@@ -85,6 +105,16 @@ Tüm dünyada okulların büyük bir kısmı devlet okulu'dur. Özel okullar ola
 Bir sınıf, okul odası veya ders odası, hem çocukların hem de yetişkinlerin öğrendiği bir öğrenme alanıdır. Sınıflar, anaokullarından üniversitelere kadar her türlü eğitim kurumunda bulunabileceği gibi, şirketler, dini ve insani kuruluşlar gibi eğitim veya öğretimin verildiği diğer yerlerde de bulunabilir. Sınıf, öğrenmenin dışarıdaki dikkat dağıtıcı unsurlar tarafından kesintisiz olarak gerçekleştirilebileceği bir alan sağlar.
 
 İlkokullarda (Anaokulundan 5. sınıfa kadar), sınıflarda 18 ila 30 öğrenci (bazı durumlarda bu sayılar farklılık gösterebilir) ve bir, iki, hatta üç öğretmenden oluşan bir grup bulunabilir. Bir sınıfta iki öğretmen varsa biri baş öğretmen, diğeri de yardımcı öğretmendir. Ya da ikinci öğretmen özel eğitim öğretmeni olabilir. Arkada izleyen ve not alan üçüncü bir öğretmen olabilir. İlkokulda alt sınıflar üst sınıflara göre biraz farklı düzen bulunmaktadır. Bu sınıflarda sıra yerine masalar, tüm grup öğrenimi için akıllı tahtayla birlikyte bir halı, kütüphane, bilgisayarlar ve öğrenme merkezleri bulunmaktadır. Halı sınıfın odak noktasıdır ve diğer her şey stratejik olarak halının etrafına yerleştirilmiştir. Öğretmen sınıfta hızlı hareket edebilmelidir. Sınıfın en yüksek kalite seviyesini karşılayıp karşılamadığını belirlemek için ECERS (Early Childhood Environment Rating Scale, Erken Çocukluk Ortamı Derecelendirme Ölçeği) adı verilen bir derecelendirme ölçeği vardır. Bu kontrol listesinde 43 madde bulunmakta ve yedi farklı kategoride değerlendirilmekte: Alan ve Sıralar, Kişisel Bakım Rutinleri, Dil-Akıl Yürütme, Etkinlikler, Etkileşimler, Program Yapısı ve Ebeveynler ve Personel.
+
+### 🔎 Sınıf türleri
+
+İlkokullarda (Anaokulundan 5. sınıfa kadar), sınıflarda 18 ila 30 öğrenci (bazı durumlarda bu sayılar farklılık gösterebilir) ve bir, iki, hatta üç öğretmenden oluşan bir grup bulunabilir. Bir sınıfta iki öğretmen varsa biri baş öğretmen, diğeri de yardımcı öğretmendir. Ya da ikinci öğretmen özel eğitim öğretmeni olabilir. Arkada izleyen ve not alan üçüncü bir öğretmen olabilir. İlkokulda alt sınıflar üst sınıflara göre biraz farklı düzen bulunmaktadır. Bu sınıflarda sıra yerine masalar, tüm grup öğrenimi için akıllı tahtayla birlikyte bir halı, kütüphane, bilgisayarlar ve öğrenme merkezleri bulunmaktadır. Halı sınıfın odak noktasıdır ve diğer her şey stratejik olarak halının etrafına yerleştirilmiştir. Öğretmen sınıfta hızlı hareket edebilmelidir.
+
+### 🔎 Dekor ve tasarım
+
+Sınıfın düzeni, tasarımı ve dekoru, eğitim deneyiminin kalitesi üzerinde önemli bir etkiye sahiptir. Akustik ve renk şemasına dikkat edilmesi dikkat dağıtıcı unsurları azaltır ve konsantrasyona yardımcı olur. Aydınlatma ve sıralar da aynı şekilde öğrencinin dikkat süresi gibi faktörleri etkiler.
+
+Tarihsel olarak, sınıfların yapımında nispeten az sayıda öğrenci merkezli tasarım ilkesi kullanılmıştır. 19. yüzyıl Britanya'sında ortaya atılan düşüncelerden biri, yeni binaları sınıf pencereleri mümkün olduğunca kuzeye bakacak şekilde yönlendirmek ve Britanya'da kuzey ışığının daha az parlamaya neden olması nedeniyle batıya veya güneye bakan pencerelerden kaçınmaktı. Sıralar genellikle sütunlar ve sıralar halinde düzenlenirdi ve ön tarafta öğretmenin ayakta duracağı ve ders vereceği bir masa bulunurdu. Çocukların dikkatini dağıtmamak için çok az renk kullanılırdı.
 
 **Maddenin ana başlıkları:** Sınıf türleri · Dekor ve tasarım · Sınıftaki zorluklar · Daha çok ayrıntı
 
@@ -122,4 +152,5 @@ Bir sınıf, okul odası veya ders odası, hem çocukların hem de yetişkinleri
 - [Lisansüstü ve Akademik Kariyer — Eğitim Yönetimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Eğitim Yönetimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

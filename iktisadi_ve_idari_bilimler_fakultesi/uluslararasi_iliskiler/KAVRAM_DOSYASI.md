@@ -2,7 +2,7 @@
 
 # 🧩 Uluslararası İlişkiler — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,14 @@ Disiplinler arası bir disiplin olması sebebiyle siyaset bilimi, iktisat (ulusl
 
 Uluslararası İlişkilerin çalışma alanı oldukça geniştir. Küreselleşme, devlet egemenliği, uluslararası güvenlik, ekolojik sürdürebilirlik, nükleer silahların yayılması, milliyetçilik, ekonomik kalkınma, küresel finans, terörizm, organize suç, insan güvenliği, dış müdahalecilik ve insan haklarına kadar pek çok konuyu uluslararası düzeyde inceler.
 
+### 🔎 Tarih
+
+Uluslararası İlişkiler tarihinin başlangıcı çoğu akademisyen tarafından 1648 tarihli Westphalia Barışı devlet sisteminin oluşturulma kavramının kabul edilmesi ve eski Orta Çağ Avrupası'nın din dayanaklı sisteminin terkedilmesidir. Westphalia Barışı ile birlikte devlet yöneticilerinin sınırları içinde tek egemen oldukları ve devletleri dışında bir merciye bağlı olmadıkları belirtilmiş, ayrıca ulus devlet kavramının oluşturulmasına destek ve yükselmesine olanak sağlanmıştır. Bu gelişmeler sayesinde devletler bürokratik, diplomatik ve askeri kurumsallaşmaya yönelmiştir. Avrupa kökenli bu sistem kolonileşme süreciyle tüm dünyaya yayılmış ve medeniyetin şartları olarak gösterilerek, çoğu zaman zorla, benimsetilmiştir.
+
+### 🔎 Teoriler
+
+Realizme göre tüm devletlerin ortak özelliği hepsinin idealler veya etik değerler yerine çoğunlukla ekonomik ve askerî güç peşinde olmasıdır. Realizm, temelde devletlerin birbiriyle iş birliği yapmaya yanaşmayacağını, iş birliği halinde dahi öncelikli olarak kendi çıkarlarını gözeteceğini belirtir. Bu bağlamda realist teoriler güç dengesi, çıkar optimizasyonu gibi konularla yakından ilişkilidir. Bu teoriye göre devletler arasındaki işbirlikleri kısa süreli ve rastlantısaldır. II. Dünya Savaşı ile yükselişe geçen realizmin kurucuları Thucydides, Morgenthau, Machiavelli ve Thomas Hobbes olarak kabul edilir.
+
 **Maddenin ana başlıkları:** Tarih · Teoriler · Uluslararası ilişkilere sosyolojik yaklaşım · Kavramlar · Kuruluşlar
 
 **Komşu kavramlar:**
@@ -68,6 +76,26 @@ Birleşmiş Milletler'in genel merkezi New York şehrinde yer almakta olup, Cene
 
 Birleşmiş Milletler, özellikle 20. yüzyılın ortalarındaki dekolonizasyon süreci sırasında, öncelikli olarak ekonomik ve sosyal kalkınmaya odaklandı. Birçok yetkilisi ve kurumu Nobel Barış Ödülü'ne layık görülerek barış ve insani kalkınma alanında küresel bir lider olarak tanındı. Bununla birlikte, BM zaman zaman etkisizliği, taraflı tutumları ve yolsuzluk iddiaları nedeniyle eleştirilmektedir.
 
+### 🔎 Tarihi
+
+Birleşmiş Milletler'in kurulmasından önceki yüzyılda, silahlı çatışmaların ve çekişmelerin mağdurlarına koruma ve yardım sağlamak amacıyla Uluslararası Kızılhaç Komitesi gibi birçok uluslararası kuruluş kuruldu.
+
+I. Dünya Savaşı sırasında, özellikle ABD Başkanı Woodrow Wilson başta olmak üzere birçok lider, barışı kalıcı biçimde güvence altına alacak uluslararası bir kuruluşun kurulmasını savundu. Savaşı kazanan İtilaf Devletleri, Paris Barış Konferansı'nda barışın şartlarını belirlemek üzere toplandı. Bu süreçte Milletler Cemiyeti'nin kurulması kararlaştırıldı, ancak Amerika Birleşik Devletleri bu kuruluşa hiçbir zaman katılmadı. 42 ülke tarafından onaylanan Milletler Cemiyeti, 10 Ocak 1920'de resmen yürürlüğe girdi ve faaliyete geçti.
+
+### 🔎 Örgüt yapısı
+
+Genel Kurul, üye devletlerden oluşur. Her üyenin Genel Kuruldaki temsilcileri 5 kişiden çok olamaz. Genel Kurul'un görevleri şunlardır:
+
+Silahsızlanma ve silah denetimi konusunda önerilerde bulunmak.
+
+Barış ve güvenliği etkileyecek görüşmeler yapmak, her konuda önerilerde bulunmak.
+
+Ülkeler arasındaki iyi ilişkileri bozucu sorunların, barışçıl yollarla çözümü için önerilerde bulunmak.
+
+Siyasal alanda bir yürütme organıdır. Konseyin 5 daimi üyesi olan ABD, Çin, İngiltere, Fransa ve Rusya'nın veto hakkı bulunmaktadır. 10 geçici üye ise iki yıllık bir süreç için seçilirler ve geçici üyelerden 5'i her yıl yenilenir. Geçici üyelik 1 Ocak'ta başlar ve takip eden yılın 31 Aralığında sona erer. Seçimlerinde coğrafi denge esas alınır. 15 üyesi olan Konsey'in görevleri şunlardır:
+
+Birleşmiş Milletler'in amaç ve ilkelerine uygun biçimde barış ve güvenliği korumak.
+
 **Maddenin ana başlıkları:** Tarihi · Örgüt yapısı · Üyelik
 
 **Komşu kavramlar:**
@@ -89,6 +117,16 @@ Birleşmiş Milletler, özellikle 20. yüzyılın ortalarındaki dekolonizasyon 
 Diplomasi, uluslararası siyasî ve hukukî iletişim demektir. Sorunların çözümü için karşılıklı (iki veya daha fazla ülkenin bir araya gelmesiyle) anlaşma/antlaşma imzalanır. Devletlerin temsilcilerinin sözlü veya yazılı konuşma eylemlerini ifade eder. Diplomatlar dış temsilcilik ve diplomatik görevler yoluyla faaliyet gösterir.
 
 Diplomasi, dış politikanın ve küresel yönetişimin ana aracıdır. Uluslararası anlaşmalar, sözleşmeler, ittifaklar ve uluslararası ilişkiler genellikle diplomatik görüşmeler ve süreçlerin sonucudur. Diplomatlar ayrıca hükûmet yetkilileri ve danışmanlık tarafından bir devlet şekillendirmeye yardımcı olabilir.
+
+### 🔎 Tanım ve özellikler
+
+Dış politikada sorunların barışçıl yöntemlerle ve müzakereler yoluyla çözülmesini ifade etmektedir. Diplomat uluslararası iletişimi gerçekleştiren ve bu işi bir meslek olarak yapan kişidir. Var olan sorunlar için karşılıklı iletişim kurulur. Diplomatik temsilci ise biraz daha geniş kapsamlı bir kavram olup bu süreçte yer alan kişi ve kurumları ifade etmektedir. Hititlerin Kadeş Antlaşması tarihin bilinen ilk yazılı diplomasi belgesidir. Diplomasinin, toplumsal örgütlenmelerin görülmeye başladığı dönemle birlikte ortaya çıktığı görülmektedir. Nicolson, diplomasinin kökenlerinin farklı insan grupları arasında avlanma sahalarının sınırlarının belirlenmesi hususunda yapılan anlaşmalarda aranması gerektiğini belirtmektedir. 15. yüzyıla kadar diplomasi tek yanlı ve süreklilik göstermeyen niteliktedir. Buna ad hoc diplomasi adı verilir.
+
+### 🔎 Antik çağda
+
+İkiye katlanmış yaprak, belge anlamına gelen “diploma ” Antik Yunan’da ortaya çıkmış ve diğer dillere geçmiştir. Antik Yunan dünyasında diplomasinin gelişmesinin birkaç nedeni bulunmaktadır. Bu nedenlerin başında: devletlerarası sistemin birbirleriyle yakın ilişki içindeki çok sayıda aktörden oluşması diplomatik ilişkileri yoğunlaştırması sayılabilir. Antik Yunan tarihi boyunca, çok kısa dönemler haricinde hiçbir güç ya da blok diğer güçler üzerinde tam hâkimiyet kuramadı ve sistem çok aktörlü yapısını sürdürdü. Bu bağlamda devletler arasında ilk örgütlenmeler de ortaya çıktı. “ Amphictyonic Lig ” olarak adlandırılan ve Yunan dünyasında ortaya
+
+çıkan kimi sorunların görüşüldüğü bu birlikler, Yunan devletleri arasında -genel ve sürekli olmasa da- örgütlenme ve kurallaşmanın yolunu açtı.
 
 **Maddenin ana başlıkları:** Tanım ve özellikler · Antik çağda · Açık diplomasi · Gizli diplomasi · Diplomasi türleri · Edebiyat
 
@@ -113,6 +151,16 @@ Vestfalya Barışı (Almanca: Westfälischer Friede, Almanca telaffuz: [vɛstˈf
 Müzakere süreci uzun ve karmaşıktı. İki taraf da kendi kontrolü altındaki bölgede buluşmak istediği için görüşmeler iki şehirde yapıldı. Her ne kadar aynı anda müzakereye katılmasalar da savaşan tarafları temsil etmek için toplamda 109 delege gelmiştir. İmparatorlukta meydana gelen savaşı bitirmek için iki antlaşma imzalanmıştır: Münster Antlaşması ve Osnabrück Antlaşması. Bu antlaşmalar Kutsal Roma İmparatorluğu'ndaki bir yanda Habsburglar (Avusturya ve İspanya hükümdarları) ve onların Katolik müttefikleriyle diğer yanda (Katolik olmasına rağmen Kral XIV. Louis döneminde şiddetli derecede Habsburg karşıtı olan) Fransa ile ittifak kurmuş Protestan güçler (İsveç ve bazı Kutsal Roma prenslikleri) arasında gerçekleşen Otuz Yıl Savaşlarını bitirmiştir.
 
 Bazı uluslararası ilişkiler akademisyenleri Vestfalya Barışını, Vestfalya egemenliği olarak da bilinen modern uluslararası ilişkiler için önemli olan ilkelerin kaynağı olarak tanımlamışlardır. Ancak bazı tarihçiler bu tür görüşlerin 19. ve 20.
+
+### 🔎 Arka plan
+
+Avrupa hem Otuz Yıl Savaşları hem de aynı döneme denk gelen Seksen Yıl Savaşları (yaklaşık olarak 1568'de başlar) ile hırpalanmış, çok sayıda hayata ve paraya mal olmuştur. Seksen Yıl Savaşları, Katolik çoğunluklu Fransa, İspanya ve Portekiz'e karşı Protestan çoğunluklu İngiltere tarafından desteklenen Protestan çoğunluklu Hollanda Cumhuriyeti'nin bağımsızlığı için süregelmiş olan mücadeledir. Otuz Yıl Savaşları, Kutsal Roma İmparatorluğu merkezinde gerçekleşmiş Avrupa'nın en kanlı din savaşıdır. Dört aşamada gerçekleşmiş olan savaş ya Katolik Birliği ile ya da Protestan Birliği (sonrasında Heilbronn Ligi) ile yan yana gelen çok sayıda yerli ve yabancı gücü de içine almıştır. Prag Barışı savaşın dine dair meselelerinin çoğunu halletmiş, Fransız-Habsburg rekabeti öncelik kazanmıştır.
+
+### 🔎 Barışın yapıldığı bölge
+
+Fransa ve Kutsal Roma İmparatoru arasındaki barış müzakereleri 1636'da Köln'de başladı. Bu müzakereler ilk başta Kardinal Richelieu tarafından Fransa'nın müttefikleri olan gerek tam bağımsız gerek Kutsal Roma İmparatorluğu içindeki ülkelerin de müzakerelere katılması yönündeki ısrarı nedeniyle durdurulmuştur. Hamburg'da İsveç, Fransa ve Kutsal Roma İmparatorluğu Aralık 1641'de ön barış görüşmeleri gerçekleştirmiştir. Köln'deki hazırlıkların ve Hamburg Antlaşmasının genel bir barış anlaşması için atılan adımlar olduğunu ilan etmişlerdir.
+
+Ana barış görüşmeleri Münster ve Osnabrück şehirleri ile Vestfalya'da gerçekleşmiştir. Her iki şehir de tarafsız ve askerden arındırılmış bölge olarak tutulmuştur.
 
 **Maddenin ana başlıkları:** Arka plan · Barışın yapıldığı bölge · Temsilciler · Antlaşmalar · Sonuçları · Uluslararası ilişkiler teorisindeki önemi
 
@@ -154,4 +202,5 @@ Bazı uluslararası ilişkiler akademisyenleri Vestfalya Barışını, Vestfalya
 - [Lisansüstü ve Akademik Kariyer — Uluslararası İlişkiler: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Uluslararası İlişkiler: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

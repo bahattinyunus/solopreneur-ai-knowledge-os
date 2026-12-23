@@ -2,7 +2,7 @@
 
 # 🧩 Bilgi Ontolojisi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -68,6 +68,20 @@ A semantic network, or frame network is a knowledge base that represents semanti
 
 Semantic networks are used in natural language processing applications such as semantic parsing and word-sense disambiguation. Semantic networks can also be used as a method to analyze large texts and identify the main themes and topics (e.g., of social media posts), to reveal biases (e.g., in news coverage), or even to map an entire research field.
 
+### 🔎 History
+
+Examples of the use of semantic networks in logic, directed acyclic graphs as a mnemonic tool, dates back centuries. The earliest documented use being the Greek philosopher Porphyry's commentary on Aristotle's categories in the third century AD.
+
+In computing history, "Semantic Nets" for the propositional calculus were first implemented for computers by Richard H. Richens of the Cambridge Language Research Unit in 1956 as an "interlingua" for machine translation of natural languages. Although the importance of this work and the CLRU was only belatedly realized.
+
+Semantic networks were also independently implemented by Robert F. Simmons and Sheldon Klein, using the first order predicate calculus as a base, after being inspired by a demonstration of Victor Yngve.
+
+### 🔎 Basics of semantic networks
+
+A semantic network is used when one has knowledge that is best understood as a set of concepts that are related to one another.
+
+Most semantic networks are cognitively based. They also consist of arcs and nodes which can be organized into a taxonomic hierarchy. Semantic networks contributed ideas of spreading activation, inheritance, and nodes as proto-objects.
+
 **Maddenin ana başlıkları:** History · Basics of semantic networks · Examples · Software tools
 
 **Komşu kavramlar:**
@@ -93,6 +107,18 @@ In philosophy (particularly the theory of categories), the Porphyrian tree (also
 Porphyry suggests the tree in the Isagoge, his introduction to Aristotle's Categories. Porphyry presented Aristotle's classification of categories in a way that was later adopted into tree-like diagrams of two-way divisions, which indicate that a species is defined by a genus and a differentia and that this logical process continues until the lowest species is reached, which can no longer be so defined. No illustrations or diagrams occur in editions of Porphyry's original work; diagrams were eventually made, and became associated with the scheme that Porphyry describes, following Aristotle.
 
 Porphyry's Isagoge was originally written in Greek, but was translated into Latin in the early 6th century CE by Boethius. Translations by Boethius became the standard philosophical logic textbook in the Middle Ages, and theories of categories based on Porphyry's work were still being taught to students of logic until the late 19th century.
+
+### 🔎 History
+
+Philosopher James Franklin offers some history of the Porphyrian tree:
+
+In medieval education, the standard introduction to Aristotle's works was via Porphyry's Isagoge, and division entered the educated consciousness in the form of 'Porphyry's Tree'. It is not clear that Porphyry himself, in the relevant passage, went any further than Aristotle in recommending division. But his brief comment was developed into the Tree by medieval logicians. It appears in William of Sherwood's Introduction to Logic and is given the name Arbor Porphyrii in the most popular medieval logic, Peter of Spain's Summulae Logicales. Linnaeus's system of static and discrete species was simply the result of filling in the abstract Tree with the names of actual species.
+
+### 🔎 Example
+
+The following Porphyrian tree consists of three columns of words; the middlemost (in boldface) contains the series of genera and species, and we can take it as analogous to the trunk of a tree. The extremes (the terms that jut out to the left and right), containing the differentiae, we can take as analogous to the branches of a tree:
+
+The diagram shows the highest genus to be substance. (Whether substance is a highest genus, really, is not in question here: right now we are only going to discuss what the diagram shows, not whether what it shows is true or false.) The technical term for a highest substance is summum genus. So, substance is the summum genus as far as this diagram goes. The diagram shows that the genus substance has two differentia, namely, "thinking" and "extended." This indicates that there are two species of the genus substance, thinking substance and extended substance.
 
 **Maddenin ana başlıkları:** History · Example
 
@@ -156,4 +182,5 @@ Her konu 10 küçük, daha spesifik kategoriye ayrılmıştır.
 - [Lisansüstü ve Akademik Kariyer — Bilgi Ontolojisi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Bilgi Ontolojisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

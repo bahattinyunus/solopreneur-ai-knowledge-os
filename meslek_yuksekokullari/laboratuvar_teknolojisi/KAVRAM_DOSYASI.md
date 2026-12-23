@@ -2,7 +2,7 @@
 
 # 🧩 Laboratuvar Teknolojisi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -62,6 +62,12 @@ Santrifüj, genellikle elektrikli bir motor yardımıyla sabit eksenli, dairesel
 
 Santrifüj aletinin yüksek devir sayısı, içerisine yerleştirilen karışımların çökelme prensibine göre ayrılmasını sağlar. Ağır parçalar merkezkaç kuvveti yardımıyla tüpün alt kısmında toplanır (dairesel harekette dışarı doğru gider). Aynı mantıkla daha hafif parçalar tüpün üst kısmına doğru hareket eder (dairesel hareketin merkezine doğru yol alır). Süspansiyonlar veya emülsiyonlar bu şekilde kolaylıkla ayrılabilir. Örneğin kan, en üst kısmında serum, orta kısımda yağ, alt kısımda ise pıhtı kalacak şekilde ayrıştırabilir.
 
+### 🔎 Tasarımı ve çeşitleri
+
+Santrifüjde, istenen karışımın asılabileceği, sallanabilen seleler bulunur. Motor çalışmaya başlayınca tüpler yatay konuma yaklaşır.
+
+Bir diğer tasarım şeklinde, tüplerin yerleştirileceği eğimli yataklar bulunur. Tüpler dönme esnasında açılarını korur.
+
 **Maddenin ana başlıkları:** Tasarımı ve çeşitleri · Kullanım alanları
 
 **Komşu kavramlar:**
@@ -91,6 +97,22 @@ During or prior to 1877, Joseph Lister (1827 – 1912) invented the first adjust
 The micropipette was patented in 1957 by Dr Heinrich Schnitger (Marburg, Germany). The founder of the company Eppendorf, Dr. Heinrich Netheler, inherited the rights and started the commercial production of micropipettes in 1961.
 
 The modern adjustable micropipette is a Wisconsin invention developed through interactions among several people, primarily inventor Warren Gilson and Henry Lardy, a professor of biochemistry at the University of Wisconsin–Madison.
+
+### 🔎 History
+
+The first simple pipettes were made of glass, such as Pasteur pipettes. Large pipettes continue to be made of glass; others are made of squeezable plastic for situations where an exact volume is not required.
+
+During or prior to 1877, Joseph Lister (1827 – 1912) invented the first adjustable micropipette, consisting of a "pipette with a syringe" (photograph shown at right).
+
+"...by means of this little syringe with a graduated disc and a piston rod in the form of a screw, graduated 2-100ths of a minim, by which means you can, with perfect precision, unit 1-100th of a minim, or 2-100ths, or any number you choose."
+
+The micropipette was patented in 1957 by Dr Heinrich Schnitger (Marburg, Germany). The founder of the company Eppendorf, Dr. Heinrich Netheler, inherited the rights and started the commercial production of micropipettes in 1961.
+
+### 🔎 Nomenclature
+
+Although specific names exist for each type of pipette, in practice, any type can be referred to as a "pipette". Pipettes that dispense less than 1000 μL are sometimes distinguished as micropipettes.
+
+The terms "pipette" and "pipet" are used interchangeably despite minor historical differences in their usage.
 
 **Maddenin ana başlıkları:** History · Nomenclature · Common pipettes · Specialized pipettes · Calibration · Posture and injuries · Pipette stand · Alternatives
 
@@ -142,4 +164,5 @@ Spektrofotometri, renkli bileşiklerin ne kadar ışık emdiğine bağlı olarak
 - [Lisansüstü ve Akademik Kariyer — Laboratuvar Teknolojisi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Laboratuvar Teknolojisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

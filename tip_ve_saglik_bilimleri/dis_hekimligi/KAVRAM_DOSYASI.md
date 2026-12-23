@@ -2,7 +2,7 @@
 
 # 🧩 Diş Hekimliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,14 @@ Diş tedavileri, genellikle diş hekimi ve diş hekimi asistanı tarafından yü
 
 Diş hekimliği tarihi, insanlık ve medeniyet tarihi kadar eskidir. Erken Harappa dönemine ait İndus Vadisi Medeniyeti'nin (MÖ 3300) kalıntıları arasında 9.000 yıl öncesine tarihlenen delinmiş dişler bulunmuştur. Diş cerrahisinin tıptaki ilk uzmanlık alanı olduğu düşünülmektedir.
 
+### 🔎 Eğitim
+
+John M. Harris, Ohio, Bainbridge'de dünyanın ilk dişhekimliği okulunu açtı ve diş hekimliğinin bir sağlık mesleği olarak yerleşmesine yardımcı oldu. Okul 21 Şubat 1828'de açıldı ve bugün bir Harris diş müzesidir. İlk dişhekimliği fakültesi, Baltimore Diş Cerrahisi Koleji, 1840 yılında Baltimore, Maryland, ABD'de açıldı.
+
+Türkiye'de diş hekimliği mesleğini icra edebilmek için kişinin bir diş hekimliği fakültesinde öğrenim görmesi gerekmektedir. Her yıl ÖSYM tarafından düzenlenen üniversite sınavlarına girerek başarılı olan kişi tercih ettiği bir diş hekimliği fakültesine girmeye hak kazanır. Her yıl artmakla birlikte 2026 yılında Türkiye'de 107 diş hekimliği fakültesi vardır.
+
+Diş hekimliği fakültelerinde 1964 yılı itibarıyla eğitim süresi 5 yıldır ve alınan dersler temel tıp bilimleri ve klinik bilimler olmak üzere ikiye ayrılabilir.
+
 **Maddenin ana başlıkları:** Eğitim
 
 **Komşu kavramlar:**
@@ -67,6 +75,16 @@ Diş hekimliği tarihi, insanlık ve medeniyet tarihi kadar eskidir. Erken Harap
 İnsan dişi, besinleri yutmaya ve sindirmeye hazırlık aşamasında keserek ve ezerek besinlerin mekanik olarak yıkımında görev yapar. İnsanlarda, her birinin belirli bir işlevinin olduğu kesici diş, köpek dişi, küçük azı dişi ve azı dişi olmak üzere dört tip diş vardır. Kesici dişler besini keser, köpek dişleri besini koparır ve küçük azı ve azı dişleri besini ezer. Dişlerin kökleri maksilla (üst çene) ya da mandibula (alt çene) içerisine yerleşmiş ve diş eti ile kaplanmıştır. Dişler yoğunluğu ve sertliği farklı çeşitli dokulardan yapılmıştır.
 
 Dişler, memelilerin en özgün (ve kalıcı) özellikleri arasındadır. İnsanlar, tıpkı diğer memeliler gibi, difiyodonttur, yani iki takım diş sürerler. İlk takım ("bebek", "süt", "birincil" ya da "geçici" takım da denir) genellikle altı aylıkken görünmeye başlar, ancak bazı bebekler natal diş diye bilinen bir veya birden fazla diş ile doğar. Altı aylıkken normal diş sürmesi, diş çıkarma olarak da bilinir ve acılı olabilir.
+
+### 🔎 Anatomi
+
+Diş anatomisi diş yapısı ile ilgilenen anatominin bir alanıdır. Dişin gelişimi, görünümü ve sınıflandırması çalışma alanı içerisine girmekte olup dişlerin kapanışı veya dişler arası temas girmez. Diş anatomisi, dişlerin isimlendirilmesi ve yapıları ile ilgilendiğinden aynı zamanda sınıflandırıcı (taksonomik) bir bilimdir. Bu bilgiler, tedavi sırasında dişleri ve yapılarını kolayca tanımalarına imkân sağladığından diş hekimleri için pratik bir amaca hizmet eder.
+
+Mine-sement sınırı (MSS) ya da dişin "boynu" üzerinde yer alan dişin anatomik tacı, mine ile kaplı bir bölgedir. Tacın büyük bir kısmı, içerisinde pulpa odası barındıran dentin ile kaplıdır. Diş sürmeden önce taç, kemiğin içerisindedir. Diş sürdükten sonra taç neredeyse tamamen görünürdür. Anatomik kök, MSS'nin altında bulunur ve sement ile kaplıdır.
+
+### 🔎 Bölümler
+
+Mine, vücuttaki en sert ve en yüksek derecede mineralize maddedir. Dişi meydana getiren dört büyük dokudan - dentin, sement ve pulpa - biridir. Genellikle görünürdür ve altında yatan dentin ile desteklenir. Minenin %96'sı mineralden ve geri kalanı su ve organik maddelerden meydana gelir. Minenin normal rengi ışığa göre sarı ile grimsi beyaz arasında değişebilir. Dişlerin kenarlarında - buralarda minenin altında dentin bulunmaz - renk bazen mavi tonlarında olabilir. Mine yarı-saydam olduğundan, dentinin rengi ve minenin altında bulunan herhangi restoratif diş malzemesi dişin görünüşünü son derece etkiler. Minenin kalınlığı dişin yüzeyine göre değişebilir ve tüberkül tepelerinde en kalındır, 2.5mm'ye kadar çıkabilir ve sınırında en incedir, burası klinikte MSS olarak görülür. Minenin yıpranma oranı, atrisyon (aşınma) denir, normal şartlar altında yılda 8 mikrometredir.
 
 **Maddenin ana başlıkları:** Anatomi · Bölümler · Gelişim · Sürme · Destek yapılar · Diş çürüğü · Diş bakımı · Restorasyonlar
 
@@ -95,6 +113,36 @@ A radiographic image is formed by a controlled burst of X-ray radiation which pe
 The dosage of X-ray radiation received by a dental patient is typically small (around 0.150 mSv for a full mouth series), equivalent to a few days' worth of background environmental radiation exposure, or similar to the dose received during a cross-country airplane flight (concentrated into one short burst aimed at a small area). Incidental exposure is further reduced by the use of a lead shield, lead apron, sometimes with a lead thyroid collar. Technician exposure is reduced by stepping out of the room, or behind adequate shielding material, when the X-ray source is activated.
 
 Once photographic film has been exposed to X-ray radiation, it needs to be developed, traditionally using a process where the film is exposed to a series of chemicals in a dark room, as the films are sensitive to normal light.
+
+### 🔎 Intraoral radiographic views
+
+Placing the radiographic film or sensor inside the mouth produces an intraoral radiographic view.
+
+Periapical radiographs are taken to evaluate the periapical area of the tooth and surrounding bone
+
+For periapical radiographs, the film or digital receptor should be placed parallel vertically to the full length of the teeth being imaged.
+
+The main indications for periapical radiography are
+
+Detect apical inflammation/ infection including cystic changes
+
+Trauma-fractures to tooth and/or surrounding bone
+
+Pre/ post apical surgery/extraction. Pre extraction planning for any developmental anomalies and root morphology. Post extraction radiographs for any root fragments any other co-lateral damages.
+
+Detect any presence or position of unerupted teeth
+
+### 🔎 Intra-oral radiographic techniques
+
+Accurate positioning is of utmost importance to produce diagnostic radiographs and to avoid retakes, hence minimizing the radiation exposure of the patient. The requirements for ideal positioning include:
+
+Tooth and image receptor (film packet or digital sensor) should be parallel to one another
+
+The long axis of the image receptor is vertical for incisors and canines, and horizontal for premolars and molars. There should be enough receptor beyond the apices of the teeth for record of the apical tissues.
+
+The X-ray beam from the tube-head should meet the tooth and the image receptor at right angles in both the vertical and horizontal planes
+
+The tooth under investigation and image receptor should be in contact, or as close together as possible
 
 **Maddenin ana başlıkları:** Intraoral radiographic views · Intra-oral radiographic techniques · Extraoral radiographic views · Computed tomography · Localisation techniques · Faults · Regulations
 
@@ -155,4 +203,5 @@ Genellikle malokluzyonları, diş fırlaklığı, diastema, çapraz kapanış, a
 - [Lisansüstü ve Akademik Kariyer — Diş Hekimliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Diş Hekimliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

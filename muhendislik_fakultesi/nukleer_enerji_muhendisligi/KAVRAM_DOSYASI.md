@@ -2,7 +2,7 @@
 
 # 🧩 Nükleer Enerji Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -48,6 +48,16 @@ Yeryüzündeki en büyük nükleer güç üreticisi ABD'dir ve 1998 yılı itiba
 
 Yeterli miktarda fisyon reaksiyonu verebilen maddenin, uygun biçimde yerleştirildiği ve bununla da denetim altında zincirleme bir fisyon reaksiyonunun başlatılıp sürdürülebildiği aygıttır. Ağır çekirdeklerin bölünme ürünleri büyük miktarlarda enerji içerirler.
 
+### 🔎 Terminoloji
+
+Füzyon ve fisyon ile çalışan iki farklı nükleer reaktör türü olmasına karşın günümüzde nükleer reaktör derken genlikle fisyon reaktörü kastedilir. Nükleer reaktörlere Manhattan Projesinden önce daha çok atom yığını (atomic pile) deniliyordu, fakat bu projeden sonra reaktör terimi daha çok kullanılmaya başlandı.
+
+### 🔎 Tarih
+
+Nükleer reaktörlerin tarihi 1896'da Henri Becquel'in radyoaktiviteyi keşfetmesine kadar uzanıyor. 1896 ile 1938 yılları arasında Pierre ve Marie Curie'nin radyum ve polonyumu izole etmesi ya da 1932'de James Chadwick'in nötronu keşfetmesi gibi birçok bilimsel gelişme yaşandı. Bunlardan biri de Berlin'de Otto hahn ve Fritz Strassmann'ın 1938'de atomu parçalayarak fisyonu ve 1939'da ise bunun daha fazla nötron ve enerji salınımı oluşturup bu nötronlarında diğer uranyum atomlarını tetikliyerek bir zincirleme reaksiyon oluşturduğunu keşfetmeleriydi. Daha sonra bu Lise Meitner ve yeğeni Otto Frisch tarafından detaylı açıklandı.
+
+1942 yılının başlarında İtalyan fizikçi Enrico Fermi önderliğinde bir grup bilim insanı Dünya'nın ilk nükleer reaktörünü geliştirmek üzere Chicago Üniversitesinde toplandılar.
+
 **Maddenin ana başlıkları:** Terminoloji · Tarih
 
 **Komşu kavramlar:**
@@ -73,6 +83,18 @@ Nisan 2026 itibarıyla Uluslararası Atom Enerjisi Kurumu (UAEK), dünya genelin
 Nükleer santraller, işletme, bakım ve yakıt maliyetleri görece düşük olduğu için genellikle baz yük üretimi amacıyla kullanılır. Bununla birlikte, bir nükleer santralin inşası genellikle beş ila on yıl sürer ve bu durum, özellikle ilk yatırımın finansman yöntemine bağlı olarak, önemli ölçüde maliyet doğurabilir.
 
 Nükleer enerjinin karbon ayak izi, güneş enerjisi santrali ve rüzgar enerjisi santrali gibi yenilenebilir enerji kaynakları ile karşılaştırılabilir düzeydedir. Nükleer santraller ayrıca güneş ve rüzgar enerjisi santralleriyle karşılaştırıldığında, istatistiksel olarak en güvenli elektrik üretimi biçimleri arasında yer alır.
+
+### 🔎 Tarihçe
+
+Albert Einstein, 1905 yılında geliştirdiği E=mc² formülüyle, nükleer fisyon (bir atom çekirdeğinin iki veya daha fazla parçaya bölünmesi) süreci sonucunda açığa çıkabilecek enerji miktarına ilişkin teorik bir öngörüde bulunmuştur. Bu kuramsal öngörü, 1938 yılında Otto Hahn, Lise Meitner ve Fritz Strassmann tarafından deneysel olarak doğrulanmıştır.
+
+Dünyadaki ilk nükleer reaktör, 1942 yılında Enrico Fermi tarafından yönetilen Chicago Üniversitesi'ndeki Chicago Pile-1 projesi kapsamında Amerika Birleşik Devletleri'nin Illinois eyaletinde kurulmuştur.
+
+Nükleer enerji kullanılarak üretilen ilk elektrik, Aralık 1951'de ABD'nin Idaho eyaletindeki Arco yakınlarında bulunan Deneysel Üretken Reaktör-I'de (Experimental Breeder Reactor-I, EBR-I) elde edilmiştir. 21 Aralık 1951 tarihinde, bu reaktör ilk kez dört ampulü aydınlatmak için elektrik üretmiştir.
+
+### 🔎 Temel bileşenler
+
+Nükleer santrallerde elektrik enerjisi üretimi, geleneksel termik santrallerde olduğu gibi dolaylı yolla gerçekleşir. Nükleer reaktörde meydana gelen nükleer fisyon süreci, reaktör içindeki soğutucu akışkanı ısıtır. Bu soğutucu, reaktör tipine bağlı olarak su, gaz veya sıvı metal olabilir. Isıtılan soğutucu, buhar üretecine yönlendirilerek burada su buhara dönüştürülür. Elde edilen basınçlı buhar, genellikle çok kademeli bir buhar türbinine gönderilir. Türbinden çıkan düşük basınçlı buhar, bir yoğuşturucuda yoğuşturularak sıvı hâle getirilir. Yoğuşturucu, ikinci bir devreyle çalışan ve genellikle soğutma kulesi ya da doğal bir su kaynağından gelen soğuk suyla ısı alışverişi yapan bir ısı eşleyicisidir. Yoğuşturulan su, yeniden buhar üretecine pompalanır ve çevrim sürdürülür. Bu işlem, Rankine çevrimi olarak adlandırılan termodinamik döngüye karşılık gelir.
 
 **Maddenin ana başlıkları:** Tarihçe · Temel bileşenler · Dünya işletme durumu · Güvenlik sistemleri · Fiziksel temeller · Radyasyon
 
@@ -163,4 +185,5 @@ P.A.Cherenkov 1934 yılında yaptığı gözlemde saydam bir ortam içindeki yay
 - [Lisansüstü ve Akademik Kariyer — Nükleer Enerji Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Nükleer Enerji Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

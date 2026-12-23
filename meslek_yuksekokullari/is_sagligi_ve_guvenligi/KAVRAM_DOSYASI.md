@@ -2,7 +2,7 @@
 
 # 🧩 İş Sağlığı ve Güvenliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -39,6 +39,14 @@ flowchart LR
 ![İş sağlığı ve güvenliği](../../assets/lessons/occupational_safety_and_health.webp)
 
 İş sağlığı ve güvenliği, insanların iş yerinde güvenliği, sağlığı ve refahı ile ilgilenen bir alandır. Bir iş sağlığı ve güvenliği programının hedefi, güvenli ve sağlıklı bir iş ortamının oluşturulmasıdır. İSG aynı zamanda iş ortamından etkilenebilecek tüm genel halkı da korur. Küresel olarak, her on beş saniyede bir ölüme tekabül edecek şekilde, yılda 2,78 milyondan fazla insan iş yeri kaynaklı kazalar veya hastalıklar sonucunda hayatını kaybetmektedir. İşle ilgili olarak yılda 374 milyon ölümcül olmayan yaralanma meydana gelmektedir. Mesleki yaralanma ve ölümlerin ekonomik yükünün her yıl küresel gayri safi yurt içi hasılanın yaklaşık yüzde dördü olduğu tahmin edilmektedir. Ortak hukukunun geçerli olduğu ülkelerde, işverenler çalışanlarının güvenliğine makul ölçüde özen gösterme konusunda teamül hukuku yükümlülüğüne sahiptir. Ayrıca, kanunlar başka genel görevler yükleyebilir, özel görevler getirebilir ve iş güvenliği konularını düzenleme yetkisine sahip hükûmet organları tesis edebilir. Söz konusu hususların ayrıntıları yargıdan yargıya değişiklik göstermektedir.
+
+### 🔎 Tanım
+
+Dünya Sağlık Örgütü (WHO) tarafından tanımlandığı üzere "iş sağlığı, işyerinde sağlık ve güvenliğin tüm yönleriyle ilgilenir ve tehlikelerin birincil olarak önlenmesine güçlü bir şekilde odaklanır." Sağlık, "yalnızca hastalık veya sakatlığın olmaması değil, fiziksel, zihinsel ve sosyal açıdan tam bir iyilik hali" olarak tanımlanmıştır.
+
+### 🔎 Tarihçe
+
+İş sağlığı ve güvenliğinin araştırılması ve düzenlenmesi nispeten yeni bir olgudur. Sanayi devriminin ardından işçilerin kaygılarına yönelik olarak işçi hareketleri ortaya çıktıkça, işçi sağlığı da işle ilgili bir konu olarak değerlendirilmeye başlanmıştır.
 
 **Maddenin ana başlıkları:** Tanım · Tarihçe · İşyeri tehlikeleri · Sektörel · Mesleki roller ve sorumluluklar · Dünya İş Sağlığı ve Güvenliği Günü
 
@@ -111,6 +119,24 @@ The Occupational Safety and Health Administration devised their requirements fro
 
 In the 1980s, American National Standards Institute formed a committee to update the Z53 and Z35 standards. In 1991, ANSI Z535 was introduced, which was intended to modernize signage through increased use of symbols, the introduction of a new header, 'Warning' and requiring that wording not just state the hazard, but also the possible harm the hazard could inflict and how to avoid the hazard.
 
+### 🔎 History
+
+One of the earliest attempts to standardize safety signage in the United States was the
+
+1914 Universal Safety Standards. The signs were fairly simple in nature, consisting of an illuminated board with "DANGER" in white letters on a red field. An arrow was added to draw attention to the danger if it was less obvious. Signs indicating exits, first aid kits consisted of a green board, with white letters. The goal with signs was to inform briefly.
+
+The next major standards to follow were ASA Z35.1 in 1941, revised in 1959, 1968, and 1972.
+
+The Occupational Safety and Health Administration devised their requirements from ASA Z35.1-1968 in the development of their rules, OSHA §1910.145 for the usage of safety signage in workplaces.
+
+### 🔎 Sign design and layout
+
+Modern signage design typically consists of a symbol, warning text, and in the United States, Canada, Australia a header consisting of a signal word.
+
+North American and some Australian safety signage utilize distinctive headers to draw attention to the risk of harm from a hazard. Headers have guidelines for usage, where conditions must be met to dictate which header must be used for a sign.
+
+The 2007 revisions to ANSI Z353.4 allowed for the 'safety alert symbol' found on 'Danger', Warning' and 'Caution' headers to be replaced with the ISO 7010 "W001 - General warning" symbol to enable compliance with ISO 3864-1 for signs used in international situations or equipment being exported abroad.
+
 **Maddenin ana başlıkları:** History · Sign design and layout · Portable signage · Effectiveness of safety signs · Technical standards
 
 **Komşu kavramlar:**
@@ -149,4 +175,5 @@ In the 1980s, American National Standards Institute formed a committee to update
 - [Lisansüstü ve Akademik Kariyer — İş Sağlığı ve Güvenliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — İş Sağlığı ve Güvenliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

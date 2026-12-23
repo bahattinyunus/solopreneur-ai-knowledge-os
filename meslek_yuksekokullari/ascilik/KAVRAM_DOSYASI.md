@@ -2,7 +2,7 @@
 
 # 🧩 Aşçılık — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,16 @@ Besinleri pişirmenin başka nedenleri de vardır. Pişirilen besinler uzun sür
 
 Aşçılık bir gerekliliktir, ama yalnızca gereklilikten dolayı yapılmaz. Pek çok kişi, gerek evinde yemek pişirirken, gerek bu işi bir meslek olarak yaparken zevk alır. Aşçılık bilgi gerektirdiği gibi, iyi yiyeceği seçme, hazırlama, sunma ve bunlardan tat alma da bir tür sanattır ve bu sanat gastronomi denir. Daha 18.
 
+### 🔎 Eskiçağlarda aşçılık
+
+Arkeolojik kazılarda ortaya çıkarılan, Tarihöncesi'nden kalma çanak çömlek gibi araç gereçler, o çağlarda insanların nasıl yemek pişirdikleri konusunda bize bilgi vermektedir. Henüz pişirmeyi bilmedikleri dönemde insanlar, avcılık ve toplayıcılıkla elde ettikleri besinleri çiğ olarak yiyorlardı. Öte yandan besinleri bozulmadan saklama yöntemlerini bilmedikleri için, neredeyse her gün yiyecek peşinde koşmak zorundaydılar. Ateşten yararlanmayı öğrendikten sonra besinleri pişirmeye başladılar. Ama besinleri ateşte pişirmeyi nasıl buldukları konusunda bilgiye sahip değiliz, bir rastlantı sonucu bulmuş olmaları daha büyük bir olasılıktır.
+
+Pişirmenin en basit yolu, yiyecekleri bir sopaya geçirip ateşin üzerinde kızartmaktır. Eski insanların başlangıçta da böyle yaptığı sanılmaktadır.
+
+### 🔎 Yunan ve Roma mutfakları
+
+Eski Yunan ve Roma dönemlerinde, neredeyse bütün işleri köleler yapardı. Yunan ve Roma yönetici sınıfın konutlarındaki aşçıbaşı da bir köleydi, ama emrinde çalışan gene köle olan birçok işçi vardı. Aşçıbaşının yönetimindeki öteki köleler, fırıncı, kasap, ateşçi, şaraplardan sorumlu kilerci ve yemeklerin zehirli olmadığından emin olmayı sağlayan çeşnicibaşı gibi kişilerdi. Yemekler demirden ya da topraktan tencereler ve tavalarda pişiriliyor, tabaklardan yeniyordu. O dönemin mutfak araç gereçleri arasında kaşık bulunmakla birlikte, yiyeceklerin bıçakla kesildikten sonra elle yendiği sanılmaktadır. Yunan ve Roma yemekleri günümüzdeki gibi malzemelerle pişirilmiyordu. Örneğin etin ya da balığın genellikle bal ya da meyveyle pişirildiği bilinmektedir. Ziyafetlerde yemeklerin çeşitli değerli taşlarla süslendiği de olurdu. Romalılar besi hayvanlarının yanı sıra deve ve fil eti de yiyorlardı.
+
 **Maddenin ana başlıkları:** Eskiçağlarda aşçılık · Yunan ve Roma mutfakları · Ortaçağ dönemi · Fransız mutfağının önemi · Avrupa'ya yeni besinlerin getirilmesi · Yenidünya'nın yemek pişirme biçimleri · Türk mutfağı · Doğu mutfağı
 
 **Komşu kavramlar:**
@@ -67,6 +77,22 @@ Aşçılık bir gerekliliktir, ama yalnızca gereklilikten dolayı yapılmaz. Pe
 Şef, genellikle belirli bir mutfağa odaklanan, yemek hazırlamanın tüm yönlerinde uzman, eğitimli, profesyonel bir aşçı ve esnaftır. "Şef" kelimesi, bir mutfağın yöneticisi olan chef de cuisine (Fransızca telaffuz: [ʃɛf.də.kɥi.zin]), teriminden türetilmiştir. Şefler, bir kurumdan resmi eğitim almanın yanı sıra deneyimli bir şefle çıraklık yaparak da şef olabilirler.
 
 Başlık olarak şef kelimesini kullanan ve belirli yemek hazırlama alanlarıyla ilgilenen farklı terimler vardır. Örnek olarak, bir mutfakta ikinci lider olarak hareket eden bir yardımcı şef, belirli bir üretim alanını yöneten bir şef garson sayılabilir. Mutfaktaki sistem, birçoğu unvanlarında "şef" kelimesini kullanan, kapsamlı personel çalıştıran restoran ve otellerde bulunan bir hiyerarşidir. Şeflerin komutası altında mutfak asistanları yer alır. Bir şefin standart üniforması bir şapka (toque denir), fular, kruvaze ceket, önlük ve sağlam ayakkabılar (çelik veya plastik burunlu olabilir) içerir.
+
+### 🔎 Unvanlar
+
+Profesyonel bir mutfakta çalışanlara aşağıda ayrıntıları verilen çeşitli unvanlar verilmiştir ve her biri bir tür şef için bir unvan olarak kabul edilir. Unvanların çoğu, Auguste Escoffier tarafından belgelenen mutfak hiyerarşisine dayanırken, diğerleri mutfağa bağlı olarak daha genel bir anlama sahiptir.
+
+Diğer anlamları arasında yönetici şef, şef müdür, baş şef ve usta şef olarak bilinir. Bu kişi, genellikle menü oluşturma, mutfak personelinin yönetimi, erzak siparişi ve satın alma, ham madde maliyetlerini kontrol etme ve kaplama tasarımını içeren mutfakla ilgili tüm faaliyetlerden sorumludur. Chef de cuisine, İngilizce şef kelimesinin türetildiği geleneksel bir Fransızca terimdir.
+
+Yönetici şef unvanı Birleşik Krallık'ta aynı otelde birden fazla satış noktası bulunan oteller için geçerlidir. Fakat Birleşik Krallık'taki diğer kuruluşlar "baş aşçı" unvanını kullanmaktadır.
+
+### 🔎 Mutfak asistanı
+
+Mutfak yardımcıları iki tiptedir: mutfak eli ve görevli / mutfak kapıcısı. Mutfak elleri, şefin yönlendirmesi altında temel yemek hazırlama görevlerine yardımcı olur. Patates soymak ve salata yıkamak gibi nispeten vasıfsız görevleri yerine getirirler. Mutfak görevlileri bulaşıkhane, bulaşık yıkama ve genel temizlik işleriyle ilgilenir.
+
+Vardiya sırasında personel için yemek hazırlamaktan bir komünard sorumludur. Bulaşıkçılar, bulaşıklardan sorumludur ve mutfağı temiz tutar. Bazı modern mutfaklarda bu rol için yaygın bir mizahi unvan "şef de plonge" veya "bulaşık makinesi" olarak bilinir.
+
+Mutfakta çalışan şeflerin unvanları ve açıklamaları şu şekildedir:
 
 **Maddenin ana başlıkları:** Etimoloji · Unvanlar · Mutfak asistanı
 
@@ -107,6 +133,18 @@ Mutfağın temel işlevi yemek pişirmek olsa da özellikle evlerde büyüklüğ
 
 Ticari mutfaklar, restoran, kantin, otel, hastane, ofis ve iş yeri tesisleri, askeri kışla ve benzeri kuruluşlarda bulunur. Bu mutfaklar genellikle daha daha ağır iş ekipmanlarıyla donatılmıştır. Örneğin, büyük bir restoranda büyük bir gömme buzdolabı ve büyük bir ticari bulaşık makinesi olabilir.
 
+### 🔎 Mutfağın evrimi
+
+Mutfağın gelişimi temelde ocağın ateş yeri ve ocağın gelişimiyle bağlantılıdır. 18. yüzyıla kadar, açık ateş yemek pişirmenin yegâne yöntemiydi ve mutfağın mimarisi hep bunu yansıtır. Teknik ilerlemeler yemek pişirmeye 18. ve 19. yüzyıllarda yeni yöntemler getirince yeni kazanılan bu esneklik mimarlara mutfaklarda temel değişiklikler yapma fırsatını verdi. Musluk suyu sanayileşme dönemi boyunca kademe kademe mümkün hâle geldi; önceleri su en yakın kuyudan çekiliyor ve mutfakta ısıtılıyordu.
+
+Antik Yunan'daki evler genellikle avlu biçimliydi; odalar merkezî bir avlunun etrafına yerleştirilmişti. Böyle birçok evde, bu avlu mutfak görevini görürdü. Üst sınıftan insanların evlerinde, genellikle banyonun yanında ayrı bir oda mutfak olarak kullanılırdı (böylece iki oda da mutfak ateşinin yardımıyla ısıtılabilirdi), iki odaya da avludan kolaylıkla ulaşılabilirdi.
+
+### 🔎 Diğer mutfak çeşitleri
+
+Oteller, hastaneler, eğitim ve iş yeri tesisleri, kışla ve benzeri kurumlarda bulunan restoran ve kantin mutfakları genellikle halk sağlığı yasalarına tabidir. Profesyonel mutfaklarda genellikle gazlı ocaklar bulunur, çünkü bunlar aşçıların ısıyı elektrikli ocaklardan daha hızlı ve daha hassas bir şekilde düzenlemesine olanak tanır. Büyük yerleşik fritözler, buğulama veya benmari gibi bazı özel cihazlar profesyonel mutfaklar için tipiktir.
+
+Fast food ve hazır yemek trendleri, restoran mutfaklarının çalışma şeklini değiştirdi. Bu tür restoranlardan bazıları, kendilerine teslim edilen hazır yiyecekleri yalnızca "bitirebilir" veya tamamen hazırlanmış yemekleri yeniden ısıtabilir. En fazla hamburger veya steak yapabilirler.
+
 **Maddenin ana başlıkları:** Mutfağın evrimi · Diğer mutfak çeşitleri
 
 **Komşu kavramlar:**
@@ -146,4 +184,5 @@ Ticari mutfaklar, restoran, kantin, otel, hastane, ofis ve iş yeri tesisleri, a
 - [Lisansüstü ve Akademik Kariyer — Aşçılık: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Aşçılık: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

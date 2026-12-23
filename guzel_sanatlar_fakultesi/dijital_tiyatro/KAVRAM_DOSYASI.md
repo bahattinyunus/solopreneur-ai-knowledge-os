@@ -2,7 +2,7 @@
 
 # 🧩 Dijital Tiyatro — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,22 @@ Tiyatro eserinin diğer türlerden en önemli farkı; diğer edebî eserler okum
 Tiyatro metinlerine "oyun", metinleri yazan kişiye oyun yazarı (müellif) ve oyunu sahnede canlandıran kişilere ”oyuncu” (ya da daha genel olarak tiyatrocu) denir. Ayrıca eserin sahnelenmesinde görev alan sahne amiri, dekor ve kostüm sorumlusu, ışıkçı, suflör gibi diğer yardımcı elemanlar da vardır.
 
 En yaygın tiyatro türlerine amatör tiyatro, uyumsuz tiyatro, epik tiyatro, Engelliler Tiyatrosu, radyo tiyatrosu, drama tiyatrosu, müzikal tiyatro, çocuk tiyatroları, minyatür tiyatro, tulûat tiyatrosu, sokak tiyatrosu, varyete, oyuncak tiyatrosu, kukla tiyatrosu, opera tiyatrosu, gölge tiyatrosu, pandomim dahildir.
+
+### 🔎 Tarihi
+
+Tiyatro, Yunanca theatron yani "görme yeri" sözcüğünden gelmektedir. Çünkü günümüzdeki anlamıyla çağdaş tiyatronun tarihi, bağ bozumu tanrısı Dionysos adına yapılan dinsel törenlere dayanmaktadır.
+
+İlk tiyatro şenliği MÖ 534 yılında Atina'da yapılmıştır. Antik Çağ'da tiyatro, üst sınıfa özgü bir etkinlikti. Her yıl Dionysos'u kentin hangi ileri geleninin onurlandıracağına karar verilir ve bu kişi etkinlikleri düzenlerdi. Bu nedenle sosyal itibarla doğrudan ilgiliydi. Tanrı adına bir yarışma yapılır ve en iyi oyun, hazırlayan kişinin itibarını arttırırdı. Ayrıca, ilk tiyatro eserleri ile Yunan mitolojisinin el ele olduğunu söylemek gerekir. Bu nedenle bu iki alan birlikte değerlendirilmelidir.
+
+Bu dönemde oyunlarda dekor ya da kostüm bulunmazdı. Sahne tamamıyla boş olur, başroller de önemli kişiler tarafından oynanırdı. Bir de anlatıcı görevi gören "koro" bulunurdu.
+
+### 🔎 Türleri
+
+Tiyatro eserleri müziksiz (trajedi, komedi, dram) ve müzikli (opera, operet, müzikal, pandomim, bale, revü, skeç, tuluat, vodvil) olmak üzere iki grupta toplanır. Edebî türler içinde en canlı ve yaşama en yakın olanı tiyatrodur.
+
+Trajedi, amacı kişilere korku, heyecan ve acındırma telkinleriyle ders vermek olan en eski tiyatro çeşididir. Şiirsel olarak yazılması ve değişmez kurallara bağlı olması sebebiyle öbür tiyatro çeşitlerinden kolayca ayrılır. Yunan tanrısı Dionysos'un şenliklerinde yapılan yarışmalarda sahnelenen oyunlarla varolagelmiştir.
+
+Klasik trajediler genellikle beş perdelik oyunlardır. Eski Yunan'da başlayan bu eserler 3 veya 6 perdelik olurdu. O zamanki tiyatrolarda dekor bulunmaz, ancak sahnenin bir köşesinde olayların sebep ve sonuçlarını anlatan bir koro yer alırdı.
 
 **Maddenin ana başlıkları:** Tarihi · Türleri
 
@@ -94,6 +110,24 @@ Bizans İmparatorluğu'nda, I. Justinianus dönemindeki gösterilerde renkli cam
 
 19. yüzyılda havagazı lambaları kullanılmaya başlanmış, sahneyi önden ve yanlardan aydınlatmak için birden fazla lamba yan yana dizilmiştir. Ancak bu sistem yüksek ısı, is, duman ve yangın riski gibi ciddi dezavantajlara sahipti. Aynı dönemde sahne ışıkları bir merkezden denetlenmeye başlamış, gaz muslukları ve borularla donatılmış kontrol masaları geliştirilmiştir.
 
+### 🔎 Tarihçe
+
+Antik Yunan ve Roma tiyatrolarında ışık kaynağı Güneş idi. Oyunlar genellikle gün ışığında oynanır, hava kararmadan tamamlanırdı. Gece oynandığı düşünülen oyunlarda büyük yanarcalar ve çıra gibi ateşli kaynaklar kullanılmış olabilir.
+
+Kapalı salon tiyatrosunun Batı'da saray ve soylu konaklarına taşınmasıyla yapay ışık ihtiyacı doğmuştur. İtalya ve Fransa'da Rönesans, İngiltere'de ise Restorasyon döneminde mumlar, yağ kandilleri ve tunç yanarcalar sahneleri aydınlatmakta kullanılmıştır.
+
+Bizans İmparatorluğu'nda, I. Justinianus dönemindeki gösterilerde renkli camlar ve altın levhalar aracılığıyla sahneye yansıtılan ışık efektleri kullanıldığı bilinmektedir. Orta Çağ kilise tiyatrosunda da bu tür görsel ışık efektleri yer almıştır.
+
+17. yüzyılda, sahnelerde özel şamdanlar ve sıra hâlindeki mumlar kullanılmıştır. 18. yüzyılda ise gaz yağı lambaları sahne aydınlatmasında yerini almıştır.
+
+### 🔎 Işığın denetimi
+
+Elektrik ampulünün yaygınlaşması, sahne aydınlatmasını köklü biçimde değiştirmiştir. Ancak aşırı parlak ve homojen ışıklar, sahnede atmosferin kaybolmasına neden olmuş, görsel derinlik ve dramatik etki zayıflamıştır. Bu durum, ışığın daha kontrollü ve sanatsal biçimde kullanılmasını zorunlu kılmıştır.
+
+20. yüzyıl boyunca tiyatro sahneleri, ışık deneylerinin yapıldığı birer laboratuvara dönüşmüştür. Sahneye özgü geliştirilen birçok ışık aygıtı, başka sanat alanlarında da kullanılmaya başlanmıştır. Örneğin, 1896'da John H. Kliegl tarafından kurulan firma kısa sürede çok çeşitli aydınlatma aygıtları üretmeye başlamıştır.
+
+Tiyatro, sinema ve televizyon gibi alanlarla etkileşim hâlinde olmuş, özellikle projektör teknolojileri ve hassas ışık kontrol sistemleri bu gelişim sürecine önemli katkılar sağlamıştır.
+
 **Maddenin ana başlıkları:** Tarihçe · Işığın denetimi · Katkıda bulunan sanatçılar · Sahne ışığının amaçları
 
 **Komşu kavramlar:**
@@ -139,4 +173,5 @@ Video haritalama, projeksiyon haritalama, video projeksiyon haritalama ya da uza
 - [Lisansüstü ve Akademik Kariyer — Dijital Tiyatro: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Dijital Tiyatro: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Bağcılık — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,18 @@ The duties of a viticulturist include monitoring and controlling pests and disea
 
 The history of wine dates back at least 8,000 years. Evidence suggests that some of the earliest domestication of Vitis vinifera occurred in the area of the modern countries Georgia and Armenia. The oldest-known winery was discovered in the "Areni-1" cave in Vayots Dzor, Armenia. Dated to c. 4100 BC, the site contained a wine press, fermentation vats, jars, and cups.
 
+### 🔎 The grape vine
+
+The vast majority of the world's wine-producing regions are found between the temperate latitudes of 30° and 50° in each hemisphere. Within these bands, the annual mean temperatures are between 10 and 20 °C (50 and 68 °F). The presence of large bodies of water and mountain ranges can have positive effects on the climate and vines. Nearby lakes and rivers can serve as protection for drastic temperature drops at night by releasing the heat that the water has stored during the day to warm the vines.
+
+There are many different important parts of the grape vine. Starting from the bottom and moving up there are the Fender roots, then above that are the roots. These help with anchorage, absorption and food storage. Then there is the trunk which branches out into arms. These help support conduction. Higher up are the node, inter node, leaves, cluster (of grapes) and the tendril.
+
+### 🔎 The grape
+
+The grape is classified as a berry. On the vine, grapes are organized through systems known as clusters. Grape clusters can vary in compactness which can result in long clusters (resulting in the grapes spreading out) or short clusters (resulting in grapes packed together). In some grape species, clusters ripen collectively, which allows them to be harvested together. For others, grapes may ripen individually within a cluster.
+
+Each grape berry contains a pedicel which attaches to the rachis. The main function of the rachis is to allow the grapes to receive their water and nutrients. The pollination and fertilization of grapes results in one to four seeds within each berry. When fertilization does not occur, seedless grapes are formed, which are sought after for the production of raisins. Regardless of pollination and fertilization, most plants will produce around 100 to 200 grapes.
+
 **Maddenin ana başlıkları:** The grape vine · The grape · Green harvest · Field blend · Sustainability
 
 **Komşu kavramlar:**
@@ -74,6 +86,18 @@ Türkiye bağcılık açısından 9 bölgeye ayrılmıştır. Bağcılığın ya
 
 Türkiye' de 2019 yılı FAO verilerine göre 405,439 ha bağ alanından 4,100,000 ton üzüm hasat edildi.
 
+### 🔎 Tarihçe
+
+Şarap üretimine ilişkin en eski kanıtlar MÖ 6000 ile 5000 arasına tarihlenir. Şarap yapım teknolojisi eski Yunanlarla önemli ölçüde gelişti ancak bildiğimiz yetiştirme teknikleri Roma İmparatorluğu'nun sonuna kadar Avrupa genelinde yaygın değildi.
+
+Ortaçağ Avrupası'nda Kilise, ayinlerde tüketilen şarabın sadık destekçisiydi. Orta Çağ'ın uzun süren istikrarsızlığı sırasında kaynakları, güvenliği, istikrarı ve asma kalitesini iyileştirmeye yönelik ilgisi olan manastırlar bağcılığı sürdürdü ve geliştirdi. Avrupa'daki en iyi üzüm bağlarının sahipleriydi ve bu bağların bakımını üstlenmişlerdi ve “vinum theologium” diğerlerinden daha üstün kabul ediliyordu.
+
+Avrupa’da Vitis vinifera üzüm çeşitleriyle pek çok bağ oluşturuldu. Ancak 19. yüzyılın sonlarında tesadüfen Kuzey Amerika‘dan Avrupa'ya getirilen filoksera bitki biti yüzünden neredeyse bütün asma türleri yok edildi.
+
+### 🔎 Modern uygulamalar
+
+Bağ verimliliğini artırma arayışı son yıllarda şaşırtıcı bir dizi sistem ve teknik üretti. Genellikle daha verimli “Yeni Dünya” yetiştirme koşulları nedeniyle dikkatler asmanın daha güçlü büyümesini yönetmeye odaklandı. Kafesleme yapmada (Fransızca: palissage) yenilik (genellikle kafes boyunca asma eğitimi ve "gölgelik yönetimi" olarak anılır), budama ve seyreltme yöntemleri (bağın mikro iklimine göre Yaprak Alanı/Meyve (LA/F) oranını uygunlaştırmayı amaçlayan) "istenen kalitede verimi artırmak" lehine "birim alan başına düşen mahsul" gibi geleneksel kavramların yerini aldı. Bu yeni tekniklerin çoğu o zamandan beri "Eski Dünya" denilen üzüm bağlarının ilerici olanlarında geleneksel uygulama yerine benimsendi.
+
 **Maddenin ana başlıkları:** Tarihçe · Modern uygulamalar · Terroir · Üretim · Üzümün değerlendirilme şekilleri
 
 **Komşu kavramlar:**
@@ -95,6 +119,24 @@ Türkiye' de 2019 yılı FAO verilerine göre 405,439 ha bağ alanından 4,100,0
 Üzüm, çiçekli bitki cinsi Vitis'in yaprak döken odunsu asmalarının bir meyvesidir; botanik açıdan ise bir tür bakka olarak sınıflandırılır. Üzüm, genellikle salkımlar halinde oluşan, klimakterik olmayan bir meyve türüdür.
 
 Üzüm yetiştiriciliği yaklaşık 8.000 yıl önce başlamış ve meyvesi tarih boyunca insan gıdası olarak kullanılmıştır. Taze veya kurutulmuş olarak (kuru üzüm, kuş üzümü ve sultaniye üzümü gibi) tüketilen üzümler, özellikle şarap yapımındaki rolü nedeniyle dünyanın birçok yerinde kültürel öneme sahiptir. Üzümden elde edilen diğer ürünler arasında çeşitli reçeller, üzüm suyu, sirke ve yağ bulunur.
+
+### 🔎 Tarihçe
+
+Orta Doğu genel olarak üzümün anavatanı olarak tanımlanır ve bu bitkinin ekimi 6.000-8.000 yıl önce burada başlamıştır..
+
+En eski evcilleştirilmiş mikroorganizmalardan biri olan maya, üzümlerin kabuklarında doğal olarak oluşur ve şarap gibi alkollü içeceklerin keşfedilmesine yol açar. İnsan kültüründe şarap yapımının baskın konumuna ilişkin en eski arkeolojik kanıt, Gürcistan'da 8.000 yıl öncesine dayanmaktadır.
+
+Anavatanı Anadolu'yu da içine alan Küçük Asya, Kafkasya'yı da kapsayan bölgedir.
+
+Diğer meyvelerle kıyaslandığında en fazla çeşide sahip olan türlerden biri olan üzümün 15.000'nin üzerinde çeşidi bulunduğu tahmin edilmektedir. Anavatanı Anadolu olan üzüm çeşitlerinin sayısı 1.200'den fazladır. Bu çeşitlerden oluşturulmuş Millî Koleksiyon Bağı, Tekirdağ Bağcılık Araştırma Enstitüsünde bulunmaktadır. Bunların 50-60 kadarının ekonomik üretimi yapılmaktadır.
+
+### 🔎 Tanımı
+
+Üzüm 15 ila 300'lük gruplar halinde büyüyen ve kıpkırmızı, siyah, lacivert, sarı, yeşil, turuncu ve pembe renkli olabilen bir meyve türüdür.
+
+"Beyaz" üzümler aslında yeşil renklidir ve evrimsel olarak mor üzümden gelir. Beyaz üzümün iki düzenleyici genindeki mutasyon mor üzümlere rengini veren antosiyanin üretimini durdurur. Mor üzümlerin büyük polifenoller familyasının antosiyaninleri ve diğer pigment kimyasalları, kırmızı şaraptaki morun değişik renk tonlarından sorumludur. Üzüm genellikle prolate sferoide benzeyen elipsoid şekillidir.
+
+Üzümün %81 su, %18'i karbonhidrat, %1'i protein ve ihmal edilebilir miktarı da yağdır. 100 g üzüm, başka mikro besin içermeyen 288 kJ gıda enerjisi ve orta miktarda da K vitamini (Günlük değerin %14'ü kadar) kaynağıdır.
 
 **Maddenin ana başlıkları:** Tarihçe · Tanımı · Edebiyatta Üzüm · Üzüm asmaları · Dağılımı ve üretimi · Türkiye'de yetiştirilen bazı üzüm çeşitlerinin özellikleri · Sofralık ve şaraplık üzümler · Çekirdeksiz üzüm
 
@@ -121,6 +163,16 @@ Vitis vinifera, the common grape vine, is a species of flowering plant, native t
 The wild grape is sometimes classified as Vitis vinifera var. sylvestris (in some classifications considered Vitis sylvestris), with Vitis vinifera var. vinifera restricted to cultivated forms. Domesticated vines have hermaphrodite flowers, but V. vinifera var. sylvestris is dioecious (male and female flowers on separate plants) and pollination is required for fruit to develop.
 
 Grapes can be eaten fresh or dried to produce raisins, sultanas, and currants. Grape leaves are used in the cuisine of many cultures. The fresh grapes can also be processed into juice that is fermented to make wine and vinegar. Cultivars of Vitis vinifera form the basis of the majority of wines produced around the world. All of the familiar wine varieties belong to Vitis vinifera, which is cultivated on every continent except for Antarctica, and in all the major wine regions of the world.
+
+### 🔎 History
+
+Changes in pip (seed) shape (narrower in domesticated forms) and distribution suggest that domestication occurred about 4100–3000 BC, in southwest Asia, South Caucasus (Armenia and Georgia), or the Western Black Sea shore region (Bulgaria, Romania). The earliest evidence of domesticated grapes has been found at Gadachrili Gora, near the village of Imiri, Marneuli Municipality, in southeastern Georgia; carbon-dating points to the date of about 6000 BC. The oldest winery in the world (dating to 4100 BC) was found in the Areni-1 cave, which lies in Areni, Armenia. Grape pips dating back to the 5th–4th millennium BC were also found in Shulaveri; others dating back to the 4th millennium BC were also found in Khizanaant Gora. Wild grapes were harvested by neolithic foragers and early farmers.
+
+### 🔎 Description
+
+A Vitis vinifera plant is a liana growing 12–15 m (40–50 ft) tall at a fast rate. Having a flaky bark, its leaves are alternate, palmately lobed, deciduous, with three to five pointed lobes, coarsely prickly-toothed leaf margins and a heart-shaped foot, 5–20 cm (2–8 in) long and broad. They are glossy dark green on top, light green below, usually hairless.
+
+The vine attaches to supports by tendrils. The stems, called twigs, grow from their tip, the cauline apex. A branch consists of several internodes separated by knots, which grow the leaves, flowers, tendrils and between-core and where to train future buds. During their hardening, the twigs become woody branches that can reach a great length. Its roots usually sink to a depth of 2–5 m (7–16 ft) and sometimes up to 12–15 m (39–49 ft) or even more.
 
 **Maddenin ana başlıkları:** History · Description · Distribution · Cultivation · Genome · Chemistry
 
@@ -162,4 +214,5 @@ Grapes can be eaten fresh or dried to produce raisins, sultanas, and currants. G
 - [Lisansüstü ve Akademik Kariyer — Bağcılık: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Bağcılık: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

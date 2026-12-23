@@ -2,7 +2,7 @@
 
 # 🧩 Tekstil ve Moda Tasarımı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -48,6 +48,18 @@ Fashion designers attempt to design clothes that are functional as well as aesth
 
 Some clothes are made specifically for an individual, as in the case of haute couture or bespoke tailoring. Today, most clothing is designed for the mass market, especially casual and everyday wear, which are commonly known as ready to wear or fast fashion.
 
+### 🔎 Fashion designers
+
+Fashion designers work in a variety of ways when designing their pieces and accessories such as rings, bracelets, necklaces, earrings and clothes. Due to the time required to put a garment out on the market, designers must anticipate changes to consumer desires. Fashion designers are responsible for creating looks for individual garments, involving shape, color, fabric, trimming, and more.
+
+Fashion designers attempt to design clothes that are functional as well as aesthetically pleasing. They consider who is likely to wear a garment and the situations in which it will be worn, and they work with a wide range of materials, colors, patterns, and styles. Though most clothing worn for everyday wear falls within a narrow range of conventional styles, unusual garments are usually sought for special occasions such as evening wear or party dresses.
+
+### 🔎 Technology within fashion
+
+Over the years, there has been an increase in the use of technology within fashion design. Iris van Herpen, a Dutch designer, incorporated 3D printing in her Crystallization collection.
+
+Software can aid designers in the product development stage. Designers can use artificial intelligence and virtual reality to prototype clothing. 3D modeling within software allows for initial sampling and development stages for partnerships with suppliers before the garments are produced. Product managers can use product lifecycle management software to develop multiple items across multiple product lines to assist in planning, assigning, and tracking tasks from concept to completion.
+
 **Maddenin ana başlıkları:** Fashion designers · Technology within fashion · History · Types of fashion · Income · Fashion industry · Terms
 
 **Komşu kavramlar:**
@@ -81,6 +93,38 @@ Elle işleyen dikiş makinesi olduğu gibi, ayakla, elektrikle çalışan dikiş
 1804, John Duncan, İskoçya, nakış makinesi
 
 1829, Berthelemy Thimonnier, Fransa, tek iplik, 1930 patentli, ilk makineli fabrika
+
+### 🔎 Çalışma prensibi
+
+Esası, üstten ucu delikli bir iğneyle birbirine dikilecek şeylerin altına geçen ipliğin üzerinden, orada mekikte sarılı ikinci bir iplik aşırıldıktan sonra geri çekmek, bunu tekrarlayarak dikilecek şeylerin altında ve üstündeki iki ipliği her inişte tekrar kesiştirip birbirine dolamak ve ipliklerin gerginliğini iplik kesişme noktalarının birbirine dikilen şeylerin içinde ya da aralarında (altında ya da üstünde değil) sıkışık kalmasını sağlayacak şekilde ayarlamak, böylece dikişe makinenin kolayca ulaşabildiği, insan elinin ulaşabileceğinden çok daha büyük bir hızda ve dikilen şeylerin iğneye göre hareketini makinenin tutup çekerek belirlemesi sayesinde çok düzgün görünüşlü bir dikiş ile devam etmektir.
+
+### 🔎 Tarihi
+
+1755, Charles Fredrick Wiesenthal, İngiltere, 1755 patentli, deri için, biz ve iğne yan yana
+
+1790, Thomas Saint, İngiltere, patentsiz, tek iplik, biz ve iğne yan yana, deri ve branda için, çalıştığının ispatı yok.
+
+1804, Thomas Stone and James Henderson, İngiltere,
+
+1804, John Duncan, İskoçya, nakış makinesi
+
+1829, Berthelemy Thimonnier, Fransa, tek iplik, 1930 patentli, ilk makineli fabrika
+
+1832, Walter Hunt, Amerika, çift iplik, 1854 patentli
+
+1841, Newton and Archibold, İngiltere, delikli iğne, kumaş tutan düzey
+
+1842, John Greenough, Amerika, 1842 patentli,
+
+1844, John Fisher, İngiltere, gecikmiş patent
+
+1845, Elias Howe, Amerika, 1845 patentli,
+
+1851, Isaac Merritt Singer, Amerika, pedallı, kayışlısı
+
+1851, Allen B. Wilson, daha küçük açıyla dönen mekik
+
+1851, Nathaniel Wheeler, sessiz dönen çengel, kumaş iteleme,
 
 **Maddenin ana başlıkları:** Çalışma prensibi · Tarihi
 
@@ -157,4 +201,5 @@ Moda gösterisi veya defile, moda tasarımcıları tarafından moda haftası'nda
 - [Lisansüstü ve Akademik Kariyer — Tekstil ve Moda Tasarımı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Tekstil ve Moda Tasarımı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Tekstil Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,14 @@ Fransızca textile "dokuma, kumaş" sözcüğünden alıntıdır. Fransızca sö
 
 Dokumacılık sektörü 2 ana başlığa ayrılmaktadır.
 
+### 🔎 Ev dokumacılığı
+
+Ev içinde kullanılan dokumacılık ürünlerinin üretimiyle ilgilenen bölümüdür. Bu ürünler perde, çarşaf, nevresim, her çeşit örtüler ve havlu gibi ürünlerden oluşmaktadır.
+
+Geçmiş yıllarda otel, motel ve pansiyonlar dokumacılık gereksinimlerini yerel terzilerden ve tekstil firmalarından karşılamakta idiler. 1970'li yıllardan sonra yapılan turizm yatırımlarının ardından hızla gelişen turizm sektörünün dokumacılık gereksinimlerini karşılamak için dokumacılık firmaları otel kullanımına uygun şekilde eniyileştirilmiş ürünler sunmaya başladılar. Artan istek aşamasında tamamen veya kısmen otellere yönelik dokumacılık çözümleri ve ürünleri sunan firmalar kurulmuştur.
+
+Oteller, gerekli temizliği sağlamak için ağır ve günlük yıkama koşullarına dayanıklı dokumacılık malzemeleri kullanmalıdırlar.
+
 **Maddenin ana başlıkları:** Hazır giyim · Ev dokumacılığı
 
 **Komşu kavramlar:**
@@ -81,6 +89,20 @@ Dokuma tezgâhı, dokumacılıkta kullanılan bir alettir. Dokuma tezgâhların�
 > Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
 
 Spinning is a twisting technique to form yarn from fibers. The fiber intended is drawn out, twisted, and wound onto a bobbin. The fibers that are commonly spun into yarn are cotton, viscose, animal fibers such as wool, and synthetic polyester. Originally done by hand using a spindle whorl, starting in the 500s AD the spinning wheel became the predominant spinning tool across Asia and Europe. The spinning jenny and spinning mule, invented in the late 1700s, made mechanical spinning far more efficient than spinning by hand, and especially made cotton manufacturing one of the most important industries of the Industrial Revolution.
+
+### 🔎 Process
+
+The yarn issuing from the drafting rollers passes through a thread-guide, round a traveller that is free to rotate around a ring, and then onto a tube or bobbin, which is carried on to a spindle, the axis of which passes through a center of the ring.
+
+The spindle is driven (usually at an angular velocity that is either constant or changes only slowly), and the traveller is dragged around a ring by the loop of yarn passing round it.
+
+If the drafting rollers were stationary, the angular velocity of the traveller would be the same as that of the spindle, and each revolution of the spindle would cause one turn of a twist to be inserted in the loop of yarn between the roller nip and the traveller.
+
+### 🔎 Types of fibre
+
+Artificial fibres are made by extruding a polymer through a spinneret into a medium where it hardens. Wet spinning (rayon) uses a coagulating medium. In dry spinning (acetate and triacetate), the polymer is contained in a solvent that evaporates in the heated exit chamber. In melt spinning (nylons and polyesters) the extruded polymer is cooled in gas or air and sets. All these fibres will be of great length, often kilometers long.
+
+Natural fibres can be divided into three categories: animals (sheep, goat, rabbit, silkworm), minerals (asbestos, gold, silver), or plants (cotton, flax, sisal). These vegetable fibres can come from the seed (cotton), the stem (known as bast fibres: they include flax, hemp, and jute) or the leaf (sisal). Many processes are needed before a clean even staple is obtained.
 
 **Maddenin ana başlıkları:** Process · Types of fibre · Methods · History and economics
 
@@ -142,4 +164,5 @@ Aynı işlemi yapan ipliklerin bir araya toplanması anlamına gelmektedir. Sade
 - [Lisansüstü ve Akademik Kariyer — Tekstil Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Tekstil Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

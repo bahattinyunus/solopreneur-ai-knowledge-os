@@ -2,7 +2,7 @@
 
 # 🧩 Kültür Varlıklarını Koruma ve Onarım — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -58,6 +58,20 @@ Full documentation of all work undertaken.
 
 Often there are compromises between preserving appearance, maintaining original design and material properties, and the ability to reverse changes. Reversibility is now emphasized so as to reduce problems with future treatment, investigation, and use.
 
+### 🔎 Definition
+
+Conservation of cultural property involves protection and restoration using "any methods that prove effective in keeping that property in as close to its original condition as possible for as long as possible." Conservation of cultural heritage is often associated with art collections and museums and involves collection care and management through tracking, examination, documentation, exhibition, storage, preventive conservation, and restoration.
+
+The scope has widened from art conservation, involving protection and care of artwork and architecture, to conservation of cultural heritage, also including protection and care of a broad set of other cultural and historical works. Conservation of cultural heritage can be described as a type of ethical stewardship.
+
+Conservation and restoration of movable cultural property
+
+### 🔎 History and science
+
+Some consider the tradition of conservation of cultural heritage in Europe to have begun in 1565 with the restoration of the Sistine Chapel frescoes, but more ancient examples include the work of Cassiodorus.
+
+The care of cultural heritage has a long history, one that was primarily aimed at fixing and mending objects for their continued use and aesthetic enjoyment. Until the early 20th century, artists were normally the ones called upon to repair damaged artworks. During the 19th century, however, the fields of science and art became increasingly intertwined as scientists such as Michael Faraday began to study the damaging effects of the environment on works of art. Louis Pasteur carried out scientific analysis on paint as well.
+
 **Maddenin ana başlıkları:** Definition · History and science · Ethics · Practice · Sustainable conservation · Country by country look · Training · Associations and professional organizations
 
 **Komşu kavramlar:**
@@ -85,6 +99,18 @@ Bunun için ressam bir günde ne kadar yer işleyebilecekse duvarı o kadar kıs
 
 Fresklerin uygulandığı yüzeyler, uygulama teknikleri ve kullanılan boyalar diğer resimlere göre oldukça farklıdır. Doğal malzemeler zamanla oldukça kötü bir yıpranma ve bozulma sürecine girer, hatta çürürler. Onarım yapılmazsa yok olma riskiyle karşı karşıya kalırlar.
 
+### 🔎 Özellikler
+
+Bu usulde boyalar sıvanın içine geçerek kalınca bir renkli sıva tabakası oluşturduğundan resim çok sağlam olur. Eski zamanlarda binaların duvarlarına hep bu yolla sulu boya resimler yapılarak tezyin edilirdi. Gayet basit görünen bu usulde resim yapmak epeyce güç bir iştir. Resmi çok dikkatle ve kararlı yapmak gerekir. Üzerine resim yapılacak duvar ister taş, ister tuğladan olsun önemi yoktur. Fakat resmin uzun zaman dayanabilmesi için üzerine resim yapılacak sıva tabakası iyi hazırlanmalıdır. Duvarın harcından ve sıvasında rutubet ve güherçile olmamalıdır. Üzerindeki sıva alçılı olursa renkler bozulur. Bu sıvanın mutlaka iyi yıkanmış dere kumu ve sönmüş kireçten ibaret olması lazımdır. Resim yapılacak duvar evvela ıslatılır ve kalınca harç tabakasından bir astar çekilir. Bu astar iyice kuruyunca ikinci bir astar harç vurulur. Boyalar bu ikinci harç tabakası daha yaşken sürülür.
+
+### 🔎 Fresklerde meydana gelen bozulmalar
+
+Fresklerin uygulandığı yüzeyler, uygulama teknikleri ve kullanılan boyalar diğer resimlere göre oldukça farklıdır. Doğal malzemeler zamanla oldukça kötü bir yıpranma ve bozulma sürecine girer, hatta çürürler. Onarım yapılmazsa yok olma riskiyle karşı karşıya kalırlar.
+
+Fresk çıplak duvar yüzeyine uygulandığı için, duvarın maruz kaldığı her türlü kötü şartlardan etkilenirler. Freske en fazla zararı rutubet verir. Bu durumda kabarma ve dökülmeler görülür. Ayrıca freskler yer altında veya mahzenlerde bulunuyorsa, karanlık ortamdan etkilenerek bozulabilirler.
+
+Özellikle vandalizm başlıca bozulma sebebidir. Hatalı sergileme ve hatalı korumalar da bozulmaya neden olmaktadır. Eseri bulunduğu ortamdan başka bir ortama taşımak hatalı koruma örneğidir. Diğer bir bozulma sebebi de hatalı onarımlardır. Sıkça rastlanılan bu tür bozulmalar bütün tarihî eserler için geçerlidir.
+
 **Maddenin ana başlıkları:** Özellikler · Fresklerde meydana gelen bozulmalar
 
 **Komşu kavramlar:**
@@ -109,6 +135,12 @@ Mozaiğin tarihi antik çağlara uzanır. Sümer kenti Uruk'ta MÖ 3. binyıla a
 Roma İmparatorluğu zamanında daha çok şehir kaldırımlarında, meydanlarda, ev avlularında kullanılan, sırlı seramikten yapılmış mozaiklerin parçaları birkaç milimetre kadar küçük olabilmektedir. Gaziantep Arkeoloji Müzesinde bulunan ve Zeugma antik şehrindeki villalardan çıkarılan mozaikler bu dönem eserlerinin en güzel örnekleri arasındadır. Hatay'ın Antakya ilçesi de Roma dönemine ait seçkin bir mozaik koleksiyonunu barındırır.
 
 Mozaiğe çok farklı zamanlarda ve çok farklı kültürlerde rastlanmasına rağmen, altın devrini 4.-14. yüzyıllarda Bizans'ta yaşadığı söylenebilir.
+
+### 🔎 Tarihçe
+
+Mozaiğin tarihi antik çağlara uzanır. Sümer kenti Uruk'ta MÖ 3. binyıla ait, mozaiğe benzer duvar kaplamaları bulunmuştur. Koni şeklindeki terakota kaplamaların kenarları kırmızı, siyah ve beyaz renktedir. Bu kaplama malzemeleriyle zikzak hatlar ve yamuk gibi çeşitli geometrik şekiller oluşturulmuştur. Bu kaplamalar estetik görünümünün yanı sıra güneşte kurutulmuş tuğlaları yağmur ve rüzgârdan koruyordu. Ancak bu teknik zamanla yok olmuştur ve sonraki dönemlerdeki mozaiğin gelişimi ile alakası yoktur.
+
+Roma İmparatorluğu zamanında daha çok şehir kaldırımlarında, meydanlarda, ev avlularında kullanılan, sırlı seramikten yapılmış mozaiklerin parçaları birkaç milimetre kadar küçük olabilmektedir. Gaziantep Arkeoloji Müzesinde bulunan ve Zeugma antik şehrindeki villalardan çıkarılan mozaikler bu dönem eserlerinin en güzel örnekleri arasındadır.
 
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · Yöntemler
 
@@ -141,6 +173,18 @@ Klasik Yunan döneminde İyonya'nın on iki şehrinden biriydi. Şehir, MÖ 129'
 Efes, Vahiy Kitabı'nda adı geçen Asya'nın yedi kilisesinden biriydi. Yuhanna İncili burada yazılmış olabilir.
 
 Şehir 5. yüzyıl birkaç Hristiyan konsilinin yeriydi (bkz. Birinci Efes Konsili). Şehir 263 yılında Gotlar tarafından yıkıldı ve yeniden inşa edilmesine rağmen limanın Küçük Menderes Nehri tarafından yavaş yavaş silinmesi nedeniyle şehrin ticaret merkezi olarak önemi azaldı. MS 614'teki bir depremde kısmen tahrip oldu. Efes harabeleri Adnan Menderes Havalimanı'ndan 65,7 km, Kuşadası Limanı'ndan ise 17,9 km uzaklıktadır.
+
+### 🔎 Tarihçe
+
+Efes'i çevreleyen alan yakındaki Arvalya ve Çukuriçi olarak bilinen yapay höyükler tarafından ortaya çıkarıldığı üzere Neolitik Çağ (yaklaşık MÖ 6000) sırasında zaten iskân edilmişti.
+
+1996 yılı içinde Selçuk, Aydın ve Efes yol üçgeninin yaklaşık 100 m kadar güney batısında, mandalina bahçeleri arasında Derbent Çayı'nın kıyısında Çukuriçi Höyüğü saptanmıştır. Arkeolog Adil Evren başkanlığında yapılan araştırma ve kazılar sonucu, bu höyükte taş ve bronz baltalar, iğneler, açkılı seramik parçaları, ağırşaklar, obsidyen (volkanik cam) ve sileks (çakmak taşı), deniz kabukluları, öğütme ve perdah aletleri bulunmuştur. Yapılan değerlendirmelerle Çukuriçi Höyük'te Neolitik dönemden Erken Bronz Çağı'na kadar bir yerleşimin ve yaşamın olduğu saptanmıştır. Aynı tür malzemeler yine Selçuk-Kuşadası yolunun yaklaşık 8.
+
+### 🔎 Mimari eserler
+
+Efes, tarihi boyunca birçok kez yer değiştirdiğinden kalıntıları yaklaşık 8 kilometrelik geniş bir alana yayılır. Ayasuluk Tepesi, Artemision, Efes ve Selçuk olarak dört ana bölgedeki harabeler yılda ortalama 1,5 milyon turist tarafından ziyaret edilmektedir. Tümüyle mermerden yapılmış ilk kent olan Efes'teki başlıca yapılar ve eserler aşağıda açıklanmıştır:
+
+Dünyanın yedi harikasından biri olan Artemis Tapınağı, antik dünyanın mermerden inşa edilmiş ilk tapınağı olup temelleri MÖ 7. yüzyıla kadar gitmektedir. Tanrıça Artemis'e ithafen Lidya kralı Croesus tarafından yaptırılan yapı, Yunan mimar Chersiphron tarafından tasarlanmış ve dönemin en büyük heykeltıraşları Pheidias, Polycleitus, Kresilas ve Phradmon tarafından yapılmış olan bronz heykellerle süslenmişti. Büyüklüğü 130 x 68 metre ve ön cephesi diğer Artemis (Ana Tanrıça) tapınakları gibi batıya dönüktü.
 
 **Maddenin ana başlıkları:** Tarihçe · Mimari eserler
 
@@ -182,4 +226,5 @@ Efes, Vahiy Kitabı'nda adı geçen Asya'nın yedi kilisesinden biriydi. Yuhanna
 - [Lisansüstü ve Akademik Kariyer — Kültür Varlıklarını Koruma ve Onarım: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Kültür Varlıklarını Koruma ve Onarım: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Felsefi Sorgulama — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -41,6 +41,18 @@ flowchart LR
 Sokrates (Grekçe telaffuz: /sɔː.krá.tɛːs/, Orta Çağ Yunancası telaffuz: [soˈkra.tis]; Grekçe: Σωκράτης, romanize: Sōkrátēs), Batı felsefesinin kurucularından biri olarak kabul edilen ve ahlaki düşünce geleneğine öncülük eden Atinalı bir Yunan filozoftur. Hiçbir yazılı eser bırakmayan Sokrates'in düşünceleri, büyük ölçüde öğrencileri Platon ve Ksenofon’un aktardığı diyaloglar aracılığıyla günümüze ulaştı. Bu anlatılar, Sokrates ve muhataplarının bir konuyu soru-cevap tarzında irdeledikleri diyaloglar şeklinde yazıldı ve Sokratik diyalog adı verilen bir edebî türün doğmasını sağladı. Sokrates hakkında birbirinden farklı ve çelişkili anlatımlar bulunduğundan, onun gerçek düşüncelerini tam olarak belirlemek zordur. Bu durum, felsefe tarihinde "Sokratik problem" olarak adlandırılır. Sokrates, yaşadığı dönemde Atina toplumunda oldukça tartışmalı bir figürdü. MÖ 399 yılında, "dinsizlik" ve "gençleri yozlaştırmak" suçlamalarıyla yargılandı. Sadece bir gün süren mahkemede suçlu bulunarak ölüm cezasına çarptırıldı. Son günlerini hapishanede geçirdi ve kaçması için yapılan teklifleri reddederek, baldıran zehri içerek hayatına son verdi.
 
 Platon'un diyalogları, Sokrates'in Antik Çağ'dan günümüze ulaşan en kapsamlı anlatıları arasındadır. Bu eserlerde Sokratik yaklaşımın epistemoloji ve ahlak felsefesi gibi alanlardaki uygulamalarını gözler önüne serer. Platon'un eserlerinde yer alan Sokrates figürü, adını "Sokratik yöntem" ve "Sokratik ironi" kavramlarına verdi. Sokratik sorgulama yöntemi, yani elenchus, kısa sorular ve cevaplar üzerinden ilerleyen bir diyalog biçiminde şekillenir.
+
+### 🔎 Sokrates'in felsefi yaşamı
+
+Sokrates'in felsefi yaşamına başlangıçlık eden olay Delphoi Tapınağı ziyaretidir.
+
+Sokrates felsefesinin ana temalarını ele alan başlıca kaynak Sokrates'in Savunması adlı diyalogdur. Bu diyalog Sokrates hakkında açılan dava sonrasında Platon tarafından kaleme alınan bir felsefi başkaldırıdır. Bu eser, Sokrates'in felsefi yaklaşımı uyarınca sürdürdüğü yaşamını sergiler. Sokrates yaşam tarzını ve yaşam tarzı nedeniyle sahip olduğu güçlü düşmanlıkları sergilemek amacıyla dostu Khairephon’un Delphoi Tapınağı kâhini Pythies’e kendisi ile ilgili ziyaretini aktarmayı gerek görür. Khairephon, kâhine Sokrates’ten daha bilge birisinin bulunup bulunmadığını sorduğunda kâhin, ondan daha bilge birisinin bulunmadığını söyler. Bu bilgiyi alan Sokrates önce şüpheye düşer, çünkü hiçbir şey bilmediğinin farkındadır.
+
+### 🔎 Sokrates’in diyalektik uslamlama yöntemi
+
+Kehanet anlatısı, genellikle Sokrates'in, bilgelikleriyle ünlenenlere yöneltip onları bunalttığı soruları akla getirir. Bu tür yaklaşımlar "çürütme" (elenchos) denen belli bir kalıp içerisinde sergilenirler. Bu yöntem felsefe tarihinin ilk yöntemi olması bakımından son derece önemlidir. Eski Yunancada "sınamadan geçirmek" ya da "çürütme" anlamına gelen elenchos yöntemi, doğruluğundan şüphe duyulmayan bir sava karşı yöneltilen çeşitli sorularla, yapılan açıklamalarla, savın kapsamının olabildiğince genişletilmesiyle, en sonunda savın kendi içinde taşıdığı çelişki ve tutarsızlıkların kanıtlanmasıyla doğruluk savlarının çürütülmesinin amaçlandığı düşünsel diyalektik bir süreçten oluşmaktadır. Sokrates tarzı bu çürütme şu aşamalardan oluşur:
+
+Yanıtlayan, çürütmenin amacını oluşturacak p önermesini savunur;
 
 **Maddenin ana başlıkları:** Sokrates'in felsefi yaşamı · Sokrates’in diyalektik uslamlama yöntemi · Sokratesçi okullar
 
@@ -116,6 +128,20 @@ Rodin'in Cehennem Kapısı adlı eserinin üstüne yerleştirmek üzere alçıda
 
 Dünyanın çeşitli yerlerindeki birçok önemli yapıda kopyaları bulunur. Türkiye'de 1951 yılında Bakırköy Ruh ve Sinir Hastalıkları Hastanesi'nin bahçesine hastalar tarafından bir kopyası yapılmış ve akıl hastalıklarının sembolü haline gelmiştir.
 
+### 🔎 Geçmişi
+
+Düşünen Adam heykelinin kaynağı, Rodin'in Cehennem Kapısı adlı bitiremediği dev eser için ürettiği bir figürdür. Paris'te yapılması planlanan Dekoratif Sanatlar Müzesi için Dante'nin İlahi Komedya'sındaki sahnelerle bezenecek bir kapı yapmak üzere 1880 yılında sipariş alan sanatçı, konu olarak şiirin Cehenem bölümünü seçmiş ve çalışırken sürekli küçük heykeller yaratmıştır.
+
+Rodin, kapının üstüne yerleştirmek için 1882'de yaptığı yaklaşık 70 cm.'lik küçük heykeli başlangıçta "Şair" olarak adlandırmıştı. Cehenem kapısındaki figürleri görmek için eğilmiş olan bu düşüncelere dalmış adam figürü, İlahi Komedya üzerine düşünen Dante'yi simgelemek üzere yapılmıştı.
+
+Kimileri Rodin'in eserindeki diğer figürleri seyreder vaziyette kendisini betimlediğini; kimileri ise bu kişinin Adem olabileceğini ileri sürmüştür.
+
+### 🔎 İstanbul'da "Düşünen Adam"
+
+"Düşünen Adam" heykelinin bir kopyası İstanbul'da Bakırköy Ruh ve Sinir Hastalıkları Hastanesi'nin bahçesinde bulunur. Hastanenin simgesi olan heykel, hastalar tarafından yapılmıştır.
+
+1951'de başhekim Fahri Celal Göktulga'nın isteği üzerine yapılmaya başlayan heykel iki aşamada tamamlanmıştır. 1932 yılında hastaneye yatan heykeltıraş Kemal Künmat, Bakırköy'deki taş ocaklarından çıkartılıp hastane bahçesine getirilen dev bir kireçtaşı kütlesini yontarak heykeli yapmaya başlamış; onun çalışmayı bırakması üzerine sağ kolu ve eli yapılmadan yarım kalmıştı. Heykelle hobi olarak ilgilenen Mehmed Pişdar adlı bir hasta heykelin eksik kolunu yapmayı üstlenerek eseri kırk bir günde tamamladı. 4 Aralık 1951'de bir törenle açılışı yapıldı.
+
 **Maddenin ana başlıkları:** Geçmişi · Kopyalarının bulunduğu yerler · İstanbul'da "Düşünen Adam"
 
 **Komşu kavramlar:**
@@ -153,4 +179,5 @@ Dünyanın çeşitli yerlerindeki birçok önemli yapıda kopyaları bulunur. T�
 - [Lisansüstü ve Akademik Kariyer — Felsefi Sorgulama: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Felsefi Sorgulama: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

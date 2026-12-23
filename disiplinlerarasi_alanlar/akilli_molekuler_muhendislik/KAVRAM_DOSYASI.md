@@ -2,7 +2,7 @@
 
 # 🧩 Akıllı Moleküler Mühendislik — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,18 @@ Molecular engineering is highly interdisciplinary by nature, encompassing aspect
 
 Molecular engineering is a dynamic and evolving field with complex target problems; breakthroughs require sophisticated and creative engineers who are conversant across disciplines. A rational engineering methodology that is based on molecular principles is in contrast to the widespread trial-and-error approaches common throughout engineering disciplines.
 
+### 🔎 History
+
+Molecular engineering was first mentioned in the research literature in 1956 by Arthur R. von Hippel, who defined it as "… a new mode of thinking about engineering problems. Instead of taking prefabricated materials and trying to devise engineering applications consistent with their macroscopic properties, one builds materials from their atoms and molecules for the purpose at hand." This concept was echoed in Richard Feynman's seminal 1959 lecture There's Plenty of Room at the Bottom, which is widely regarded as giving birth to some of the fundamental ideas of the field of nanotechnology. In spite of the early introduction of these concepts, it was not until the mid-1980s with the publication of Engines of Creation: The Coming Era of Nanotechnology by Drexler that the modern concepts of nano and molecular-scale science began to grow in the public consciousness.
+
+### 🔎 Applications
+
+Molecular design has been an important element of many disciplines in academia, including bioengineering, chemical engineering, electrical engineering, materials science, mechanical engineering and chemistry. However, one of the ongoing challenges is in bringing together the critical mass of manpower amongst disciplines to span the realm from design theory to materials production, and from device design to product development. Thus, while the concept of rational engineering of technology from the bottom-up is not new, it is still far from being widely translated into R&D efforts.
+
+Molecular engineering is used in many industries. Some applications of technologies where molecular engineering plays a critical role:
+
+Antibiotic surfaces (e.g. incorporation of silver nanoparticles or antibacterial peptides into coatings to prevent microbial infection)
+
 **Maddenin ana başlıkları:** History · Applications · Techniques and instruments used · Research / Education
 
 **Komşu kavramlar:**
@@ -70,6 +82,18 @@ Proteinlerdeki amino asit kalıntı sayısı birkaç on ile birkaç bin arasınd
 
 Bir protein biyolojik işlevini yerine getirirken tersinir bir yapısal değişiklik geçirebilir. Aynı proteinin alternatif yapıları farklı konformasyonlar olarak adlandırılır, bunlar arasındaki geçişlere konformasyon değişikliği denir.
 
+### 🔎 Protein kovalent yapısı ve stereokimyası
+
+Protein amino asitleri bir yoğunlaşma reaksiyonu ile birleşerek bir polipeptit zincir oluştururlar. Canlılarda bu reaksiyon çeviri denen bir süreç ile ribozomlarda gerçekleşir.
+
+Ribozomlar tarafından imal edilen doğal proteinlerde bulunan 20 amino asit farklı fiziksel ve kimyasal özelliklere sahiptir. Taşıdıkları elektrostatik yük, hidrofobiklikleri, asit ayrışma katsayıları (pKa), büyüklükleri ve fonksiyonel grupları farklılık gösterir. Bu özellikler proteinlerin yapısını belirlemekte önemli rol oynar.
+
+Her α-amino asitte bir omurga bölümü vardır ki bu tüm amino asit tiplerinde mevcuttur ve bir yan zincir vardır ki bu her amino asidin kendisine hastır. Amino asitlerin çoğunda alfa karbon atomu dört farklı kimyasal gruba bağlı olduğu için, kiraldir; bir tek glisin kiral değildir, çünkü yan zinciri bir hidrojen atomudur. Canlılarda bulunan proteinler, L-amino asitlerden oluşur.
+
+### 🔎 Protein yapısının düzeyleri
+
+Birincil yapı, bir polipeptit zincirin amino asit dizisidir. Birincil yapı peptit bağlarla bir arada durur, bunlar protein sentezi sırasında meydana gelir. Polipeptit zincirin iki ucu, uçlardaki serbest grubun cinsine bağlı olarak karboksil uç (veya C-uç) ve amino uç (veya N-uç) olarak adlandırılır. Amino asit kalınıtıları N-ucundan başlar, buradaki amino (NH2-group) grubu bir peptit bağı içinde yer almaz. Canlılarda bir proteinin birincil yapısı o proteini kodlayan gen tarafından belirlenir. DNA'daki belli bir nükleotit dizisi (bir gen) okunarak bir mRNA sentezlenir, mRNA da, çeviri olarak adlandırılan bir süreç sonucu, ribozomlar tarafından okunup, genin ürünü olan proteinin sentezlenmesini sağlar. Proteinin dizisi o proteine spesifiktir, proteinin yapısı ve fonksiyonunu belirler. Bir proteinin dizisi Edman yıkımı veya kütle spektrometresi gibi yöntemlerle belirlenebilir.
+
 **Maddenin ana başlıkları:** Protein kovalent yapısı ve stereokimyası · Protein yapısının düzeyleri · Bölgeler, motifler ve katlamalar · Protein katlanması · Protein yapı tespiti · Yapı sınıflandırması · Protein yapısı için berimsel öngörü
 
 **Komşu kavramlar:**
@@ -92,6 +116,10 @@ Moleküler makine veya nano makine, belirli uyaranlara (input/girdi) yanıt olar
 
 Kimyasal veya mekanik süreçlerin yer değişimlerini yönlendirme yeteneğine sahip bu moleküler sistemler, kimya ve nanoteknolojide potansiyel olarak önemli bir dal temsil eder. Bu süreçler sonucu aşamalı gradyan değişimleri oluştuğu için çok yararlı işler meydana getiren bu tür sistemler, tanımı gereği moleküler makinelere örnek gösterilirler.
 
+### 🔎 Tarihi
+
+Biyolojik moleküler makineler, yaşamın sürdürülmesindeki hayati rolleri nedeniyle uzun yıllardır bilinmekte ve incelenmektedir ve benzer faydalı işlevselliğe sahip sentetik olarak tasarlanmış sistemler için ilham kaynağı olmuştur. 1950'lerde konformasyonel analizin veya karmaşık kimyasal yapıları analiz etmek için konformerlerin incelenmesinin ortaya çıkması, daha ileri uygulamalar için moleküler bileşenler içindeki göreceli hareketi anlama ve kontrol etme fikrini ateşledi. Bu, triptikenlerdeki aromatik halkaların rotasyonu gibi konformasyonel değişikliklerle karakterize edilen protomoleküler makinelerin yaratılmasına yol açtı. 1980 yılına gelindiğinde, bilim insanları dış uyaranlar yoluyla istenen konformasyonları elde edebildi ve bunu çeşitli uygulamalar için kullanabildi.
+
 **Maddenin ana başlıkları:** Tarihi
 
 **Komşu kavramlar:**
@@ -111,6 +139,16 @@ Kimyasal veya mekanik süreçlerin yer değişimlerini yönlendirme yeteneğine 
 > Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
 
 Drug design, often referred to as rational drug design or simply rational design, is the inventive process of finding new medications based on the knowledge of a biological target. The drug is most commonly an organic small molecule that activates or inhibits the function of a biomolecule such as a protein, which in turn results in a therapeutic benefit to the patient. In the most basic sense, drug design involves the design of molecules that are complementary in shape and charge to the biomolecular target with which they interact and therefore will bind to it. Drug design frequently but not necessarily relies on computer modeling techniques. This type of modeling is sometimes referred to as computer-aided drug design. Finally, drug design that relies on the knowledge of the three-dimensional structure of the biomolecular target is known as structure-based drug design. In addition to small molecules, biopharmaceuticals including peptides and especially therapeutic antibodies are an increasingly important class of drugs and computational methods for improving the affinity, selectivity, and stability of these protein-based therapeutics have also been developed.
+
+### 🔎 Definition
+
+The phrase "drug design" is similar to ligand design (i.e., design of a molecule that will bind tightly to its target). Although design techniques for prediction of binding affinity are reasonably successful, there are many other properties, such as bioavailability, metabolic half-life, and side effects, that first must be optimized before a ligand can become a safe and effective drug. These other characteristics are often difficult to predict with rational design techniques.
+
+Due to high attrition rates, especially during clinical phases of drug development, more attention is being focused early in the drug design process on selecting candidate drugs whose physicochemical properties are predicted to result in fewer complications during development and hence more likely to lead to an approved, marketed drug.
+
+### 🔎 Drug targets
+
+A biomolecular target (most commonly a protein or a nucleic acid) is a key molecule involved in a particular metabolic or signaling pathway that is associated with a specific disease condition or pathology or to the infectivity or survival of a microbial pathogen. Potential drug targets are not necessarily disease causing but must by definition be disease modifying. In some cases, small molecules will be designed to enhance or inhibit the target function in the specific disease modifying pathway. Small molecules (for example receptor agonists, antagonists, inverse agonists, or modulators; enzyme activators or inhibitors; or ion channel openers or blockers) will be designed that are complementary to the binding site of target.
 
 **Maddenin ana başlıkları:** Definition · Drug targets · Computer-aided drug design · Types · Examples · Drug screening · Case studies · Criticism
 
@@ -152,4 +190,5 @@ Drug design, often referred to as rational drug design or simply rational design
 - [Lisansüstü ve Akademik Kariyer — Akıllı Moleküler Mühendislik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Akıllı Moleküler Mühendislik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

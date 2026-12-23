@@ -2,7 +2,7 @@
 
 # 🧩 Merkeziyetsiz Finans (DeFi) — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,24 @@ Merkeziyetsiz Finans (Decentralized Finance ya da kısaltılmış ismiyle DeFi),
 
 DeFi, başta Ethereum olmak üzere herkese açık blok zincirlerindeki finansal hizmetler için kullanılan kapsayıcı bir terimdir. DeFi ile faiz kazanma, kredi kullanma, borç verme, sigorta satın alma, türev takası ve varlık takası gibi bankaların desteklediği hizmetlerin çoğundan yararlanmak mümkündür.
 
+### 🔎 Merkeziyetsiz finansın önemi
+
+DeFi veya merkezi olmayan finans, finansal hizmetlere ve işlemlere erişmenin ve bunları kullanmanın yeni bir yolunu temsil ettiği için önemlidir. DeFi, Ethereum gibi merkezi olmayan ağlar üzerinde finansal uygulamalar ve hizmetler oluşturarak, kullanıcıların bankalar veya finansal kurumlar gibi geleneksel aracılara ihtiyaç duymadan doğrudan blok zinciri üzerinde çok çeşitli finansal faaliyetler gerçekleştirmelerine olanak tanır.
+
+DeFi'nin önemi, finansal hizmetlere erişimi demokratikleştirme ve kullanıcılara daha fazla kontrol sağlama potansiyelinde yatmaktadır. DeFi platformlarına internet bağlantısı olan herkes erişebilir ve kullanıcıların paralarını yönetmek için üçüncü taraflara güvenmek yerine kendi varlıkları ve finansal işlemleri üzerinde kontrol sahibi olmalarını sağlar.
+
+### 🔎 Avantajları
+
+Merkeziyetsiz Finans'ın, merkezi olan finansa karşı birkaç temel avantajı vardır. Bunlar:
+
+Süreç içerisinde üçüncül taraftan kaynaklı hata riski yoktur.
+
+Tüm işleyişler, blok zinciri üzerinde çalışan yazılımlar tarafından yapılır.
+
+Tüm kayıtlar, blok zinciri üzerinde tutulur.
+
+İşlem yapabilmek için KYC (Know Your Customer)'ye gerek yoktur. Ancak bazı merkeziyetsiz finans platformları opsiyonel olarak KYC'li işlem yapma imkanı tanır.
+
 **Maddenin ana başlıkları:** Merkeziyetsiz finansın önemi · Avantajları · Dezavantajları · Verilen hizmetler
 
 **Komşu kavramlar:**
@@ -61,6 +79,16 @@ DeFi, başta Ethereum olmak üzere herkese açık blok zincirlerindeki finansal 
 ![Akıllı sözleşme](../../assets/lessons/smart_contract.webp)
 
 Akıllı sözleşmeler (İngilizce: Smart contract) anonim taraflar arasındaki işlemleri ve anlaşmaları güvenilir ve tutarlı bir şekilde yürütülebilen, geriye dönük değişimin mümkün olmadığı bilgisayar programlarıdır. Merkezi otoriteye, yasal sisteme veya harici icra mekanizmasına ihtiyaç duymamaktadır Akllı sözleşmeler aracı kurum ve kuruluşları ortadan kaldırdığı için hızlı ve düşük maliyetlidir. Yazılımsal algoritmalar ile şifrelenip dağıtık defterlerde tutulduğu için yüksek güvenliklidir. Akıllı sözleşmeler blok zinciri kavramından ayrı düşünülemezse de ilk olarak 1990'ların başında avukat ve kriptoloji uzmanı Nick Szabo tarafından geliştirilmiştir. Madeni veya kağıt para ile çalışan ve temelde bir takas sözleşmesi amacı üzerine kurulmuş otomat makineleri, akıllı sözleşmelerin atası olarak bilinir. Blok zincirlerine gömülü olan akıllı sözleşmeler, bir anlaşmanın sözleşme şartlarının güvenilir üçüncü tarafın müdahalesi olmadan otomatik olarak uygulanmasını sağlar. Bitcoin ilk kripto para olması dolayısıyla basit akıllı sözleşmelerin de ilk örneğidir. Fakat yapısı gereği bitcoin sadece para transferi amacıyla kullanılmaktadır. Ethereum akıllı sözleşmeleri bu noktada Bitcoinden ayrılır. Ethereum blok zinciri üzerinde daha farklı bir algoritmik yol izleyerek birçok amaca hizmet edebilecek akıllı sözleşmeler geliştirmede öncü olmuştur.
+
+### 🔎 Tarihçe
+
+Akıllı sözleşmeler ilk defa, hukuk profesörlüğü yapmış, aynı zamanda bilgisayar bilimci ve kriptoloji uzmanı olan, Nick Szabo tarafından 1990'ların başlarında ortaya atılmıştır. Akıllı sözleşmeleri, bir sözleşmenin şartlarını yerine getiren bilgisayarlı işlem protokolleri olarak tanımlamıştır Szabo makalesinde, türevler ve tahviller gibi sentetik varlıklar için bir sözleşme yapılmasını da önermiştir.
+
+### 🔎 Akıllı sözleşmelerin yasal durumu
+
+Akıllı sözleşmeler taraflar arasında hukukta doğrudan geçerliliği olan bağlayıcı bir anlaşma değildir. Zamanla daha çok uygulama alanı bulması beklenen akıllı sözleşmeler için özel olarak bir hukuki düzenleme gelmesi beklenilmektedir. Akıllı sözleşmeler klasik anlamda bildiğimiz sözleşmelerden farklıdırlar. Ancak sözleşme hukukuna uygun nitelikleri de bünyesinde barındıran akıllı sözleşmelerin hukuken sözleşme ilişkisi olarak kabul edilmesi muhtemeldir. Akıllı sözleşme teknolojisi, ağırlıklı Ethereum blokzinciri ağı kapsamında olmakla birlikte Bitcoin blokzinciri ağında ödeme hizmetlerinde ve check timelock (bir süre sonra ödemenin devreye girmesi) gibi özellikleriyle basit anlamda akıllı sözleşme desteği de sunmaktadır.
+
+Belarus, 2017 yılında Dijital Ekonominin Geliştirilmesine İlişkin Kararnameyi uygulayarak akıllı sözleşmeleri yasallaştıran ilk ülke olmuştur.
 
 **Maddenin ana başlıkları:** Tarihçe · Akıllı sözleşmelerin yasal durumu · Çalışma prensibi · Uygulama alanları · Güvenlik sorunları · Akıllı yasal sözleşmelerden farkı
 
@@ -89,6 +117,18 @@ Ether ya da kısa adıyla ETH, Ethereum platformu tarafından üretilen kripto p
 
 Ocak 2016 itibarıyla, Ethereum protokolü saniyede 25 işlem yapabilir hale gelmiştir. 19 Aralık 2016'da ise Ethereum ilk defa bir gün içinde bir milyon işlemi aşmıştır.
 
+### 🔎 Etimoloji
+
+Vitalik Buterin, Ethereum adını bilimkurgu romanlarından esinlenerek seçmiştir. O bu hususta şunları söylemektedir:Bu ismi gördüğümde fark ettim ki, diğer alternatif isimlere göre bu ad bana çok daha güzel gelmişti. Bu durumun Ethereum kelimesinin kulağa güzel gelmesi ve "ether" kelimesini içermesinden dolayı olduğunu düşünüyorum. Ether, evrene nüfuz eden ve ışığın hareket etmesini sağlayan teorik bir olgudur.
+
+### 🔎 Tarih
+
+Vitalik Buterin, Ethereum'u piyasaya sürme sürecinden önce Bitcoin'in kripto paralarla ilgili kuramsal bir altyapı oluşturmaktan uzak olduğunu düşünmüştür. İşte bu görüş Ethereum'un ortaya çıkmasını sağlamıştır.
+
+Ethereum'un oluşturulma sürecinde çalışan kişiler Vitalik Buterin, Mihai Alisie, Anthony Di Iorio ve Charles Hoskinson'dur. Ethereum projesinin resmi olarak geliştirilmesi 2014 yılının başlarına tekabül etmektedir. Geliştirme aşamasından sonra blok zincirin işlerliğini sağlamak üzere kâr amacı gütmeyen, Ethereum Vakfı kurulmuştur. Ethereum'a ilk sermaye girişleri 2014 yılının temmuz ayında çevrimiçi talep toplama yöntemiyle sağlanmıştır. Bu noktada Ether alımları Bitcoin ile takas yolu ile yapılmıştır.
+
+Mart 2017'de, çeşitli blok zincir kuruluşları, araştırma grupları ve 500 firma temsilcisi Kurumsal Ethereum İttifakı'nı desteklediğini açıklamıştır.
+
 **Maddenin ana başlıkları:** Etimoloji · Tarih · Ether · Akıllı sözleşmeler · Ethereum forkları
 
 **Komşu kavramlar:**
@@ -110,6 +150,38 @@ Ocak 2016 itibarıyla, Ethereum protokolü saniyede 25 işlem yapabilir hale gel
 Kripto para veya kısaca kripto (Antik Yunancadan, κρυπτός, kruptós, lit. "gizlenmiş, şifreli"), bir değişim aracı olarak çalışmak üzere, işlemleri güvence altına almak için matematiğin bir dalı olan kriptografi kullanılarak tasarlanmış bir dijital unsurdur. Kripto paralar bir nevi dijital döviz, alternatif döviz ve sanal dövizdir. Kripto varlıklar, merkezi elektronik para ve merkezi bankacılık sistemlerin aksine tümüyle merkeziyetsizlerdir. Her bir kripto para biriminin merkeziyetsizliği, umumi işlem veritabanı olan dağıtık muhasebe defteri (ledger) olarak işlev gören bir blok zincirinden (Blockchain) gelmektedir.
 
 2009'da Satoshi Nakamoto tarafından oluşturulan Bitcoin, ilk merkeziyetsiz kripto paradır. O zamandan beri birçok farklı kripto para ortaya çıkmıştır. Bitcoin dışındaki kripto para birimlerine genel olarak altcoin denilir ki bu kısaltma alternatif ve coin yani madeni para’nın birleşimidir.
+
+### 🔎 Özellikleri
+
+Bir kripto paranın şu 6 özelliği olması beklenir:
+
+Sahipliğinin kriptografik tekniklerle sadece sahibince ispat edilebilmesi,
+
+Paranın sadece sahibinin emriyle el değiştirebilmesi,
+
+Aynı anda aynı kripto para için birden fazla işlem yapılırsa sadece birinin yerine getirilmesi.
+
+Kripto para temelde bir elektronik paradır ve onun genel özelliklerini aynen taşır:
+
+Değerli olduğuna inanıldığı için ve taklit edilemediği, kayıtlı olduğu, kayıtlarının yani muhasebe defterlerinin (ing. "ledger") güvenliğinin, kırılması neredeyse imkansız şifrelerle, yani kripto tekniklerle sağlandığı, parayı basan kurumun keyfi uygulamalarla ya da kazayla değerini düşürme ihtimali az olduğu için değerlidir.
+
+Elektronik paraya şu sebeplerden sanal para da denir.
+
+### 🔎 Tarihi
+
+1983: Amerikalı David Chaum eCash'i tasarladı.
+
+1995: Amerikalı David Chaum eCash'i digicash üzerinden gerçekleştirdi.
+
+1996: ABD de NSA "Anonim kripto para nasıl basılır" başlıklı bir bildiri yayınladı.
+
+1998: Wei Dai "b-money" adlı anonim merkezsiz kripto parayı anlatan bir bildiri yayınladı.
+
+1998: Nick Szabo bit-gold adlı anonim merkezsiz kripto parayı gerçekleştirdi.
+
+1998: Hal Finney, Dai ve Szabo dan esinlenip herkesin kullanabileceği bir "ispatlanmış emek" mekanizması geliştirdi.
+
+2009: Satoshi Nakomoto (internette kullandığı takma adı, asıl kimliği bilinmiyor) SHA-256 temelli "ispatlanmış emek" mekanizması ve blok zinciri kullanarak ilk yarı-anonim (kim ödedi-ödendi bilinemiyor ama hangi hesaptan hangi hesaba ödendi herkes görebilir) merkezsiz kripto para olan "bitcoin"i gerçekleştirdi.
 
 **Maddenin ana başlıkları:** Özellikleri · Tarihi · Eleştiri
 
@@ -151,4 +223,5 @@ Kripto para veya kısaca kripto (Antik Yunancadan, κρυπτός, kruptós, lit
 - [Lisansüstü ve Akademik Kariyer — Merkeziyetsiz Finans (DeFi): Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Merkeziyetsiz Finans (DeFi): Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

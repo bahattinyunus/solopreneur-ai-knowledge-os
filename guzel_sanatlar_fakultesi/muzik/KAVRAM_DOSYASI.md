@@ -2,7 +2,7 @@
 
 # 🧩 Müzik — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -47,6 +47,18 @@ Türkçe kullanımıyla müzik kelimesi esasen antik Yunanca kökenlidir; ilk ku
 
 Yunan mitolojisinde geçen ve esin perileri anlamına gelen muse sözcüğü, Türkçeye Musalar ya da Müz'ler olarak geçmiştir ve Türkçedeki müzik kelimesi de kökenini buradan alır (Müz'e ait, Müz'e yaraşır bir sanat anlamında).
 
+### 🔎 Müziğin Unsurları
+
+Bütün müzik türleri için ana öğeler ritim, tonalite, dinamik ve ses rengi olarak belirtilir. Bu önemli elemanlardan anlaşılacağı gibi, müzik yalnız insanın içinden yansıyan duygularla değil, bilgi ve anlayışla yaratılabilir. Müziğin bilgisine bakış, bir sanat olayını anlamamızı da sağlar. Ritim, tonalite, dinamik ve ses renginden hiçbiri müzikte tek başına yer almaz; ancak birlikte müziksel bir bütünlük yaratırlar. Değişik müzik türlerinde farklı oranlarda ağırlık taşıyabilirler. Müzik teorisi, müzik sanatını gerçekleştiren belirli kavram ve sistemlerin bir araya gelmesinden oluşur.
+
+Müzik, bütün insan topluluklarında öyle ya da böyle bir şekilde mevcut olan bir sanattır. Günümüzde (modern) müzik, kimi güncel, kimi de geçmiş dönemlerden gelen inanılmaz çok sayıda stilin bir araya gelmesiyle oluşur.
+
+### 🔎 Etimoloji
+
+Türkçe kullanımıyla müzik kelimesi esasen antik Yunanca kökenlidir; ilk kullanımı musike şeklindedir. Latinceye musica olarak geçen kelime, Latin kökenli neredeyse bütün dillerde benzer şekilde kullanılmaktadır (İng. music, Alm. Musik, Fr. musique gibi). Arapçaya yine Yunancadan mûsîkıy olarak geçen kelime, Türkçeye de buradan aktarılarak 10. yüzyıldan bu yana musiki şeklinde kullanılmaya başlanmıştır.
+
+Yunan mitolojisinde geçen ve esin perileri anlamına gelen muse sözcüğü, Türkçeye Musalar ya da Müz'ler olarak geçmiştir ve Türkçedeki müzik kelimesi de kökenini buradan alır (Müz'e ait, Müz'e yaraşır bir sanat anlamında). Mitolojiye göre Müz'lerin babası Zeus, annesi ise (hafıza-bellek anlamına da gelen) Mnemosine'dir. Müz'ler, dans ederek ve şarkılar söyleyerek yaratıcı düşünceyi sunar, hastaları iyileştirir ve iç karartıcı düşünceleri uzaklaştırırlar.
+
 **Maddenin ana başlıkları:** Müziğin Unsurları · Etimoloji · Tanım · Unsurları · Müzik türleri · Müzik tarihi · Müzik ve teknoloji · Terapi
 
 **Komşu kavramlar:**
@@ -62,6 +74,14 @@ Yunan mitolojisinde geçen ve esin perileri anlamına gelen muse sözcüğü, T�
 ![Orkestra](../../assets/lessons/orchestra.webp)
 
 Orkestra, dört ana enstrüman grubundan çeşitli elemanların birlikte müzik yaptığı, büyüklüğü esere göre değişebilen çalgılar topluluğudur. Sözcük, Antik Yunan tiyatrosunda koraya ayrılan yer anlamına gelen Grekçe ὀρχήστρα sözünden türemiştir. Orkestra elemanları 18. ve 19. yüzyıl boyunca yapılan çeşitli eklemelerle hızlı bir büyüme göstermiştir. 20. yüzyılda ise orkestralarda kompozisyon açısından ciddi bir değişiklik yaşanmamıştır. Elli ya da daha az müzisyenden oluşan görece küçük orkestralar oda orkestrası olarak adlandırılabilir. Tam kadro bir orkestra ise yaklaşık 100 kişiden oluşur ve senfoni orkestrası ya da filarmoni orkestrası olarak anılabilir. Bu iki adlandırma arasında orkestranın özelliğini aktaran kesin bir ayrım bulunmamaktadır. Ancak farklı adlandırmalar aynı şehirde yerleşik iki orkestrayı ayırmak için kullanılabilir (örneğin, İstanbul Senfoni Orkestrası ve İstanbul Filarmoni Orkestrası). Orkestralar, bazı eserlerde bir soliste eşlik ederken, koro ile birlikte de kullanılabilir. Her enstrüman grubunun farklı teknik özellikleri, tınısı ve önemi vardır. Besteci ifade etmek istediği konuyu ya da duyguları bu enstrümanların ses tınılarına veya çalınma tekniklerine göre kendine en yakın şekilde, belirli bir teknik bilgi ve mantık içerisinde kullanır..
+
+### 🔎 Orkestra Düzeni
+
+Orkestralar yukarıda saydığımız enstrümanların farklı sayılarda birleşiminden oluşabilir. Üflemeli çalgıların sayıları genelde birbirine eşittir. ikişer, üçer adet kullanılabilir ve bu orkestranın bu sayılara göre adlandırılmasını sağlar. Örnek:İkili orkestrada tahta üflemelilerden ikişer adet kullanılır.
+
+İkili orkestra düzeninde tahta üflemelilerde 2 Flüt, 2 Obua, 2 Klarinet, 2 Fagot ve bakır üflemeliler genel olarak 4 Korno, 2 Trompet, 2 Tenor Trombon ve 1 bas Trombon ile 1 Tuba olarak kullanılır.
+
+Bu düzene göre Timpani ve isteğe bağlı olarak Zil ile Davul kullanılabilinir. Yaylı çalgılar ise nefeslilerin ses gürlüğünü kapatmayacak şekilde kullanılır. 12-14 adet 1.Keman, 10-12 adet 2.Keman, 8-10 Viyola, 7-10 Viyolonsel ve 6-8 Kontrbas olabilir. Genelde bu düzenek içerisinde Arp pek kullanılmaz, fakat bestecinin isteğine göre bu durum değişiklik gösterebilir.
 
 **Maddenin ana başlıkları:** Orkestra çalgıları · Orkestra Düzeni
 
@@ -88,6 +108,18 @@ Farklı dillerde keman şu şekilde adlandırılır:
 Almanca geige, Fransızca violon, İngilizce violin, İtalyanca violinodur. Uzunluğu 60 cm'dir. Yayla çalınan telli bir çalgıdır. Notası, ikinci çizgi Sol açkısı ile yazılır. Orkestralarda, genel olarak (Solo, I, II) üç partisi bulunur. Solo ve eşlik görevi verilir (özellikle bir solo çalgıdır). Hiçbir çalgıda olmayan ses rengiyle, çok zengin bir anlatım gücü vardır.
 
 Keman çalmayı öğrenme süresi kişilerde enstrümanın kendi mekanizması, müzik kulağının olup olmaması ve çalma tekniklerinin farkından dolayı değişiklik gösterir. Keman tutuşu, arşe çekişi notaların öğrenilmesi sonrasında basit notalı şarkılar çalınmaya başlanır.
+
+### 🔎 Tarihçe
+
+Orta Doğu'da Bizans, lir adı altında ilkel bir keman çeşidi geliştirmiştir. Günümüzdeki anlamda keman ilk olarak 14. yüzyılda Kuzey İtalya'da ortaya çıktı. Bu dönemden sonra keman Avrupa'da yayıldı. İlk keman yapımcılarının Rebec, Rönesans da Fer tarafından Orta Çağ'da İtalya'da Lira da Braci, Fransa'da Viel adlarıyla kullanılan yaylı çalgıları kemanın atası sayılır. Lavignac, kemanın Oğuz kemençesinden alındığını yazar. Bazı kaynaklarda ise Arapların rebabından geliştirildiği öne sürülmüştür. 16. ve 17. yüzyıldaki keman yapım ustaları Nicolo Amati, Paolo Maggini, Giuseppe Guarneru, Antonio Stradivarius kemana son şeklini vermişlerdir. Keman asıl biçimini korumakla birlikte 19. yüzyılda bazı değişikliklere uğradı. Çağdaş kemanda gövde ve sap daha uzun, köprü daha yüksektir.
+
+### 🔎 Çiftlemeler
+
+Renk değişmez dolgunlaşır (çalanların sayısı çoğalırsa, duyuluşu yumuşak bir de tahta çalgı eklenir. Yaylı çalgıların duyuluşu egemen kalır. Fakat biraz dolgunlaşmış olur). Keman ile Viyola: Kemanların birleşmesinden çok farklı bir etki yapmaz. Kemanın rengi egemendir. Dolgun ve yumuşak bir renk sağlanır.
+
+Dolgun bir duyuluş sağlanır. Viyolonselin ses rengi egemendir. Birinci Keman, ikinci Keman, Viyola ve Viyolonsel: Bunların dördünün sesteş olarak çalması, alto ve tenor katında mümkündür. (F) de gayet kuvvetli, (P) de özellikle dolgun ve yumuşak bir renk sağlanır.
+
+Birinci keman ile ikincisi arasında boy farkı, ağırlık farkı ve tel farkı vardır. Bu farklara çok sık rastlanır, özellikle ezgi yüksek soprano seslerinden daha yukarılara çıktığı zaman kullanılır. Çünkü bu katta Mi telinin dolgunluk ve anlatım gücü azalır.
 
 **Maddenin ana başlıkları:** Tarihçe · Çiftlemeler
 
@@ -148,4 +180,5 @@ Partisyonda bulunan bir çalgının tek bir çalgının ya da grup olarak çalı
 - [Lisansüstü ve Akademik Kariyer — Müzik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Müzik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

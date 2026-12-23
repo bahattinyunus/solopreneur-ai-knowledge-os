@@ -2,7 +2,7 @@
 
 # 🧩 Elektrik-Elektronik Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,20 @@ transistörün icadı, mikroişlemcilerin ve bilgisayarların gelişimi ile daha
 
 "Elektrik Mühendisliği" elektrik, elektronik ve elektromanyetizma ile ilgili tüm mühendislik disiplinlerinin bir çatı adı olarak kullanılmaktadır. Bunun yanı sıra "Elektrik Mühendisliği" yerine "Elektrik-Elektronik Mühendisliği" ismi de akademide yaygın olarak tercih edilmektedir. Ayrıca Türkiye'de, Elektrik-Elektronik Mühendisliğinin bir dalı olan power engineering (güç mühendisliği) "Elektrik Mühendisliğinin" karşılığı olarak geçer. Bunun için Türkiye'de Elektrik Mühendisliği maddesine bakabilirsiniz.
 
+### 🔎 Tarihi
+
+Elektrik ve mıknatıs (magnet)sözcüklerinin kökeni eski Yunancadan gelmektedir.Eski Yunan döneminde Milet'te (Anadolu, Aydın civarında eski yerleşim yeri) yaşayan Thales (MÖ 624-MÖ 546) doğayla ilgili araştırmalar yaparken kehribarın yünle ovulduğunda tüy ve saman gibi hafif maddeleri kendine çektiğini, uzun süreli ovmalarda ise insan vücuduna yaklaştırıldığında küçük kıvılcımlar çıkardığını fark edip bazı araştırmalarda bulunmuştu. Elektriğin bilim dünyasında bir araştırma alanı olarak yer alması 17. yüzyılda gerçekleşmiştir. İlk elektrik mühendisi olarak ilk elektroskobu icat eden William Gilbert kabul edilebilir.
+
+Elektrik ve manyetizma üzerine araştırmalar ve ilk mühendislik çalışmalarına başlanması 18. yüzyıldan itibaren mümkün olmuştur.
+
+1672: Otto von Guericke (1602 – 1686), Kükürt bir küreyi döndüren bir aygıt yaptı. Yün parçasını dönen küreye tutarak bir kıvılcım üretti.
+
+### 🔎 Eğitimi
+
+Türkiye'de, üniversiteye geçiş sınavı ile Elektrik-Elektronik Mühendisliği bölümü kazanılarak 4 yıllık lisans eğitimi(yabancı dil hazırlık hariç) görülür. 4.sınıfta seçtiği altdala göre daha detaylı eğitim alır. Farklı bir alt dalı yüksek lisansta da seçerek uzmanlaşabilir.
+
+Elektrik-elektronik Mühendisliği dışında elektrik mühendisliği, elektronik ve haberleşme mühendisliği, kontrol mühendisliği, biyomedikal mühendisliği gibi bölümler de vardır. Bu bölümlerde elektrik-elektronik mühendisliğinden farklı olarak opsiyon (alt dal) seçimleri sınırlıdır. Alt dallar ayrı bölüm olarak açıldığında daha detaylı ve alana yönelik bir eğitim alınır ancak iş alanları daraltılmış olur.
+
 **Maddenin ana başlıkları:** Tarihi · Alt dallar · Eğitimi · Elektrik-Elektronik Mühendisinin Çalışma Alanları
 
 **Komşu kavramlar:**
@@ -65,6 +79,18 @@ transistörün icadı, mikroişlemcilerin ve bilgisayarların gelişimi ile daha
 Transformatör ya da kısa adıyla trafo iki veya daha fazla elektrik devresini elektromanyetik indüksiyonla birbirine bağlayan bir elektrik aletidir. Bir elektrik devresinden diğer elektrik devresine, enerjiyi elektromanyetik alan aracılığıyla nakletmektedir. Transformatörler elektrik enerjisinin belirli gücünde gerilim ve akım değerlerinde istenilen değişimi yapan makinelerdir.
 
 Transformatör, elektrik enerjisini bir elektrik devresinden başka bir devreye veya birden fazla devreye aktaran bileşendir. Transformatörün herhangi bir bobinindeki değişen akım, transformatörün çekirdeğinde değişken bir manyetik akı üretmektedir. Oluşan akım, aynı çekirdek etrafına sarılmış diğer bobinler boyunca değişen bir elektromotor kuvveti indüklemektedir. Elektrik enerjisi, iki devre arasında metalik (iletken) bir bağlantı olmadan ayrı bobinler arasında aktarılabilmektedir.
+
+### 🔎 Genel bakış
+
+Transformatörün işlevi, düşük akımlı yüksek gerilimli elektriği, hemen hiç enerji kaybı olmaksızın yüksek akımlı düşük gerilimli duruma (veya tam tersi) dönüştürmektir. Transformatörler elektrikle çalışan birçok cihazın tamamlayıcı elemanıdır. Masa lambaları, pil şarj araçları, oyuncak arabalar ve bilgisayar gibi cihazların hepsinde gerilimi ayarlamak için transformatör kullanılmaktadır. Transformatörün boyutları kullanım yerine göre bezelye iriliğinde küçük olabildiği gibi, 500 ton ağırlığında olanları da vardır.
+
+Transformatör en basit halde, birbirine yakın konan iki sargıdan ibarettir. Eğer bu iki sargı ince demir levhaların üzerine sarılmışsa buna demir çekirdekli transformatör denir. Eğer demirsiz plastik tüp gibi bir çekirdeğe sarılmışsa buna hava çekirdekli transformatör denmektedir. Sargılardan birine voltaj uygulanırsa, diğerinde de bir voltaj meydana gelmektedir.
+
+### 🔎 Kullanım amacı
+
+Genel olarak transformatörler bir elektrik devresinde voltaj veya akımı düşürmek veya yükseltmek için kullanılmaktadır. Elektronikteyse esas olarak farklı devrelerdeki yükselticileri birleştirmek, doğru akım dalgalarını daha yüksek bir değerdeki alternatif akıma çevirmek ve sadece belirli frekansları iletmek için kullanılmaktadır. İzolasyon amacıyla ve bazen de sığaçlar ve dirençlerle beraber kullanılmaktadır. Elektrik akım iletiminde, esas olarak voltajı yükseltmek veya düşürmek için kullanılmaktadır. Ölçü aletlerinde özel transformatörler kullanılmaktadır.
+
+Esas olarak transformatörler, elektromanyetik indüksiyonla enerjiyi bir devreden diğer devreye geçirmektedir. Gerilimi yükseltmek özellikle elektrik enerjisinin elde edildiği yerden uzaklara nakledilmesinde gerekmektedir. Çünkü yüksek akımla iletim yapmak P=I2\*R formülünde görüleceği gibi çok büyük güç kayıplarına sebep olmaktadır.
 
 **Maddenin ana başlıkları:** Genel bakış · Kullanım amacı · Prensipler · Tarihçe
 
@@ -117,6 +143,18 @@ Rotor, mekanik gücü sağlayan hareketli parçadır. Rotor tipik olarak statoru
 
 Stator, rotoru çevreler ve genellikle elektromıknatıslar (ferromanyetik bir demir çekirdeğin etrafındaki tel sargılar) veya kalıcı mıknatıslar olan alan mıknatıslarını tutar. Bunlar, rotor armatüründen geçen ve rotor sargılarına kuvvet uygulayan bir manyetik alan oluşturur. Stator çekirdeği, laminasyon adı verilen, birbirinden yalıtılmış birçok ince metal levhadan oluşur. Bu laminasyonlar, belirli bir manyetik geçirgenliğe, histerezise ve doygunluğa sahip elektriksel çelikten yapılır.
 
+### 🔎 Bileşenler
+
+Bir elektrik motorunun iki mekanik parçası vardır: Hareket eden rotor ve hareket etmeyen stator. Elektriksel olarak motor, biri rotora, diğeri statora bağlı olan alan mıknatısları ve armatür olmak üzere iki parçadan oluşur. Birlikte manyetik bir devre oluştururlar. Mıknatıslar armatürden geçen manyetik bir alan oluşturur. Bunlar elektromıknatıslar veya kalıcı mıknatıslar olabilir. Alan mıknatısı genellikle stator üzerinde, armatür ise rotor üzerindedir ancak bunlar tersine de çevrilebilir.
+
+Rotor, mekanik gücü sağlayan hareketli parçadır. Rotor tipik olarak statorun manyetik alanının şaftı döndürmek için kuvvet uyguladığı akımları taşıyan iletkenleri tutar. Bazı rotorlar kalıcı mıknatıslar taşır. Kalıcı mıknatıslar geniş çalışma hızı ve güç aralığında yüksek verimlilik sunar.
+
+### 🔎 Üretimi
+
+Alternatif akım (AA/AC) ile çalışan elektrik motorlarında rotor ve statorun manyetik akıyı ileten kısımları fuko akımlarından kaçınmak amacıyla tabakalandırılmış saçlardan yapılır. Rotor ve stator saç paketlerinin yapılması için 0,35 - 1,5 mm kalınlığında, tek ya da çift taraflı yalıtılmış saç levhalar makas tezgâhlarında şeritler halinde kesilir. Bu şekilde oluşturulan saç şeritler şerit çekirdekli trafoların ve makinaların yapımında başka bir işleme gereksinilmeden derhal kullanılabilmektedir. Makastan çıkan saç şeritler çok seri -çalışan kalıp- kesme presine verilir. Dakikada 300 - 500 kesme yapan 500000 kp'lık presler stator ve rotor saç profillerini bir dizi-kesme halinde arka arkaya çıkartır.
+
+Rotor ve stator saç profilleri birbirinin boşluğunu dolduracak şekilde kesildiğinden (kalıpla), üretim sonu kırpıntı parça miktarı çok azdır.
+
 **Maddenin ana başlıkları:** Bileşenler · Üretimi · Elektrik motorlarının çeşitleri · EX-PROOF motorlar
 
 **Komşu kavramlar:**
@@ -155,4 +193,5 @@ Stator, rotoru çevreler ve genellikle elektromıknatıslar (ferromanyetik bir d
 - [Lisansüstü ve Akademik Kariyer — Elektrik-Elektronik Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Elektrik-Elektronik Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Un ve Unlu Mamuller Teknolojisi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -40,6 +40,18 @@ Ekmek, genellikle buğday, un ve su ile hazırlanan hamurun pişirilmesiyle elde
 
 Ekmek, doğada kendiliğinden bulunan mikroorganizmalarla (örneğin ekşi maya), kimyasal maddelerle (örneğin kabartma tozu), endüstriyel olarak üretilen maya ile ya da yüksek basınçla hava verilerek kabartılabilir; bu yöntemler ekmeğin kabarıp gözenekli bir yapıya kavuşmasını sağlar. Ekmek mayasız da olabilir. Pek çok ülkede, seri üretimle yapılan ekmekler; tat, doku, renk, raf ömrü, besin değeri ve üretim kolaylığını artırmak amacıyla çeşitli katkı maddeleri içerebilir.
 
+### 🔎 Tarihçe
+
+Ekmeğin, buğday ve benzeri tahılların gıda olarak kullanılmaya başlanması ve daha sonra tarımı ile Ortadoğu'da, özellikle Urfa, Şam, Kudüs arası bölgede ortaya çıktığı tahmin edilebilir. İlk zamanlarda ekmek yapmak için, iyice kızdırılmış yassı taşlar kullanılıyor, bunlarla bir çeşit peksimet pişiriliyordu. İlk zamanlar tahıl hafif çillendirilip elde olan başka tohumlarla birlikte kullanılırdı (bkz. İncil'de bulunan Hezekiel ekmeği tarifi). Ekmek pişirmek için zamanla tuğladan veya topraktan ısıtılabilir yüzeyler, küçük, ateşte kızdırılmış çömleğimsi kaplar, sonra da fırınlar, tandırlar ve sacayak üstünde metal sac icat edildi. Roma'da vatandaşlar ekmeklerini evlerindeki fırınlarda pişirirlerdi. Fırıncıların bir çeşit lonca meydana getirmeleri ancak Trajanus devrinde olmuştur.
+
+### 🔎 Türleri
+
+Ekmek, Orta Doğu, Orta Asya, Kuzey Afrika, Avrupa ve Amerika, Avustralya ve Güney Afrika gibi Avrupa kökenli kültürlerin temel gıdasıdır. Bu, pirinç veya eriştenin temel gıda olduğu Güney ve Doğu Asya'nın bazı kısımlarıyla tezat oluşturur. Ekmek genellikle ekmek mayası ile kültürlendirilen buğday unu hamurundan yapılır, kabarmaya bırakılır ve fırında pişirilir. Maya fermantasyonu sırasında üretilen karbondioksit ve etanol buharları ekmeğin hava ceplerine neden olur.
+
+Yüksek glüten seviyesi (hamurun süngerimsiliğini ve elastikiyetini sağlayan) nedeniyle, ekmek yapımında en çok kullanılan tahıl olan ekmeklik buğday, dünya gıda tedarikine en büyük katkıyı sağlayan gıdadır.
+
+Ekmek ayrıca diğer buğday türlerinin unundan da yapılır (kavuzlu buğday, kavılca buğdayı, tek çekirdekli buğday ve kamut dahil).
+
 **Maddenin ana başlıkları:** Tarihçe · Türleri · Üretim
 
 **Komşu kavramlar:**
@@ -65,6 +77,20 @@ Mısır unu, eski çağlardan beri Mezoamerika mutfağında önemli bir yeri var
 Tahıl unu, endosperm, buğday rüşeymi ve kepekten (tam tahıllı un) veya sadece endospermden (rafine un) oluşur.
 
 CDC, çiğ un hamurları veya hamurları yememeniz konusunda uyardı. Çiğ un, E. coli gibi bakteriler içerebilir ve diğer yiyecekler gibi pişirilmesi gerekir.
+
+### 🔎 Tarihçe
+
+Mısır veya mısır unu, antik çağlardan beri Mezoamerika mutfağında önemli olmuştur ve Amerika'da temel bir gıda maddesi olmaya devam etmektedir. Çavdar unu, Orta ve Kuzey Avrupa'da ekmeğin bir bileşenidir. Un yapımına ilişkin arkeolojik kanıtlar (basit değirmen taşları arasında ezilen buğday tohumları) en az MÖ 6000'e kadar uzanmaktadır. 2018'de arkeologlar, Ürdün'ün kuzeybatısında 14.000 yıldan daha eski bir Natufyan avcı-toplayıcı alanı olan Shubayqa 1'de ekmek yapımına ilişkin kanıtlar bulduklarını bildirdiler. Romalılar, konik değirmenlerde tohumları öğüten ilk kişilerdi. 1786'da, Sanayi Devrimi'nin başlangıcında, ilk buharla çalışan un değirmeni Albion Mills, Southwark, Londra'da tamamlandı. 1930'larda, bazı unlar demir, niasin, tiamin ve riboflavin ile zenginleştirilmeye başlandı. 1940'larda, değirmenler unu zenginleştirmeye başladı ve folik asit 1990'larda listeye eklendi.
+
+### 🔎 Kompozisyon
+
+Un, polisakkaritler de denilen kompleks karbonhidratların alt kümesi olan yüksek oranda nişasta içerir. Yemek pişirmede kullanılan un çeşitleri arasında çok amaçlı un, kendiliğinden kabaran un ve kek unu (ağartılmış un dahil) bulunur.
+
+Protein içeriği ne kadar çoksa un o kadar sert ve güçlü olur ve o kadar çıtır veya çiğnenebilir ekmekler üretir. Protein içeriği ne kadar azsa un o kadar yumuşak olur ve bu da kekler, kurabiyeler ve turta kabukları için daha iyidir.
+
+Tahıl unu, endosperm, tohum ve kepeğin bir arada (tam tahıllı un) veya yalnızca endospermden (rafine un) oluşur.
+
+"Ağartılmış un", kimyasal beyazlatıcı (ağartıcı) madde eklenmiş "rafine" undur. "Rafine" un, besin lifi ve vitaminlerin çoğunu içeren tohum ve kepek çıkarılmıştır ve genellikle "beyaz un" olarak adlandırılır.
 
 **Maddenin ana başlıkları:** Tarihçe · Kompozisyon · Türler · Tehlikeler · Undan yapılan ürünler
 
@@ -112,6 +138,16 @@ Yunan coğrafyacı Strabo, Coğrafya'sında, MÖ 71'den önce Küçük Asya'daki
 
 MÖ 1. yüzyılın sonunda Roma İmparatorluğu'nda dikey tekerlekler kullanılıyordu ve bunlar Vitruvius tarafından tanımlanmıştır. Roma teknolojisinin zirvesi, muhtemelen, 19 metre yükseklikte suyun on altı su çarkını döndürdüğü ve günde 28 ton olarak tahmin edilen bir öğütme kapasitesi sağladığı Barbegal su kemeri ve değirmenidir. Roma sonrası dönemde de su değirmenlerinin kullanımı devam etmiştir.
 
+### 🔎 Tarihçe
+
+Yunan coğrafyacı Strabo, Coğrafya'sında, MÖ 71'den önce Küçük Asya'daki Cabira'daki kral Mithradates VI Eupator'un sarayının yakınında su gücüyle çalışan bir tahıl değirmeni bulunduğunu bildirmiştir.
+
+İlk değirmenlerde yatay kanatlı çarklar bulunmaktadır. Bu düzen daha çok İskandinavya'da bulunduğu için "İskandinav çarkı" olarak bilinmektedir. Çark, sırayla "yolcu taşı" olarak adlandırılan değirmen taşının merkezine bağlı olan bir şafta bağlanmıştır. Kürekler üzerinde su tarafından üretilen döndürme kuvveti, doğrudan koşucu taşına aktarılarak, benzer boyut ve şekildeki bir taş olan sabit bir "yatağa" karşı öğütülmesine neden olmuştur. Bu basit düzenleme dişli gerektirmemektedir. Ancak taşın dönme hızının mevcut suyun hacmine ve akışına bağlı olması dezavantajına sahipti ve bu nedenle yalnızca hızlı akan nehirlerin olduğu dağlık bölgelerde kullanıma uygun görülmektedir.
+
+### 🔎 Modern değirmenler
+
+Modern değirmenler tipik olarak ağır çeliği döndürmek için elektrik veya fosil yakıt kullanmaktadır. Kepek ve tohumu endospermden ayırmak için dökme demir, tırtıklı ve düz silindirler kullanmaktadır. Endosperm, tam tahıl veya graham unu oluşturmak için kepek ve tohumla yeniden birleştirilebilen beyaz un oluşturmak için öğütülmektedir. Farklı öğütme teknikleri gözle görülür şekilde farklı sonuçlar üretir, ancak besinsel ve işlevsel olarak eşdeğer çıktı üretmek için yapılabilir. Bununla birlikte, taş öğütülmüş un, dokusu, ceviz aroması ve besleyici olarak üstün olduğuna ve çelik valsli undan daha iyi bir pişirme kalitesine sahip olduğuna inanılması nedeniyle birçok fırıncı ve doğal gıda savunucusu tarafından tercih edilmektedir.
+
 **Maddenin ana başlıkları:** Tarihçe · Modern değirmenler · Haşere
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Grist_de%C4%9Firmeni) · CC BY-SA 4.0 — Görsel: Richerman · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Allied_Mills,_Manchester.jpg)*
@@ -142,4 +178,5 @@ MÖ 1. yüzyılın sonunda Roma İmparatorluğu'nda dikey tekerlekler kullanıl�
 - [Lisansüstü ve Akademik Kariyer — Un ve Unlu Mamuller Teknolojisi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Un ve Unlu Mamuller Teknolojisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

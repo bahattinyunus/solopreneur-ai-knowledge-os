@@ -2,7 +2,7 @@
 
 # 🧩 Erasmus ve Global Değişim Programları — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,16 @@ Program, 1987 yılında bir öğrenci hareketlilik programı olarak Erasmus ismi
 
 Avrupa Birliği EU2020 Stratejisi ile birlikte eğitim ve öğretime daha çok önem vermektedir. Erasmus+, yurt dışında eğitim alma ve çalışma yapma fırsatları sayesinde insanların daha fazla ve daha iyi beceriler kazanmalarına yardım etmeyi amaçlıyor. Erasmus+ Programı eğitim, öğretim, öğrenim, staj, gönüllü çalışmalar, gençlik ve spor alanlarında yükseköğretimde kaliteyi artırmak amacı ile uygulanmaya başlanmıştır. Erasmus program ülkelerinin hepsi Ulusal Ajans tarafından sağlanan finansal destek hibesi alabilirler. Bu alanlarda Türkiye'de Avrupa Birliği Eğitim ve Gençlik Programları Merkezi Başkanlığı, Ulusal Ajans ile hibe desteği sağlamaktadır.
 
+### 🔎 Popüler kültürde
+
+L'Auberge Espagnole filmindeki karakterlerin çoğu Erasmus programına kayıtlıdır ve program olay örgüsünde merkezî bir rol oynamaktadır.
+
+Pakistanlı romancı Nimra Ahmed'in romanı Jannat K Patte (Cennet Yaprakları), başkahramanı Haya'nın hayatında bir dönüm noktası olan, Erasmus Mundus aracılığıyla Türkiye'deki Sabancı Üniversitesine gittiği Erasmus programına dayanmaktadır.
+
+Normal İnsanlar romanında ve sonraki uyarlamasında Marianne, Erasmus programı aracılığıyla İsveç'e gider.
+
+Çevrimiçi halka açık forum Cafébabel 2001 yılında Erasmus değişim programı öğrencileri tarafından kurulmuştur ve merkezi Paris'tedir. Forum, katılımcı gazetecilik ilkesine dayanmaktadır. Haziran 2020 itibarıyla 15.000'den fazla katkıda bulunan insanın yanı sıra Paris, Brüksel, Roma, Madrid ve Berlin'de bulunan profesyonel editörler ve gazetecilerden oluşan bir ekip vardı.
+
 **Maddenin ana başlıkları:** Katılımcı ülkeler · Popüler kültürde
 
 **Komşu kavramlar:**
@@ -67,6 +77,18 @@ Papalığın düşünceler üzerinde kurduğu hegemonyaya karşı çıkarak, ger
 
 1536'da Basel'de öldüğünde Avrupa'nın düşünce yaşamında papaların bile ziyaretine geldikleri bir kişi olacak kadar saygın bir yer edinmişti.
 
+### 🔎 Yaşamı
+
+Günümüzde, Rönesans’la birlikte ortaya çıkan hümanizm akımının yaratıcılarından ve en büyük temsilcilerinden biri olarak bilinen Rotterdamlı Erasmus, 1465 yılında Hollanda'nın Rotterdam kentinde doğdu. Ayrıca bugünkü ortaöğrenimi karşılayan bir öğrenim döneminin ardından Augustin tarikatına girerek rahip oldu. Ancak hiçbir zaman geleneksel anlamda bir rahip olarak etkinlik gösteremedi; kendini daha çok bilime adamak istediği gerekçesiyle, dini makamlardan "cüppe giymeme" iznini aldı. Paris Üniversitesi'ne devam etti. 1499'da İngiltere'ye gittiğinde, John Colet, Thomas More (Morus) gibi aydınlarla tanıştı ve bu dostluklarla ufku daha da genişledi.
+
+Papalığın düşünceler üzerinde kurduğu hegemonyaya karşı çıkarak, gerçek Hristiyanlık ruhunu antik çağın yalınlığında aradı.
+
+### 🔎 Düşünce yapısı ve eserleri
+
+Gülmece türündeki yapıta egemen olan iki temel görüş vardır. Bunlardan birine göre gerçek bilgelik, deliliktir. Öteki görüşe göre ise kendini bilge sanmak, gerçek deliliktir. İnsana yeryüzünde yaşama gücü kazandıran şey, gerçek bilge olma niteliğiyle doğrudan doğruya deliliğin kendisidir. Kitapta delilik (stultitia), kendi kendisine övgüler düzer; bu arada çocuklukta ve yaşlılıkta, aşkta, evlilikte ve dostlukta, politikada ve savaşta, yazında ve bilimde deliliğin nasıl her zaman egemen olduğu gösterilir.
+
+Tüm uğraş alanları, bu arada özellikle din kurumu ve din adamları bu panorama çerçevesinde sergilenir. Deliliği konuşturma kisvesi altında Erasmus, çağının kilisesine ve o kilisenin mensuplarına en acımasız eleştirileri yöneltir. Bu niteliğiyle “Deliliğe Övgü” çağlar boyunca bağnazlığa karşı kaleme alınmış en yetkin düzeydeki başyapıtlardan biri olmuştur.
+
 **Maddenin ana başlıkları:** Yaşamı · Düşünce yapısı ve eserleri
 
 **Komşu kavramlar:**
@@ -88,6 +110,22 @@ Papalığın düşünceler üzerinde kurduğu hegemonyaya karşı çıkarak, ger
 Öğrenci değişim programı, okullar arasındaki uluslararası eğitim yardımlaşma anlaşması gereği isteyen öğrencilerin, eğitimlerinin bir kısmını yurt dışında yapmasına olanak tanıyan öğrenci alıp-verme eğitim prosedürüdür.
 
 Öğrenci değişim programı üniversiteler, yüksek öğrenim ve araştırma enstitüleri veya K-12 eğitim kurumlarında okuyan öğrenciler arasında gerçekleşebilir. Program kapsamında eğitimlerinin bir kısmını veya tamamını yurt dışında yapma fırsatı bulan öğrenciler, dil gelişimi, akademik gelişim, kültürel öğrenme gibi süreçleri tamamlayarak ülkelerine döner. Yüksek öğrenim seviyesindeki öğrenciler değişim programı başvurularını kendileri yapabilirken, ortaöğretim ve ilköğretim seviyesindeki öğrenciler okulları veya program yürütücü kurumlar aracılığıyla lise değişim programına katılabilirler.
+
+### 🔎 K-12 Kurumlarında Uygulanan Öğrenci Değişim Programları
+
+15-18 yaş grubu lise öğrencilerine yönelik kültürlerarası değişim programları düzenleyen en büyük kuruluşlardan biri olan YFU 1951 yılından bu yana faaliyet göstermektedir. 60'a yakın ülkede faaliyet gösteren YFU, öğrenci değişim programları kapsamında bu güne dek 250.000'e yakın öğrencinin yaşam boyu sürecek bu deneyimden faydalanmasına olanak sağlamıştır.
+
+Kuruluş, farklı bir kültürle tanışarak bireylerin değerli bilgiler edinmesini, empati geliştirmesini ve etkili küresel vatandaşlar haline gelmesini amaçlamaktadır.
+
+YFU, lise öğrencileri, yaz programları ve boş yıl (gap year) deneyimleri de dahil olmak üzere farklı yaş gruplarına ve sürelere yönelik programlar sunmaktadır. Bu programlar aracılığıyla katılımcılar, ev sahibi ailelerle yaşama, yerel okullara devam etme ve yabancı bir ülkede günlük yaşama katılma fırsatına sahiptir.
+
+### 🔎 Yüksek Öğretim Kurumlarında Uygulanan Öğrenci Değişim Programları
+
+Üniversite öğrencileri için değişim programları, kişisel, akademik ve kültürel gelişim için inanılmaz fırsatlar sunar. Bu programlar, öğrencilere ortak üniversitelerde yurtdışında eğitim alma ve yeni bir akademik ortam, dil ve kültür içinde kendilerini geliştirme imkanı sağlar.
+
+Değişim programları sayesinde öğrenciler ufuklarını genişletebilir, küresel bir perspektif kazanabilir ve farklı kültürleri daha derinlemesine anlayabilir. Farklı bir eğitim sistemi deneyimi yaşama, çeşitli arka planlardan gelen öğrencilerle etkileşimde bulunma ve bakış açılarını sorgulayan entelektüel tartışmalara katılma şansına sahiptirler.
+
+Değişim programlarına katılmak, dil becerilerini geliştirmede önemli bir fırsat sunar. Yabancı bir dil ortamında yaşamak, öğrencilere dil yeteneklerini pratik yapma ve geliştirme imkanı verir ve bu, giderek daha bağlantılı bir dünyada büyük değer taşır.
 
 **Maddenin ana başlıkları:** K-12 Kurumlarında Uygulanan Öğrenci Değişim Programları · Yüksek Öğretim Kurumlarında Uygulanan Öğrenci Değişim Programları
 
@@ -112,6 +150,44 @@ En prestijli İtalyan üniversitelerinden birisidir ve hem bir bütün olarak he
 Üniversitenin amblemi Alma Mater Studiorum ("Eğitimin Besleyici Annesi") sloganını ve MS 1088 tarihini taşır ve 11 okulunda yaklaşık 86.500 öğrencisi vardır. Cesena, Forli, Ravenna ve Rimini'de kampüsleri ve yurt dışında Buenos Aires, Arjantin'de bir merkezi vardır. Brüksel, New York ve Shanghai'da üniversitenin üye olduğu organizasyonlar sayesinde ofisleri bulunmaktadır. Ayrıca Collegio Superiore di Bologna adında bir mükemmellik okulu vardır. Bologna Üniversitesi'nin yayınlarından biri Bologna University Press 18 Ocak 2022 tarihinde Wayback Machine sitesinde arşivlendi.'tir.
 
 Bologna Üniversitesi, üniversite diploması alan ve bir üniversitede öğretmenlik yapan ilk kadın olan Bettisia Gozzadini ile hem bilimde doktora yapan hem de üniversite profesörü olarak maaşlı bir pozisyon alan ilk kadın olan Laura Bassi'nin üniversitesidir.
+
+### 🔎 Tarih
+
+Bologna Üniversitesi'nin kuruluş tarihi belirsizdir, ancak çoğu kişi tarafından 1088 olduğuna inanılmaktadır. Üniversiteye Kutsal Roma İmparatoru Frederick I Barbarossa tarafından 1158'de bir tüzük (Authentica habita) verilmiştir ancak 19. yüzyılda Giosuè Carducci liderliğindeki bir tarihçi komitesi üniversitenin kuruluşunu 1088'e kadar takip etmiştir ve bu da Bologna Üniversitesi'ni dünyanın sürekli faaliyet gösteren en eski üniversitesi yapmıştır.
+
+Üniversite, kanon hukuku ve medeni hukuk öğretimi ile tarihsel olarak dikkate değerdir; üniversite büyük ölçüde 1070'te İtalya'da yeniden keşfedilen Roma hukukunun merkezi bir metni olan Corpus Iuris Civilis'i incelemek amacıyla kurulmuştur. Bu odağı, üniversiteyi Orta Çağ Roma hukukunun gelişim merkezi yapmıştır. Modern zamana kadar, bu üniversitede verilen tek derece doktora olmuştur.
+
+### 🔎 Organizasyon
+
+Okullar, departmanları birbirine bağlayan ve koordine eden organizasyon birimleridir.
+
+Sanat, Beşeri Bilimler ve Kültürel Miras
+
+Departmanlar, üniversitenin araştırma, eğitim faaliyetlerini yürüten organizasyon birimleridir.
+
+Biyolojik, Jeolojik ve Çevresel Bilimler - BiGeA
+
+Biyomedikal ve Nöromotor Bilimler - DIBINEM
+
+İnşaat, Kimya, Çevre ve Malzeme Mühendisliği - DICAM
+
+Klasik Filoloji ve İtalyan Çalışmaları - FICLIT
+
+Bilgisayar Bilimi ve Mühendisliği - DİSİ
+
+Eğitim Çalışmaları "Giovanni Maria Bertin" - EDU
+
+Elektrik, Elektronik ve Bilgi Mühendisliği "Guglielmo Marconi" - DEI
+
+Deneysel Tıp, Teşhis Tıbbı ve Özel Tıp - DIMES
+
+Endüstriyel Kimya "Toso Montanari" - CHIMIND
+
+Modern Diller, Edebiyatlar ve Kültürler - LILEC
+
+Felsefe ve İletişim Çalışmaları - FILCOM
+
+Fizik ve Astronomi “Augusto Righi” - DIFA
 
 **Maddenin ana başlıkları:** Tarih · Organizasyon · Diğer kurumlar · Önemli kişiler · Sıralama ve itibar
 
@@ -153,4 +229,5 @@ Bologna Üniversitesi, üniversite diploması alan ve bir üniversitede öğretm
 - [Lisansüstü ve Akademik Kariyer — Erasmus ve Global Değişim Programları: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Erasmus ve Global Değişim Programları: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

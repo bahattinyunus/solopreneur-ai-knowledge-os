@@ -2,7 +2,7 @@
 
 # 🧩 Metalurji ve Malzeme Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -67,6 +67,16 @@ En geniş tanımı ile yüksek fırınlar cevherin yakıtla doğrudan temas hali
 
 Yüksek fırınların 1900 ve 2015 yılları arasında küresel sera gazı emisyonlarının %4'ünden fazlasından sorumlu olduğu tahmin edilmektedir, ancak bu işlemin karbondan arındırılması zordur.
 
+### 🔎 Tarihçe
+
+MÖ 5. yüzyıldan itibaren Çin'de kullanılan yüksek fırınların Avrupa'da kullanımı ise Orta Çağ’ın Zirve Dönemine rastlar. Valonya'nın (Belçika) Namur bölgesinde 15. yüzyılda görülen metodun İngiltere'de yerini alması 1491 yılındadır. Bu dönemde tüm yüksek fırınlarda yakıt olarak odun kömürü kullanılmıştır. Daha verimli bir yakıt olan kokun, Abraham Darby'nin araştırmaları sonucunda, odun kömürünün yerini alması 1709 yılını bulmuştur. 1828 yılında James Beaumont Neilson'un geliştirdiği basınçlı üfleme havasını (İng: blast) önısıtma yöntemi yüksek fırınların verimi arttıran çalışmalardandır.
+
+### 🔎 Türkiye
+
+Türkiye'de 9 adet yüksek fırın bulunur. Yüksek fırınlara üretimlerinin artması için doğurganlık özelliği nedeniyle kadın isimleri verilir. İskenderun Demir-Çelik Fabrikası'nda Cemile, Ayfer, Gönül, Dilek isimlerinde 4 adet, Ereğli Demir-Çelik Fabrikası'nda Ayşe ve Atatürk'ün annesinin adının verildiği Zübeyde olmak üzere iki adet, Karabük Demir-Çelik Fabrikası'nda ise Fatma (1939-Türkiye'nin ilk Yüksek Fırını), Zeynep (1950) ve Ülkü (1962) fırınlarına ek olarak 10 Ocak 2015 tarihinde hizmete giren yeni fırın ile5 adet ve toplam 11 adet yüksek fırın mevcuttur.
+
+Kardemir 4. Yüksek Fırın projesine 2007 Ocak ayında başlamış olup bir Çin firması ile ortak yürüttüğü bu projeyi 2008 Şubat ayında bitirmeyi planlamaktadır. İsdemir 4. Yüksek Fırın projesini bir Çin firmasına vermiş ve inşaatını başlatmıştır.
+
 **Maddenin ana başlıkları:** Tarihçe · Türkiye
 
 **Komşu kavramlar:**
@@ -91,6 +101,20 @@ Yüksek çekme mukavemeti ve düşük maliyeti nedeniyle çelik, binalarda, alty
 
 Yüksek karbon içeren alaşımlar, düşük erime noktaları ve dökme kabiliyetleri nedeniyle dökme demir olarak bilinirler. Çelik ayrıca az miktarda karbon içeren fakat demir cüruflarını da kapsayan dövme demir olarak da ayırt edilir. İki ayırt edici faktör de çeliklerin pas önleyiciliklerini artırır ve daha iyi kaynaklanabilirlik sağlar.
 
+### 🔎 Çeliğin maddesel özellikleri
+
+Demir, birçok metal gibi, yeryüzü kabuğunda oksijen veya sülfür gibi diğer elementlerle kombine olmuş halde, sadece cevher şeklinde bulunur. Standart demirin içerdiği mineraller arasında Fe2O3 demir oksit (esmer renkte olan doğal demir oksidineden ibaret bir maden filizi) ve FeS2 pirit (budala altını) vardır. Demir, oksijenin uzaklaştırılması ve cevherin kimyasal açıdan tercih edilen eşi karbon ile birleştirilmesi ile cevherden çekilir. Bu süreç, ilk olarak kalay (yaklaşık olarak erime noktası 250 °C (482 °F)) ve bakır (yaklaşık olarak erime noktası 1.000 °C (1.830 °F)) gibi erime noktası düşük metallerde tatbiki yapılmış ve madeni tasfiye etme işlemi olarak bilinmektedir. Karşılaştırma yapılırsa dökme demirin yaklaşık olarak 1.370 °C (2.500 °F)
+
+### 🔎 Çelik sınıfları
+
+Çeliklerin fiziksel ve mekanik özellikleri, içlerinde bulunan karbon yüzdesine göre değişir. Karbon yüzdelerine göre çelikler üç grupta toplanır;
+
+Düşük karbonlu çelikler: Bileşimlerinde en çok %0,2 oranında karbon içeren düşük karbonlu çelikler yumuşak, çekme mukavemetleri düşük, sertleştirilebilme yetenekleri çok az, kaynak olma özellikleri çok iyidir.
+
+Orta karbonlu çelikler: Bileşimlerinde %0,2-0,6 arasında içeren orta karbonlu çeliklerin çekme mukavemetleri düşük ancak yumuşak çeliklere göre yüksektir. Sertleştirilebilme yetenekleri ve kaynak olma özelliği orta derecededir.
+
+Yüksek karbonlu çelikler: Bileşimlerinde %0,6-2 arasında karbon içeren çeliklerdir. İçerdikleri karbon miktarına göre sertten çok serte doğru bir özellik gösterirler. Çekme mukavemetleri diğer çeliklere göre daha fazla olup, sertleştirilebilme yetenekleri çok iyi fakat, kaynak olma özellikleri çok zayıftır.
+
 **Maddenin ana başlıkları:** Çeliğin maddesel özellikleri · Çelik sınıfları · Paslanmaz çelik
 
 **Komşu kavramlar:**
@@ -114,6 +138,10 @@ Kristal yapı, malzeme biliminde makroskopik olarak kristalli minerallerin yüze
 Bir kristalin yüzey düzlem geometrisi kendi karakteristiğidir. Bu özelliğine göre kristalografideki 32 farklı nokta grubundan birine dahil olur. Nokta grupları ise kristal sistemi adı verilen 7 başlık altında toplanır. Kristal sistemleri tekrarlı en basit geometrisinin gösterdiği simetrikliğe göre birbirlerinden ayrılırlar. Eğer örüntü kübik ise kenar uzunlukları ve birleşim açıları eşit olacağı için yapı tamamen simetriktir. Bunun tam tersi durumda -hiçbir simetriye sahip değilse- kristal sistemi triklinik olarak adlandırılır.
 
 Katılardaki atom yerleşimi de genellikle (örneğin cam bu sınıflandırmanın dışındadır) benzer bir örüntüyü içerir. Bu nedenle atomların dizilişleri bir kristal kafesi olarak modellenebilir. Auguste Bravais'in ortaya koyduğu bu modelde atomlar merkezleri ile çakışan noktalar uzayında dizilidir. Bu örüntünün üç boyutta da tekrarlayan en temel elemanı birim hücre olarak adlandırılır.
+
+### 🔎 Mikroskobik kristal yapı
+
+Kristal yapıya sahip katılarda atomların birbirlerine göre konumları tekrarlı bir düzen içerir. Atom merkezlerinin koordinatları uzayda işaretlendiğinde, tekrarlayan nokta kümelerinden oluşan bir kafes yapısı elde edilir. Bu yapı, kristal kafesi olarak adlandırılır. Nokta kafeslerin tekrarlabilir olması, onları tanımlayabilecek olan birim hücre - ya da birim kafes - olarak adlandırılan basit geometrilere indirgenmelerine olanak sağlar. Yapının tekrarlayan en temel elemanı birim hücredir. Bir yapı için birden farklı geometriye sahip birim hücre bulunabilir. Bu hücreler arasından en fazla simetriye sahip olanı birim hücre olarak adlandırılır. Birim hücreler azami simetriye ve uzun mesafeli diziliş düzenine sahip olmalıdır.
 
 **Maddenin ana başlıkları:** Mikroskobik kristal yapı
 
@@ -155,4 +183,5 @@ Katılardaki atom yerleşimi de genellikle (örneğin cam bu sınıflandırmanı
 - [Lisansüstü ve Akademik Kariyer — Metalurji ve Malzeme Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Metalurji ve Malzeme Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

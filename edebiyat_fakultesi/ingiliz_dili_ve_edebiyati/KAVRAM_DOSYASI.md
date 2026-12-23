@@ -2,7 +2,7 @@
 
 # 🧩 İngiliz Dili ve Edebiyatı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,16 @@ Shakespeare, Stratford-upon-Avon'da doğdu ve büyüdü. 18 yaşında Anne Hatha
 
 Shakespeare, bilinen eserlerinin çoğunu 1589 ile 1613 yılları arasında üretti. İlk oyunları çoğunlukla komedi ve tarihseldi, bu türlerle 16. yüzyıl sonunda kültür ve sanatın tepesine yükseldi. Daha sonra 1608'e kadar trajedilere yöneldi, İngilizcenin en iyi ürünlerinden bazıları sayılan Hamlet, Kral Lear, Othello ve Macbeth'i bu dönemde yazdı. Son aşamasında, dram olarak da bilinen trajikomedilerini yazdı ve diğer oyun yazarlarıyla iş birliği yaptı.
 
+### 🔎 Yaşamı
+
+William Shakespeare, aslen Snitterfieldlı olan belediye meclisi üyesi ve başarılı bir deri eşya tüccarı John Shakespeare ve varlıklı toprak sahibi bir çiftçinin kızı Mary Arden'ın oğluydu. Stratford-upon-Avon'da doğdu ve burada 26 Nisan 1564'te vaftiz edildi. Gerçek doğum günü bilinmemektedir; ancak geleneksel olarak 23 Nisan'da, Aziz George gününde doğduğu söylenir. Dönemin vaftiz geleneklerine uygun olarak yeni doğanların doğumun 3. gününden itibaren vaftiz edilmesine dayandırılan bu tarih, Shakespeare 23 Nisan 1616'da öldüğünden beri, biyografi yazarlarına cazip gelmiştir. Sekiz çocuğun üçüncüsüydü ve hayatta kalan en büyük çocuktu.
+
+### 🔎 Oyunları
+
+Dönemin çoğu oyun yazarı tipik olarak bir noktada diğerleriyle iş birliği yapmıştır ve eleştirmenler, genellikle kariyerinin başında ve sonunda, Shakespeare'in de aynısını yaptığında anlaşırlar. İki Soylu Akraba ve kayıp Cardenio'nun onaylanmış çağdaş belgeleri varken, Titus Andronicus ve ilk tarihî oyunları gibi bazı atıfları tartışmalı kalmıştır. Yazılı kanıtlar da, oyunlarının birçoğunun orijinal düzeltmelerinden sonra diğer yazarlar tarafından yeniden düzenlendiği görüşünü desteklemektedir.
+
+Shakespeare'in kayıtlı ilk eserleri, tarihsel drama rağbeti süresince 1590'ların başında yazdığı III. Richard ve üç bölümlük VI. Henry'dir. Shakespeare'in oyunlarının tarihini belirlemek zordur, yine de metinlerinin çalışmaları Titus Andronicus, Yanlışlıklar Komedisi, Hırçın Kız ve Veronalı İki Centilmen'in Shakespeare'in ilk dönemine ait olabileceğini göstermektedir.
+
 **Maddenin ana başlıkları:** Yaşamı · Oyunları · Şiirleri
 
 **Komşu kavramlar:**
@@ -63,6 +73,14 @@ Shakespeare, bilinen eserlerinin çoğunu 1589 ile 1613 yılları arasında üre
 ![İngilizce edebiyat](../../assets/lessons/english_literature.webp)
 
 İngilizce edebiyat, İngilizce olarak icra edilen edebiyat türüdür. Bu alanda eser veren sanatçıların ille de İngiliz olması gerekmez. Polonyalı Joseph Conrad, İskoç Robert Burns, İrlandalı James Joyce, Galli Dylan Thomas, Amerikalı Edgar Allan Poe, Hint Salman Rushdie, Karayipli V.S Naipaul İngilizce olarak birçok edebi eser vermişlerdir. Diğer bir deyişle, İngilizce Edebiyat dünyada konuşulan İngilizcenin çeşitli varyasyonları ve lehçeleri gibidir. Akademik alanda, İngilizce Edebiyat, İngilizce üzerinde çalışan bazı bölümlere, ikincil ve üçüncül eğitim sistemlerine ad olabilmektedir. İngiliz Edebiyatı'ndaki çok sayıda yazar çeşitliliğine rağmen, William Shakespeare'in eserleri, İngilizce konuşan dünya genelinde en önemli noktada yer almaktadır.
+
+### 🔎 Eski İngilizce
+
+Eski İngilizce ile yazılmış olan ilk İngilizce eserler, Orta Çağ'ın başlarında ortaya çıkmıştır (bulunan en eski metin Cædmon's Hymn metnidir). Sözlü gelenek, eski İngiliz kültüründe çok güçlüydü ve çoğu edebi eser icra edilmek amacıyla yazılırdı. Böylelikle, epik şiirler çok popülerdi ve Beowulf dahil birçoğu, bugünün Norveççesine ya da İzlandaca'sına çok yakın benzerlik gösteren Anglosakson edebiyatı'nın zengin külliyatında günümüze kadar geldi. Günümüze kadar ulaşan el yazılarındaki Anglosakson dizelerinin çoğu, kıtadaki eski Viking ve Alman savaş şiirlerinin muhtemelen "daha yumuşak" bir uyarlamasıydı.
+
+### 🔎 Orta Çağ İngiliz Edebiyatı
+
+Orta Çağ İngiliz Edebiyatı terimi, Orta Çağ İngilizcesi olarak bilinen İngilizce ile yazılmış olan ve yaklaşık olarak 1066 yılında Norman İstilası'ndan Londra-temelli bir İngilizce yapısı olan Chancery Standard'ın yaygınlaştığı ve matbaaların dili düzenli hale getirdiği 1470'lere kadar olan dönemdeki edebiyatı belirtmektedir. İngiliz edebiyatının bu döneminde, Geoffrey Chaucer Canterbury Hikâyeleri'ni, the Pearl Poet Sir Gawain and the Green Knight'ı, William Langland Piers Plowman'i yazmıştır ve çok sayıda moralite oyunu ve dini piyes üretilmiştir.
 
 **Maddenin ana başlıkları:** Eski İngilizce · Orta Çağ İngiliz Edebiyatı · Rönesans Dönemi · Erken Modern Dönem · I. James Dönemi Edebiyatı · I. Charles ve Cromwell Dönemi Edebiyatı (Restorasyon Dönemi Edebiyatı) · Augustan edebiyatı · Romantizm
 
@@ -146,4 +164,5 @@ Globe Tiyatrosu (İngilizce: Globe Theatre) 1599 yılında Shakespeare'in oyuncu
 - [Lisansüstü ve Akademik Kariyer — İngiliz Dili ve Edebiyatı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — İngiliz Dili ve Edebiyatı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

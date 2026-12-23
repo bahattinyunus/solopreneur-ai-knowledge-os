@@ -2,7 +2,7 @@
 
 # 🧩 Seramik Tasarımı ve Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,16 @@ Seramik (Antik Yunanca: κεραμικός – keramikós, "çömleğe ilişkin,
 
 İnsanlar tarafından yapılan en eski seramikler, kendiliğinden veya silika gibi diğer malzemelerle karıştırılmış, ateşte sertleştirilmiş ve sinterlenmiş seramik çömlekler (örneğin kap ve çanaklar) veya kilden yapılmış figürinlerdi. Daha sonra seramikler pürüzsüz olma, renkli yüzeyler oluşturma ve camsı kullanım ile gözenekliliği azaltma amacıyla sırlandı ve pişirildi. Seramikler artık yerli, endüstriyel ve inşaat ürünlerinin yanı sıra çok çeşitli seramik sanatlarını da içinde barındırıyor. 20.yüzyılda, yarı iletkenler gibi ileri seramik mühendisliğinde kullanılmak üzere yeni seramik malzemeler geliştirilmiştir.
 
+### 🔎 Etimoloji
+
+"Ceram-" kökünün bilinen en eski sözcüğü Miken Uygarlığı'nın Linear B hece yazısında "seramik işçileri" anlamındaki ke-ra-me-we'dir. "Seramik" kelimesi bir malzeme, ürün veya işlemi tarif etmek için bir sıfat olarak kullanılabilir. Aynı zamanda isim olarak tekil veya daha yaygın şekliyle çoğul olan "seramikler" şeklinde de kullanılabilir.
+
+### 🔎 Malzemeler
+
+Seramik malzemeler inorganik, metalik olmayan, genellikle kristal oksit, nitrür veya karbür malzemelerdir. Karbon veya silikon gibi bazı elementler seramik olarak kabul edilebilir. Seramik malzemeler kırılgandır, serttir, sıkıştırma bazında güçlüdür ve kesme ile gerginlik bazında zayıftır. Asidik veya kostik ortamlara maruz kalan diğer malzemelerde meydana gelen kimyasal erozyona dayanırlar. Seramikler genellikle 1,000 °C–1,600 °C (1,800 °F–3,000 °F) arasında değişen çok yüksek sıcaklıklara dayanabilir. Amorf (kristal olmayan) karakteri nedeniyle cam genellikle seramik olarak kabul edilmez. Bununla birlikte, cam yapımı seramik işleminin birkaç aşamasını içerir ve mekanik özellikleri seramik malzemelere benzer.
+
+Geleneksel seramik hammaddeleri kaolinit gibi kil minerallerini içerirken, daha yeni malzemeler alümina olarak bilinen alüminyum oksit içerir.
+
 **Maddenin ana başlıkları:** Etimoloji · Malzemeler · Seramiklerin ticari sınıflandırılması · Türleri · Üretimi · Bezeme Teknikleri · Bileşikleri · Sağlık gereçleri
 
 **Komşu kavramlar:**
@@ -61,6 +71,16 @@ Seramik (Antik Yunanca: κεραμικός – keramikós, "çömleğe ilişkin,
 ![Kireç ocağı](../../assets/lessons/kiln.webp)
 
 Kireç ocağı, sertleştirme, kurutma veya kimyasal değişiklikler gibi bazı işlemleri tamamlamak için yeterli sıcaklıklar üreten, ısı yalıtımlı bir tür ocaktır. Kireç ocakları binlerce yıldır kilden yapılmış nesneleri çömlek, fayans ve tuğlaya dönüştürmek için kullanılmıştır. Çeşitli endüstriler, piro-işleme ve diğer birçok malzemeyi dönüştürmek için döner kireç ocaklarını kullanır.
+
+Hamer, Frank and Janet. The Potter's Dictionary of Materials and Techniques. A & C Black Publishers, Limited, London, England, Third Edition 1991. 0-8122-3112-0.
+
+Smith, Ed. Dry Kiln Design Manual. J.E. Smith Engineering and Consulting, Blooming Grove, Texas. Available for purchase from author J.E. Smith 29 Ağustos 2006 tarihinde Wayback Machine sitesinde arşivlendi.
+
+M. Kornmann and CTTB, "Clay bricks and roof tiles, manufacturing and properties", Soc. industrie minérale, Paris, (2007) 2-9517765-6-X
+
+Rasmussen, E.F. (1988). Dry Kiln Operators Manual. Forest Products Laboratory, U.S. Department of Agriculture. Hardwood Research Council.
+
+### 🔎 Ek okuma
 
 Hamer, Frank and Janet. The Potter's Dictionary of Materials and Techniques. A & C Black Publishers, Limited, London, England, Third Edition 1991. 0-8122-3112-0.
 
@@ -94,6 +114,16 @@ Porseleni Avrupa'ya tanıtanlar, başta Marco Polo olmak üzere, çeşitli deniz
 
 Porselen; tümü killi topraktan yapılmış veya daha açık bir deyimle kil ihtiva eden ham maddelerden üretilmiş ürünlerin oluşturduğu büyük seramik grubunun bir elemanıdır. Seramik grubunun ilk ve en ilkel ürünleri balçık tuğla veya kerpiç tuğladır. Bu aşamada söz konusu olan basit, kaba seramiktir. Daha sonra ise üretim aşamaları sıralamasına göre sırasıyla toprak çanak çömlekler, majorka çinisi (elvan çini), fayans, taş eşya, taştan oyma kap, seramik gelmekte ve porselenle bu grup en üstün ve en mükemmel formuna ulaşmış olmaktadır. Çömlek, killi topraktan elde edilen hamurun birkaç yüz derece ısıda fırınlanarak eldesidir. Kronolojik olarak bir sonraki aşama Çin'de VII.yy'dan sonra geliştirilmeye başlanan porselendir.
 
+### 🔎 Ham maddeleri
+
+Porselenler kaolin, kuvars ve feldispat maddelerinden üretilir.
+
+Kaolin, porselen hamurunun kolay yoğurulmasını, şekil almasını ve rengini sağlayan ham maddedir. Kuvars ise, iskelet yapıcı ham madde olup, camsı faz oluşumunu sağlayan feldispat içinde önemli bir oranda çözünerek, porselen hamurunun sert, camsı, ısıya ve kimyasal etkilere dayanıklı olmasını sağlar.
+
+### 🔎 Porselenin diş hekimliğinde kullanımı
+
+Porselen, diş hekimliğinde kaplama, köprü ve protez yapımı gibi amaçlarla kullanılır. Porselenin ağız dokularına mükemmel biyolojik uyumu, ağızda çözünmemesi, renk değiştirmemesi, aşınmaması en önemli avantajlarıdır. Diş için kullanılan porselenin formülü %70-85 feldspat, %12-25 kuvars, %3-5 kaolinit, %15'e kadar cam ve yaklaşık %1 renklendiricidir.
+
 **Maddenin ana başlıkları:** Ham maddeleri · Porselenin diş hekimliğinde kullanımı · Porselen ve seramik arasındaki farklar
 
 **Komşu kavramlar:**
@@ -119,6 +149,14 @@ Seramik malzemeler atomik ölçekte uzun mesafeli düzenlenmiş, kısmen ya da t
 Seramik malzemelerin kendilerine has davranışları, onların malzeme, elektrik, kimya ve makine mühendislik uygulamalarında kullanımına neden olmaktadır. Bir ısı direnci olarak seramikler, metal ve polimer gibi malzemelerin uygun olmadığı pek çok görevlerde kullanılabilirler. Seramik malzemeler, maden, havacılık, tıp, rafineri, gıda ve kimya endüstrileri, paketleme teknolojisi, elektronikler, elektrik ve ışığın dalga boyu iletiminde yaygın olarak kullanılmaktadırlar.
 
 Seramik mühendisliği, malzeme mühendisliği ve biliminin inorganik, metalik olmayan malzemeleri kapsayan branşını oluşturur (diğer iki branş metalurji mühendisliği ve polimer mühendisliğidir). Seramik mühendisleri tasarlanan malzemeleri diğer mühendislik disiplinlerinin kullanımına uygun hale getirebilir.
+
+### 🔎 Tarihçe
+
+Dünyada ilk Seramik Mühendisliği programı günümüzde adı, Malzeme Bilimi ve Mühendisliği olan Ohio StateÜniversitesinde Edward Orton, Jr. tarafından 1894 yılında kurulmuştur. Orton, bugünkü Amerikan Seramik Derneği'nin de kurucuları arasında yer almaktadır. Orton'dan sonra ABD'de birçok program kurulmuş ve mezun vermiştir. Örneğin Washington Üniversitesi Seramik Mühendisliği bölümünden 1971 yılında mezun olan İrlanda kökenli Amerikalı astronot Bonnie J. Dunbar bu simalardan birisidir. Günümüzde ise malzeme programı, mühendislik fakültelerindeki program sıralamalarında MIT'de 1 numaralı rank değerine sahip bölümlerdendir. Türkiye'de ise lisans düzeyinde program faaliyetlerine 1993 yılında başlamıştır.
+
+### 🔎 Çalışma alanları
+
+Kullandığımız cep telefonlarının, her türlü bilgisayarların, projeksiyonların, tomografi cihazlarının, uçak motor gövdelerinin, mekiklerin, uyduların, zırhların, nükleer depolayıcıların, rüzgâr türbin komponentlerinin, enerji endüstrisinin, ultra yüksek sıcaklık uygulamalarının, süperiletkenlerin kısacası yüksek teknolojinin oluşumunda hep ileri malzemelerin sunduğu avantajlar vardır. Özellikle 1987 yılında İsviçreli Karl Alexander Müller ve Alman Johannes George Bednorz'un Nobel Ödülü almalarına da vesile olan seramik süper iletkenler üzerine yaptıkları çalışmalar soncunda bilgisayar ve elektronik teknolojisi inanılmaz bir gelişim göstermiştir.[1] 13 Temmuz 2014 tarihinde Wayback Machine sitesinde arşivlendi.İleri seramikler (advanced ceramics, oksit, karbür, nitrür ve kompozitleri) özellikle ABD, Japonya, İngiltere ve Almanya'da milyar dolarlık bir sektöre hitap etmektedir.
 
 **Maddenin ana başlıkları:** Tarihçe · Eğitim · Çalışma alanları · İlgili Üniversiteler
 
@@ -159,4 +197,5 @@ Seramik mühendisliği, malzeme mühendisliği ve biliminin inorganik, metalik o
 - [Lisansüstü ve Akademik Kariyer — Seramik Tasarımı ve Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Seramik Tasarımı ve Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Bahçe Bitkileri — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -41,6 +41,32 @@ flowchart LR
 Hortikültür, bahçecilik, bahçıvanlık ve çiçekçiliği içine alan, besin ve görünüş için veya boş zaman aktivitesi olarak bitki yetiştirme bilimi veya sanatı olarak tanımlanır. Meyve, kuruyemiş, sebze, süs bitkisi ve çiçeklerin yetiştiriciliği, işlenmesi ve satışını kapsar. Ayrıca bitki koruma, peyzaj restorasyonu, toprak yönetimi, peyzaj ve bahçe tasarımı ve ağaç yetiştiriciliğini de içerir. Tarımın aksine, bahçıvanlık ve bahçecilik (hortikültür) büyük ölçekli mahsul üretimini veya hayvancılığı içermez.
 
 Hortikültüristler gerek gıda gerkse gıda dışı tüketim amacıyla ürettikleri bitkileri yetiştirmek için kullandıkları bilgi, beceri ve teknolojileri, kişisel veya sosyal ihtiyaçlar için kullanırlar. Alandaki çalışmalar, bitki büyümesini, verimlini, kaliteyi, besin değerini ve böceklere, hastalıklara ve çevresel strese karşı direnci geliştirmek amacıyla bitki üretimini ve ekimini içerir. Hortikültüristler bitki yetiştirilmesinde bahçıvan, yetiştirici, terapist, tasarımcı veya teknik danışman olarak çalışırlar. Hortikültür, bir tarlada veya bahçede bitki yetiştirme anlamına da gelebilir.
+
+### 🔎 Etimoloji
+
+Hortikültür kelimesi Latince kökenli hortus (bahçe) ve cultus (yetiştirme) kelimelerinin birleştirilmesi ile oluşturulmuştur. Türkçede kullanılan ve yakın anlamlı Bahçıvanlık terimi ise Farsça kökenli bāġçe ve bān/wān kelimelerinin birleştirilmesi ile oluşturulmuştur ve "bahçe gözeten" veya "bahçe bakan" manasına gelmektedir.
+
+### 🔎 Kapsam
+
+Hortikültür aşağıda listelenen şu ana alanları kapsar:
+
+Ağaçlandırma (Arborikültür); ağaçlar, çalılar, asmalar ve diğer çok yıllık odunsu bitkilerin seçimi, bakımı veya kaldırılmasını kapsar.
+
+Çim yönetimi; spor ve boş zamanlarda kullanım için çim alanlarının üretim ve bakımını içerir.
+
+Çiçek yetiştiriciliği (Florikültür); çiçek üretimi ve pazarlamasını içerir.
+
+Peyzaj hortikültürü; peyzaj bitkilerinin üretimi, pazarlanması ve bakımını içerir.
+
+Sebze yetiştiriciliği (Olerikültür); sebze üretimi ve pazarlamasını içerir.
+
+Pomoloji; çekirdekli meyvelerin üretimini ve pazarlamasını içerir.
+
+Bağcılık (Vitikültür); üzüm üretimini ve pazarlamasını içerir.
+
+Önoloji; şarap ve şarap yapımını içerir.
+
+Hasat sonrası fizyoloji; bitkilerin ve hayvanların hasat sonrası kalitesinin korunmasını ve bozulmalarının önlenmesini içerir.
 
 **Maddenin ana başlıkları:** Etimoloji · Kapsam · Organizasyonlar · Okuma listesi
 
@@ -85,6 +111,18 @@ Meyve çeşitleri, genel olarak, tohumla üretildiklerinde çeşit niteliklerini
 
 Bağ-bahçe tarımında kullanılan birçok aşılama biçimi vardır. Bunlardan en çok kullanılanları, göz ve kalem aşılarıdır.
 
+### 🔎 Tarihi
+
+Bitki aşılarının tarihi oldukça eskilere dayanır. MÖ 1000'li yılların Çin kaynaklarında ağaç aşılamanın bilindiğine ve sanatsal amaçlar için kullanıldığına dair bilgiler vardır. Aristo'un yazılarında Antik Yunanistan'da aşılama konusunda önemli bir bilgi birikimi olduğundan bahsedilir.
+
+### 🔎 Göz aşıları
+
+Göz aşıları, meyve ağaçlarının çoğaltılmasında kalem aşılarına oranla daha çok uygulanmaktadır. Göz aşıları, küçük fidanlarda kullanılmaktadır. Yapıldıkları zamana göre biri sürgün (yaprak aşısı), diğeri de durgun aşı olmak üzere ikiye ayrılır:
+
+Sürgün göz aşısında, göz anaca takıldığı yıl uyanır ve aynı yıl sürgün verir. Aşıya, yerine göre, Mayıs sonu veya Haziranın ilk haftalarında başlanır ve Temmuza kadar devam edilir. Aşı sürgünlerinin, kışın şiddetli soğuklardan zarar görmeleri tehlikesi vardır. Onun için, sürgün göz aşısı, kışları ılık geçen yerlerde yapılır.
+
+Durgun göz aşılarında; anaç üzerine takılan göz, aynı yıl tutar, fakat kışa girildiğinden uyanmayıp, ertesi ilkbaharda sürer. Daha çok, kışları soğuk geçen yerlerde uygulanır. Durgun göz aşısı, yaz sonlarında (Ağustos-Eylül) yapılır.
+
 **Maddenin ana başlıkları:** Tarihi · Göz aşıları · Kalem aşıları
 
 **Komşu kavramlar:**
@@ -107,6 +145,22 @@ Sera, bitkilerin yetişmesine uygun şartların sağlanması amacı ile çevre �
 1545 yılında, Padova'da ilk botanik bahçesinin açılmasından hemen sonra Daniel Barbaro, bu bahçede ilk serayı yaptı. Yapıda taş ve tuğla kullanıldı, pencere ise yoktu. Mangalla ısıtılıyordu. Bazı hassas bitkiler, kışın bu seraya alınıyor, baharla birlikte yeniden yerlerine dikiliyorlardı. Tarihte yapılan ilk seranın bu olduğu bilinmektedir.
 
 Ilıman iklimin hüküm sürdüğü yerlerde sebze ve meyve yetiştiriciliği, genellikle sebzelerde cam örtü, meyvelerde ise plastik örtü altında yapılmaktadır. Bu nedenle Türkiye'de örtü altı sebze ve meyve yetiştiriciliği, daha çok Akdeniz İklimi'nin hüküm sürdüğü Akdeniz ve Ege Bölgesi'nde görülmektedir. Çünkü bu bölgelerde iklim, diğer bölgelere oranla ılımandır.
+
+### 🔎 Seraların faydaları
+
+Kurulduğu bölgede, dışarıda doğal koşullarda yetişen her türlü sebze ve boyca küçük sayılabilen meyve bitkileri, cam ya da plastik örtü altına alınmak suretiyle, turfanda olarak yetiştirmektedir. Örtü altı sebze ve meyve yetiştiriciliğinde, eskiden sadece doğal koşullarda ve yılın belirli zamanlarında yetişen çoğu sebze ve meyveler, artık gelişen teknolojiyle örtü altlarında, diğer bir ifade ile seralarda, daha erken zamanlarda yetiştirilir olmuştur. Bu durum, doğal olarak sebze ve meyvecilikte verim ve kaliteyi artırmıştır.
+
+### 🔎 Seralarda sağlanan yapay koşullar
+
+Bunlar teknoloji kullanımı ile gerçekleştirilir.
+
+Isıtma: Bitkilerin istediği ısıyı sağlama, bitkileri her ne kadar örtü altına almakla gerçekleşse de bu yeterli olmayabilir. Bu gibi durumlarda, sera içine ıstma sistemleri konur. Bu sistemler sera içindeki ısıyı istenilen aralıkta sabit tutmaktadır.
+
+Havalandırma: Sera içindeki nem oranı, havalandırma sistemleriyle sağlanır. Havalandırma ile ayrıca bitkilerin döllenmeleri sağlanır.
+
+Sulama ve gübreleme: Sera içine alınan bitkilerin sulama zamanlarını ve uygun sulama biçimlerini belirleme, gerekli hallerde, bitkilerin sağlıklı glişmeleri için ihtiyaç duydukları gübreler, sulama sistemleriyle gerçekleştirilir.
+
+İlaçlama: Sera içinde bitkilere zarar veren mikroplara karşı etkin bir savaş sera içine kurulan ilaçlama sistemleriyle gerçekleştirilir. Toprak içine yapılacak ilaçlama uygun hallerde sulama sistemleriyle yapılır.
 
 **Maddenin ana başlıkları:** Seraların faydaları · Seralarda sağlanan yapay koşullar · Sera çeşitleri
 
@@ -147,4 +201,5 @@ Ilıman iklimin hüküm sürdüğü yerlerde sebze ve meyve yetiştiriciliği, g
 - [Lisansüstü ve Akademik Kariyer — Bahçe Bitkileri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Bahçe Bitkileri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

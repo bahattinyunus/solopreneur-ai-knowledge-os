@@ -2,7 +2,7 @@
 
 # 🧩 Mütercim ve Tercümanlık — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,18 @@ flowchart LR
 
 "Çeviri" sözcüğü Arapça kökenli bir Türkçe kelime olan "tercüme" sözcüğü ile eş anlamlıdır. Çeviri yapan kişi anlamında "çevirmen" sözcüğü kullanılmakta olup "yazılı çeviri" yapan kişi için mütercim kelimesi, "sözlü çeviri" yapan kişi için ise tercüman kelimesi kullanılır.
 
+### 🔎 Çeviri tarihi
+
+Çeviri gereksinimi, insanlık tarihinde farklı dillerin oluşmasıyla birlikte başlamıştır. Dillerin 100.000 yıl önce ortaya çıktığı, yazının bundan yaklaşık 5.000 yıl önce bulunduğu düşünülürse çevirinin oldukça eskilere dayandığı söylenebilir.
+
+Sözlü çeviri çok daha eskiye dayansa da ilk yazılı çeviri örneklerine Sümerlere ait tabletlerde rastlanır. Farklı dillere sahip toplumlar arasında yapılan resmi antlaşmaların farklı iki ya da daha fazla dilde yazılı olarak kaydedilmesi gereksinimi, ilk çeviri örneklerinin ortaya çıkmasına yol açmıştır.
+
+Çeviri, bir dilden başka bir dile yapılan aktarma işinin adıdır. Her çeviri işleminde kendisinden aktarma yapılan ve kendisine aktarma yapılan iki dil söz konusudur. Çeviri, sözcüğüne, tek sözcük atlamadan yapılabileceği gibi, bir cümlenin genel anlamını yaklaşık olarak aktaracak biçimde de yapılabilir. İki durumda da gerçek çeviriden söz edilemez.
+
+### 🔎 Çeviri Bilimi - Çeviribilim
+
+İstisnasız her bilim dalına hizmet eden çeviri faaliyetinin kendisinin bir bilim olup olmadığı konusu tartışmalıdır. Çevirinin konusunun, yönteminin ve sonucunun niteliği gereği, dilbilim içinde değerlendirildiği görülse de, giderek artan bir eğilimle bu alanın "çeviribilim" adıyla bağımsız bir bilim dalı olarak değerlendirildiği görülmektedir. Çevirinin bilimsel bir alan haline gelmesi, bu alandaki çalışmaların belli standartlara kavuşturulmasını sağlayacaktır. Ancak aşağıda ayrı bir başlıkta ele alındığı üzere çeviriye ilişkin sorunlar bu alanın bilim dalı haline gelmesi konusundaki engelleri de oluşturmaktadır.
+
 **Maddenin ana başlıkları:** Çeviri tarihi · Çeviri Bilimi - Çeviribilim · Çeviri süreci · Çeviri sorunları · Çeviride eşdeğerlik · Yazılı ve sözlü çeviri · Çevirmenin özellikleri · Kitap çevirisi
 
 **Komşu kavramlar:**
@@ -69,6 +81,18 @@ The most common two modes of interpretation are simultaneous, which is performed
 
 Interpretation is an ancient human activity which predates the invention of writing.
 
+### 🔎 History
+
+Research into the various aspects of the history of interpretation is quite recent. For as long as most scholarly interest was given to professional conference interpretation, very little academic work was conducted on the practice of interpretation in history, and until the 1990s, only a few dozen publications were focused on it.
+
+Considering the amount of interpretation that is assumed to have occurred for thousands of years, historical records are limited. Moreover, interpreters and their work have usually not found their way into the history books. One of the reasons for that is the dominance of the written text over the spoken word (in the sense that those who have left written texts are more likely to be recorded by historians).
+
+### 🔎 Etymology
+
+Many Indo-European languages have words for interpreting and interpreter. Expressions in Germanic, Scandinavian and Slavic languages denoting an interpreter can be traced back to Akkadian, around 1900 BCE. The Akkadian root targumânu/turgumânu also gave rise to the term dragoman via an etymological sideline from Arabic.
+
+The English word interpreter, however, is derived from Latin interpres (meaning 'expounder', 'person explaining what is obscure'), whose semantic roots are not clear. Some scholars take the second part of the word to be derived from partes or pretium (meaning 'price', which fits the meaning of a 'middleman', 'intermediary' or 'commercial go-between'), but others have suggested a Sanskrit root.
+
 **Maddenin ana başlıkları:** History · Etymology · Modes · Types · Modalities · Venues · Associations · Certifications
 
 **Komşu kavramlar:**
@@ -90,6 +114,14 @@ Mısır'da kale yapımındaki bir kazı sırasında rastlantı eseri bir Fransı
 Taş, belli başlı üç Mısır tapınağına gönderilmek amacıyla ve üç dilde yazılmış. Bu diller: Demotik (Mısır'da halkın kullandığı dil), Hiyeroglif ve Antik Yunancadır. Bir kısmı kırılmış olan taşın üzerinde 14 satır hiyeroglif yazı, 32 satır Demotik yazı, 53 satır da Antik Yunan yazısı bulunmaktadır. Böylece Mısır halkı ile Mısır asilleri ve Yunanlar bu antlaşmayı rahatlıkla okuyabilmişlerdir.
 
 Yüzyıllar boyunca çözülemeyen bir sır olarak kalan hiyeroglif, Napolyon'un 1798 yılındaki Mısır Seferi sırasında bulunan bu taşın yardımıyla çözülmüştür. Antik Mısır yazıları çözülmeden önce arkeologlar, Hiyerogliflerin Mısır'ın tufan'dan önceki yaşamına ait şekiller olduğunu düşünürlerdi. MÖ 196 yılında yazıldığı tahmin edilen bu taş adını bulunduğu Reşit (Rosetta) kasabasından almaktadır. Ağırlığı 760 kg dan daha fazla ve 114 cm uzunluğunda, 72 cm genişliğinde, 28 cm kalınlığındaki bu taş granit ya da siyah bazalttan yapılmıştır.
+
+### 🔎 Rosetta Taşı'nda yazanlar
+
+Saltanatta, genç bir hükümdar babasının krallığının varisi olmuştur. O hükümdar ki hükümdarların efendisi, en şanlı, şereflisi, Mısır'ın kurucusudur ve onun dindarlığı tanrılara doğru, zaferleri düşmanların üzerinedir, o insanlığın uygar hayatını geliştirmiş olandır, Otuz Yıl Festivalleri'nin efendisi, Ptaah kadar yüce, Ra gibi bir kraldır. O aşağı ve yukarı ülkelerin muhteşem hükümdarıdır. Philopatores'in evladı, Ra'nın zafer bahşettiklerinden olmaya, Ptaah'ın kabul edip onayladıklarından biri, Amon'un yaşayan suretidir.
+
+### 🔎 Tarih
+
+Rosetta Taşı MÖ 305 - MÖ 30 yılları arasında Mısır'ı yöneten Hellenistik Ptolemaios Hanedanlığı'nın yazıt taşıdır. Ptolemaios hükmünün, hüküm serisinin en iyi bilinen bir örneğidir. Ptolemaios hükmünün kopyaları pek çok tapınağın avlusuna dikildi. Rosetta Taşı'ndaki hükmün metni Nil Nehri'ndeki bir adada olan Philae Tapınağı'na oyuldu.
 
 **Maddenin ana başlıkları:** Rosetta Taşı'nda yazanlar · Tarih · Keşfi
 
@@ -116,6 +148,30 @@ Sözlükler sözcüklerin anlamlarını veya farklı dillerdeki anlamlarını a�
 Bu sözlüklerden kullanıcıların en sık karşılaştığı tür tek dilli genel sözlük ya da diğer ifade ile genel amaçlı sözlüktür.
 
 Sözlüklerde madde başlarını a-be-ce sırası takip eder. Arap harfli eski sözlüklerde madde başı Arapça sözcüğün üç harfli kökünün son harfi esas alınarak sıralanırdı. XIV.-XV. yüzyıllar arasında yaşamış olan el-Kamûsü-ı-Muhît (Okyanus Sözlüğü) adlı eseri Türkçeye çeviren Mütercim Asım bu sistemi kullandı.
+
+### 🔎 Türk sözlükleri
+
+Türkçenin ilk sözlüğü Divânu Lügati't-Türk'tür. 1073'teki bu sözlükten sonra yapılan çalışmalar Mukaddimetü'l Edeb, Codex Cumanicus, Kitâbü'l-İdrâk, İbn Mühenna Lügatı, Muhâkemetü'l-Lugateyn, Abuşka Lugati, Senglah, Lügatı Çağatay, Türkii Osmani, Ahterî-yi Kebir, Vankulu Lügatı, Tuhfei Vehbi adıyla Arapça/Farsça/Türkçe karışımlı idi. Türkçe hazırlanan ilk sözlük Lehcetü'l-Lügat (Mehmed Esad Efendi, 1732) oldu. Bundan sonra basılı sözlükler gelişti: Burhân-ı Katı, el-Okyânûsü'l-basît, Lehçe-i Osmânî, Kitabü Maaniül Lehçe, Lügatı Naci, Kamûs-ı Türkî, Hayat Büyük Türk Sözlüğü, Temel Türkçe Sözlük, Mükemmel Osmanlı Lügatı, Resimli Kamusu Osmani, Yeni Türkçe Lügat, Resimli Yeni Türkçe Lügatı, Yeni Türk Lügatı, Büyük Türk Lügatı, Türkçe Sözlük (TDK), Ferhengi Ziya, Meydan Larousse, Okyanus, ÖzTürkçe Sözlük, Büyük Türkçe Sözlük, Temel Türkçe Sözlük adlarıyla yayınlandı.
+
+### 🔎 Türkçe Sözlük Kaynakçası
+
+ÂSIM EFENDİ, Mütercim (2000), Burhân-ı Katı, (Haz.\*M. Öztürk, D. Örs), Ankara, Türk Dil Kurumu Yayınları.
+
+AYVERDİ, İlhan (2005), Misalli Büyük Türkçe Sözlük (3 Cilt), Kubbealtı Neşriyatı, İstanbul, 7046 s.
+
+CAFEROĞLU, Ahmet (1993), Eski Uygur Türkçesi Sözlüğü, Enderun Kitabevi, 3. Baskı, İstanbul.
+
+CLAUSON, G. (1972), An Etymological Dictionary of Pre-Thirteen Century Turkish, Oxford University Press.
+
+ÇAĞBAYIR, Yaşar (2007), Ötüken Türkçe Sözlük (5 Cilt), Ötüken Neşriyat, İstanbul, 5744 s. (yeni)
+
+DEVELLİOĞLU, Ferit (1988), Osmanlıca-Türkçe Ansiklopedik Lûgat, Aydın Kitabevi, Ankara, 8. Baskı, 3+VIII+1439+119+1 s.
+
+DİLÇİN, Cem (Düzenleyen), Yeni Tarama Sözlüğü, TDK, Ankara, 1983, XI+476+7 s.
+
+Divânu Lügati't-Türk Dizini (1972), TDK, Ankara.
+
+DOĞAN, Mehmet (2001), Büyük Türkçe Sözlük, Vadi Yayınları, (2005) Pınar Yayınları.
 
 **Maddenin ana başlıkları:** Türk sözlükleri · Türkçe Sözlük Kaynakçası · Türk Diyalektleri Sözlük Kaynakçası · Büyük sözlüklerin listesi · Yayımcılar
 
@@ -157,4 +213,5 @@ Sözlüklerde madde başlarını a-be-ce sırası takip eder. Arap harfli eski s
 - [Lisansüstü ve Akademik Kariyer — Mütercim ve Tercümanlık: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Mütercim ve Tercümanlık: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

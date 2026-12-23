@@ -2,7 +2,7 @@
 """Kavram dosyalarını bölümlere yazar.
 
 `assets/concepts/dossier.json` (bkz. `fetch_concept_dossiers.py`) her kavramın
-Vikipedi giriş metnini, ana başlıklarını ve komşu kavramlarını tutar. Bu betik:
+Vikipedi giriş metnini, ilk iki ana bölümünü, ana başlıklarını ve komşu kavramlarını tutar. Bu betik:
 
 * her bölüme `KAVRAM_DOSYASI.md` dosyasını (kavram haritası, dört kavramın
   açıklaması, çalışma soruları),
@@ -101,7 +101,7 @@ def dept_page(dept: dict, concepts: list[dict], pulse: dict[str, int], generated
         "",
         f"# 🧩 {dept['name']} — Kavram Dosyası",
         "",
-        f"> Bu dosya bölümün {len(concepts)} çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, "
+        f"> Bu dosya bölümün {len(concepts)} çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, "
         "komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir "
         f"(son derleme: {generated}) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.",
         "",
@@ -124,6 +124,10 @@ def dept_page(dept: dict, concepts: list[dict], pulse: dict[str, int], generated
             rows += ["> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.", ""]
         for para in c["text"]:
             rows += [prose(para), ""]
+        for heading, paragraphs in c.get("body", []):
+            rows += [f"### 🔎 {prose(heading)}", ""]
+            for para in paragraphs:
+                rows += [prose(para), ""]
         if c["sections"]:
             rows += ["**Maddenin ana başlıkları:** " + " · ".join(prose(s) for s in c["sections"]), ""]
         if c["related"]:
@@ -139,7 +143,7 @@ def dept_page(dept: dict, concepts: list[dict], pulse: dict[str, int], generated
     rows += [f"- [{title} — {item['title']}]({folder_name}/{item['filename']})" for title, folder_name, item in lessons]
     if has_research:
         rows.append(f"- [Araştırma Gündemi]({RESEARCH_PAGE}) — bu kavramlarda en çok atıf alan güncel çalışmalar")
-    rows += ["- [Bölüm rehberi](README.md)", ""]
+    rows += [f"- [Öğrenme ve Kanıt Atölyesi]({rel(page, ROOT / 'OGRENME_VE_KANIT_ATOLYESI.md')}) — tanım kartı, makale okuma ve uygulama rehberi", "- [Bölüm rehberi](README.md)", ""]
     return "\n".join(rows)
 
 

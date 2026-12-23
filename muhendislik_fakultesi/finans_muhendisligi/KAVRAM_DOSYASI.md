@@ -2,7 +2,7 @@
 
 # 🧩 Finans Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -66,6 +66,32 @@ Black-Scholes modeli, aslında rassal hareketler izleyen sıvı moleküllerini o
 
 Robert Merton'un modelde çözülemeyen bir bölümü çözmesinden sonra, model, Black-Scholes-Merton modeli olarak anılmaya da başlamıştır. Bu çalışmaları sayesinde, Merton ve Scholes, 1997de Ekonomi alanında Nobel Ödülü almışlardır.
 
+### 🔎 Varsayımlar
+
+Black-Scholes modeli ve bunun sonucunda elde edilen Black-Scholes formülü şu varsayımlara dayanmaktadır:
+
+Söz konusu dayanak varlığın (Black-Scholes özelinde hisse senedinin) fiyatının hareketleri (St) geometrik Brown hareketini izlemektedir. Yani, sabit bir sapma (μ) ve volatilite (σ) olmak üzere;
+
+Söz konusu hissede açığa satış (short sell) yapılması mümkündür.
+
+Bütün yatırım araçları kesirli bir şekilde alınıp satılabilmelidir; örneğin, bir dayanak varlığın yüzde birini almak mümkün olmalıdır.
+
+Hisse temettü dağıtmamalıdır; bu kural sadece basit Black-Scholes modeli için geçerlidir.
+
+### 🔎 Black-Scholes formülü
+
+Black-Scholes formülü 1973 yılında Fischer Black ve Myron Scholes tarafından yazılan makalede ilk defa bahsedilen ve Black-Scholes modeline bağlı olarak elde edilmiş bir opsiyon fiyatlama formülüdür. Avrupa tipi ödenişleri olan alım ve satım opsiyonlarının fiyatlanmasında piyasa katılımcılarınca yoğun olarak kullanılmaktadır.
+
+Black–Scholes modelinin varsayımları altında, Avrupa tipi alım opsiyonu (European call option) için,
+
+hissenin şu andaki fiyatı S, (yani opsiyonun verdiği hak ile T zaman sonra, hisseyi K fiyatından alma imkânımız var),
+
+olmak üzere, opsiyonun bugünkü fiyatı C(S,T) şu şekilde verilir.
+
+Bu formülde N standart normal dağılımın kümülatif dağılım fonksiyonudur.
+
+Bir satım opsiyonunun fiyatı P(S,T), yukarıda verilen C(S,T) formülü ve alım-satım paritesi (put-call parity) kullanılarak hesaplanabilir ve aşağıdaki şekilde düzenlenebilir:
+
 **Maddenin ana başlıkları:** Varsayımlar · Black-Scholes formülü · Risk hassasiyetleri (Yunanlar)
 
 **Komşu kavramlar:**
@@ -91,6 +117,22 @@ Bir menkul kıymetin belirli bir borsada alınıp satılabilmesi için menkul k�
 Yatırımcılara ilk halka arzlarda hisse senedi ve tahvil, birincil piyasada ve müteakip alım satım ise ikincil piyasada yapılır. Borsa genellikle hisse senedi piyasasının en önemli bileşenidir. Hisse senedi piyasalarında arz ve talep, tüm serbest piyasalarda olduğu gibi hisse senetlerinin fiyatını etkileyen çeşitli faktörlerce yönlendirilir.
 
 Genellikle borsanın kendisi aracılığıyla hisse senedi ihraç etme zorunluluğu yoktur ve hisse senetleri daha sonra bir borsada işlem görmemelidir. Bu tür ticaret, "değişim dışı" veya tezgah üstü olabilir. Türevler ve tahviller'in alışılagelmiş yöntemi budur. Borsalar giderek artan şekilde küresel menkul kıymetler piyasasının parçası oldu. Borsalar ayrıca, hisselerin elden çıkarılması için etkin bir araç sağlamada hissedarlara likidite sağlamada ekonomik bir amaca da hizmet eder.
+
+### 🔎 Tarihçe
+
+Borsaya dayalı ekonomiler M.Ö. Fenike'nin geniş ticaret ağıyla başladı. Borç verme Orta Çağ'ın sonlarında İtalya'da başladı.
+
+1300'lerde Venedikli borç verenler bugün bir komisyoncunun yaptığı gibi, satılık çeşitli konular hakkında bilgi içeren listeler taşır ve müşterilerle buluşurlardı. Venedik'in Gerçek Tüccarları, tefeciler arasında borç değiş tokuş ilkesini getirdi; yüksek riskli, yüksek faizli bir krediyi boşaltmak isteyen bir borç veren, başka bir borç verenden farklı bir borçla takas edebilir. Bu borç verenler aynı zamanda devlet tahvillerini de satın aldılar. İşlerinin doğal gelişimi devam ederken borç verenler 1900'lerin sonlarında ilk bireysel yatırımcılara borç ihraçları satmaya başladılar.
+
+Venedikliler bu alanda liderdi ve diğer hükûmetlerden menkul kıymetler alıp satmaya başlayan ilk kişilerdi ancak henüz Hindistan ile özel ticarete başlamadılar.
+
+### 🔎 Roller
+
+Borsaların ekonomide birçok rolü vardır. Bunlar aşağıdakileri içerir:
+
+Bankacılık sistemi tarafından bireye veya firmaya kredi veya borç şeklinde sağlanan borçlanma kapasitesinin yanı sıra borsa şirketler'e yatırım yapan halka hisse satarak büyümek için sermaye artırma imkanı sağlar.
+
+Sermaye yoğun şirketler, özellikle yüksek teknoloji şirketleri, tipik olarak ilk aşamalarında büyük miktarlı sermaye artırmaya ihtiyaç duyar. Bu nedenle borsaların sağladığı halka açık piyasa, birçok sermaye yoğun girişimi için önemli finansman kaynaklarından biri olmuştur. 1990'larda ve 2000'lerin başında, yüksek teknoloji borsasına kote şirketler dünyanın belli başlı borsalarında patlama ve düşüş yaşadı. O zamandan beri, yüksek teknoloji girişimcisinin şirketini halka açması, şirket zaten satış ve kazanç elde etmiyorsa veya şirket klinik deneyler, pazar araştırma, patent tescilleri vb.
 
 **Maddenin ana başlıkları:** Tarihçe · Roller
 
@@ -154,4 +196,5 @@ Programlama: Temel düzeyde Monte Carlo programları öğrenildikten sonra, Mont
 - [Lisansüstü ve Akademik Kariyer — Finans Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Finans Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

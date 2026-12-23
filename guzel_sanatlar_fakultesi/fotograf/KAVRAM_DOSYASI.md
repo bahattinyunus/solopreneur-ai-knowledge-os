@@ -2,7 +2,7 @@
 
 # 🧩 Fotoğraf — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,14 @@ Bilim, imalat (örneğin fotolitografi) ve iş dünyasının birçok alanında, 
 
 Tipik olarak, nesnelerden yansıyan veya yayılan ışığı, zamanlanmış bir pozlandırma sırasında bir fotoğraf makinesinin içindeki ışığa duyarlı yüzey üzerinde gerçek bir görüntüye odaklamak için lens kullanılır. Elektronik görüntü sensörü ile bu, her pikselde elektronik olarak işlenen ve sonraki görüntüleme veya işleme için dijital bir görüntü dosyasında saklanan bir elektrik yükü üretir. Fotoğrafik emülsiyonla elde edilen sonuç, görünmez bir gizli görüntüdür. Bu, daha sonra, fotoğrafik malzemenin amacına ve işleme yöntemine bağlı olarak, negatif ya da pozitiv, görünür bir görüntüye kimyasal olarak "geliştirilir". Film üzerindeki negatif bir görüntü, bir agrandisör kullanarak veya kontakt baskı ile kağıt tabanı üzerinde fotoğrafik olarak pozitif bir görüntü oluşturmak için kullanılır.
 
+### 🔎 Etimoloji
+
+Bildiğimiz kadarıyla Mart 14 1839'da Sir John Herschel Royal Society of London'da bir dersinde fotoğrafçılık (photography) kelimesini dünyaya tanıtmıştır. Ancak aynı senenin 25 Şubat'ında Vossische Zeitung adında bir gazetede Johann Heinrich von Mädler bu kelimeyi kullanmıştır. Fotoğrafçılık (photography)kelimesi Yunancadan gelmektedir; φωτός (phōtos).
+
+### 🔎 Tarihçe
+
+Fotoğrafçılık birkaç teknik buluşun bir araya gelmesi sonucu oluşmuştur. İlk fotoğraflar yapılmadan uzun zaman önce Çinli filozof Mo Di ve Yunan matematikçiler Aristoteles ve Öklid M.Ö. 5. ve 4. yüzyıllarda bir iğne deliği kamerasından bahsetmişlerdir. MS 2. yüzyılda Bizanslı matematikçi Anthemius deneylerinde bir tür karanlık oda kullanmıştır. Ünlü optik bilimci İbn-i Heysem'in (965-1040) karanlık odalar ve iğne deliği kamerası hakkında araştırmaları vardır. Albertus Magnus (1193-1280) gümüş nitratı (AgNO3) keşfetti ve Georges Fabricius (1516-1571) gümüş klorürü (AgCl) keşfetti. Wilhelm Homberg 1694 yılında bazı kimyasalları ışığın nasıl kararttığını (fotokimyasal etki) açıklamıştır. Fransız yazar Tiphaigne de la Roche'nin 1760 senesinde yayınlanan Giphantie adlı romanında fotoğrafçılığın ne anlama geldiği hakkında önemli yorumlar yapmıştır.
+
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · Türler · Terimler · İşlev
 
 **Komşu kavramlar:**
@@ -67,6 +75,16 @@ Bu şekilde elde edilen latent görüntü, fotoğraf tabında işlenerek görün
 
 Fotoğraf makinesi, fotoğraf sanatının ana aracıdır. Yakalanan görüntüler daha sonra fotoğraf, dijital görüntüleme veya fotoğraf baskısı sürecinin bir parçası olarak çoğaltılabilir.
 
+### 🔎 Fotoğraf makinesinin çalışma prensibi
+
+Fotoğraf makinelerinin, ışığın ışığa duyarlı yüzeye nasıl düştüğünü kontrol etmek için çeşitli mekanizmaları vardır. Lensler, makineye giren ışığı odaklar ve açıklığın boyutu genişletilebilir veya daraltılabilir. Bir obtüratör mekanizması, ışığa duyarlılıklı yüzeyin ışığa maruz kaldığı süreyi belirler. Bir fotoğraf makinesinin görüntüleme sistemi, filme olan mesafesi değiştirilebilen bir mercek ve diyafram kombinasyonudur. Objektif, yakınsak bir mercek gibi hareket eden bir mercek sistemidir. Farklı merceklerin (bazen farklı cam türlerinden yapılmış) kombinasyonu, özellikle görüntünün kenarlarında renk hatalarını ve bozulmaları önler.
+
+Fotoğraf makinesinde belgelenmek istenen cisimden yansıyan ışık, objektife ulaşır ve odaklanır. Sonra, hemen objektifin içinde bulunan ve adına diyafram denilen bölüme ulaşır. Diyaframın görevi, ışığın parlaklığının ayarlanabilmesidir.
+
+### 🔎 Diğer sınıflamalar
+
+35 mm makineler, refleks makineleri, compact makineler, körüklü makineler, minyatür makineler, stüdyo makineleri, sualtı makineleri, polaroid makineler, otomatik ve yarı otomatik makineler, dijital makineler gibi çok değişik tipte ve özelliktedir. Film boyutuna göre ise, büyük boy fotoğraf makineleri(9 x 12, 13 x 18 cm), orta boy fotoğraf makineleri (6 x 4,5 cm, 6 x 6 cm, 6 x 7 cm, 6 x 8 cm ve 6 x 9 cm), küçük boy fotoğraf makineleri (24 x 36 mm), minyatür fotoğraf makineleri (gizli çekim için kullanılan çok küçük makinalar), Polaroid fotoğraf makineleri, dijital-sayısal fotoğraf makineleri olarak sınıflanabilir.
+
 **Maddenin ana başlıkları:** Fotoğraf makinesinin çalışma prensibi · Fotoğraf makinesini oluşturan ana birimler · Diğer sınıflamalar · Tarihçe · Dipnot
 
 **Komşu kavramlar:**
@@ -84,6 +102,16 @@ Fotoğraf makinesi, fotoğraf sanatının ana aracıdır. Yakalanan görüntüle
 Le Gras'daki Pencereden Manzara (Fransızca: Point de vue du Gras) günümüze ulaşan en eski fotoğraftır. Bu fotoğraf, Fransız mucit Nicéphore Niépce tarafından 4 Haziran ile 18 Temmuz 1827 tarihleri arasında Fransa’nın Saint-Loup-de-Varennes kasabasında çekilmiştir ve yüksek bir pencereden görülen, Niépce’nin Le Gras adlı malikanesinin binalarının bazı kısımlarını ve çevresindeki kırsal manzarayı göstermektedir. Görüntü, Niépce'nin 1822 civarında icat ettiği ve ışık altında bitümün sertleşmesini kullanarak, sertleşmemiş kalan malzemenin yıkanmasının ardından görüntüyü kaydetmeyi sağlayan bir yöntem olan heliografi ile oluşturulmuştur.
 
 Fotoğrafın çekilebilmesi için çok uzun bir pozlama süresi gerekiyordu. Güneş ışığı binalara zıt yönlerden vuruyor, bu da yaklaşık sekiz saat süren bir pozlamayı düşündürmektedir ve bu da geleneksel tahmin haline gelmiştir; ancak Niépce'nin notlarını inceleyen ve süreçlerini yeniden oluşturan modern bir araştırmacı, pozlamanın birkaç gün boyunca devam etmesi gerektiğini keşfetti.
+
+### 🔎 Tarihçe
+
+Niépce, Eylül 1827’de, Birleşik Krallık’ı ziyaret etti. Bu eseri ve çalışmalarından birkaç örneği daha botanik illüstratörü Francis Bauer’e gösterdi. “Le Gras’taki Pencereden Manzara”, bir fotoğraf makinesiyle çekilmiş tek örnekti; geri kalanlar ise sanat eserlerinin temas yoluyla basılmış kopyalarıydı. Bauer, Niépce'yi kullanmış olduğu “heliografi” yöntemini Kraliyet Bilim Akademisi’ne sunması için teşvik etti. Niépce bir makale yazıp sundu ancak herhangi bir ayrıntıyı açıklamak istemedi; bu nedenle Kraliyet Bilim Akademisi, açıklanmamış yöntemlerle ilgili sunumları yasaklayan bir kural uyarınca makaleyi reddetti. Niépce Fransa’ya dönmeden önce, makalesini ve örnekleri Bauer’e verdi. Niépce, 1833 yılında geçirdiği felç sonucu aniden vefat etti.
+
+### 🔎 Yeniden Ortaya Çıkış
+
+Tarihçiler Helmut Gernsheim ve eşi Alison Gernsheim, 1952 yılında bu fotoğrafı bulup gün ışığına çıkardılar ve Niépce’in fotoğrafçılığın mucidi olduğu iddiasını güçlendirdiler. Kodak Araştırma Laboratuvarı’ndaki bir uzmana, fotoğrafın modern bir kopyasını hazırlattılar. Yine de, asıl plaka incelendiğinde görülebilen her şeyin yeterli bir temsilini ortaya çıkarmak son derece zor oldu.
+
+Helmut Gernsheim, görüntüyü temizlemek ve sahneyi daha anlaşılır hale getirmek için kopya baskılardan birini yoğun bir şekilde rötuşladı ve 1970’lerin sonlarına kadar yalnızca ɡünümüze kadar ɡelen bu iyileştirilmiş versiyonun yayınlanmasına izin verdi. 1952’deki kopyalama işleminden sonra bir noktada plakanın şeklinin bozulduğu ve üç köşesinin yakınında çıkıntılar oluştuğu ortaya çıktı; bu da ışığın, söz konusu alanlarda ve görüntünün genelinde görünürlüğü engelleyecek şekilde yansımasına neden oldu.
 
 **Maddenin ana başlıkları:** Tarihçe · Yeniden Ortaya Çıkış · Bilimsel analiz ve koruma
 
@@ -133,4 +161,5 @@ Karanlık oda, fotoğraf filmini işlemek, baskı yapmak ve diğer ilgili işlem
 - [Lisansüstü ve Akademik Kariyer — Lisansüstü Görsel Kültür Kuramı, Fotoğraf Felsefesi ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Arşivsel Baskı Standartları, Renk Akreditasyonları ve Küratöryel Kariyer](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

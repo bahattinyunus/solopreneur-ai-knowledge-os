@@ -2,7 +2,7 @@
 
 # 🧩 Deniz Ulaştırma İşletme Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -86,6 +86,16 @@ A nautical chart or hydrographic chart is a graphic representation of a sea regi
 
 of the Earth's magnetic field, and human-made structures such as harbours, buildings, and bridges. Nautical charts are essential tools for marine navigation; many countries require vessels, especially commercial ships, to carry them. Nautical charting may take the form of charts printed on paper (raster navigational charts) or computerized electronic navigational charts. Recent technologies have made available paper charts which are printed "on demand" with cartographic data that has been downloaded to the commercial printing company as recently as the night before printing. With each daily download, critical data such as Local Notices to Mariners are added to the on-demand chart files so that these charts are up to date at the time of printing.
 
+### 🔎 Data sources
+
+Nautical charts are based on hydrographic surveys and bathymetric surveys. As surveying is laborious and time-consuming, hydrographic data for many areas of sea may be dated and are sometimes unreliable. Depths are measured in a variety of ways. Historically the sounding line was used. In modern times, echo sounding is used for measuring the seabed in the open sea. When measuring the safe depth of water over an entire obstruction, such as a shipwreck, the minimum depth is checked by sweeping the area with a length of horizontal wire. All depths on charts is measured with respect to a datum/reference level. This ensures that difficult to find projections, such as masts, do not present a danger to vessels navigating over the obstruction.
+
+### 🔎 Publication
+
+Nautical charts are issued by power of the national hydrographic offices in many countries. These charts are considered "official" in contrast to those made by commercial publishers. Many hydrographic offices provide regular, sometimes weekly, manual updates of their charts through their sales agents. Individual hydrographic offices produce national chart series and international chart series. Coordinated by the International Hydrographic Organization, the international chart series is a worldwide system of charts ("INT" chart series), which is being developed with the goal of unifying as many chart systems as possible.
+
+There are also commercially published charts, some of which may carry additional information of particular interest, e.g. for yacht skippers.
+
 **Maddenin ana başlıkları:** Data sources · Publication · Chart correction · Map projection, positions, and bearings · Electronic and paper charts · Details on a nautical chart
 
 **Komşu kavramlar:**
@@ -151,4 +161,5 @@ Limanların yerel ekolojiler ve su yolları üzerinde, en önemlisi de su kalite
 - [Lisansüstü ve Akademik Kariyer — Deniz Ulaştırma İşletme Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Deniz Ulaştırma İşletme Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

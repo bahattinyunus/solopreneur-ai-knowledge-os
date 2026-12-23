@@ -2,7 +2,7 @@
 
 # 🧩 Tarla Bitkileri — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -45,6 +45,12 @@ Değişik araştırmacıların yaptıkları araştırmaların ışığında buğ
 
 Karasal iklimi tercih eder. Buğday; un, yem üretilmesinde kullanılan temel bir besin maddesidir. Kabuğu ayrılabileceği gibi kabuğu ile de öğütülebilir. Buğday aynı zamanda çiftlik hayvanları için bir yem maddesi olarak da yetiştirilmektedir. Hasattan sonra atık ürün olarak saman balyası çıkar. Enerji miktarı 1.18'dir.
 
+### 🔎 Sınıflandırma
+
+Sınıflandırmada ilk ele alınan bitki buğdaydır. Sınıflandırmada önce başak özellikleri dikkate alınmıştır. Kılçıklılık, kılçıksızlık, kavuz rengi, dane rengi ele alınan ilk kriterler olmuştur. Daha sonraları başak sıklığı buğdayların sınıflandırılmasında rol oynamıştır. Rusya taksonomistleri buğdayları sınıflandırmak için ekotipler ve biyotipler üzerinde durmuşlardır. Ekotip ve biyotiplerin sınıflandırılması morfolojik karakterlere göre olmuştur. Stoloji alanındaki ilerlemeler sonucu, buğdayların sınıflandırılması kromozom sayılarına göre yapılmaya başlamıştır. Kromozom sayıları sonucu buğdayların genom sayıları ve genom formülleri üzerinde durulmuştur. Kromozom sayıları ve genom formüllerine göre yapılan sınıflandırmalarda buğdaylar üç gruba ayrılır:
+
+Tetraploid grup (AABB) = makarnalık buğdaylar grubu
+
 **Maddenin ana başlıkları:** Sınıflandırma · Taksonomi · Buğday üretimi
 
 **Komşu kavramlar:**
@@ -71,6 +77,16 @@ Mısırda lisin ve triptofan proteinin biyolojik değeri de aminoasitlerin limit
 
 Mısırın kökeni bilim insanları tarafından uzun zamandır tartışılan bir konudur. İsviçreli botanikçi Augustin Pyramus de Candolle bu konu üzerinde ayrıntılı çalışma yapan ilk bilim insanlarından biridir. Candeolle tarafından ortaya atılan, mısırın Amerika kökenli olması fikri bilim insanları tarafından kabul edilmiştir ve Edward Enfield'in 1866'da yayınlanmış olan Indian Corn: Its Value, Culture, and Uses kitabında mısırın kökeninin kesinleştiği ele alınmıştır. Yine de 20. yüzyıl boyunca tartışmalar devam etmiştir.
 
+### 🔎 Etimoloji
+
+1600 yıllarında Suriye yoluyla Mısır'dan İstanbul'a "Mısır buğdayı" ya da "Mısır darısı" adıyla gelmiştir. Zaman içinde de kısaltılarak (dil biliminde ellipse adı verilen olay) mısır adını almıştır. Ayrıca Anadolu'da mısır en çok Doğu Karadeniz bölgesinde ekildiğinden ve Karadeniz bölgesine mısırı Laz denizciler yaydığından dolayı mısıra "Laz otu" ya da kısaca "lazut/lazot" da deniyordu. Bununla beraber günümüzde bu tabir kullanılmamaktadır. Mısır, Avrupa'ya Osmanlı'dan yayıldığı için birçok Avrupa dilinde mısır "Türk buğdayı" olarak isimlendirilmişti. Orta Asya Türkleri ise mısıra benzeyen bir bitkiyi cugan adıyla tanımlıyordu.
+
+### 🔎 Kökeni
+
+Mısırın kökeni bilim insanları tarafından uzun zamandır tartışılan bir konudur. İsviçreli botanikçi Augustin Pyramus de Candolle bu konu üzerinde ayrıntılı çalışma yapan ilk bilim insanlarından biridir. Candeolle tarafından ortaya atılan, mısırın Amerika kökenli olması fikri bilim insanları tarafından kabul edilmiştir ve Edward Enfield'in 1866'da yayınlanmış olan Indian Corn: Its Value, Culture, and Uses kitabında mısırın kökeninin kesinleştiği ele alınmıştır. Yine de 20. yüzyıl boyunca tartışmalar devam etmiştir.
+
+Çin'de bulunan bir mısır çeşidinde daha önce bilinmeyen bir endosperm türü keşfedilmesinin ardından Guy N. Collins, mısırın Kristof Kolomb'dan önce, Asya'da bilinen bir bitki olmuş olabileceği öne sürülmüştür. Assam mısırları üzerine C.R Anderson ve Edgar Stonor tarafından 1949 yılında benzer bir çalışma yapılmıştır.
+
 **Maddenin ana başlıkları:** Etimoloji · Kökeni · Alt türler
 
 **Komşu kavramlar:**
@@ -95,6 +111,14 @@ Bazı bitki türleri uzun yıllar arka arkaya aynı tarlaya ekildiğinde verimle
 
 İnsanoğlu tarıma yeni başladığı zamanlarda, bir tarla her yıl ekilir, alınabilecek ürün alınır, en son verim iyice düşünce tarla terk edilirdi. Yeni tarlanın önce bitki örtüsü yakılır, sonra ekilir, birkaç yıl sonra burası da terk edilirdi. Bu ilkel yöntem, ekim nöbetinin başlangıcıdır. 1850 yılından sonra fiğ, yonca korunga ve üçgül tahıllar ile ekim nöbetine alınmaya başlanmıştır. Bu uygulamadan önce nadas, verim için zorunlu bir uygulama idi. Baklagillerin münavebeye alınması ile her yıl ürün alınmış, suyun bulunduğu, vejetasyon süresinin 300 günden fazla yerlerde yılda dört ürün alınabilmiştir.
 
+### 🔎 Kavramlar
+
+Bazı bitki türleri uzun yıllar arka arkaya aynı tarlaya ekildiğinde verimlerinde büyük düşüş gözlenir. Bu tür bitkilere (pancar, keten, yulaf, kolza, bezelye, haşhaş, ayçiçeği) kendine katlanmaz bitkiler denir. Bazı bitkiler ise (mısır, soya fasulyesi, bakla, çeltik, kenevir, tütün) tarlaya sürekli ekilseler de verim kaybı ciddi değildir, bunlara ise kendine katlanır bitkiler adı verilir. Kendine katlanmayan bitkinin aynı tarlaya yeniden ekilmesi için gereken zamana ekim molası, ekim nöbetinde ilk ekilen bitkiye ön bitki, sonra ekilene müteakip bitki, adı verilir. Kendine katlanmaz bazı bitkiler ve ekim molaları şöyledir; keten (6 yıl), yonca (5 yıl), pancar (4-5 yıl), yulaf (3-4 yıl), bezelye (4 yıl), turp (3 yıl), kolza (3 yıl), ayçiçeği (3-5 yıl), haşhaş (2-3 yıl), patates, lahana, soğan (3-4 yıl).
+
+### 🔎 Tarihi
+
+İnsanoğlu tarıma yeni başladığı zamanlarda, bir tarla her yıl ekilir, alınabilecek ürün alınır, en son verim iyice düşünce tarla terk edilirdi. Yeni tarlanın önce bitki örtüsü yakılır, sonra ekilir, birkaç yıl sonra burası da terk edilirdi. Bu ilkel yöntem, ekim nöbetinin başlangıcıdır. 1850 yılından sonra fiğ, yonca korunga ve üçgül tahıllar ile ekim nöbetine alınmaya başlanmıştır. Bu uygulamadan önce nadas, verim için zorunlu bir uygulama idi. Baklagillerin münavebeye alınması ile her yıl ürün alınmış, suyun bulunduğu, vejetasyon süresinin 300 günden fazla yerlerde yılda dört ürün alınabilmiştir. Nadas, yağışın belli değerin altında olduğu yerlerde günümüzde de hala ekim nöbetinin içerisinde değerlendirilmektedir.
+
 **Maddenin ana başlıkları:** Kavramlar · Tarihi · Gerekçeler · Faydaları · Örnek uygulamalar
 
 **Komşu kavramlar:**
@@ -110,6 +134,16 @@ Bazı bitki türleri uzun yıllar arka arkaya aynı tarlaya ekildiğinde verimle
 ![Tarla tarımı](../../assets/lessons/agronomy.webp)
 
 Tarla tarımı, gıda, yakıt, elyaf ve arazi ıslahı için bitkiler üreten ve kullanan bilim ve teknolojidir. Tarımsal araştırma, bitki genetiği, bitki fizyolojisi, meteoroloji ve toprak bilimleri alanlarındaki çalışmaları kapsıyor. Biyoloji, kimya, ekonomi, ekoloji, yer bilimi ve genetik gibi bilimler kombinasyonunun uygulanmasıdır. Günümüzde tarımsal araştırmacılar, gıda üretmek, daha sağlıklı yemekler hazırlamak, tarımın çevresel etkilerini yönetmek ve bitkilerden enerji çıkarmak da dahil olmak üzere pek çok konuda çalışıyorlar. Çoğu zaman ekin dönüşü, sulama ve drenaj, bitki ıslahı, bitki fizyolojisi, toprak sınıflandırması, toprak verimliliği, yabancı ot kontrolü, böcek kontrolü gibi alanlarda uzmanlaşmışlardır.
+
+### 🔎 Bitki ıslahı
+
+Bu agronomi alanı, bitkilerin çeşitli koşullar altında en iyi şekilde yetiştirilmesini içerir. Bitki ıslahı, mahsul verimi, mısır, soya fasulyesi ve buğday da dahil olmak üzere çok sayıda bitkinin besin değeri geliştirildi. Aynı zamanda yeni bitki türlerinin geliştirilmesine de yol açtı. Örneğin, tritikale adı verilen hibrit bir tane, melez ve buğday ile melezleştirilerek üretildi. Tritikale, çavdar veya buğdaydan daha fazla kullanılabilir protein içeriyor. Tarımsal araştırma, meyve ve sebze üretim araştırmalarında da yardımcı olmuştur.
+
+### 🔎 Biyoteknoloji
+
+Agronomistler, istenen özelliklerin gelişimini hızlandırmak için biyoteknolojiyi kullanmaktadırlar. Biyoteknoloji, genellikle geliştirilen yeni ürün çeşitlerinin arazide test edilmesini gerektiren bir laboratuvar faaliyetidir.
+
+Mahsul veriminin arttırılmasına ek olarak tarımsal biyoteknoloji, gıda dışı yeni kullanımlar için giderek daha fazla uygulanmaktadır. Örneğin, yağlı tohum halihazırda margarin ve diğer gıda yağları için kullanılmaktadır, ancak deterjan, ikame yakıt ve petrokimya için yağ asidi üretmek üzere modifiye edilebilir.
 
 **Maddenin ana başlıkları:** Bitki ıslahı · Biyoteknoloji · Toprak Bilimi · Tarım Ekolojisi · Teorik modelleme
 
@@ -151,4 +185,5 @@ Tarla tarımı, gıda, yakıt, elyaf ve arazi ıslahı için bitkiler üreten ve
 - [Lisansüstü ve Akademik Kariyer — Tarla Bitkileri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Tarla Bitkileri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

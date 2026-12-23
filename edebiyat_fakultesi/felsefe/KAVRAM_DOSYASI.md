@@ -2,7 +2,7 @@
 
 # 🧩 Felsefe — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,18 @@ Tarihe bakıldığında felsefenin; fizik, psikoloji, dilbilim gibi günümüzde
 
 Günümüzde akademik felsefesinin ana dalları arasında; varlığın ve gerçekliğin doğasını en temel seviyede inceleyen metafizik, bilginin ve inancın doğasını inceleyen epistemoloji, ahlakı inceleyen etik ve doğru akıl yürütmenin kurallarını inceleyen mantık bulunur. Felsefenin diğer başlıca alt dallarına; bilim felsefesi, din felsefesi, dil felsefesi, estetik, siyaset felsefesi ve zihin felsefesi örnek gösterilebilir.
 
+### 🔎 Etimolojisi
+
+Felsefe sözcüğü Türkçeye; Arapça "Rumi bilgelik geleneği" anlamına gelen falsafa (فلسفة) sözcüğünden geçmiştir. Arapçaya ise Eski Yunancadaki "bilgelik sevgisi" anlamına gelen philosophía (φίλος, phílos: "sevmek"; ve σοφία, sophía: "bilgelik") sözcüğünden geçmiştir. Bu sözcük ise Eski Yunanca "bilgeliği seven" anlamına gelen philósophos (φίλος, phílos: "sevmek"; ve σοφός, sophós: "bilge") sözcüğünden türemiştir. Philosophía sözcüğünü "hikmet arayışı" olarak çeviren kaynaklar da bulunmaktadır.
+
+Kendine filozof diyen ilk kişinin Pisagor (MÖ y. 570 - y. 495) olduğu kabul edilmektedir. Bu bilginin kaynağı, Herakleides Pontikos'tur. Herakleides Pontikos'un güvenilir bir kaynak olmadığını, filozof sözcüğünü ilk kullanan kişinin Efesli Herakleitos olduğunu öne sürenler de bulunmaktadır.
+
+### 🔎 Tarihçe
+
+Tarihteki çoğu okuryazar toplum, "nasıl iyi bir yaşam sürebilirim?", "gerçeklik nedir?", "nasıl doğruyu bilebilirim?" gibi, felsefenin konusu dâhilinde olan pek çok sorunun arayışı içinde olmuştur. Bu durum farklı coğrafyalarda felsefenin ortaya çıkmasına neden olmuş, bir dünya felsefe tarihinden söz edilmesini olanaklı kılmıştır.
+
+Batı felsefesi, Batı dünyasındaki felsefe geleneğidir. Tarihi MÖ 6. yüzyılda Milet'te yaşamış Thales'e kadar uzanır. Batı felsefesi tarihi; Yunan-Roma kültürünün hakim olduğu Antik Çağ felsefesi, Hristiyanlığın hakim olduğu Orta Çağ felsefesi ve Modern felsefe şeklinde kabaca üç döneme ayrılabilir.
+
 **Maddenin ana başlıkları:** Etimolojisi · Tarihçe · Dalları · Profesyonel felsefe
 
 **Komşu kavramlar:**
@@ -74,6 +86,22 @@ Eskiler ekolü adlı freskte ilk olarak göze çarpan, eğilmiş bir vaziyette g
 
 Rönesansın sanatçıları, sanatları, edebi birikimi ve pozitif bilimleri restore etme çalışmalarında onların bakış açılarına göre antik Yunan şehirlerinin
 
+### 🔎 Eserin içeriği
+
+Raffaello, ilk çağın anıtsal mimarisi içinde bir yanda idealist Platon’u öte yanda realist Aristo’yu resimlemiştir. Felsefi inançlarına paralel olarak Platon göğü, Aristo yeri gösterir. Ayrıca resimde Öklid’den, Diyojen’e kadar pek çok ilk çağ filozofu ve matematikçisi de yer almıştır. Mekâna yerleştirilen ana figürlerden olan Platon ve Aristo’nun etrafında bulunan diğer filozof ve bilim adamlarıyla kalabalık bir görünüm izlenmektedir. Platon figürü için uzun sakallarıyla Leonardo da Vinci, ön plandaki basamaklardan birinde kolunu mermer bir bloğa dayayarak oturmuş matematikçi Herakleitos için ise Michelangelo modellik yapmıştır. Raffaello'nun kendisi ise basamakların altında en sağda resmin dışına bakmaktadır.
+
+### 🔎 Raffaello'nun eseri
+
+Raffaello "Atina ekolü" ismi verilen freskinde sıklıkla Antik Yunan'ı kendine rehber edinen iki adet kimliğe sahip çok sayıda kişilik yerleştirmiştir. Bu sayede merkezde duran yaşlı adam aynı anda hem Platon hem de Ressam olan Leonardo Da Vinci'dir.
+
+Eskiler ekolü adlı freskte ilk olarak göze çarpan, eğilmiş bir vaziyette geometrik figürler çizen kişi aynı zamanda hem Yunan matematikçi Eukleides hem de kendisinin arkadaşı olan mimar Bramante'dir.
+
+Rönesansın sanatçıları, sanatları, edebi birikimi ve pozitif bilimleri restore etme çalışmalarında onların bakış açılarına göre antik Yunan şehirlerinin
+
+tanıtmak bakımından en iyi olduğu "düşüncenin altın çağı"na başvurmaktadır. Bu fresk günümüzde Vatikan'da Stanza della Segnatura'da bulunmaktadır.
+
+Resimdeki, Platon ve Aristo gibi, bazı filozofların kimlikleri bellidir. Bunun ötesinde, Raffaello figürlerinin kimlikleri her zaman varsayımsaldır.
+
 **Maddenin ana başlıkları:** Eserin içeriği · Raffaello'nun eseri[2] · Freskte bulunan figürlerin felsefi açıdan yorumlanması · Düşünürlerin Raffaello'nun freskini yorumlaması
 
 **Komşu kavramlar:**
@@ -97,6 +125,24 @@ Platon veya Eflatun (Yunanca: Πλάτων Plátōn; MÖ 428/427 veya 424/423 �
 Dünyada üniversite düzeyindeki ilk kurumlardan biri olan (ve bu kurumlara günümüzdeki adını veren) Akademi'nin kurucusu olan ve düşünce tarihinde bir dönüm noktası teşkil eden Platon, felsefe ve bilim tarihindeki pek çok tartışmanın temellerini atmış, Hristiyanlık ve İslam gibi pek çok dini de derinden etkilemiştir. Hocası Sokrates ve öğrencisi Aristoteles ile birlikte felsefe tarihinin en etkili isimlerinden biridir. İddialarının büyük bir kısmı bugün hâlâ önemini korumakta, tartışılmakta ve çoğu düşünceye katkıda bulunmaktadır. İngiliz matematikçi ve filozof Alfred North Whitehead "Avrupa felsefe geleneğiyle ilgili yapılabilecek en güvenilir genel nitelendirme, Platon'a ait bir dizi dipnottan oluştuğudur.", demiştir.
 
 Çağdaşlarının aksine, eserlerinin tahminen hepsi günümüze kalabilmiş olan Platon genellikle kendi çevresinden (ya da kendi için önemli) karakterlerden oluşan, belirli bir mekanda ve zamanda geçen, bir konu etrafında insanların tartıştığı ve birbirlerine karşı argümanlar vererek iddialarını çürütmeye veya ispatlamaya çalıştığı, çeşitli şakalar ve göndermeler de içeren, tiyatro metinlerine oldukça yakın kurgusal diyaloglar yazmıştır. Çoğunun ana karakteri Sokrates olan bu diyaloglar uzunluk, konu ve işleniş açısından büyük farklılıklar göstermektedir.
+
+### 🔎 Hayatı
+
+Platon'un hayatıyla ilgili hemen hemen hiç kaynak bulunmamaktadır ve hakkındaki pek çok rivayet milattan sonra 3. yüzyılda (yani Platon öldükten 5 yüzyıl sonra) pek çok filozofun biyografisini yazan Diogenes Laertios'a dayanmaktadır. Diogenes Laertios, Platon'un asıl isminin dedesinin adı olan Aristokles olduğunu, Platon'un iyi bir güreşçi olduğunu, "geniş" anlamına gelen Platon isminin güreş hocasının taktığını, göğsü, omuzları, çenesi ya da alnı geniş olduğunu için taktığı bir lakap olduğunu aktarmaktadır. Milattan sonra birinci yüzyılda yaşamış olan Seneca ise Platon'un göğsünün geniş olduğu için ona bu lakabın verildiğini söylemektedir.
+
+Diogenes Laertios Platon'un doğum tarihini kendi tahminlerine göre 428/7 yıllarına yerleştirmiştir ancak günümüzde Platon'un Yedinci Mektup'undan yola çıkarak 424/3'te doğmuş olması gerektiği düşünülmektedir.
+
+### 🔎 Eserleri
+
+Platon'un eserleri kronolojik olarak üç gruba ayrılabilir:
+
+İlk: Sokrates'in Savunması, Kharmides, Kriton, Euthyphro, Gorgias, Hippias (minor), Hippias (major), Ion, Laches, Lysis, Protagoras
+
+Orta: Kratylos, Euthydemus, Meno, Parmenides, Phaidon, Phaidros, Devlet, Symposion (Şölen), Theaitetos
+
+Son: Kritias, Sofist, Devlet Adamı, Timaios, Philebos, Yasalar
+
+Fakat aslında bu ayrımı yapabilmemizi sağlayan olgular yalnızca dil bilimcilerin Platon'un dil kullanımındaki ortak özelliklere bakarak yaptığı çıkarımlar ve eserlerin içeriklerindeki değişimlere ve gelişimlere dair yorumlamalardır. Bazıları ilk ve orta dönem arasında bir geçiş dönemi de görmektedir. Kimileri ise böyle bir ayrımı yapmaya çalışmayı reddetmekte, Platon'un eserlerinin bir bütün olarak görülmesi gerektiğini savunmaktadır.
 
 **Maddenin ana başlıkları:** Hayatı · Eserleri · İdealar Teorisi · Ruh · Politika, Etik ve Estetik · Varlık, Metafizik, Bilgi
 
@@ -123,6 +169,24 @@ Aşkın idealizm doktrininde Kant, uzay ve zamanın tüm deneyimi yapılandıran
 Kendi içlerinde oldukları şekliyle "şeylerin" doğası bizim için bilinemez iddiasını ortaya atmıştır. Felsefi şüphecilik doktrinine karşı koyma girişimi kapsamında en tanınmış eseri olan Saf Aklın Eleştirisi'ni (1781/1787) yazmıştır. Kant, deneyim nesnelerinin bizim uzamsal ve zamansal sezgi biçimlerimize ve anlayışımızın kategorilerine uygun olduğunu düşünme önerisi ile Kopernik Devrimi arasında bir paralellik kurmuş, böylece bu nesneler hakkında "a priori" bir bilgiye sahip olduğumuzu varsaymıştır.
 
 Kant, aklın ahlakın kaynağı olduğuna ve estetiğin tarafsız bir yargılama yetisinden doğduğuna inanıyordu. Kant'ın dinî görüşleri, onun ahlak teorisiyle derinden bağlantılıydı. Bununla birlikte, Kant'ın dinî teorilerinin kesinlikleri hâlâ tartışılmaktadır. Devletler arasında ebedi bir barışın evrensel demokrasi ve uluslararası işbirliği yoluyla sağlanabileceğini umuyordu. Bununla birlikte, uluslararası itibarı, hayatının son on yılında bu görüşlerini değiştirmiş olsa bile, kariyerinin büyük bir bölümünde bilimsel ırkçılığı savunması nedeniyle lekelidir.
+
+### 🔎 Yaşamı
+
+Üniversite kayıtlarında adı "Emanuel Kandt" olarak geçen filozof, 22 Nisan 1724 tarihinde bir daha sınırlarından çıkmayacağı Königsberg'de dünyaya gelmiştir. Üniversite yıllarında adını Kitab-ı Mukaddes'te geçtiği biçimde Immanuel olarak düzelttirmiştir. Nürnbergli bir saracın kızı olan annesi Anna Regina Dorothea Reuter (1697-1737), oldukça dindar ve otoriter bir ev kadınıdır. Kant henüz 14 yaşındayken ölmüştür. Klaipėda kentinden göçen ve İskoç asıllı olduğu Kant tarafından ifade edilen babası Johann Georg'un (1683-1746) mesleği de saraçlıktır.
+
+Kant'ın ailesi pietizm inancına bağlı dindar ve disiplinli bir ailedir. Kant soyadının Kantvainiai (Almanca: Kantwaggen) köyünden almış olması olasıdır. Kant ailenin dokuz çocuğunun dördüncüsüdür, kardeşlerinden üçü yetişkinliğe erişemeden ölmüştür.
+
+### 🔎 Felsefesi
+
+Başlık olarak; epistemoloji, eleştiricilik, analitik ve sentetik yargılar, aşkın felsefe, duyulur-düşünülür dünya ayrımı, ahlak, irade, metafizik, yargı yetisinin eleştirisi, din ve tarih felsefesi üzerine çalışmaları bulunmaktadır.
+
+Çağdaş felsefenin gelişim seyrine uygun olarak bilgi kuramını ön plana çıkarmıştır. Kant'ın gözünde bilim, liderleri kesin olan ve yöntemleri, ancak Hume'unki gibi felsefi bir kuşkuculuk benimsendiği zaman sorgulanabilen evrensel bir disiplindir. Bilim yansızdır ve nesneldir.
+
+O, felsefedeki ilk ve temel misyonunun bilimi temellendirmek, daha sonra da ahlakın ve dinin rasyonelliğini savunmak olduğuna inanmıştır.
+
+Kant, öğretisiyle bilimsel bilginin olanaklı olduğunu göstererek, Newton fiziğini temellendirir.
+
+Analitik yargılar, yüklemi öznesinde bir şekilde veya zımnen içerilen ve özne konumunda bulunan terimin çözümlenmesiyle elde edilen yargılardır.
 
 **Maddenin ana başlıkları:** Yaşamı · Felsefesi · Estetiği · Başlıca eserleri · Türkçede Kant
 
@@ -164,4 +228,5 @@ Kant, aklın ahlakın kaynağı olduğuna ve estetiğin tarafsız bir yargılama
 - [Lisansüstü ve Akademik Kariyer — Lisansüstü Felsefe Literatürü, Kavramsal Metodoloji ve Akademik Kariyer](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Felsefe İçin Küresel Etik Standartlar, Yönetişim ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

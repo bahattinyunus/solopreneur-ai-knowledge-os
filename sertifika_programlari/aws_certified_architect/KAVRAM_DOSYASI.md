@@ -2,7 +2,7 @@
 
 # 🧩 AWS Certified Architect — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,20 @@ Bulut bilişim (İngilizce: cloud computing), bilgisayarlar ve diğer cihazlar i
 Bulut sözcüğü dosyaların sağlandığı konumu işaret etmektedir. Klasik bir algı olarak işlemleme ve saklama konumlarının aynı aygıtta bulunması durumu klişeleşmiştir. Ancak saklama boyutu bulutlara yani saklama ve altyapı hizmeti barındıran hizmetlere doğru kaymaktadır. Bu gidişin ilk öncü uygulamaları, İnternet sağlayıcıları tarafından, yedekleme amacıyla sunulan bulutlardır. Örneğin, Türkiye'de hizmet veren bir İnternet sağlayıcısı olan TTNET; TTNET Bulutu adlı hizmetle Türkiye piyasasına girmiştir. Google gibi uluslararası bilişim şirketleri ise; Google Drive gibi çevrimiçi bilgi işleme özelliği sunan uygulamalar geliştirmiştir. Ayrıca; Microsoft ve Intel gibi büyük teknoloji firmaları da; bu teknolojiyi bilişim tüketicisine sunmuştur.
 
 Bilgisayar kuramcıları tarafından İnternet'in geleceğinin bulut bilişimden geçtiği iddia edilmektedir. Buna göre gelecekte, bilgisayar hard disklerinin yerine çevrimiçi bulutların kullanılacağı ön görüsü hakimdir. Bu bilişim aygıtlarında herhangi bir altyapı hazırlamadan, tamamen çevrimiçi ağ vasıtasıyla işlevsel uygulamalara ulaşmak anlamına gelmektedir.
+
+### 🔎 Genel değerlendirme
+
+Bulut bilişim, kullanıcıların yerel konumlarında; herhangi bir işlem, yazılım, veri erişimi veya servis altyapısı gerekmeksizin; alınacak hizmetin sağlanabilmesini konu alan bilişim servisidir. Bu hizmetin kullanım kuramlaması elektrik dağıtıcılarıyla paralellik göstermekte, böylece kullanıcılar diledikleri hizmetten kendi aygıtlarında herhangi bir altyapı oluşturmadan yararlanabilmektedir.
+
+Bu kuram bilişim teknolojilerindeki sürekli bir gerekliliğin yerini doldurmuştur. Bilişim ürünlerinin yazılım boyutlarındaki artışlar dikkate alınırsa: yeni altyapı ve yeni personel eğitimleri gibi faktörlerin ortadan kalkmasını sağlayan bu sistem, abonelik veya birim başı ödeme mantığıyla; İnternette gerçek zamanlı işlem yapabilme yeteneğinin sınırlarını genişletmiştir.
+
+### 🔎 Tarihçe
+
+Türkçe “bulut bilişim” olarak kullanılan “cloud computing” teriminin kaynağı tam olarak belli değildir, fakat bilişim ve iletişim sistemlerinin diyagramlarındaki ağları belirtmek için kullanılan bulutvari çizimlerden türetilmiş gibi gözükmektedir. Bulut sembolü 1994 yılına gelene kadar İnternet'i sembolize etmekteydi.
+
+Bulut sözcüğü İnternet için kullanılan bir metafor idi, telefon şemalarında bir ağı belirtmekte olan bulutvari şeklin standartlaşmış kullanımını esas almıştı ve sonraları bilgisayar ağ diyagramlarında İnternet'e ait temel altyapının bir gösterimi olarak kullanıldı.
+
+1990'larda önceden noktadan noktaya özel veri devreleri sağlayan telekomünikasyon şirketleri, artık daha iyi hizmet kalitesine ve daha az masrafa sahip olan Sanal Özel Ağ hizmetlerini sağlamaya başladılar.
 
 **Maddenin ana başlıkları:** Genel değerlendirme · Tarihçe · Benzer sistemler ve kavramlar · Özellikler · Hizmet modelleri · Bulut istemcileri · Yerleştirme modelleri · Mimari
 
@@ -87,6 +101,18 @@ Veri merkezi (İngilizce: data center), bilgisayar sistemleri ile telekomünikas
 
 Veri merkezlerinde işlenen ve saklanan verinin önem derecesine göre elektrik, mekanik, güvenlik sistemleri değişmektedir. Genel olarak düşünüldüğünde veri merkezleri; yedek güç kaynakları, yedek veri iletişim bağlantıları, merkez içerisinde bulunan sistemlerin soğutulması için kullanılan iklimlendirme sistemleri, yangın söndürme sistemleri ve dış ortamdan gelebilecek tehlikelere karşı verinin güvenlik derecesine göre güvenlik sistemlerini bulundururlar.
 
+### 🔎 Tarihçe
+
+Veri merkezinin geçmişi bilgisayar endüstrisinin ilk çağlarındaki büyük bilgisayar odalarına dayanmaktadır. Veri Merkezleri gibi ilk bilgisayar sistemlerinin işletimi ve bakımı oldukça zordu ve çalışması için özel bir ortam gerekiyordu. İlk bilgisayarlar birçok ekipmanın çok sayıda kablo ile birbirine bağlanması ile oluşmuştu. Çok sayıda ekipmanın birbirine bağlanması çeşitli prosedür ve yöntemleri mecbur kıldı. Örneğin veri merkezlerinde de kullanılan ekipmanların monte edildiği standart raflar, yükseltilmiş zemin, kablo tavaları ilk bilgisayar sistemlerinde de kullanılıyordu. Tek bir ana bilgisayar çok büyük miktarda güce gereksinim duyardı ve aşırı ısınmaması için soğutulması gerekirdi. Güvenlik çok önemliydi çünkü oldukça pahalı olan bu bilgisayarlar askeri amaçlı kullanılmaktaydı.
+
+### 🔎 Veri Merkezi için Gereklilikler
+
+Akredite olmuş profesyonel kuruluşlardan bir tanesi olan Telecommunucations Industry Association18 Ekim 2012 tarihinde Wayback Machine sitesinde arşivlendi. yayınladığı standartlar ile veri merkezi tasarımı için gereklilikleri belirlemiştir.
+
+Veri merkezleri; kritik bilgi işleme kaynaklarının kontrol altında tutulan bir ortamda yönetmeyi sağlar. Günümüzün iş dünyasında süreklilik, yerel veritabanlarını merkezi veritabanında birleştirme ve kaynakların merkezi yönetimi büyük önem taşımaktadır. Bu özellikleri haiz veri merkezleri, günümüz iş dünyası için vazgeçilmez bir ihtiyaçtır.
+
+Telecommunucations Industry Association yayınladığı TIA-942 Telecommunications Infrastructure Standard for Data Centers16 Mayıs 2012 tarihinde Wayback Machine sitesinde arşivlendi., veri merkezlerinin telekomünikasyon altyapısı ve sunucu odaları için minumum gereksinimleri belirlemiştir.
+
 **Maddenin ana başlıkları:** Tarihçe · Veri Merkezi için Gereklilikler · Ağ Bağımsız Veri Merkezleri · Veri Merkezi Kullanılabilirlik Seviyeleri · Tasarımda Değerlendirilmesi Gereken Konular · Enerji Kullanımı · Ağ Altyapısı · Veri Merkezi Altyapı Yönetimi
 
 **Komşu kavramlar:**
@@ -112,6 +138,12 @@ Tek bileşen kullanmak yerine, yük dengeleme ile birden fazla bileşen kullanı
 Yük dengeleme genellikle adanmış bir yazılım ya da donanım aygıtı (DNS, Multilayer switch vb.) kullanılarak sağlanır.
 
 Yük dengeleme genellikle bilgisayar grupları (computer cluster) arasındaki iç iletişimi sağlamak amacıyla kullanılır.
+
+### 🔎 İnternet servisleri
+
+Yük dengelemenin en genel kullanım alanı sunucu çiftliği olarak bilinen, birçok sunucu kullanarak bir tane internet servisi sağlamaktır. Bu internet servisi genellikle popüler web siteleri, yüksek bant genişliğine sahip dosya aktarım iletişim kuralı siteleri, NNTP sunucusu, DNS sunucusu, mali işlemler gibi çalışması kritik uygulamalardır.
+
+Yük dengeleyici genellikle bir yazılımdır. İstemcilerle iletişime geçer ve gelen isteği cevap vermesi için herhangi bir zamanlama algoritması kullanarak seçtiği arka uç sunucusuna iletir. Sanal ip adrese (VIPs) sahiptir. Bu yöntemde istemciler arka uç sunucularla direkt iletişime geçmediği için ağ yapısı ve diğer portlar üzerinde koşan bağımsız servisler üzerine gelebilecek saldırılar engellenir.
 
 **Maddenin ana başlıkları:** İnternet servisleri
 
@@ -148,4 +180,5 @@ Yük dengeleme genellikle bilgisayar grupları (computer cluster) arasındaki i�
 - [Lisansüstü ve Akademik Kariyer — Dağıtık Bulut Sistemleri Literatürü, Konsensüs ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — AWS Sertifikasyon Yol Haritası, Kurumsal Uyum ve Kariyer Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

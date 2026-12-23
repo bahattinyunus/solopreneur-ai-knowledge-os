@@ -2,7 +2,7 @@
 
 # 🧩 Uçak Teknolojisi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,18 @@ The maintenance of aircraft is highly regulated, in order to ensure safe and cor
 Major airworthiness regulatory authorities include the US Federal Aviation Administration (FAA), European Union Aviation Safety Agency (EASA), Civil Aviation Safety Authority (CASA) from Australia, Civil Aviation Administration of China (CAAC), Directorate General Of Civil Aviation (DGCA) of India.
 
 Aircraft maintenance in civil aviation generally organized using a maintenance checks or blocks, which are packages of maintenance tasks that have to be done on an aircraft after a certain amount of time or usage. Packages are constructed by dividing the maintenance tasks into convenient, bite-size chunks to minimize the time the aircraft is out of service, to harmonise the maintenance workload level, and to maximize the use of maintenance facilities.
+
+### 🔎 Regulation
+
+The maintenance of aircraft is highly regulated, in order to ensure safe and correct functioning during flight. In civil aviation national regulations are coordinated under international standards, established by the International Civil Aviation Organization (ICAO). The ICAO standards have to be implemented by local airworthiness authorities to regulate the maintenance tasks, personnel and inspection system. Maintenance staff must be licensed for the tasks they carry out.
+
+Major airworthiness regulatory authorities include the US Federal Aviation Administration (FAA), European Union Aviation Safety Agency (EASA), Civil Aviation Safety Authority (CASA) from Australia, Civil Aviation Administration of China (CAAC), Directorate General Of Civil Aviation (DGCA) of India.
+
+### 🔎 Aircraft maintenance organization
+
+Aircraft maintenance in civil aviation generally organized using a maintenance checks or blocks, which are packages of maintenance tasks that have to be done on an aircraft after a certain amount of time or usage. Packages are constructed by dividing the maintenance tasks into convenient, bite-size chunks to minimize the time the aircraft is out of service, to harmonise the maintenance workload level, and to maximize the use of maintenance facilities.
+
+An engine failure can significantly impact operations and revenue. A programme of calculated pre-emptive engine changes, sometimes referred to as 'power by the hour', provides budget predictability, avoids installing a loan unit during repairs when an aircraft part fails and enrolled aircraft may have a better value and liquidity.
 
 **Maddenin ana başlıkları:** Regulation · Aircraft maintenance organization · Maintenance personnel · Market
 
@@ -91,6 +103,20 @@ Fan tarafından sağlanan artan hava akışı, motora daha fazla miktarda hava �
 
 Turbofan motorlar iki ana kategoriye ayrılabilir: düşük baypaslı motorlar ve yüksek baypaslı motorlar. Düşük baypaslı motorlarda fandan geçen hava kütlesi daha düşüktür ve toplam hava akışının daha yüksek bir oranı motor çekirdeğine yönlendirilir.
 
+### 🔎 Genel Prensipler
+
+Bir turbofan motoru, motor içindeki havayı hızlandırmak için bir fan kullanan bir jet motoru türüdür. Fan, gazların motor boyunca genişlemesiyle çalışan bir türbin tarafından tahrik edilir. Fan ve türbin bir şaftla birbirine bağlıdır ve fan motorun ön tarafında, türbin ise arka tarafında yer alır.
+
+Bir turbofan motorun bypass oranı, çekirdek motoru bypass eden havanın kütle akış hızının çekirdek motordan geçen havanın kütle akış hızına oranıdır. Yüksek bir bypass oranı, motora giren havanın daha büyük bir kısmının çekirdeği bypass ettiği anlamına gelirken, düşük bir bypass oranı havanın daha küçük bir kısmının çekirdeği bypass ettiği anlamına gelir.
+
+Turbofan motorlar, yakıttan daha fazla enerji elde etme kabiliyetleri nedeniyle genellikle turbojetler gibi diğer jet motoru türlerinden daha verimlidir.
+
+### 🔎 Tarihi
+
+Turbofan motorunun geçmişi, Daimler-Benz'deki Alman mühendislerin konsepti denemeye başladığı 1940'lı yılların başlarına kadar uzanmaktadır. 109-007 olarak bilinen ilk prototipleri 1943 yılında bir test yatağında çalıştırıldı, ancak o dönemde teknolojinin zorlukları ve sınırlamaları nedeniyle geliştirilmesinden vazgeçildi. İngilizler 1943 yılında Metrovick F.3 turbofan'ın testlerini de gerçekleştirmişlerdir; bu turbofan Metrovick F.2 turbojet şeklinde bir gaz jeneratörü ve iki eş eksenli kontra dönen fanı tahrik eden kontra dönen düşük basınçlı türbin sisteminden oluşan bir arka fan modülü kullanmıştır.
+
+1950'ler ve 1960'lar boyunca, malzemelerdeki gelişmeler ve Bristol Olympus ve Pratt & Whitney JT3C gibi motorlarda ikiz kompresörlerin kullanılmaya başlanması, motorların toplam basınç oranını ve termodinamik verimliliğini arttırmıştır.
+
 **Maddenin ana başlıkları:** Genel Prensipler[1][2] · Tarihi[3] · Yaygın tipler[2] · Üreticiler · Kullanılan araçlar
 
 **Komşu kavramlar:**
@@ -110,6 +136,10 @@ Turbofan motorlar iki ana kategoriye ayrılabilir: düşük baypaslı motorlar v
 İniş takımı, havacılıkta uçağın yere inişini kolaylaştıran yapıya (genelde bu tekerlek olur) denir. İniş takımları uçak kalktıktan inene kadar geçen süre içinde kapalı tutulur.
 
 Havacılıkta iniş takımları, uçağın zemin üzerinde taxi yapmasını, kalkış ve iniş yapmasını sağlayan mekanik sistemlerdir. İniş takımları genel olarak tekerlekli olur, fakat iniş veya kalkış yapacağı yüzeye bağlı olarak tekerlek, kızak ve kayak tipi olmak üzere farklı kombinasyonlarda tipleri mevcuttur. Uçağın nasıl bir iniş takımına sahip olacağı, mühendisler tarafından uçağın hangi amaçla ve ne tür pistlerde uçuş gerçekleştireceğine göre belirlenir. Katı yüzeylerde (pist, yol, gemi güvertesi) uçuş gerçekleştirecek uçaklar iniş şok emici sistemlerle donatılmış tekellekli iniş takımları kullanılır. Günümüz havacılığında hemen hemen çoğu uçak tekerlekli iniş takımlarına sahiptir fakat karlı yüzeylere ve suya iniş kalkış gerçekleştiren uçaklar da vardır ve bunlar kayaklı, kızaklı iniş takımlarına sahiptirler. İniş takımları, uçağın nistepen ağır parçalarından birisidir ve uçağın ağırlığının %7'si kadar ağırlığa sahip olabilirler fakat tipik olarak %4-5 gibi bir ağırlığa sahiptirler.
+
+### 🔎 Genel bakış
+
+Havacılıkta iniş takımları, uçağın zemin üzerinde taxi yapmasını, kalkış ve iniş yapmasını sağlayan mekanik sistemlerdir. İniş takımları genel olarak tekerlekli olur, fakat iniş veya kalkış yapacağı yüzeye bağlı olarak tekerlek, kızak ve kayak tipi olmak üzere farklı kombinasyonlarda tipleri mevcuttur. Uçağın nasıl bir iniş takımına sahip olacağı, mühendisler tarafından uçağın hangi amaçla ve ne tür pistlerde uçuş gerçekleştireceğine göre belirlenir. Katı yüzeylerde (pist, yol, gemi güvertesi) uçuş gerçekleştirecek uçaklar iniş şok emici sistemlerle donatılmış tekellekli iniş takımları kullanılır. Günümüz havacılığında hemen hemen çoğu uçak tekerlekli iniş takımlarına sahiptir fakat karlı yüzeylere ve suya iniş kalkış gerçekleştiren uçaklar da vardır ve bunlar kayaklı, kızaklı iniş takımlarına sahiptirler.
 
 **Maddenin ana başlıkları:** Genel bakış
 
@@ -148,4 +178,5 @@ Havacılıkta iniş takımları, uçağın zemin üzerinde taxi yapmasını, kal
 - [Lisansüstü ve Akademik Kariyer — Uçak Teknolojisi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Uçak Teknolojisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

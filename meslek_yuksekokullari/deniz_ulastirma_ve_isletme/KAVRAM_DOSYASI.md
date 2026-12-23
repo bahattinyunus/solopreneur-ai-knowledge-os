@@ -2,7 +2,7 @@
 
 # 🧩 Deniz Ulaştırma ve İşletme — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,16 @@ Maritime transport can be realized over any distance as long as there are connec
 
 Containerization revolutionized maritime transport starting in the 1970s. "General cargo" includes goods packaged in boxes, cases, pallets, and barrels.
 
+### 🔎 Description
+
+A nation's shipping fleet (variously called merchant navy, merchant marine, or merchant fleet) consists of the ships operated by civilian crews to transport passengers or cargo from one place to another. Merchant shipping also includes water transport over the river and canal systems connecting inland destinations, large and small. For example, during the early modern era, cities in the Hanseatic League began taming Northern Europe's rivers and harbors. Similarly, the Saint Lawrence Seaway connects the port cities on the Great Lakes in Canada and the United States with the Atlantic Ocean shipping routes, while the various Illinois canals connect the Great Lakes and Canada with New Orleans. Ores, coal, and grains can travel along the rivers of the American midwest to Pittsburgh or to Birmingham, Alabama.
+
+### 🔎 History
+
+Maritime transport began in prehistory: around 4000 BCE, when people living in river-valley and coastal societies, such as in Mesopotamia, developed basic watercraft to move people, food and goods along waterways. Over millennia, the invention of sails and refined hull-building techniques enabled increasingly complex seafaring, laying the foundations for ancient maritime trade routes and long-distance commerce.
+
+For much of history, maritime trade relied on relatively simple ships transporting bulk cargo or loose goods ("break-bulk" cargo), loaded and unloaded manually at ports. With the rise of global trade in the 20th century, this labor-intensive method became a bottleneck for efficiency.
+
 **Maddenin ana başlıkları:** Description · History · Professional mariners · Infrastructure · Environmental impact · Innovation and development
 
 **Komşu kavramlar:**
@@ -75,6 +85,14 @@ Liner işi: genellikle (ancak münhasıran değil) konteyner gemileri ("genel ka
 Tramp-tanker işi: genellikle bu gönderici ve alıcı arasında düzenlenen ve gemilerini dökme (kuru veya sıvı) veya dökme (tek tek elleçlenen kargolar) taşımayı teklif eden gemi sahipleri veya operatörleri tarafından gemi kira kontratı (İngilizce: charter party) olarak adlandırılan özel hazırlanmış bir sözleşmeye göre dünyadaki herhangi bir uygun limana/limanlara taşıma yapılan özel bir iştir.
 
 Daha büyük kargo gemileri genellikle nakliye hatlarınca işletilir: genellikle kargo elleçleme konusunda uzmanlaşmış şirketlerdir.
+
+### 🔎 Tanımlar
+
+"Kargo" ve "navlun" kelimeleri gündelik kullanımda birbirinin yerine kullanılabilir hale geldi. Teknik olarak, "kargo", gemide kiralık olarak taşınan malları ifade ederken, "navlun" bu tür kargoların taşınması eylemini ifade eder ancak terimler yüzyıllardır birbirinin yerine kullanılmıştır.
+
+Genel olarak, modern deniz taşımacılığı iki sınıfa ayrılır:
+
+Liner işi: genellikle (ancak münhasıran değil) konteyner gemileri ("genel kargo" 20 veya 40 fitlik konteynerlerde taşınır), "müşterek taşıyıcılar" olarak ve düzenli yayınlanan bir liman tarifesine göre çalışır. Müşterek taşımacı, halkın herhangi bir üyesinin, uzun süreli ve uluslararası kabul görmüş kurallara göre sevkiyat için kargo rezervasyonu yapabileceği, düzenlenmiş hizmeti ifade eder.
 
 **Maddenin ana başlıkları:** Tanımlar
 
@@ -124,6 +142,14 @@ Limanların yerel ekolojiler ve su yolları üzerinde, en önemlisi de su kalite
 
 A ship's wheel or boat's wheel is a device used aboard a ship, boat, submarine, or airship, with which a helmsman steers the vessel and controls its course. Together with the rest of the steering mechanism, it forms part of the helm (the term helm can mean the wheel alone, or the entire mechanism by which the rudder is controlled). It is connected to a mechanical, electric servo, or hydraulic system which alters the horizontal angle of the vessel's rudder relative to its hull. In some modern ships the wheel is replaced with a simple toggle that remotely controls an electro-mechanical or electro-hydraulic drive for the rudder, with a rudder position indicator presenting feedback to the helmsman.
 
+### 🔎 History
+
+Until the invention of the ship's wheel, the helmsman relied on a tiller—a horizontal bar fitted directly to the top of the rudder post—or a whipstaff—a vertical stick acting on the arm of the ship's tiller. A ship's wheel was a windlass connecting to the end of the lever that controlled the rudder. However, the end of the lever moved in an arc, while the ropes of the windlass moved in straight lines. For a ship's wheel to be functional, its mechanism had to compensate for this discrepancy, or else the tiller-rope would slacken and tighten throughout the arc, and would be liable to snap. An early solution to this problem was a mechanism in which the tiller-rope was braced against a curved sweep at the head of the tiller.
+
+### 🔎 Design
+
+A ship's wheel is composed of eight cylindrical wooden spokes (though sometimes as few as six or as many as ten or twelve depending on the wheel's size and how much force is needed to turn it) shaped like balusters and all joined at a central wooden hub or nave (sometimes covered with a brass nave plate) which houses the axle. The square hole at the centre of the hub through which the axle runs is called the drive square and was often lined with a brass plate (and therefore called a brass boss, though this term was used more often to refer to a brass hub and nave plate) which was frequently etched with the name of the wheel's manufacturer. The outer rim is composed of sections each made up of stacks of three felloes, the facing felloe, the middle felloe, and the after felloe.
+
 **Maddenin ana başlıkları:** History · Design · Mechanism
 
 **Komşu kavramlar:**
@@ -163,4 +189,5 @@ A ship's wheel or boat's wheel is a device used aboard a ship, boat, submarine, 
 - [Araştırma ve Bitirme — Deniz Ulaştırma ve İşletme: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
 - [Lisansüstü ve Akademik Kariyer — Deniz Ulaştırma ve İşletme: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Deniz Ulaştırma ve İşletme: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

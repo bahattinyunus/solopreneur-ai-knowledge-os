@@ -2,7 +2,7 @@
 
 # 🧩 Müzecilik — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -48,6 +48,22 @@ Müze ziyaretçileri, sergilenen nesnelerin anlam ve önemi konusunda müze rehb
 
 19. yüzyılda müzeler, ulusun kültür birikimini aktarma, koruma ve teşhir etme görevlerini üstlenen kurumlar haline gelmiş ve dünyanın birçok ülkesinde büyük resmî müzeler kurulmuştur. Modern müzeler, güzel sanatlar, uygulamalı sanatlar, arkeoloji, antropoloji, etnografya, tarih, kültür, doğa, bilim veya teknoloji gibi belirli bir konu veya alana odaklanırlar. Bazıları ise daha da uzmanlaşır; örneğin modern sanat müzeleri, yerel tarih müzeleri, havacılık tarihi müzeleri, tarım müzeleri, jeoloji müzeleri vb.
 
+### 🔎 Müze tanımları
+
+Müze kavramı, Milletlerarası Müzeler Konseyi (ICOM) tarafından ilk defa 1946 yılında tanımlanmış ve belirli aralıklarla bu tanım yenilenmiştir. 1946 yılında tanım şu şekildeydi:
+
+Müzeler; sanatsal, teknik, bilimsel, tarihi veya arkeolojik materyal bulunduran, içerisine hayvanat ve botanik bahçelerinin dahil olduğu kültür kurumlarıdır.
+
+ICOM Genel Kurulunda 2022 yılında kabul edilen tanım, şu şekildedir:
+
+Müze, somut ve somut olmayan mirası araştıran, bir araya getiren, koruyan, yorumlayan ve sergileyen, kâr amacı gütmeden topluma hizmet eden kalıcı bir kurumdur. Halka açık, erişilebilir ve kapsayıcı yapılarıyla müzeler, çeşitliliği ve sürdürülebilirliği teşvik eder. Etik ve profesyonel bir anlayış ve toplulukların katılımıyla şekillenen iletişim ve işleyişleriyle, eğitim, keyif, düşünce ve bilgi paylaşımı içeren çeşitli deneyimler sunarlar.
+
+### 🔎 Kelimenin kökeni
+
+Müze kelimesi, Yunancada "ilham perilerinin tapınağı" anlamındaki "mouseion"’dan gelmektedir. Yunan mitolojisine göre Zeus ile bellek tanrıçası Mnemosine’nin kızları olan müzler (veya musalar), dokuz kız kardeştir; her biri farklı bir sanat dalının ilham verici perisidir.
+
+Antik Yunan'da, müzler ile ilişkilendirilen doğal ortamlar, örneğin kuşların şarkı söylediği yerler, kutsal kabul edilirdi. Müzler'in orada bulunduğuna inanıldığı için bu kutsal yerlere zamanla bir sunak ya da küçük bir tapınak inşa edilmiş ve "mouseion" (müze) adını almıştır.
+
 **Maddenin ana başlıkları:** Müze tanımları · Kelimenin kökeni · Tarihçe · Müzelerin işlevleri · Müzecilik · Müze türleri
 
 **Komşu kavramlar:**
@@ -69,6 +85,20 @@ Müze ziyaretçileri, sergilenen nesnelerin anlam ve önemi konusunda müze rehb
 Louvre Müzesi (Fransızca: Musée du Louvre), dünyanın en büyük sanat müzesidir. Fransa'nın başkenti Paris'te, Louvre Sarayı'na kurulmuştur. Şehrin içinden geçen Sen Nehri'nin kıyısında yer alır. Tarih öncesi çağlardan, 21. yüzyıla kadar uzanan, oldukça geniş bir koleksiyon yelpazesi vardır. Yaklaşık 35.000 kadar tarihî sanat eseri, 72.735 metrekarelik bir alanda sergilenmektedir. 2017 yılında, 8,1 milyon ziyaretçi oranıyla dünyanın en çok ziyaret edilen sanat müzesi seçilmiştir.
 
 Sadece içeriğiyle değil, içine kurulmuş olduğu tarihî yapıyla da oldukça önem taşıyan müzenin binası; 12. yüzyılın sonları ile 13. yüzyılın başları arasında dönemin kralı II. Philippe tarafından kale olarak yaptırılmış fakat şehrin hızla gelişip kale sınırlarını aşması sonucunda yapı savunma özelliğini kaybettiği için 1546 yılında I. François'nın emriyle Fransız krallarının resmî konutu olarak kullanılması adına saraya çevrilmiştir. Bugün müzenin bodrum katında hâlâ kalenin kalıntılarından izler görülebilir. Defalarca genişletme çalışmaları geçirdikten sonra nihayetinde 1682 yılında XIV. Louis'nin Versay Sarayı'na taşınma kararı vermesiyle beraber Louvre, aralarında Yunan ve Roma medeniyetlerinden kalma önemli eserlerin de bulunduğu kraliyet koleksiyonunun sergilenmeye başladığı, müze olmayan ama aynı işlevi gören bir yer hâline gelmiştir. Bu bağlamda yaklaşık 10 yıl kadar kullanıldıktan sonra 1692 yılında kraliyet adına kurulmuş olan edebiyat ve heykeltıraşlık okulları buraya taşınmış ve 100 yıl boyunca burada eğitime devam etmişlerdir.
+
+### 🔎 Tarihçe
+
+Louvre, on üçüncü yüzyıl başlarında (1204), Philippe Augustie tarafından ilk şekliyle inşa ettirilmiştir. Adını İngilizcede kuvvet, güç anlamına gelen "Lower" kelimesinden alan saray, daha sonra 14. yüzyılda kraliyet merkezi olmuştur. On beşinci yüzyılda Loire'nin kıyısına taşınınca Louvre bakımsız kalmış ve 1564'te sarayın Tuileries bölümünün yapımına başlanmış fakat III. Napolyon zamanında tamamlanabilmiştir. 1793'te müze hâline gelen saray, 1871'de büyük bir yangın geçirmiştir. Yapılan tamirat ve değişikliklerle zamanımıza kadar gelen bina 1932'de son şeklini almıştır. 2021 yılında Fransa Cumhurbaşkanlığı'nın aldığı kararla 228 yıl sonra müze yönetimine ilk defa bir kadın, Laurence Des Cars getirilmiştir.
+
+İçerisinde bulunan sanat koleksiyonları, yenileriyle birleştirilerek büyük bir sanat müzesi hâline getirildi.
+
+### 🔎 Bölümleri
+
+Louvre Müzesi, yedi bölümden meydana gelmektedir. Her bölümün başında yetkili ve sorumlu kişiler vardır. Bunlar da müze müdürüne bağlıdır. Resim, heykel, doğu sanatları, Mısır sanatları, Yunan sanatları, sanat eserleri, desen gibi dallara ayrılan kısımlardan meydana gelmektedir. Doğu sanatları bölümünde; heykel, Akad uygarlıklarından eserler mevcuttur. Mısır sanatları kısmı ise Mısır'dan getirilen ve Kahire Fransız Enstitüsü tarafından yapılan araştırmalarda ortaya çıkan, uygarlık örneklerinin tanınması bakımından önemlidir.
+
+Yunan sanatları bölümünde; MÖ 2000 yılı ile MS 3. yüzyıl sanatlarına ve çinilerine rastlanmaktadır.
+
+Sanat eserleri bölümünde, Orta Çağ'dan günümüze kadar gelen süsleme sanatı örnekleri; resim bölümünde, Orta Çağ Fransız ve Avrupa resim koleksiyonları vardır.
 
 **Maddenin ana başlıkları:** Tarihçe · Bölümleri · Koleksiyon · Uydu müzeler · Tartışmalar
 
@@ -114,6 +144,18 @@ British Museum, hekim ve doğabilimci Sir Hans Sloane'un (1660-1753) biriktirdi�
 
 19. yüzyılda arkeolojiye ilgi artınca, British Museum, armağan, satın alma ya da çalma-kaçırma (özellikle Anadolu'dan) yoluyla Antik Çağ'la ilgili paha biçilmez yapıtlar elde etti. Atina Akropolisi'ndeki klasik Yunan heykellerinin (Elgin mermerleri) 1816'da elde edilmesi buna örnek verilebilir. 1823'te III. George'un kütüphanesinin alınmasıyla genişleyen koleksiyon için daha geniş bir yer gereksinmesi doğunca, tasarımını Sir Robert Smirke'ün yaptığı günümüzdeki yapı, 1847'de Montagu House'un yerini aldı. Müzenin başkütüphanecisi Sir Anthony Panizzi'nin çizdiği planlara göre yapılan dev kubbeli kütüphane on yıl sonra tamamlandı. Müzenin doğal tarih koleksiyonu, 1883'te Güney Kensington'a taşınarak Doğa Tarihi Müzesi (Natural History Museum) adını aldı.
 
+### 🔎 Kuruluşu
+
+British Museum, hekim ve doğabilimci Sir Hans Sloane'un (1660-1753) biriktirdiği ünlü bir kitap, el yazması ve doğa tarihi nesneleri koleksiyonunun hükûmet tarafından satın alınmasıyla 1753'te kuruldu. Oxford kontları Edward ve Robert Harley'nin daha önce miras bıraktıkları önemli el yazması kütüphanesi ve Sir Robert Bruce Cotton'ın (1571-1631) bağışlamış olduğu el yazmaları, sikkeler ve antikalar da Sloane koleksiyonuna katıldı. II. George'un, Krallık Kütüphanesi'ni 1757'de armağan etmesinden iki yıl sonra müze, Bloomsbury'deki Montagu House'da halka açıldı.
+
+19. yüzyılda arkeolojiye ilgi artınca, British Museum, armağan, satın alma ya da çalma-kaçırma (özellikle Anadolu'dan) yoluyla Antik Çağ'la ilgili paha biçilmez yapıtlar elde etti. Atina Akropolisi'ndeki klasik Yunan heykellerinin (Elgin mermerleri) 1816'da elde edilmesi buna örnek verilebilir. 1823'te III.
+
+### 🔎 Koleksiyonlar
+
+British Museum koleksiyonları dört ana bölümde toplanmıştır: Eskiçağ yapıtları bölümü; sikkeler ve madalyalar bölümü; baskılar ve çizimler bölümü; günümüzde ayrı bir yapıda bulunan "Museum of Mankind" ("İnsanlık Müzesi") adı verilen etnografi bölümü.
+
+Antik çağ yapıtları bölümü Mısır, Batı Asya, Antik Yunan ve Antik Roma, Tarih öncesi İngiltere, Orta Çağ ve Doğu yapıtlarından oluşan ayrı ayrı koleksiyonları kapsar. Müzedeki ünlü yapıtlar arasında, Mısır hiyerogliflerinin Reşit Taşı, Asurbanipal'ın Ninova'daki sarayından gelme Asur kabartmaları, Bodrum'daki Mausoleion'dan frizler, Sutton Hoo Gemi Mezarlığı, tunç ve fil dişinden Afrika heykelcikleri, Breadalbane Broşu sayılabilir.
+
 **Maddenin ana başlıkları:** Kuruluşu · Koleksiyonlar
 
 **Komşu kavramlar:**
@@ -150,4 +192,5 @@ British Museum, hekim ve doğabilimci Sir Hans Sloane'un (1660-1753) biriktirdi�
 - [Lisansüstü ve Akademik Kariyer — Müzecilik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Müzecilik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

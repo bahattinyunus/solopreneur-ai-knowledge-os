@@ -2,7 +2,7 @@
 
 # 🧩 Gerontoloji — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -68,6 +68,14 @@ Eklembacaklılarda ömür gün olarak ölçülürken, birgün sinekleri denilen 
 
 Yaşlanmanın nedenini araştıran bilim dalı gerontolojidir. Yaşlanan bireylerde meydana gelen yapısal ve ruhsal bozuklukları, yaşlanmanın belirtilerini inceleyen bilim dalına simptomatoloji denir. Yaşlanma, doğumdan önce başlar ve belli bir süre sonra hızlanır.
 
+### 🔎 İnsanlarda Yaşlanma
+
+Canlıların yaşlanma sürecini endojen ya da ekzojen faktörler belirler. Olguya insanlar açısından bakıldığında, endojen faktörler arasında en önemlisi serbest radikallerdir. Çevresel (ekzojen) ya da yapısal (endojen) faktörler akut ve güçlü olduklarında ölüme, küçük miktarlarda ve kronik etkilerini birikerek gösterdiklerinde ise yaşlanmaya neden olurlar. İnsanların yaşlandıkça çok sayıda dejeneratif hastalıklarla karşılaşmalarının temelinde bu faktörlerin etkisi vardır.
+
+Yaşlanma hızı bireysel farklılıklar gösterir. Bireysel farklılıklara neden olan çok sayıda faktör vardır. Bunlara arasındaki en önemli faktör "genetik eğilim"dir. Anne ve baba ile onların atalarındaki yaşam süresi çocuklarının yaşam süresini önemli düzeyde etkiler.
+
+Beslenme bozuklukları: aşırı kalori yüklenme ya da açlık
+
 **Maddenin ana başlıkları:** İnsanlarda Yaşlanma[1][2][3]
 
 **Komşu kavramlar:**
@@ -115,6 +123,18 @@ Olası bir tanı, diğer olası nedenleri dışlamak için tıbbi görüntüleme
 
 2020 yılı itibarıyla dünya çapında Alzheimer hastası olan yaklaşık 50 milyon insan vardı. Çoğunlukla 65 yaş üstü kişilerde başlar, ancak vakaların %10 kadarı erken başlar ve 30'lu yaşlar ile 60'lı yaşların ortaları arasındaki kişileri etkiler.
 
+### 🔎 Belirtiler ve semptomlar
+
+Alzheimer'ın seyri genellikle ilerleyici bilişsel ve işlevsel bozukluk modeliyle üç aşamada tanımlanır. Üç aşama erken veya hafif, orta veya ılımlı, geç veya şiddetli olarak tanımlanır. Hastalığın hafızayla ilişkili olan hipokampusu hedef aldığı bilinmektedir ve bu bölge hafıza bozukluğunun ilk belirtilerinden sorumludur. Hastalık ilerledikçe hafıza bozukluğunun derecesi de artar.
+
+İlk belirtiler sıklıkla yanlışlıkla yaşlanmaya veya strese atfedilir. Ayrıntılı nöropsikolojik testler, kişinin Alzheimer hastalığı tanısı için gerekli klinik kriterleri karşılamasından sekiz yıl öncesine kadar hafif bilişsel zorlukları ortaya çıkarabilir. Bu erken belirtiler günlük yaşamın karmaşık aktivitelerini etkileyebilir. En belirgin eksiklik, yeni öğrenilen bilgilerin hatırlanmasında zorluk ve yeni bilgilerin elde edilememesi olarak ortaya çıkan kısa süreli hafıza kaybıdır.
+
+### 🔎 Etiyolojisi
+
+Hastalığın kesin nedeni bilinememektedir. Alzheimer vakalarının %1-5'inin sebebinin Genetik faktörler olduğu bulunmuştur. Erken başlangıçlı Alzheimer hastaları ve az sayıdaki ailesel vakalarda üç farklı gende dominant mutasyon tespit edilmiştir. Daha sık görülen geç başlangıçlı Alzheimer hastalarında ApoE'nin duyarlılık genlerinden biri olduğu gösterilmiştir.
+
+Hastalığın sebebine ilişkin birkaç hipotez vardır. Bu hipotezlerden birine göre hastalığın sebebi prionlardır. Bu hipoteze göre alzheimer hastalığına sebep olan bu prionlar ameliyat aletleri, kan nakli ya da diş tedavisi yoluyla insandan insana geçebilir.
+
 **Maddenin ana başlıkları:** Belirtiler ve semptomlar · Etiyolojisi · Nedenler · Patofizyoloji · Teşhis · Önleme
 
 **Komşu kavramlar:**
@@ -153,4 +173,5 @@ Olası bir tanı, diğer olası nedenleri dışlamak için tıbbi görüntüleme
 - [Lisansüstü ve Akademik Kariyer — Gerontoloji: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Gerontoloji: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

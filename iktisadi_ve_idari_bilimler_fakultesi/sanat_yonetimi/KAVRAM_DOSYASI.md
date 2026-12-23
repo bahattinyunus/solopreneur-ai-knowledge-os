@@ -2,7 +2,7 @@
 
 # 🧩 Sanat Yönetimi — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -37,6 +37,12 @@ flowchart LR
 Sanat müzesi veya sanat galerisi, başta görsel sanatlar olmak üzere, her türlü sanat sergisinin gerçekleştirildiği binaya veya mekâna verilen isimdir.
 
 Sanat müzeleri kamu kuruluşları olabildikleri gibi özel kuruluşlar veya vakıflar da olabilirler. Ancak bir yapının müze olabilmesi için ilk şart sabit bir koleksiyona sahip olmasıdır. Bu mekanlarda en çok sergilenen sanat eserlerinin başında resim gelmektedir. Ayrıca heykel, süsleme sanatı, mobilya, tekstil, kostüm, çizim, pastel boya, suluboya, kolaj, basılı yayınlar, sanat kitapları, fotoğraf, yerleştirme sanatı gibi sanat dallarında da eserler sanat müzelerinde ve sanat galerilerinde sıklıkla sergilenirler. Bu mekanlar bazen performans sanatı, konser gibi etkinlikler için de kullanılırlar.
+
+### 🔎 Terminoloji
+
+Sanatın sergilenmesine özel kuruma “sanat müzesi” veya “sanat galerisi” denir ve bu iki kelime birbirinin yerine kullanılabilir. Bu, bazılarına galeri (örneğin National Gallery ve Neue Nationalgalerie) ve bazılarına müze denilen (Metropolitan Museum of Art, Modern Sanat Müzesi ve Japonya'nın Ulusal Batı Sanatları Müzesi) gibi dünyadaki kurumların isimlerine yansır.
+
+'Sanat galerisi' ifadesi, satılık sanat eseri sergileyen işletmeler için de kullanılabilir, ancak bunlar sanat müzesi değildir.
 
 **Maddenin ana başlıkları:** Terminoloji
 
@@ -117,4 +123,5 @@ Sanat eserleri müzelerde, sanat salonlarında, sanat kulüplerinde, özel sanat
 - [Lisansüstü ve Akademik Kariyer — Sanat Yönetimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Sanat Yönetimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

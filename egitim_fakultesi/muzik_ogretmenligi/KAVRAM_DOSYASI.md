@@ -2,7 +2,7 @@
 
 # 🧩 Müzik Öğretmenliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -45,6 +45,16 @@ Music education is a field of practice in which educators are trained for career
 Music education touches on all learning domains, including the domain (the development of skills), the cognitive domain (the acquisition of knowledge), and, in particular and the affective domain (the learner's willingness to receive, internalize, and share what is learned), including music appreciation and sensitivity. Many music education curriculums incorporate the usage of mathematical skills as well fluid usage and understanding of a secondary language or culture. The consistency of practicing these skills has been shown to benefit students in a multitude of other academic areas as well as improving performance on standardized tests such as the ACT and SAT. Music training from preschool through post-secondary education is common because involvement with music is considered a fundamental component of human culture and behavior. Cultures from around the world have different approaches to music education, largely due to the varying histories and politics.
 
 During the 20th century, many distinctive approaches were developed or further refined for the teaching of music, some of which have had widespread impact.
+
+### 🔎 Overview
+
+In primary schools in European countries, children often learn to play instruments such as keyboards or recorders, sing in small choirs, and learn about the elements of music and history of music. In countries such as India, the harmonium is used in schools, but instruments like keyboards and violin are also common. Students are normally taught basics of Indian Raga music. In primary and secondary schools, students may often have the opportunity to perform in some type of musical ensemble, such as a choir, orchestra, or school band: concert band, marching band, or jazz band. In some secondary schools, additional music classes may also be available. In junior high school or its equivalent, music usually continues to be a required part of the curriculum.
+
+### 🔎 Instructional methodologies
+
+While instructional strategies are determined by the music teacher and the music curriculum in his or her area, many teachers rely heavily on one of many instructional methodologies that emerged in recent generations and developed rapidly during the latter half of the 20th century. These methodologies combine learning methods from traditional and contemporary educational theories to focus on active learning as they support student-led instruction with creative activities.
+
+The Dalcroze method was developed in the early 20th century by Swiss musician and educator Émile Jaques-Dalcroze. The method is divided into three fundamental concepts − the use of solfège, improvisation, and eurhythmics. Sometimes referred to as "rhythmic gymnastics," eurhythmics teaches concepts of rhythm, structure, and musical expression using movement, and is the concept for which Dalcroze is best known.
 
 **Maddenin ana başlıkları:** Overview · Instructional methodologies · Standards and assessment · Integration with other subjects · Cross-cultural · Role of women · Americas · Europe
 
@@ -94,6 +104,26 @@ Akustik piyanolar genellikle ses tahtasını ve metal telleri çevreleyen aynı 
 
 Piyanoda herhangi bir tuşa bastığımızda keçe ile kaplanmış çekiç o tuşa ait tellere vurur, ardından geri gelir ve çekiç eski konumuna gelmesine rağmen teller titreşmeye devam eder. Bu titreşme bridge (köprü) yoluyla ses tahtasına iletilir ve ses tahtası sesi yükselttikten sonra havaya yayar. Parmak tuştan çekildiğinde damper (titreşim azaltan parça) tellerin titreşmesini durdurur ve sesi keser.
 
+### 🔎 Tarihçe
+
+İlk piyano 1700'lü yıllarda İtalya, Floransa'da Bartolomeo Cristofori tarafından yapıldı. Cristofori'nin en büyük başarısı, piyanonun temel mekanik sorunu olan, çekicin tellere vurması anında sesin çekicin etkisi ile sönümlenmemesi ve çekicin çok çabuk bir şekilde tellerden ayrılarak notanın yeniden çalınabilmesi sorununa bir çözüm üretmesidir. Öldüğü 1732 yılına dek 20 civarında piyano üretti.
+
+Fransız Marius'un bu çalgıya katkısı, tokmaklı klavseni bulmak oldu. Saksonyalı Silbermann ise, Schröter' in çekiç sistemini geliştirdi ve Bach'ın da değerli öğütlerinden yararlanarak, klavyenin tüm ses genişliğinde eşit bir ötüm elde etmeyi başardı. Augsburg' da org yapımcısı Johann Andreas Stein Alman veya Viyana usulü denen mekanizmalı piyanolar meydana getirdi. 1789'da Stein, ayrıntıları belirtmek için kullanılmakta olan dizliklerin yerine pedal koydu.
+
+### 🔎 Türler
+
+Modern piyanoların iki temel türü vardır; kuyruklu piyano ve dik piyano. Ayrıca özel piyanolar, elektromekanik tasarımlı elektrikli piyanolar, osilatör kullanan akustik piyano seslerinin piyano benzeri tonlarını sentezleyen elektronik piyanolar ve dijital örnekleri kullanan dijital piyanolar da vardır.
+
+Kuyruklu piyanoların kasası ve telleri yataydır ve teller klavyeden geriye doğru uzanır.
+
+Kuyruklu piyanoların uzunlukları yaklaşık 1,5 m ile 3 m arasındadır.
+
+Kuyruklu piyanoların boyuna, zamanına ve yerine göre değişen şu geleneksel isimleri vardır:
+
+Kuyruklu salon piyanosu (Parlor grand) veya kuyruklu yatak oda piyanosu (boudoir grand)– 1,7 ila 2,2 metre (5 ft 7 in-7 ft 3 in)
+
+Kuyruklu konser piyanosu (Concert grand) – 2,2 ve 3 metre (7 ft 3 in-9 ft 10 in) arasındadır
+
 **Maddenin ana başlıkları:** Tarihçe · Türler
 
 **Komşu kavramlar:**
@@ -115,6 +145,14 @@ Piyanoda herhangi bir tuşa bastığımızda keçe ile kaplanmış çekiç o tu�
 Orff-Schulwerk, Alman besteci Carl Orff ile dansçı ve pedagog Gunild Keetman tarafından geliştirilen, müzik, hareket, dans ve konuşma öğelerini bütünleştirerek çocukların doğal öğrenme yollarını temel alan yenilikçi bir eğitim yaklaşımıdır.
 
 Bu yöntem, çocukların doğal ifade biçimlerinin –özellikle müzik, ritim, beden hareketi ve konuşma– bir arada kullanılmasının, öğrenmeyi daha etkili ve kalıcı hâle getireceği düşüncesine dayanır. İlk kez 1940’lı yıllarda Almanya’da geliştirilmiş olan bu model, özellikle okul öncesi ve ilkokul müzik eğitiminde yaygın şekilde uygulanmıştır. Türkiye’de Orff-Schulwerk yaklaşımının, 1990’lı yılların başlarına kadar sınırlı biçimde ve parçalı bir şekilde tanındığı, bu tarihten itibaren ise yaklaşıma yönelik ilginin artmaya başladığı ve konuyla ilgili çalışmalarda gözle görülür bir artışın yaşandığı ifade edilmektedir..
+
+### 🔎 Temel ilkeler
+
+Orff-Schulwerk’ün pedagojik yaklaşımı, çocukların müziği yalnızca dinleyerek ya da pasif biçimde öğrenmelerini değil, aynı zamanda beden hareketleri, ritmik konuşmalar ve doğaçlamaya dayalı etkinliklerle aktif olarak katılmalarını teşvik eder. Bu yöntem, çocuğun gelişimini doğal akış içinde desteklemeyi hedefler. Çocuklar bu süreçte müziksel kavramları öğrenirken aynı zamanda kendilerini ifade etmeyi, grup içinde iletişim kurmayı ve yaratıcılıklarını geliştirmeyi de öğrenirler. Müziği bir oyun gibi deneyimlemek ve yaratıcı süreçlerde bulunmak bu yaklaşımın temel bileşenlerindendir.
+
+### 🔎 Eğitim yaklaşımı
+
+Orff-Schulwerk yaklaşımı, çocukların müziği pasif bir biçimde tüketmeleri yerine aktif olarak üretmeleri, keşfetmeleri ve deneyimlemeleri gerektiği ilkesine dayanır. Bu nedenle öğretim süreci doğaçlama, ritim, beden hareketi, enstrüman kullanımı ve konuşmayı içeren uygulamalı etkinliklerle şekillenir. Çocuklara sunulan öğrenme ortamı, onların müzikal ifadelerini özgürce geliştirmelerini, yaratıcılıklarını kullanmalarını ve grup içinde birlikte üretme becerisi kazanmalarını sağlar. Bu yönüyle Orff-Schulwerk, müzik eğitiminin sosyal ve duygusal boyutlarını da ön plana çıkarır.
 
 **Maddenin ana başlıkları:** Temel ilkeler · Eğitim yaklaşımı · Kullanılan materyaller · Türkiye'deki uygulamalar
 
@@ -154,4 +192,5 @@ Bu yöntem, çocukların doğal ifade biçimlerinin –özellikle müzik, ritim,
 - [Lisansüstü ve Akademik Kariyer — Müzik Öğretmenliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Müzik Öğretmenliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

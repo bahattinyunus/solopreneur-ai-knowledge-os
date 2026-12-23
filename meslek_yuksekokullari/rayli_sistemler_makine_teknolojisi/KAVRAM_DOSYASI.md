@@ -2,7 +2,7 @@
 
 # 🧩 Raylı Sistemler Makine Teknolojisi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -41,6 +41,18 @@ Lokomotif, raylar üstünde bir vagon dizisini çekmede kullanılan buharla ya d
 
 Demir yolu sistemleri, 16. yüzyılda kurulmuş, ama vagonlar 200 sene kadar hayvan gücüyle çekilmiş, 1804'te, Wales Bölgesi’nin (İngiltere) güney kesiminde, Richard Trevithick bir buharlı lokomotif geliştirmiştir. Bu lokomotif dökme demirden yapılma bazı maden ocağı raylarını kırmışsa da, vagonların çekilmesinde buhar gücünden yararlanılabileceğini, bacadan çıkan egzoz buharının ateşi canlandırmak için kullanılması yoluyla buhar üretiminin hızlandırılabileceğini ve düzgün yüzeyli raylar üstünde yer alan düzgün yüzeyli tekerleklerin tahrik gücünü iletebileceğini kanıtlamış, o tarihten sonra lokomotifler sürekli geliştirilmiştir.
 
+### 🔎 Buharlı lokomotifler
+
+Buharlı lokomotif, güçlü ve yalın bir makinedir. Bir silindire giren buhar, genleşerek, pistonu öbür uca iter. Silindirin dönüş hareketi sırasında bir kapak açılarak, genleşmiş buharın buradan dışarı çıkmasın Pistonun hareketi, mekanik bağlantılar aracılığı lokomotifin ana tahrik tekerleğini çevirir.
+
+Trevithick lokomotifinin yapımını izleyen 25 sene içinde kömür taşınan demir yollarında sınırlı sayıda buharlı lokomotif başarıyla kullanıldı. Bunda, Napolyon Savaşları′nın sonlarına doğru, yem fiyatlarındaki bu yükselişin de önemli etkisi oldu. Dökme demirden yapılan levha yollar, buharlı lokomotifin ağırlığını çekecek güçte olmadıklarından, vagon tekerleklerini ne oturduğu "L" kesitli bu yolların yerini kısa bir süre sonra düz yüzeyli raylar ve flanşlı tekerlekler aldı.
+
+### 🔎 Sınıflandırma
+
+Buharlı lokomotifler, tekerleklerinin sayısına göre sınıflandırılır. Manevra istasyonlarında kullanılan küçük lokomotiflerin dışında, bütün modern buharlı lokomotiflerin ön tekerlekleri, bir mille, bojiye ya da vagon şasisine bağlanır. Bu tekerlekler, lokomotifin virajları almasını sağlar. Arkadaki tekerleklerse, ocağın ağırlığının taşınmasına yardım eder. ABD'de standart lokomotifler, yıllar boyu 4-4-0 tipindeydi; yani dört tane ön tekerlekleri ve dört tahrik tekerlekleri vardı; arka t yoktu. Ayrılık Savaşı'nda kullanılan General adlı ünlü lokomotif de bu türdendi. Daha sonra, Mikado tipi 2-8-2 sınıfından yük lokomotifi ortaya çıktı.
+
+Avrupa'daysa, sınıflandırma yapmak için, tekerleklerin yerine, dingillerin sayısı belirtilir ve tahrik tekerleklere sayı yerine harf verilir. Böylece mesela ABD'de 2-6-2 sınıfından bir lokomotif, Almanya'da 1D1 diye sınıflandırılır.
+
 **Maddenin ana başlıkları:** Buharlı lokomotifler · Sınıflandırma
 
 **Komşu kavramlar:**
@@ -62,6 +74,20 @@ Demir yolu sistemleri, 16. yüzyılda kurulmuş, ama vagonlar 200 sene kadar hay
 Boji, Demiryolu taşıtlarının bir bileşenidir. Görevi tekerleklerin hareketini sağlamak ve taşıtın geri kalan kısmını taşımaktır.
 
 Bojinin esas kullanım amacı uzun olan demiryolu taşıtlarının kıvrımlı raylarda daha uyumlu geçişini sağlamak, rijid yapıya sahip olan sabit konumlu tren tekerlek dingilinde taşıtın vagon kısmında rayların pozisyonlarındaki düzensizliklerle olan bağını yok etmek amacı ile ikinci bir yay basamağı elde edebilmek ve böylece de sürüşteki konforu artırmaktır. Bojiler daha iyi sürüş özellikleri sağlamak, rayda daha az aşınmaya yol açmak ve daha az raydan çıkma tehlikesi sunmak ile yükümlü bileşendir. Bojideki dingil sayısı arttıkça ray kıvrımlarından geçişteki konumlanışları daha da önem kazanmaya başlar.
+
+Bojinin gözlemleneceği sabit noktalar dingil kutularıdır. Dışarıdan konumlandırılmış yük vagonu bojileri için yatay genişlikleri; tekerlek dingilleri ve boji gövdesini uyumlu tutmak içindir ve UIC rayları için standart bir değer taşırlar. Dışarıdan konumlandırmadaki kasıt dingil yuvası ve boji gövdesinin parçalarının teker disklerinin dışında bulunmasıdır ki, içerden konumlandırılmış bojilerde tekerlerin arasında bulunurlar.
+
+Yolcu vagonu ve lokomotif bojileri iki aşamalı yay sistemine sahipken, yük treni bojileri genelde tek aşamalı yaya sahiptirler. Teker dingil bileşenleri ile boji arasında birincil yay, boji ile vagon arasında ise ikincil yay yer alır.
+
+Dingil yuvası üzerinde yer alan birincil yay tabaka, burma ya da lastik yaydır.
+
+İkincil yay ise yolcu vagonlarında genelde burma ya da hava yaylarından, lokomotif bogîlerinde ise burma yaylardan oluşur
+
+### 🔎 Anlamı
+
+Bojinin esas kullanım amacı uzun olan demiryolu taşıtlarının kıvrımlı raylarda daha uyumlu geçişini sağlamak, rijid yapıya sahip olan sabit konumlu tren tekerlek dingilinde taşıtın vagon kısmında rayların pozisyonlarındaki düzensizliklerle olan bağını yok etmek amacı ile ikinci bir yay basamağı elde edebilmek ve böylece de sürüşteki konforu artırmaktır. Bojiler daha iyi sürüş özellikleri sağlamak, rayda daha az aşınmaya yol açmak ve daha az raydan çıkma tehlikesi sunmak ile yükümlü bileşendir. Bojideki dingil sayısı arttıkça ray kıvrımlarından geçişteki konumlanışları daha da önem kazanmaya başlar.
+
+### 🔎 Temelleri
 
 Bojinin gözlemleneceği sabit noktalar dingil kutularıdır. Dışarıdan konumlandırılmış yük vagonu bojileri için yatay genişlikleri; tekerlek dingilleri ve boji gövdesini uyumlu tutmak içindir ve UIC rayları için standart bir değer taşırlar. Dışarıdan konumlandırmadaki kasıt dingil yuvası ve boji gövdesinin parçalarının teker disklerinin dışında bulunmasıdır ki, içerden konumlandırılmış bojilerde tekerlerin arasında bulunurlar.
 
@@ -93,6 +119,20 @@ In the earliest days of railways, braking technology was primitive. The first tr
 
 An early development was the application of a steam brake to locomotives, where boiler pressure could be applied to brake blocks on the locomotive wheels.
 
+### 🔎 Early developments
+
+In the earliest days of railways, braking technology was primitive. The first trains had brakes operative on the locomotive tender and on vehicles in the train, where "porters" or, in the United States brakemen, operated the brakes, traveling on the vehicle for that purpose. Some railways fitted a special deep-noted brake whistle to locomotives to indicate to the porters the necessity to apply the brakes. All the brakes at this stage of development were applied by operation of a screw and linkage to brake blocks applied to wheel treads, and these brakes could be used when vehicles were parked. In the earliest times, the porters travelled in crude shelters outside the vehicles, but "assistant guards" who travelled inside passenger vehicles, and who had access to a brake wheel at their posts, supplanted them.
+
+### 🔎 Continuous brakes
+
+As train loads, gradients and speeds increased, braking became a more significant problem. In the late 19th century, significantly better continuous brakes started to appear. The earliest type of continuous brake was the chain brake
+
+which used a chain, running the length of the train, to operate brakes on all vehicles simultaneously.
+
+The chain brake was soon superseded by air-operated or vacuum operated brakes. These brakes used hoses connecting all the wagons of a train, so the operator could apply or release the brakes with a single valve in the locomotive.
+
+These continuous brakes can be simple or automatic, the essential difference being what happens should the train break in two. With simple brakes, pressure is needed to apply the brakes, and all braking power is lost if the continuous hose is broken for any reason.
+
 **Maddenin ana başlıkları:** Early developments · Continuous brakes · Types · Reversibility · Accidents with brakes
 
 **Komşu kavramlar:**
@@ -115,6 +155,12 @@ Erken içten yanmalı lokomotifler yakıt olarak gazyağı ve benzin kullanmakta
 İlk başarılı dizel motorları dizel-elektrik şanzımanlarını kullanmaktaydılar ve 1925'te ABD'de az miktarda 600 bg (450 kW) gücünde dizel lokomotifler hizmete girdi. 1930'da Armstrong Whitworth, Arjantin'deki Buenos Aires Büyük Güney Demiryoluna Sulzer tasarımlı motorları kullanan iki adet 1,200 bg (890 kW) lokomotif teslim etti. 1933 yılında, Maybach tarafından geliştirilen dizel-elektrik teknolojisi, yüksek hızlı şehirlerarası iki araçlık bir set olan DRG Class SVT 877'yi itmek için kullanıldı ve 1935'ten başlayarak Almanya'daki diğer düzleştirilmiş araç setleriyle seri üretime girdi. 1934 yılının sonlarında, General Motors'un 1930–34'teki araştırma ve geliştirme çalışmaları ve Budd Company'nin hafif gövde tasarımındaki ilerlemeler ile elektrik itiş gücü yüksek hızlı ana hat yolcu hizmetine getirildi.
 
 II. Dünya Savaşı'ndan sonra elde edilen ekonomik iyileşme sonucunda birçok ülkede dizel lokomotifler yaygın olarak benimsendi.
+
+### 🔎 Tarihi
+
+Erken içten yanmalı lokomotifler yakıt olarak gazyağı ve benzin kullanmaktaydı. Rudolf Diesel, 1898'de ilk dizel motorun patentini aldı. Tasarımındaki sürekli gelişmelerle boyutlarını küçüldü ve güç-ağırlık oranlarını lokomotife monte edilebilecek bir noktaya çıkardı. İçten yanmalı motorlar yalnızca sınırlı bir tork aralığında verimli bir şekilde çalışır ve düşük güçlü benzinli motorlar mekanik bir şanzımana bağlanabilirken, daha güçlü dizel motorlar yeni şanzıman biçimlerinin geliştirilmesini gerektirdi.
+
+İlk başarılı dizel motorları dizel-elektrik şanzımanlarını kullanmaktaydılar ve 1925'te ABD'de az miktarda 600 bg (450 kW) gücünde dizel lokomotifler hizmete girdi. 1930'da Armstrong Whitworth, Arjantin'deki Buenos Aires Büyük Güney Demiryoluna Sulzer tasarımlı motorları kullanan iki adet 1,200 bg (890 kW) lokomotif teslim etti.
 
 **Maddenin ana başlıkları:** Tarihi
 
@@ -154,4 +200,5 @@ II. Dünya Savaşı'ndan sonra elde edilen ekonomik iyileşme sonucunda birçok 
 - [Lisansüstü ve Akademik Kariyer — Raylı Sistemler Makine Teknolojisi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Raylı Sistemler Makine Teknolojisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

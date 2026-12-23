@@ -2,7 +2,7 @@
 
 # 🧩 İmalat Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -65,6 +65,18 @@ CNC'nin, manuel olarak (el çarkları veya kollar gibi cihazları kullanarak) ve
 
 Ayarlama, ölçü, kontrolü, manuel hareket, v.b. gibi zaman harcayan işlemler olmadığından çok seridir.
 
+### 🔎 Geçmiş
+
+İlk NC makineleri fikri, II. Dünya Savaşı'nın sonlarına doğru Pasifik Cephesi'ndeki Birleşik Devletler Hava Kuvvetleri'ne bağlı savaş uçaklarının parçalarını hızlı imal etmek amacıyla, dönemin ABD Hükûmetinin yazılı emri ile ortaya çıkmış; Hükûmetin görevlendirdiği Parsons Corporation ve Massachusetts Teknoloji Enstitüsü kurumlarının bilimcileri ve mühendislerinin ortak AR-GE çalışması başlatması sonucu ilk NC makineleri üretilmiştir. Savaşın bitişi ile ihtiyaç duyulmayan NC makineleri, artık seri üretim için bir ümit olarak görüldü ve 1952'de ilk, fabrika için kullanılacak olan NC makinesi Cincinnati-Hydrotel üretilerek alanındaki ilk başarıya imza attı.
+
+NC'nin doğuşu genellikle Traverse City, Michigan'deki Parsons Corp.'ta çalışan John T. Parsons ve Frank L. Stulen'e atfedilir.
+
+### 🔎 Temel kullanımı
+
+Sistem, minimum iki eksen (X ve Y) ve sabit veya hareketli iş milinden oluşmaktadır.
+
+Hareketli değişen platformun konumu, son derece hassas hareketler sağlamak için doğrudan tahrikli step veya servo motorları veya daha eski tasarımlarda kullanılan bir dizi kademeli vites aracılığıyla sağlanır. Açık döngü kontrolü, kuvvetler yeterince küçük tutulduğu ve hızlar çok büyük olmadığı sürece çalışır. Ticari metal işleme makinelerinde talep edilen doğruluğu, hızı ve tekrarlanabilirliği sağlamak için kapalı döngü kontrolleri standartdır. Bir değişiklik genellikle operatörün güvenli çalışma ortamı ve çalışma alanından yeterince uzakta olmasını sağlamak için ek güvenlik kilitleri getirilerek, tüm mekanizma (bir güvenlik önlemi olarak) büyük bir kutu içine alındı. Günümüzde üretilen yeni CNC sistemlerinin birçoğu %100 elektronik olarak kontrol edilmektedir.
+
 **Maddenin ana başlıkları:** Geçmiş · CNC makinelerinin örnekleri · Temel kullanımı
 
 **Komşu kavramlar:**
@@ -99,6 +111,24 @@ Torna, Sanayi Devrimi için çok önemlidir. Takım tezgâhlarının annesi olar
 
 Ağaç işleme tornası en eski torna çeşididir. Diğer tüm çeşitler bu basit torna tezgahlarından türetilmiştir. Malzeme ile operatör arasında ayarlanabilir bir yatay metal ray (alet dayanağı) genellikle elde tutulan şekillendirme aletlerinin konumlandırılmasını sağlar. Şekillendirmeden sonra metal şekillendirme aletleriyle yapılan yüzeyi düzleştirmek için hala dönmekte olan nesneye zımpara kağıdını bastırma ve kaydırma da uygulanır.
 
+### 🔎 Kullanımı
+
+Torna tezgahları ağaç tornalama, metal işleme, metal sıvama, termal püskürtme, parça ıslahı ve cam işlemede kullanılır.
+
+Torna tezgahının en iyi bilinen tasarımı çanak çömlek yapımında çömlek çamurunu şekillendirmek için kullanılan çömlekçi çarkı’dır.
+
+En uygun şekilde donatılmış tornalar aynı zamanda katı malzemeleri döndürerek düz silindirik yüzeylerin yapımında ve vida dişleri açmada veya helis yüzeyler yapımında da kullanılır.
+
+Çıtalarla inanılmaz karmaşıklıkta üç boyutlu katılar yapılabilir.
+
+İş parçası genellikle bir veya iki punta tarafından tutulur ve bunlardan en az biri farklı iş parçası uzunluklarına uyum sağlamak için genelde yatay hareket ettirilir. İş parçası torna aynası veya pens kullanılarak veya kelepçelerle veya dog clutch’ı kullanılıp sabitlenerek de dönme ekseni etrafında döndürülebilir.
+
+### 🔎 Başlıca kategoriler
+
+Ağaç işleme tornası en eski torna çeşididir. Diğer tüm çeşitler bu basit torna tezgahlarından türetilmiştir. Malzeme ile operatör arasında ayarlanabilir bir yatay metal ray (alet dayanağı) genellikle elde tutulan şekillendirme aletlerinin konumlandırılmasını sağlar. Şekillendirmeden sonra metal şekillendirme aletleriyle yapılan yüzeyi düzleştirmek için hala dönmekte olan nesneye zımpara kağıdını bastırma ve kaydırma da uygulanır. Operatörlerin ellerinin dönen ahşapla arasına girmesi güvensiz olabileceğinden alet desteği genellikle zımparalama sırasında çıkarılır.
+
+Kase ve tabak gibi cisimler yapmak için ağaç işleme tornası kullanılır. Kase veya plakanın torna tezgahının bir tarafından altta tutulması gerekir. Genellikle mile tutturulan metal bir alın plakasına tutturulur.
+
 **Maddenin ana başlıkları:** Kullanımı · Tarih · Başlıca kategoriler
 
 **Komşu kavramlar:**
@@ -120,6 +150,18 @@ Metal kaynağı, ana metali eritmeyen ve bunun yerine bağlarını sağlamlaşt�
 Kaynakta temel metali eritmenin yanı sıra, genellikle birleşme noktasına, temel malzemeden daha sağlam olabilen birleşme noktası oluşturmak için soğuyan bir erimiş malzeme havuzu (kaynak havuzu) oluşturmak üzere bir dolgu malzemesi eklenir. Kaynak ayrıca, dolgu metallerini veya erimiş metalleri kirlenmekten veya oksitlenmekten korumak için kalkan biçimi gerektirir.
 
 Kaynak için gaz alevi (kimyasal), elektrik arkı (elektrik), lazer, elektron ışını, sürtünme ve ultrason gibi birçok farklı enerji kaynağı kullanılabilir. Genellikle sanayi işlemi olsa da kaynak, açık havada, su altında ve uzayda olmak üzere birçok farklı ortamda gerçekleştirilebilir. Kaynak tehlikeli bir iştir ve yanıklardan, elektrik çarpmasından, görme hasarından, zehirli gazların ve dumanların solunmasından ve yoğun ultraviyole radyasyona maruz kalmaktan kaçınmak için önlemler alınması gerekir.
+
+### 🔎 Kaynak yöntemleri
+
+Bu yöntemde kaynak yapmak için, kaynak elektrodu (dolgu metali) ve ana malzeme arasında bir güç kaynağı kullanılarak elektrik arkı yaratılır. Bu yöntemde doğru (DC) veya alternatif (AC) akım çeşitlerinin her ikisi de kullanılabilir. Bu yöntemde kaynak yapılan bölge bazı durumlarda, koruma gazı olarak da bilinen bir gaz ile korunarak elektrik ark kaynağı yapılır.
+
+Kaynak yerinin bir gaz atmosferiyle korunması sonucu yapılan ark kaynağına gazaltı ya da koruyucu gaz kaynağı adı verilir. Başlıca türleri MIG-MAG ve WIG (TIG) gazaltı ark kaynak teknikleridir. Bu kaynak türünde koruyucu gaz olarak Argon ve Helyum gibi soy gazlar kullanan MIG (İngilizce; Metal Inert Gas) kaynak tekniği ile koruyucu gaz olarak aktif bir gaz olan karbondioksit kullanan MAG (İngilizce; Metal Active Gas) teknikleri en yoğun olarak kullanılır.
+
+### 🔎 Geometri
+
+Kaynak yapılacak parçalar, çeşitli şekillerde kaynak işlemi için geometrik olarak hazırlanabilir. Beş temel kaynak ekleme tipi vardır; alın ekleme, bindirmeli ekleme, köşe ekleme, kaynak ağzı ile ekleme ve T-ekleme. Parçanın şekline göre farklı varyasyonlar da vardır; örneğin çift-V ekleme gibi. Tek-U ve çift-U şeklinde kaynak ağzı açılarak yapılan eklemeler de sıklıkla kullanılır ve V tipi kaynak ağızlarına benzerdir. Bindirmeli eklemeler genelde parça kalınlığına bağlı olarak kullanılır, bazı ince parçalarda bindirmeli ekleme yapmak zorunlu hâle gelebilir.
+
+Kaynak işleminin tam olarak gerçekleşmesi için, sıklıkla özel ekleme yöntemleri de kullanılmaktadır. Örneğin, direnç kaynağı, lazer ışın kaynağı ve elektron ışın kaynağında en iyi performansı bindirmeli ekleme verir.
 
 **Maddenin ana başlıkları:** Kaynak yöntemleri · Geometri · Kalite
 
@@ -160,4 +202,5 @@ Kaynak için gaz alevi (kimyasal), elektrik arkı (elektrik), lazer, elektron ı
 - [Lisansüstü ve Akademik Kariyer — İmalat Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — İmalat Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

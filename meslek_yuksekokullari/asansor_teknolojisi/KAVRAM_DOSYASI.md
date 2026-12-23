@@ -2,7 +2,7 @@
 
 # 🧩 Asansör Teknolojisi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -45,6 +45,18 @@ Asansör kelimesi Fransızca "ascenseur" kelimesinden türetilmiştir. Ascenseur
 
 Eski asansörlerde kullanılan halat sarmalı tambur sistemi, buhar makinesi yerine bir elektrik motoruyla döndürülerek bugün de bazı asansörler de uygulanır. Ama elektrikli asansörlerin çoğu artık çekmeli tiptedir. Bu asansörlerde, askı halatlarının bir ucuna asansör kabini, öbür ucuna da kabinin ağırlığını dengeleyen bir karşı ağırlık bağlanmıştır. Askı halatlardan her biri, asansör boşluğunun tepesine yerleştirilmiş bir kasnağın ya da makaranın üzerindeki ayrı bir yive oturur. Bir elektrik motoruyla çalışan bu makara döndükçe halatları hareket ettirir. Böylece asansör bir yöne doğru yol alırken karşı ağırlık ters yönde hareket eder.
 
+### 🔎 Tarihçe
+
+19. yüzyılda bazı maden ocakları ve fabrikalarda, kömür ve gerekli maddelerin taşınmasında yük asansörleri kullanılıyordu. İnsanların can güvenliğini tehlikeye atmayan ilk asansörler 19. yüzyıl ortalarında yapıldı. Bu döneme kadar kentlerdeki yapılar insanların merdivenle yukarı çıkabileceği yükseklikte, en çok beş altı katlı yapılıyordu.
+
+Bu güvenli asansörler buhar gücü ile çalışıyordu. Bu asansörlerde buhar makinesi bir tamburu döndürüyor, asansör kabinini çeken halat da tıpkı makaralı balık oltalarında olduğu gibi bu tamburun üzerine sarılıyordu. Asansörü Elisha Graves Otis icat etmiştir.
+
+### 🔎 Elektrikli Asansörler
+
+Eski asansörlerde kullanılan halat sarmalı tambur sistemi, buhar makinesi yerine bir elektrik motoruyla döndürülerek bugün de bazı asansörler de uygulanır. Ama elektrikli asansörlerin çoğu artık çekmeli tiptedir. Bu asansörlerde, askı halatlarının bir ucuna asansör kabini, öbür ucuna da kabinin ağırlığını dengeleyen bir karşı ağırlık bağlanmıştır. Askı halatlardan her biri, asansör boşluğunun tepesine yerleştirilmiş bir kasnağın ya da makaranın üzerindeki ayrı bir yive oturur. Bir elektrik motoruyla çalışan bu makara döndükçe halatları hareket ettirir. Böylece asansör bir yöne doğru yol alırken karşı ağırlık ters yönde hareket eder.
+
+Bugünün asansörleri, kabinin çok hızlı inip çıkmasını ve en üst ya da en alt kat hizasını çıkmasını ve en üst ya da en alt kat hizasını geçmesini önleyen birçok güvenlik düzeneğiyle donatılmıştır.
+
 **Maddenin ana başlıkları:** Tarihçe · Etimoloji · Elektrikli Asansörler · Elektronik Denetimli Asansörler
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Asans%C3%B6r) · CC BY-SA 4.0 — Görsel: Another Believer · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spalding_Building,_Portland,_Oregon_(2012)_-_15.JPG)*
@@ -60,6 +72,16 @@ Elisha Graves Otis (3 Ağustos 1811, Halifax-Vermont – 7 Nisan 1861), asansör
 Otis, Halifax-Vermont'ta Stephen Otis ve Phoebe Glynn'de doğdu. 19 yaşında evden ayrıldı ve sonunda Troy, New York beş yıl yaşadığı yerde vagon şoförü olarak çalıştı. 1834'te Susan A. Houghton ile evlendi. Charles ve Norton adında iki çocukları oldu. O yılın ilerleyen zamanlarında Otis neredeyse onu öldüren korkunç bir zatürre vakası geçirdi, ancak karısını ve üç yaşındaki oğlunu Green River üzerindeki Vermont Tepeleri'ne taşımak için yeterli parayı kazandı. Kendi değirmen'ini tasarladı ve inşa etti ancak bundan yeterince para kazanamadı, bu yüzden onu bir kereste fabrikası'na dönüştürdü ancak yine de müşteri çekmedi. Sonra sahip olduğu ikinci oğlu olduğu için, oldukça yetenekli olduğu vagonlar ve arabalar yapmaya başladı. Karısı daha sonra öldü ve Otis'i biri 8 yaşında, diğeri bebeklik döneminde iki oğluyla bıraktı.
 
 34 yaşında ve yeni bir başlangıç umuduyla evlendi ve Albany, New York'a taşındı. Otis Tingely için oyuncak bebek yapımcısı olarak çalıştı. Bir zanaatkar olarak yetenekli ve sadece on iki oyuncak yapmak için bütün gün çalışmaktan bıktı, bir robot döndürücü icat etti ve patentini aldı. Elle yapılandan dört kat daha hızlı karyola üretebilirdi (günde yaklaşık elli). Patronu ona ikramiye verdi. Otis daha sonra kendi işini kurdu. Kiraladığı binada trenleri anında durdurabilecek güvenlik freni ve otomatik ekmek pişirme fırını tasarlamaya başladı. Bir güç kaynağı için kullandığı dere, tatlı su temini için Albany şehri tarafından yönlendirilince işsiz kaldı.
+
+### 🔎 İlk yıllar
+
+Otis, Halifax-Vermont'ta Stephen Otis ve Phoebe Glynn'de doğdu. 19 yaşında evden ayrıldı ve sonunda Troy, New York beş yıl yaşadığı yerde vagon şoförü olarak çalıştı. 1834'te Susan A. Houghton ile evlendi. Charles ve Norton adında iki çocukları oldu. O yılın ilerleyen zamanlarında Otis neredeyse onu öldüren korkunç bir zatürre vakası geçirdi, ancak karısını ve üç yaşındaki oğlunu Green River üzerindeki Vermont Tepeleri'ne taşımak için yeterli parayı kazandı. Kendi değirmen'ini tasarladı ve inşa etti ancak bundan yeterince para kazanamadı, bu yüzden onu bir kereste fabrikası'na dönüştürdü ancak yine de müşteri çekmedi. Sonra sahip olduğu ikinci oğlu olduğu için, oldukça yetenekli olduğu vagonlar ve arabalar yapmaya başladı. Karısı daha sonra öldü ve Otis'i biri 8 yaşında, diğeri bebeklik döneminde iki oğluyla bıraktı.
+
+### 🔎 Başarı ve aksilik
+
+34 yaşında ve yeni bir başlangıç umuduyla evlendi ve Albany, New York'a taşındı. Otis Tingely için oyuncak bebek yapımcısı olarak çalıştı. Bir zanaatkar olarak yetenekli ve sadece on iki oyuncak yapmak için bütün gün çalışmaktan bıktı, bir robot döndürücü icat etti ve patentini aldı. Elle yapılandan dört kat daha hızlı karyola üretebilirdi (günde yaklaşık elli). Patronu ona ikramiye verdi. Otis daha sonra kendi işini kurdu. Kiraladığı binada trenleri anında durdurabilecek güvenlik freni ve otomatik ekmek pişirme fırını tasarlamaya başladı. Bir güç kaynağı için kullandığı dere, tatlı su temini için Albany şehri tarafından yönlendirilince işsiz kaldı.
+
+1851'de önce tamirci olarak çalışmak için Bergen City, New Jersey'e (şimdi Jersey City'nin bir parçasıdır), sonra karyola fabrikasına dönüştürmesi gereken terk edilmiş bir kereste fabrikası'na yönetici olarak Yonkers, New York'a taşındı.
 
 **Maddenin ana başlıkları:** İlk yıllar · Başarı ve aksilik · Kalıcı başarı · Son yılları ve ölümü · Mirası
 
@@ -80,6 +102,12 @@ Yürüyen merdiven, basamakları sürekli olarak dönen bir düzenek üzerine ye
 Terim olarak yürüyen merdiven anlamına gelen İngilizce "Escalator" ismi ilk kez 1912'de Otis Asansör Şirketi tarafından bir reklam broşünde kullanılmıştır. 9 Ağustos 1859'da ilk yürüyen merdiven patenti "Revolving Stairs (orj İngilizce:Dönen Merdivenler) ismiyle Nathan Ames tarafından 25076 Birleşik Devletkler Pantent Numarası ile Amerika'da alınmıştır. Bu tasarımda yürüyen merdiven, tırnaklı basamakların tahrik edilmesi prensibine dayanmaktaydı ve sabit trabzanlara sahipti. Ancak bu patent ile üretim yapılmamıştır.
 
 1800'lü yılların sonuna kadar hiçbir hareketli merdivene patent verilmedi. Daha sonra verilen üç patent ise 1891 Jesse W. Reno, 1892 George H. Wheeler ve 1898 Charles D. Seeberger tarafından alındı. 15 Mart 1892'de yürüyen merdivenin mucidi Jesse W. Reno (Amerikan İç Savaşı generallerinden Jesse L. Reno'nun oğlu), buluşu için patent aldı. Bu taşıma aracının ilk örneği, patent tarihinden 3 yıl sonra (Eylül 1895) New York'taki Coney Island eğlence merkezinde, 25 derecelik eğimli bir düzenekle kullanıma sunuldu. Yaklaşık 6 yıl sonra Otis Asansör Şirketi, Reno'yla yaptığı anlaşmayla ticari bir ürün olarak yürüyen merdiveni de ürün yelpazesine kattı. Şirket ilk yürüyen merdivenini, 1900'de Fransa'da düzenlenen Paris Dünya Fuarı'nda sergiledi ve ardından yürüyen merdiveni ilk kez Philadelphia'daki çok katlı bir mağazaya kurdu.
+
+### 🔎 Tarih
+
+Terim olarak yürüyen merdiven anlamına gelen İngilizce "Escalator" ismi ilk kez 1912'de Otis Asansör Şirketi tarafından bir reklam broşünde kullanılmıştır. 9 Ağustos 1859'da ilk yürüyen merdiven patenti "Revolving Stairs (orj İngilizce:Dönen Merdivenler) ismiyle Nathan Ames tarafından 25076 Birleşik Devletkler Pantent Numarası ile Amerika'da alınmıştır. Bu tasarımda yürüyen merdiven, tırnaklı basamakların tahrik edilmesi prensibine dayanmaktaydı ve sabit trabzanlara sahipti. Ancak bu patent ile üretim yapılmamıştır.
+
+1800'lü yılların sonuna kadar hiçbir hareketli merdivene patent verilmedi. Daha sonra verilen üç patent ise 1891 Jesse W. Reno, 1892 George H. Wheeler ve 1898 Charles D. Seeberger tarafından alındı. 15 Mart 1892'de yürüyen merdivenin mucidi Jesse W. Reno (Amerikan İç Savaşı generallerinden Jesse L. Reno'nun oğlu), buluşu için patent aldı.
 
 **Maddenin ana başlıkları:** Tarih
 
@@ -108,6 +136,18 @@ The same technique is also used for filing cabinets to store documents or for sm
 The name paternoster ("Our Father", the first two words of the Lord's Prayer in Latin) was originally applied to the device because the elevator is in the form of a loop and is thus similar to rosary beads used as an aid in reciting prayers.
 
 Construction of paternosters was stopped in the mid-1970s out of concern for safety, but many examples remain. By far, most remaining paternosters are in Europe, with 230 examples in Germany and 68 in the Czech Republic. Only three have been identified outside Europe, one each in Malaysia, Sri Lanka and Peru.
+
+### 🔎 History
+
+British architect Peter Ellis obtained a patent in July 1866 for "an improved lift, hoist, or mechanical elevator" with two shafts and subsequently installed the first elevators that could be described as paternoster lifts in Oriel Chambers in Liverpool in 1868. This patent lapsed in July 1873. Another was used in 1876 to transport parcels at the General Post Office in London. In 1878, British engineer Frederick Hart obtained a patent on the paternoster. In 1884, the engineering firm of J & E Hall of Dartford, Kent, installed its first "Cyclic Elevator", using Hart's patent, in a London office block, and the firm is generally considered the company first involved in regular construction of the lifts.
+
+The newly built Dovenhof in Hamburg was inaugurated in 1886. The prototype of the Hamburg office buildings equipped with the latest technology also had a paternoster.
+
+### 🔎 Safety
+
+Paternoster elevators are intended only for transporting people. Accidents have occurred when they have been misused for transporting large items such as ladders or library trolleys. Their overall rate of accidents is estimated as 30 times higher than conventional elevators. A representative of the Union of Technical Inspection Associations stated that Germany saw an average of one death per year due to paternosters prior to 2002, at which point many of them were made inaccessible to the general public.
+
+Because the accident risk is much greater than for conventional elevators, the construction of new paternosters is no longer allowed in many countries. In 2012, an 81-year-old man was killed when he fell into the shaft of a paternoster in the Dutch city of The Hague. Elderly people, disabled people and children are most vulnerable.
 
 **Maddenin ana başlıkları:** History · Safety · Surviving examples
 
@@ -147,4 +187,5 @@ Construction of paternosters was stopped in the mid-1970s out of concern for saf
 - [Araştırma ve Bitirme — Asansör Teknolojisi: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
 - [Lisansüstü ve Akademik Kariyer — Asansör Teknolojisi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Asansör Teknolojisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Ortopedik Protez ve Ortez — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -52,6 +52,12 @@ Protezler, eksik vücut bölümünün normal fonksiyonlarını geri kazandırmay
 
 Protezleri vücuda tutturmak için şu yollar izlenebilir:
 
+### 🔎 Tarih
+
+Protezler, MÖ 3000 dolaylarında eski Mısır ve İran'dan gelmektedir. İlk protezler ahşap ve metalden yapıldı.
+
+20. yüzyılda İkinci Dünya Savaşı'ndan sonra, Kaliforniya Üniversitesi (Berkeley)'de James Foort ve C.W. Radcliff'in de dâhil olduğu bir ekip, diz üstü ampütasyonlar için bir jig uydurma sistemi geliştirerek dörtgen soketin geliştirilmesine yardımcı oldu. İlk mikroişlemci kontrollü protez dizler 1990'ların başında piyasaya çıktı. 2005 yılında DARPA Devrim Yaratan Protez programını başlattı.
+
 **Maddenin ana başlıkları:** Tarih · Protez türleri
 
 **Komşu kavramlar:**
@@ -79,6 +85,18 @@ Orthotic devices are classified into four areas of the body according to the int
 Under the ISO terminology, orthoses are classified by an acronym describing the anatomical joints they support. Some examples include KAFO, or knee-ankle-foot orthoses, which span the knee, ankle, and foot; TLSO, or thoracic-lumbar-sacral orthoses, supporting the thoracic, lumbar and sacral regions of the spine. The use of the ISO standard is promoted to reduce the widespread variation in the description of orthoses, which is often a barrier to interpreting research studies.
 
 The transition from an orthosis to a prosthesis can be fluid. An example is compensating for a leg length discrepancy, equivalent to replacing a missing part of a limb. Another example is the replacement of the forefoot after a forefoot amputation. This treatment is often made from a combination of a prosthesis to replace the forefoot and an orthosis to replace the lost muscular function (ortho-prosthesis).
+
+### 🔎 Classification
+
+Orthotic devices are classified into four areas of the body according to the international classification system (ICS): orthotics of the lower extremities, orthotics of the upper extremities, orthotics for the trunk, and orthotics for the head. Orthoses are also classified by function: paralysis orthoses and relief orthoses.
+
+Under the ISO terminology, orthoses are classified by an acronym describing the anatomical joints they support. Some examples include KAFO, or knee-ankle-foot orthoses, which span the knee, ankle, and foot; TLSO, or thoracic-lumbar-sacral orthoses, supporting the thoracic, lumbar and sacral regions of the spine. The use of the ISO standard is promoted to reduce the widespread variation in the description of orthoses, which is often a barrier to interpreting research studies.
+
+### 🔎 Orthotist
+
+An orthotist is a specialist responsible for the customising, manufacture, and repair of orthotic devices (orthoses). The manufacture of modern orthoses requires both artistic skills in modeling body shapes and manual skills in processing traditional and innovative materials—CAD/CAM, CNC machines and 3D printing are involved in orthotic manufacture. Orthotics also combines knowledge of anatomy and physiology, pathophysiology, biomechanics and engineering.
+
+In the United States, while orthotists require a prescription from a licensed healthcare provider, physical therapists are not legally authorized to prescribe orthoses. In the U.K., orthotists will often accept referrals from doctors or other healthcare professionals for orthotic assessment without requiring a prescription.
 
 **Maddenin ana başlıkları:** Classification · Orthotist · Prescription and manufacturing · Lower limb orthoses · Upper limb orthoses · Head orthoses
 
@@ -110,6 +128,12 @@ Protezler, eksik vücut bölümünün normal fonksiyonlarını geri kazandırmay
 
 Protezleri vücuda tutturmak için şu yollar izlenebilir:
 
+### 🔎 Tarih
+
+Protezler, MÖ 3000 dolaylarında eski Mısır ve İran'dan gelmektedir. İlk protezler ahşap ve metalden yapıldı.
+
+20. yüzyılda İkinci Dünya Savaşı'ndan sonra, Kaliforniya Üniversitesi (Berkeley)'de James Foort ve C.W. Radcliff'in de dâhil olduğu bir ekip, diz üstü ampütasyonlar için bir jig uydurma sistemi geliştirerek dörtgen soketin geliştirilmesine yardımcı oldu. İlk mikroişlemci kontrollü protez dizler 1990'ların başında piyasaya çıktı. 2005 yılında DARPA Devrim Yaratan Protez programını başlattı.
+
 **Maddenin ana başlıkları:** Tarih · Protez türleri
 
 **Komşu kavramlar:**
@@ -131,6 +155,14 @@ Protezleri vücuda tutturmak için şu yollar izlenebilir:
 İnsan bacağı İnsan vücudunun alt uzuvlarına verilen isimdir.
 
 Bacaklar duruş, yürüme, zıplama, koşma ve buna benzer aktivitelerin yapımında kullanılır ve insan vücudunun kütlesinin büyük bir kısmını oluşturur.
+
+İnsan bacağının uzun ve belirgin kemikleri femur, tibia ve fibuladır. Patella adlı kemik ise diz ekleminin ön kısmında bulunur. Bacak iskeletinde el ile palpe edilebilecek birçok kemik çıkıntısı bulunmaktadır.
+
+Kalça kaslarını sınıflandırmanın birçok yolu vardır. İnnerve edildikleri bölgelere göre, tutundukları yapılara göre veya fonksiyonlarına göre sınıflandırılabilirler.
+
+Bazı kalça kasları omurga eklemleri veya diz ekleminde de etki gösterebilmektedirler. Bu kasların yerleşim bölgeleri ve hareket kabiliyetlerinden dolayı birden çok fonksiyona sahip oldukları görülmektedir.
+
+### 🔎 Anatomi
 
 İnsan bacağının uzun ve belirgin kemikleri femur, tibia ve fibuladır. Patella adlı kemik ise diz ekleminin ön kısmında bulunur. Bacak iskeletinde el ile palpe edilebilecek birçok kemik çıkıntısı bulunmaktadır.
 
@@ -175,4 +207,5 @@ Bazı kalça kasları omurga eklemleri veya diz ekleminde de etki gösterebilmek
 - [Lisansüstü ve Akademik Kariyer — Ortopedik Protez ve Ortez: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Ortopedik Protez ve Ortez: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 İşletme — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -86,6 +86,26 @@ Birinci ve İkinci Dünya Savaşları, silahlı pazar savaşlarının nelere ned
 
 Pazarlama müşterileri tanımlamak, halihazırdaki müşterileri gelecekte de tutmak ve müşterileri tatmin etmek için kullanılır.
 
+### 🔎 Tarihçe
+
+Birinci ve İkinci Dünya Savaşları, silahlı pazar savaşlarının nelere neden olduğunu gösterir niteliktedir. Savaş sonunda işgücü tedarikinde önemli sorunlarla karşılaşıldı; tükenen halkın satın alma gücü düştü. Artık hiç kimse savaştan söz edilmesini istemiyordu. Öte yandan, savaş ekonomisine dayalı olarak örgütlenen işletmelerin ellerinde birikmiş korkunç bir teknoloji ve bilgi vardı. Bunu durdurmak hem haksızlık hem de tehlikeli olurdu. Üretim devam etmeliydi. Ama ne üretilecekti? İşletme sahip ve yöneticileri, pazara bakış açılarını değiştirmek zorunda olduklarını anlamaya başladılar. Sınırları silah gücüyle değil, ticaret yöntemleriyle aşmanın daha akıllıca olduğunu kavradılar. Bunun gereği olarak da, dikkatlerini tüketicilere çevirerek onlar neler satabileceklerini düşünmeye başladılar.
+
+### 🔎 Daha ileri tanımlamalar
+
+Amerikan Pazarlama Derneği'nce 1984 yılındaki toplantısında yapılan tanımı şöyledir: "Pazarlama, kişisel ve örgütsel amaçlara ulaşmayı sağlayabilecek mübadeleleri gerçekleştirmek üzere malların, hizmetlerin ve fikirlerin geliştirilmesi, fiyatlandırılması, tutundurulması ve dağıtılmasına ilişkin planlama ve uygulama sürecidir."
+
+Malların üretim yerlerinden satış yerlerine hareketini sağlayan faaliyetler pazarlama içinde düşünülür. Üretim ve pazarlama faaliyetlerini birlikte yürüten bir işletmede bu faaliyetler şöyle sıralanır;
+
+Belirli mallar için potansiyel pazarı belirlemek.
+
+İşletmenin üretim kapasitesinin verimli biçimde kullanılmasını sağlayacak talebi yaratmak.
+
+Elverişli bir dağıtım sistemi kurup uygulamak.
+
+Yukarıdaki tanımların sonucunda ulaşılanlar ise;
+
+İhtiyaçların ve isteklerin doyurulmasına yöneliktir.
+
 **Maddenin ana başlıkları:** Tarihçe · Daha ileri tanımlamalar · Pazarlamanın gelişmesi · Önceki yaklaşımlar · Pazarlama karması (bileşenleri) ve pazarlama yönetimi · Pazarlama araştırması · Pazarlama türleri
 
 **Komşu kavramlar:**
@@ -111,6 +131,12 @@ Romalılar tarafından çeşitli üretim birimleri ve büyük değirmenler kurul
 Sanayi Devrimi, Avrupa'da 18. ve 19. yüzyıllarda yeni buluşların üretime olan etkisi ve buhar gücüyle çalışan makinelerin makineleşmiş endüstriyi doğurması, bu gelişmelerin de Avrupa'daki sermaye birikimini arttırmasına denir. Sanayi Devrimi, ilk olarak Birleşik Krallık'ta ortaya çıkmış, ardından Batı Avrupa, Kuzey Amerika ve Japonya'ya sıçramış ve bütün dünyaya yayılmıştır.
 
 Fabrika sistemi ile üretim, talep artışı doğrultusunda bir gereksinme olarak ortaya çıktı. Büyük makineler ev üretimi için elverişsizdi. Bu nedenle evler yerine işçilerin makinelerin bulunduğu büyük binalara giderek çalışma sistemi, başka deyişle fabrika sistemi süreç içinde meydana geldi.
+
+### 🔎 Tarihçe
+
+Romalılar tarafından çeşitli üretim birimleri ve büyük değirmenler kurulduğu halde çağdaş anlamda fabrikanın ilk örneği Venedikliler tarafından kullanılmış Venetian Arsenal yapısıdır. Endüstri devriminden yüzyıllar önce, 1104 yılında Venedik şehrinde kurulmuş olan tesislerde birleşim (montaj) hatları kullanılmış, belli parçaların bir araya getirilmesi yoluyla gemi üretilmiştir. Fabrikanın üretim şekli çağdaş seri üretim tarzına benzemekteydi. Venetian Arsenal'in en verimli döneminde fabrikada 16.000 işçi çalışmakta, günde hemen hemen bir gemi üretilmekteydi.
+
+Sanayi Devrimi, Avrupa'da 18. ve 19. yüzyıllarda yeni buluşların üretime olan etkisi ve buhar gücüyle çalışan makinelerin makineleşmiş endüstriyi doğurması, bu gelişmelerin de Avrupa'daki sermaye birikimini arttırmasına denir.
 
 **Maddenin ana başlıkları:** Tarihçe
 
@@ -150,4 +176,5 @@ Fabrika sistemi ile üretim, talep artışı doğrultusunda bir gereksinme olara
 - [Lisansüstü ve Akademik Kariyer — İşletme: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — İşletme: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

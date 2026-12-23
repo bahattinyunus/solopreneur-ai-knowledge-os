@@ -2,7 +2,7 @@
 
 # 🧩 Biyomedikal Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -66,6 +66,20 @@ MRI başlangıçta NMRI (nükleer manyetik rezonans görüntüleme) olarak adlan
 
 Klinik ve araştırma MRI'larında hidrojen atomları çoğunlukla incelenen nesneye yakın antenler tarafından tespit edilen makroskobik bir polarizasyon oluşturmak için kullanılır. Hidrojen atomları insanlarda ve diğer biyolojik organizmalarda, özellikle su ve yağda doğal olarak bol miktarda bulunur. Bu nedenle çoğu MRI taraması esasen vücuttaki su ve yağın yerini haritalandırır. Radyo dalgalarının darbeleri nükleer dönüş enerjisi geçişini harekete geçirir ve manyetik alan gradyanları boşluktaki kutuplaşmayı yerelleştirir.
 
+### 🔎 Mekanizma
+
+Çoğu tıbbi uygulamada, dokularda bulunan ve yalnızca bir protondan oluşan hidrojen çekirdekleri, bu çekirdeklerin belirli bir bölgedeki yoğunluğuna göre vücudun bir görüntüsünü oluşturmak üzere işlenen bir sinyal oluşturur. Protonların bağlı oldukları diğer atomlardan gelen alanlardan etkilendiği göz önüne alındığında, belirli bileşiklerdeki tepkileri hidrojenden ayırmak mümkündür. Bir çalışma gerçekleştirmek için kişi, görüntülenecek alanın çevresinde güçlü bir manyetik alan oluşturan MRI tarayıcısının içine yerleştirilir. İlk olarak, salınımlı bir manyetik alandan gelen enerji hastaya uygun rezonans frekansında geçici olarak uygulanır. X ve Y gradyan bobinleriyle tarama yapmak, hastanın seçilen bölgesinin enerjinin emilmesi için gereken manyetik alanı tam olarak deneyimlemesine neden olur. Atomlar bir RF darbesi ile uyarılır ve ortaya çıkan sinyal, bir alıcı bobin tarafından ölçülür.
+
+### 🔎 Teşhis
+
+MRI'ın tıbbi teşhiste geniş uygulama alanı vardır ve dünya çapında 25.000'den fazla tarayıcının kullanıldığı tahmin edilmektedir. MR birçok uzmanlık dalında tanı ve tedaviyi etkiler, ancak bazı durumlarda sağlık sonuçlarının iyileşmesi üzerindeki etkisi tartışmalıdır.
+
+MRI, rektal ve prostat kanserinin ameliyat öncesi evrelemesinde tercih edilen araştırmadır ve diğer tümörlerin tanısında, evrelemesinde ve takibinde ve ayrıca biyobankacılıkta numune alınacak doku alanlarının belirlenmesinde rol oynar.
+
+MRI, beyinsapı ve beyincik içeren posterior kranyal fossanın daha iyi görüntülenmesini sağladığı için nörolojik kanserler için BT'ye göre tercih edilen araştırma aracıdır.
+
+Sağlam bir beynin (ölüm sonrası) en yüksek uzaysal çözünürlüğüne ilişkin rekor, Massachusetts Genel Hastanesi'nden 100 mikrondur. Veriler 30 Ekim 2019'da NATURE'da yayınlandı.
+
 **Maddenin ana başlıkları:** Mekanizma · Manyetik rezonans görüntülemeler · Teşhis · Kontrast maddeleri
 
 **Komşu kavramlar:**
@@ -98,6 +112,12 @@ Protezler, eksik vücut bölümünün normal fonksiyonlarını geri kazandırmay
 
 Protezleri vücuda tutturmak için şu yollar izlenebilir:
 
+### 🔎 Tarih
+
+Protezler, MÖ 3000 dolaylarında eski Mısır ve İran'dan gelmektedir. İlk protezler ahşap ve metalden yapıldı.
+
+20. yüzyılda İkinci Dünya Savaşı'ndan sonra, Kaliforniya Üniversitesi (Berkeley)'de James Foort ve C.W. Radcliff'in de dâhil olduğu bir ekip, diz üstü ampütasyonlar için bir jig uydurma sistemi geliştirerek dörtgen soketin geliştirilmesine yardımcı oldu. İlk mikroişlemci kontrollü protez dizler 1990'ların başında piyasaya çıktı. 2005 yılında DARPA Devrim Yaratan Protez programını başlattı.
+
 **Maddenin ana başlıkları:** Tarih · Protez türleri
 
 **Komşu kavramlar:**
@@ -127,6 +147,18 @@ Meydana gelen hastalıklar sonucu kalp vücudun ihtiyacı olan kanı yeterli mik
 Kalbin yeterli elektriksel uyarıyı oluşturamaması ve/veya tüm kalp dokusuna yeterli şekilde ulaştıramaması durumunda yeterli elektriksel uyarıyı oluşturmak için kullanılan cihazlara "Kalp pili" denilmektedir. Kalp Pilleri geçici ve kalıcı piller olarak ikiye ayrılmaktadırlar. "Geçici kalp pilleri" acil şartlarda kullanılmak için dizayn edilmişken "Kalıcı kalp pilleri" sürekli kullanım için tasarlanmışlardır.
 
 Kalp Pilleri elektriksel uyarı üretici bir jeneratör ve üretilen bu elektriksel uyarıyı kalp dokusuna iletilmesini sağlayan elektrot telden oluşmaktadırlar.
+
+### 🔎 Mekanizması ve kullanımı
+
+Kalp kendi ürettiği elektriksel uyarılarla çalışan bir organdır. Normal bir kalpte elektriksel uyarılar sağ atriumda (sağ kulakçık) bulunan Sinoatriyal nod adı verilen bir bölgeden başlatılarak ileti sistemi aracılığı ile tüm kalp kası hücrelerine iletilmekte ve kalbin belirli hız sınırları içerisinde ritmik kasılması sağlanmaktadır.
+
+Kalpteki bu elektriksel uyarıların üretiminde ve/veya iletiminde meydana gelecek herhangi bir bozulma normal kalp kasılmalarını engelleyerek hastalıklara - aritmilere neden olmaktadır.
+
+Meydana gelen hastalıklar sonucu kalp vücudun ihtiyacı olan kanı yeterli miktarda pompalayamaz ve bayılma, baş dönmesi, yorguluk, sersemlik hali, çarpıntı gibi şikayetler oluşur.
+
+### 🔎 Türkiye'de kalıcı kalp pili implantasyonu
+
+Türk Kardiyoloji Derneği Pacemaker, Aritmi ve Elektrofizyoloji Çalışma Grubu'nun 40 hastaneden topladığı verilere göre Türkiye'de implante edilen kalıcı kalp pili sayısı 2000 yılında 1.329 (35 merkez), 2001 yılında 1.568 (39 merkez) ve 2002 yılında 890 (26 merkez) olarak saptanmıştır. Aynı çalışmaya göre implantasyon öncesinde hastalarda en sık görülen semptomlar senkop (bayılma) ve baş dönmesi olup, ilk implantasyon oranı yıllara göre sırasıyla %85,8, %83,7 ve %81,2 olarak bulunmuştur. Avrupa Kardiyoloji Derneği'nin (ESC) Kardiyoloji Atlası verilerine göre 2024 yılında Türkiye'de milyon kişi başına 159,1 kalıcı kalp pili implantasyonu gerçekleştirilmiş olup, bu oran Avrupa ortalamasının (803,5) belirgin şekilde altındadır.
 
 **Maddenin ana başlıkları:** Mekanizması ve kullanımı · Türkiye'de kalıcı kalp pili implantasyonu
 
@@ -164,4 +196,5 @@ Kalp Pilleri elektriksel uyarı üretici bir jeneratör ve üretilen bu elektrik
 - [Lisansüstü ve Akademik Kariyer — Biyomedikal Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Biyomedikal Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

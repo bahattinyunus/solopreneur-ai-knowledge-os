@@ -2,7 +2,7 @@
 
 # 🧩 Dil ve Konuşma Terapisi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -82,6 +82,16 @@ Sesler, nefes alıp-verme esnasında akciğerlerden gelen havanın, ses tellerin
 
 Kekemelik, sessiz duraksamalar ve kekemelerin ses üretememesi sonucu ortaya çıkan blokların yanı sıra istemsiz tekrarlar, ses, hece ve kelimelerin istemsiz uzamasıyla konuşmanın doğal akışının bozulması sonucu ortaya çıkan bir konuşma bozukluğudur. Kekemelik terimi en çok istemsiz ses tekrarları ile ilişkili olarak kullanılır fakat bunun yanı sıra kekemelik konuşmanın öncesindeki kekemeler tarafından blok olarak adlandırılan olağandışı duraksamalar ve belirli seslerdeki uzatmaları da kapsar. Watkins'e göre kekemelik, akıcı konuşmanın üretimi için gerekli motor dizilerin seçilmesi, başlatılması ve yürütülmesindeki düzensizliktir. Kekeme olan birçok birey için, tekrarlamalar birincil problemdir. Kekemelik genellikle seslerin fiziksel olarak üretilmesi ve düşüncelerin kelimelere dökülmesi ile ilgili bir problem değildir. Kekemelik sağlıklı bir sözlü iletişimi etkileyecek şekilde geniş bir şiddet yelpazesini kapsamaktadır. Her 4 erkeğe karşılık 1 kadın kekeme bulunmaktadır. Kekemelik, çocuklarda yetişkinlere kıyasla daha çok rastlanan bir olaydır. Okul öncesi cağındaki çocukların %5'i kekemedir. Yetişkinlerde bu oran yaklaşık %0,73 kadardır. Aynı oran cinslere göre ayrılırsa, erkeklerde %80, kadınlarda %20'dir.
 
+### 🔎 Karakteristiği
+
+Kekelemeye henüz kesin bir neden verilememiştir. Bazı araştırmalar genlerin veya stresin kekelemeye yol açtığını göstermektedir. Ayrı bir araştırma ise kekeleme ve Tourrette sendromu arasında ilişki olduğunu savunmaktadır.
+
+Kekemelik bilimsel çalışmalara göre dünyanın bütün kültürlerinde var olan bir konuşma bozukluğudur. Küçük çocuklarda konuşma gelişimi ile birlikte (3-5 yaşlar arasında) ergenlik çağına kadar geçmezse ömür boyu varlığını sürdürür. Kekemeliğin karakteristiği hakkında genel olarak bilinen özellikler; taklidin, salt korku ve stresin kekemeliğe neden olmayacağı, sadece var olan kekemeliği tetikleyeceği ya da genetik olan yatkın bireyin bu konuşma bozukluğunu oluşturmasına katkı sağlayacağıdır. Ayrıca kekemeliğin toplumun belli bir kesiminde var olduğuna dair yeterli kanıt bulunmamaktadır. Her sosyo-ekonomik ve sosyo-kültürel seviyeden insanda kekemelik görülebilir.
+
+### 🔎 Nörolojisi
+
+Kekemelik üzerine son beyin görüntüleme çalışmaları yalnızca yetişkin kekemeler üzerinde yapılmıştır. Bu çalışmalar kekeme olan bireylerin beyin yapılarında kekeme olmayan insanlara göre çok sayıda farklılık gözlenmiştir. Kekemelerin beyin yapısındaki bu farklılığın kekemeliği mi yarattığı yoksa oluşan kekemeliğin bu normal olmayan yapıya sebep olduğu bilinmemektedir. Kekemeler üzerine farklı beyin görüntüleme çalışmaları farklı sonuçlara sahiptir çünkü bu çalışmalarda farklı teknolojiler kullanılmış ve farklı konuşma görevleri test edilmiştir. Bu farklılıklara ek olarak beyindeki sağ ve sol planum temporale bölgesinde kekeme olmayanlarla karşılaştırıldığında bir asimetri bulunmuştur. Diğer bir çalışmada sözel fonksiyonları kontrol eden bölgeye yakın olan rolandic operculum'da ve dil üretiminin gerçekleştiği wernicke alanında farklılıklar gözlenmiştir.
+
 **Maddenin ana başlıkları:** Karakteristiği · Nörolojisi · Kekemeliğin genetiği · Kekemelere yönelik davranışlar
 
 **Komşu kavramlar:**
@@ -103,6 +113,22 @@ Gırtlak (larinks veya larenks), boynun ön soluk borusunun üst kısmında yer 
 Gırtlağın üst deliği solunum yolunu daraltabilecek ve hatta icabında tamamıyla kapatabilecek bir mekanizmaya sahiptir. Bilhassa sesin meydana gelmesi ile ilgili olan bu mekanizma, icabında solunum yolunu kapatmak suretiyle yabancı maddelerin daha içerilere girmesine mani olur. Bu suretle organizma kendini ölüme bile götürebilecek olan bir hadiseden kurtulma imkânına sahip bulunmaktadır.
 
 Büluğ çağında erkek çocukların gırtlağı hızla büyümeye başlar. Bütün kıkırdaklarda ve her yönde cereyan eden bu büyüme sonucunda bir sene zarfında mizmar aralığının uzunluğu hemen hemen iki misline çıkar. Ses kıvrımlarının (ses tellerinin) uzaması neticesinde bu çağda erkek çocuklarının sesi değişir ve kalınlaşır. Kız çocuklarında gırtlağın büyümesi büluğ çağında da yavaştır. Bu yüzden gırtlak erkeklerde hem genişlik hem de uzunluk bakımından kadınlardan daha büyüktür. Gırtlağın çevresi erkeklerde ortalama 136, kadınlarda 112 milimetre kadardır. Cins ve yaş durumlarından başka, çeşitli şahıslarda da gırtlak büyüklük ve şeklinde çeşitli farklılıklar görülebilr. Bundan dolayı insanların sesleri de birbirinden çok farklıdır.
+
+### 🔎 Gırtlak tümörleri
+
+Bütün organlarda olduğu gibi, gırtlak tümörleri de iyi huylu (selim) ve kötü huylu (habis) olmak üzere ikiye ayrılır.
+
+Gırtlağın iyi huylu tümörleri sıklık sırasına göre papillomlar, fibromlar, anjiomlar ve poliplerdir. Papillomlar virüslerle meydana gelirken, ses teli nodülleri sesin kötü kullanılmasından ileri gelir. Bir kısmı da doğuştan beri mevcuttur.
+
+Selim gırtlak tümörlerinin en sık rastlanılan belirtisi ses kısıklığıdır. Gelip geçici veya daimi ses kısıklığı olabildiği gibi bir kısmı ses kısıklığı husule getirmeyebilir. Ağrı çok nadir görülür. Çok büyük tümörler nefes darlığına sebep olabilirler. Tedavileri tümörlerin cerrahi olarak çıkarılmalarından ibarettir. Çıkarılmasalar bile ses kısıklığı ve nefes darlığından başka zararları olmaz.
+
+### 🔎 Gırtlak kanserleri
+
+Gırtlağın habis tümörleri denilince gırtlak kanserleri akla gelir. Kanser dışında habis tümörü varsa da bunların oranı % 1'i geçmez. Gırtlak kanserleri bütün vücud kanserlerinin % 2'sini teşkil eder. Daha ziyade 45-50 yaşları arasında görülür. 20 yaşın altında görülmesi çok nadirdir. Erkeklerde sık görülür. Yaklaşık on erkeğe karşı bir kadında görülür. Hazırlayıcı sebepler arasında ilk sırayı tütün alır. Müzmin iltihaplar, aşırı ses tahrişi, tahriş edici gazlar ve alkolizm diğer sebepler arasında yer alırlar.
+
+Gırtlak kanserlerinin belirtileri erken ve geç belirtiler olarak ikiye ayrılır.
+
+Kanserin yerleşim yerine bağlı olarak meydana gelen ses kısıklığı, nefes güçlüğü, yutkunurken takılma hissi ve kulağa doğru vuran ağrı. Bunların dışında gırtlakta rahatsızlık hissi, balgam çıkarmada artma, seste ton değişiklikleri, bazen bir gıcık öksürüğü ilk belirtiler olarak karşımıza çıkabilir.
 
 **Maddenin ana başlıkları:** Gırtlak tümörleri · Gırtlak kanserleri
 
@@ -142,4 +168,5 @@ Büluğ çağında erkek çocukların gırtlağı hızla büyümeye başlar. Bü
 - [Lisansüstü ve Akademik Kariyer — Dil ve Konuşma Terapisi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Dil ve Konuşma Terapisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

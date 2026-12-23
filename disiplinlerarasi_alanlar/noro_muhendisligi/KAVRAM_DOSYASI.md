@@ -2,7 +2,7 @@
 
 # 🧩 Nöro Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -77,6 +77,12 @@ Nöral protezler, bir yaralanma veya hastalık sonucu hasar görmüş olabilecek
 
 Bu implante edilebilir cihazlar, nörobilimcilerin beyni ve işleyişini daha iyi anlamalarına yardımcı olmak amacıyla hayvan deneylerinde de yaygın olarak kullanılmaktadır. Deneklerin beynine yerleştirilen elektrotlar aracılığıyla beyinden gönderilen elektrik sinyallerini kablosuz olarak izleyerek, cihazın sonuçları etkilemesi söz konusu olmadan denek üzerinde araştırma yapılabilmektedir. Beyindeki elektrik sinyallerini doğru bir şekilde incelemek ve kaydetmek, belirli bir işlevden sorumlu olan yerel nöron popülasyonu arasındaki ilişkiyi daha iyi anlamaya yardımcı olacaktır.
 
+### 🔎 Tarihçe
+
+Bilinen ilk koklear implant 1957 yılında geliştirildi. Diğer önemli gelişmeler arasında 1961’de hemiplejide ayak düşmesi için geliştirilen ilk motor protez, 1977’de ilk işitsel beyin sapı implantı ve 1981’de yetişkin bir sıçanın omuriliğine yerleştirilen periferik sinir köprüsü sayılabilir. 1988 yılında, lomber anterior kök implantı ve fonksiyonel elektriksel stimülasyon (FES), bir grup paraplejik hastanın sırasıyla ayakta durmasını ve yürümesini kolaylaştırdı.
+
+Beyne implante edilen elektrotların geliştirilmesiyle ilgili olarak, başlangıçta karşılaşılan bir zorluk, elektrotların güvenilir bir şekilde konumlandırılmasıydı; bu işlem, başlangıçta elektrotları iğnelerle yerleştirip istenen derinlikte iğneleri kırarak gerçekleştiriliyordu.
+
 **Maddenin ana başlıkları:** Tarihçe
 
 **Komşu kavramlar:**
@@ -102,6 +108,20 @@ Bu implante edilebilir cihazlar, nörobilimcilerin beyni ve işleyişini daha iy
 Beyin, serebrum, beyinsapı ve beyincikten oluşur. Vücudun çoğu aktivitesini kontrol eder, duyu organlarından aldığı bilgileri işler, bütünleştirir ve koordine eder ve vücudun geri kalanına gönderilen talimatlara ilişkin kararlar alır. Beyin, kafatası içindedir ve kafatası kemikleri tarafından korunur.
 
 İnsan beyninin en büyük kısmı olan serebrum, iki serebral yarım küreden oluşur. Her yarım kürenin beyaz maddeden oluşan bir iç çekirdeği ve boz maddeden oluşan bir dış yüzeyi (serebral korteks) vardır. Korteksin dış katmanı neokorteks ve iç allokortekstir. Neokorteks altı nöronal katmandan oluşurken, allokorteks üç veya dört katmandan oluşur. Her yarım küre dört loba ayrılır - frontal, temporal, parietal ve oksipital loblar. Frontal lob, özdenetim, planlama, muhakeme ve soyut düşünme gibi yönetici işlevlerle ilişkilendirilirken, oksipital lob görmeyle ilişkilendirilir. Her lobda, kortikal alanlar duyusal, motor ve ilişki bölgeleri gibi belirli işlevlerle ilişkilendirilir. Sol ve sağ yarım küreler şekil ve işlev olarak genel olarak benzer olsa da, bazı işlevler bir tarafla ilişkilendirilir, örneğin solda dil ve sağda görsel-mekansal yetenek gibi.
+
+### 🔎 Yapı
+
+Yetişkin insan beyni ortalama olarak yaklaşık 1,2-1,4 kg (2,6-3,1 lb) ağırlığındadır. Bu da toplam vücut ağırlığının yaklaşık %2'sine denk gelir ve erkeklerde yaklaşık 1260 cm3, kadınlarda ise 1130 cm3'lük hacmındadır. Önemli bireysel farklılıklar vardır, erkekler için standart referans aralığı 1.180-1.620 g (2,60-3,57 lb) ve kadınlar için 1.030-1.400 g (2,27-3,09 lb).'dır.
+
+Serebral yarım kürelerden oluşan serebrum, beynin en büyük kısmıdır ve diğer beyin yapılarını örter. Yarım kürelerin dış bölgesi olan serebral korteks, nöronların kortikal katmanlarından oluşan boz maddedir. Her yarım küre dört ana loba ayrılır - frontal lob, parietal lob, temporal lob ve oksipital lob. Bazı kaynaklara göre merkezi lob, limbik lob ve insular lob olmak üzere üç lob daha dahil edilmiştir.
+
+### 🔎 Metabolizma
+
+Beyin, insan vücudunun kullandığı enerjinin %20'sine kadarını tüketir; bu diğer tüm organlardan daha fazladır.
+
+İnsanlarda kan şekeri, çoğu hücre için birincil enerji kaynağıdır ve beyin de dahil olmak üzere birçok dokuda normal işlev için kritik önemi vardır. İnsan beyni, aç ve hareketsiz kişilerde kan şekerinin yaklaşık %60'ını tüketir. Beyin metabolizması normalde enerji kaynağı olarak kan şekerine dayanır; ancak az glikoz zamanlarında (oruç, dayanıklılık egzersizi veya sınırlı karbonhidrat alımı gibi) beyin, daha az glikoz ihtiyacıyla yakıt olarak keton cisimciklerini kullanır. Beyin egzersiz sırasında laktat da kullanabilir. Beyin, glikozu glikojen formunda depolar, ancak karaciğer veya iskelet kasındaki miktardan önemli ölçüde daha az miktarlardadır.
+
+Uzun zincirli yağ asitleri kan-beyin bariyerini geçemez, ancak karaciğer bunları parçalayarak keton cisimcikleri üretebilir.
 
 **Maddenin ana başlıkları:** Yapı · Metabolizma · İşlev · Evrim
 
@@ -141,4 +161,5 @@ Beyin, serebrum, beyinsapı ve beyincikten oluşur. Vücudun çoğu aktivitesini
 - [Lisansüstü ve Akademik Kariyer — Nöro Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Nöro Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

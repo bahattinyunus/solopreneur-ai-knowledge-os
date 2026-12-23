@@ -2,7 +2,7 @@
 
 # 🧩 Nükleer Tıp Teknikleri — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -50,6 +50,38 @@ Nükleer tıbbın sağaltımı (tedaviyi) ilgilendiren yanında vücuda ayrı yo
 
 Türkiye'de birçok üniversite hastanesinde Nükleer Tıp Anabilim Dallarında, Sağlık Bakanlığı Hastanelerinde Nükleer Tıp Bölümleri'nde ve birçok özel nükleer tıp laboratuvarında, nükleer tıp incelemeleri yapılmaktadır.
 
+### 🔎 Türleri ile kimi kullanım alanları
+
+Tümör'ün iyicil ya da kötücül olmasının saptanması
+
+Alzheimer (Bunama) hastalığının erken tanısı
+
+Epilepside (Sara, tutarık) nöbete neden olan odakların saptanması
+
+Tıkalı olan kalp damarının, kalp kasına verdiği zararın (oksijensizlikten ötürü) saptanması
+
+Kalp hastalığının yaygınlığının saptanması
+
+Kalp krızi sonrası PTCS/Stent cerrahisinden hastanın ne denli yararlanacağının saptanması
+
+10-Sentinel Akkan (Lenf) Düğümü İncelemesi
+
+12-Böbreküstü bezi kabuk bölgesi Sintigrafisi
+
+Ayrıca kimi tür sintigrafiler kendi alt basamaklarıda çeşitlilikler içermektedir.
+
+Nükleer tıp küçük oranlarda ışın etkin maddelerin genellikle toplar damardan (intravenöz) uygulanışının ardından doku ile organların fiziksel ve biyokimyasal olarak bunları almasıyla oluşan görüntüleri inceleyen tıp dalı.
+
+Nükleer Tıp, biyolojik maddelerin X ve gama ışınına geçirgen olması ilkesine göre çalışır.
+
+### 🔎 Radyonükleid jeneratörler (üreteçler)
+
+Üreteç sisteminin temel ilkesi; fiziksel ya da kimyasal bir yöntemle daha uzun yarı ömrü bulunan ana radyonüklidden daha kısa yarı ömürlü bir yavru radyonüklid elde etmektir.
+
+Nükleer Tıp merkezlerinde en çok Mo99-Tc99m jeneratörü kullanılmaktadır. Jeneratör içerisinde Mo99 bulunmaktadır. Mo99 bozunmaya uğrayarak Tc99m oluşturur. Üretecin içerisinden serum fizyolojik geçirilerek Tc99m perteknetat'ın molibdenden ayrılması sağlanır. Bu olaya sağım (elution) denir. Bir sağımdan sonra jeneratördeki molibdenden yeniden Tc oluşur. Bu da ikinci bir sağımda üreteçten dışarıya alınır.
+
+Uygun fiziksel ve etkili yarı ömürFiziksel yarı ömür: Bir radyonüklidin başlangıçtaki atom sayısının ya da etkinlik düzeyinin % 50'sine inmesi için geçen süredir.Biyolojik yarı-ömür: bir maddenin yarısının olağan atılma yollarıyla vücuttan atılması için geçen süredir (Tb).
+
 **Maddenin ana başlıkları:** Türleri ile kimi kullanım alanları · Radyonükleid jeneratörler (üreteçler) · Ek bilgiler · Onkolojide kullanımı · Endokrinde kullanım · Nefroürolojide (böbrek ile boşaltım yollarında) kullanımı · Kardiyolojide kullanımı
 
 **Komşu kavramlar:**
@@ -80,6 +112,18 @@ A gamma camera consists of one or more flat crystal planes (or detectors) optica
 
 The system accumulates events, or counts, of gamma photons that are absorbed by the crystal in the camera. Usually a large flat crystal of sodium iodide with thallium doping NaI(Tl) in a light-sealed housing is used. The highly efficient capture method of this combination for detecting gamma rays was discovered in 1944 by Sir Samuel Curran whilst he was working on the Manhattan Project at the University of California at Berkeley. Nobel Prize–winning physicist Robert Hofstadter also worked on the technique in 1948.
 
+### 🔎 Imaging techniques
+
+Scintigraphy ("scint") is the use of gamma cameras to capture emitted radiation from internal radioisotopes to create two-dimensional images.
+
+SPECT (single photon emission computed tomography) imaging, as used in nuclear cardiac stress testing, is performed using gamma cameras. Usually one, two or three detectors or heads, are slowly rotated around the patient.
+
+### 🔎 Construction
+
+A gamma camera consists of one or more flat crystal planes (or detectors) optically coupled to an array of photomultiplier tubes in an assembly known as a "head", mounted on a gantry. The gantry is connected to a computer system that both controls the operation of the camera and acquires and stores images. The construction of a gamma camera is sometimes known as a compartmental radiation construction.
+
+The system accumulates events, or counts, of gamma photons that are absorbed by the crystal in the camera. Usually a large flat crystal of sodium iodide with thallium doping NaI(Tl) in a light-sealed housing is used. The highly efficient capture method of this combination for detecting gamma rays was discovered in 1944 by Sir Samuel Curran whilst he was working on the Manhattan Project at the University of California at Berkeley.
+
 **Maddenin ana başlıkları:** Imaging techniques · Construction · Signal processing · Spatial resolution
 
 **Komşu kavramlar:**
@@ -102,6 +146,22 @@ The system accumulates events, or counts, of gamma photons that are absorbed by 
 Single-photon emission computed tomography (SPECT, or less commonly, SPET) is a nuclear medicine tomographic imaging technique using gamma rays. It is very similar to conventional nuclear medicine planar imaging using a gamma camera (that is, scintigraphy), but is able to provide true 3D information. This information is typically presented as cross-sectional slices through the patient, but can be freely reformatted or manipulated as required.
 
 The technique needs delivery of a gamma-emitting radioisotope (a radionuclide) into the patient, normally through injection into the bloodstream. On occasion, the radioisotope is a simple soluble dissolved ion, such as an isotope of gallium(III). Usually, however, a marker radioisotope is attached to a specific ligand to create a radioligand, whose properties bind it to certain types of tissues. This marriage allows the combination of ligand and radiopharmaceutical to be carried and bound to a place of interest in the body, where the ligand concentration is seen by a gamma camera.
+
+### 🔎 Principles
+
+SPECT and other nuclear medicine imaging technologies differ from radiography by imaging the amount of biological activity rather than the structure of the body. This is measured by detecting photon emissions from decaying radionuclides and then reconstructed into a 3D image. These radionucleotides are bonded to carrier molecules that localize the function of interest.
+
+SPECT imaging is performed by using a gamma camera to acquire multiple 2D images (also called projections), from multiple angles. A computer is then used to apply a tomographic reconstruction algorithm to the multiple projections, yielding a 3D data set. This data set may then be manipulated to show thin slices along any chosen axis of the body, similar to those obtained from other tomographic techniques, such as magnetic resonance imaging (MRI), X-ray computed tomography (X-ray CT), and positron emission tomography (PET).
+
+### 🔎 Application
+
+SPECT can be used to complement any gamma imaging study, where a true 3D representation can be helpful, such as tumor imaging, infection (leukocyte) imaging, thyroid imaging or bone scintigraphy.
+
+Because SPECT permits accurate localization in 3D space, it can be used to provide information about localized function in internal organs, such as functional cardiac or brain imaging.
+
+Myocardial perfusion imaging (MPI) is a form of functional cardiac imaging, used for the diagnosis of ischemic heart disease. The underlying principle is that under conditions of stress, diseased myocardium receives less blood flow than normal myocardium. MPI is one of several types of cardiac stress test.
+
+A cardiac specific radiopharmaceutical is administered, e.g., 99mTc-tetrofosmin (Myoview, GE healthcare), 99mTc-sestamibi (Cardiolite, Bristol-Myers Squibb) or Thallium-201 chloride.
 
 **Maddenin ana başlıkları:** Principles · Application · Reconstruction · Typical SPECT acquisition protocols · SPECT/CT · Quality control
 
@@ -126,6 +186,26 @@ The technique needs delivery of a gamma-emitting radioisotope (a radionuclide) i
 Positron emission tomography–computed tomography (better known as PET–CT or PET/CT) is a nuclear medicine technique which combines, in a single gantry, a positron emission tomography (PET) and a computed tomography (CT) scanner, to acquire sequential images from both devices in the same session. The combination of image data are then integrated into a single superposed (co-registered) image that aligns anatomical structures from both imaging modalities into one. Thus, functional imaging obtained by PET, which depicts the spatial distribution of metabolic or biochemical activity in the body can be more precisely aligned or correlated with anatomic imaging obtained by CT scanning. Two- and three-dimensional image reconstruction may be rendered as a function of a common software and control system.
 
 PET–CT has revolutionized medical diagnosis in many fields by integrating the ability to improve quality in locating metabolically active regions to functional projection imaging such as CT. For example, many diagnostic imaging procedures in oncology, surgical planning, radiation therapy and cancer staging have been changing rapidly under the influence of PET–CT availability. Clinical sites that have been gradually substituting conventional PET devices with PET–CT systems have seen enhanced performance from the recently integrated imaging systems. The PET-CT system has the advantage of providing both functions of Positron emission tomography in three dimensions and Computed tomography in two dimensions to create high-quality, full-body diagnostic images.
+
+### 🔎 History
+
+The combination of PET and CT scanners was first suggested by R. Raylman in his 1991 Ph.D. thesis. The first PET–CT systems were constructed by David Townsend (at the University of Geneva) and Ronald Nutt (at CPS Innovations in Knoxville, TN) with help from colleagues. The first PET–CT prototype for clinical evaluation was funded by the NCI and installed at the University of Pittsburgh Medical Center in 1998. The first commercial system reached the market by 2001, and by 2004, over 400 systems had been installed worldwide.
+
+In 2015, the European Association of Nuclear Medicine (EANM) published version 2.0 of its procedure guidelines of FDG PET/CT for oncological imaging of adult patients.
+
+Over the following decade, hybrid FDG PET imaging became the method of choice for a wide variety of infectious and inflammatory disorders and was adopted into several clinical guidelines.
+
+### 🔎 Procedure for FDG imaging
+
+An example of how PET–CT works in the work-up of FDG metabolic mapping follows:
+
+Before the exam, the patient fasts for at least 4 hours. They should also avoid strenuous exercise for at least 6 hours before (preferably for 24 hours).
+
+Adequate hydration prior to the examination to ensure a low concentration of FDG in urine is very important. 1 liter of water consumed during the 2 hour period before injection is recommended.
+
+Blood glucose is measured prior to injection, this is because elevated levels reduce tumor increases of FDG. The scan may need to be rescheduled if glucose levels exceed 11mmol/L (200mg/dL).
+
+On the day of the exam, the patient rests lying for a minimum of 15 min, in order to quiet down muscular activity, which might be interpreted as abnormal metabolism.
 
 **Maddenin ana başlıkları:** History · Procedure for FDG imaging
 
@@ -167,4 +247,5 @@ PET–CT has revolutionized medical diagnosis in many fields by integrating the 
 - [Lisansüstü ve Akademik Kariyer — Nükleer Tıp Teknikleri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Nükleer Tıp Teknikleri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

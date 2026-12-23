@@ -2,7 +2,7 @@
 
 # 🧩 Medikal Cihaz ve Ekipman Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -86,6 +86,26 @@ Infusion pumps can administer fluids in ways that would be impractically expensi
 
 Because they can also produce quite high but controlled pressures, they can inject controlled amounts of fluids subcutaneously (beneath the skin), or epidurally (just within the surface of the central nervous system – a very popular local spinal anesthesia for childbirth).
 
+### 🔎 Types of infusion
+
+The user interface of pumps usually requests details on the type of infusion from the technician or nurse that sets them up:
+
+Continuous infusion usually consists of small pulses of infusion, usually between 500 nanoliters and 10 milliliters, depending on the pump's design, with the rate of these pulses depending on the programmed infusion speed.
+
+Intermittent infusion has a "high" infusion rate, alternating with a low programmable infusion rate to keep the cannula open. The timings are programmable. This mode is often used to administer antibiotics, or other drugs that can irritate a blood vessel.
+
+To get the entire dose of antibiotics into the patient, the "volume to be infused" or VTBI must be programmed for at least 30 CCs more than is in the medication bag; failure to do so can potentially result in up to half of the antibiotic being left in the IV tubing.
+
+### 🔎 Types of pump
+
+There are two basic classes of pumps. Large volume pumps can pump fluid replacement such as saline solution, medications such as antibiotics or nutrient solutions large enough to feed a patient. Small-volume pumps infuse hormones, such as insulin, or other medicines, such as opiates.
+
+Within these classes, some pumps are designed to be portable, others are designed to be used in a hospital, and there are special systems for charity and battlefield use.
+
+Large-volume pumps usually use some form of peristaltic pump. Classically, they use computer-controlled rollers compressing a silicone-rubber tube through which the medicine flows. Another common form is a set of fingers that press on the tube in sequence.
+
+Small-volume pumps usually use a computer-controlled motor turning a screw that pushes the plunger on a syringe.
+
 **Maddenin ana başlıkları:** Types of infusion · Types of pump · Safety features available on some pumps · Safety issues
 
 **Komşu kavramlar:**
@@ -144,4 +164,5 @@ Defibrilasyon eksternal, internal (ameliyat sırasında) veya implant tipte defi
 - [Lisansüstü ve Akademik Kariyer — Medikal Cihaz ve Ekipman Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Medikal Cihaz ve Ekipman Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

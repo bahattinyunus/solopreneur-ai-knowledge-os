@@ -2,7 +2,7 @@
 
 # 🧩 Radyoterapi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,16 @@ Radyoterapi, iyonlaştırıcı ışın kullanarak kanser hastalığının tedavi
 Radyoterapide kanser hücrelerinin bölünmesini engellemek amacıyla iyonizan radyasyon (yüksek enerjili fotonlar ya da hızlandırılmış subatomik partiküller) kullanılır. Absorbe edilen radyasyonun birimi geçmişte 'rad' olarak tanımlanmaktaydı. Bu tanımlama yaklaşık son 30 yıldır gray (kısaltması Gy) olarak değiştirilmiştir. 1 Gy, 1 kg dokuda absorblanan 1 joule'lük enerji miktarıdır. Radyoterapi gören bir hasta tedavi süresine göre 40-70 Gy'lik radyasyon dozuna maruz kalacaktır. Karşılaştırma yapılacak olursa modern mamografi aygıtlarında film çekmek için maruz kalınan x-ışını miktarı-dozu yaklaşık olarak 0.1 ile 0.2 mili Gray arasındadır.
 
 Radyoterapi esnasında, uygulanan bölgeye x veya gama ışınları veya hızlandırılmış subatomik partiküller ile belirli oranda bir enerji verilmektedir. Hedef; oluşturulacak iyonizasyonlarla hücrelerin genetik materyallerini -DNA- bozarak, bölünmelerini engelleyerek mitotik hücre ölümüne ya da Apoptozis yolu ile hücre ölümüne yol açmaktır.
+
+### 🔎 Uygulama
+
+Radyoterapide kanser hücrelerinin bölünmesini engellemek amacıyla iyonizan radyasyon (yüksek enerjili fotonlar ya da hızlandırılmış subatomik partiküller) kullanılır. Absorbe edilen radyasyonun birimi geçmişte 'rad' olarak tanımlanmaktaydı. Bu tanımlama yaklaşık son 30 yıldır gray (kısaltması Gy) olarak değiştirilmiştir. 1 Gy, 1 kg dokuda absorblanan 1 joule'lük enerji miktarıdır. Radyoterapi gören bir hasta tedavi süresine göre 40-70 Gy'lik radyasyon dozuna maruz kalacaktır. Karşılaştırma yapılacak olursa modern mamografi aygıtlarında film çekmek için maruz kalınan x-ışını miktarı-dozu yaklaşık olarak 0.1 ile 0.2 mili Gray arasındadır.
+
+Radyoterapi esnasında, uygulanan bölgeye x veya gama ışınları veya hızlandırılmış subatomik partiküller ile belirli oranda bir enerji verilmektedir.
+
+### 🔎 Gama Işını ve Kobalt Terapi Sistemleri
+
+Gama ışınları da radyoterapide kullanılan bir foton türüdür. Gama ışınları radyum, uranyum ve kobalt 60 gibi elementler tarafından ayrışma esnasında ışıma olarak yayılmaktadır. X ve gama ışınları kanser hücrelerine aynı şekilde etki yapar. Kobalt Gama Sistemlerinin büyük bir bölümünün yerini günümüzde lineer hızlandırıcı sistemler almıştır. Kobalt sistemleri lineer hızlandırıcı sistemlerde olduğu gibi yüksek enerjili ışınlar uygulayamazlar bu yüzden kanserli hücreleri yok etmede fazla etkili değildirler. Ayrıca lineer hızlandırıcı sistemlerinde kaynak olmadığı ve enerjiyi kendi ürettiği için istenildiği takdirde kapatılıp açılabilir iken kobalt sistemlerinde ise doğal kaynak kullanılarak tedavi yapılır. Tedavi esnasında kaynak açığa çıkar.Bu cihaz başındaki kaynak çubuğundan görünür. Tedavi bitince kaynak gizlenir. Yani kaynak çubuğu içeri girer.
 
 **Maddenin ana başlıkları:** Uygulama · Gama Işını ve Kobalt Terapi Sistemleri · Radyoterapi tedavisinin planlanması · Radyoterapi süresince yapılması gerekenler
 
@@ -103,6 +113,14 @@ Medikal fizik ya da tıbbi fizik, genellikle fizik konu, teori ve yöntemlerinin
 
 Üniversitelerde medikal fizik iki ana başlık altında incelenmektedir. Bunlar hastanede çalışabilecek genel anlamda hastane ekipmanlarında uzman fizikçiler ve araştırmada bulunarak pratikte uygulanacak sistemleri hastaneler için geliştirmeye çalışan medikal fizikçiler olmak üzere ayrılır. Araştırmada çalışan fizikçiler genel olarak organik moleküller, mikroskopi nanomedikal tekniklerini kullanarak araştırmalarına devam etmektedirler.
 
+### 🔎 Medikal fizikçilerin görevleri
+
+Bu başlık altında medikal fizik alanının görev sorumlulukları ve bu sorumlulukların açıklamalarını takip edeceksiniz. Medikal fizikçilerin görevleri şu şekilde özetlenebilir: Medikal fizikçiler sağlık hizmetlerinin kalitesini artırmak, güvenliğinin ve etkisini artırmakla görevlilerdir. Doktorlardan farklı olarak hastaya hizmet edecek aletlerin gelişimi ve o aletlerin kullanımı doktorlarla işbirliği yaparak geliştirmektir. Ayrıca asıl görevlerinden bir tanesi de güvenliktir, doğrudan insan sağlığına zarar verebilecek x ışınları, elektromanyetik alan, lazer ışığı ve radyoloji ekipmanlarını hastalara en az zarar verecek iyileştirici sistemlerde kullanmaktır. Ayrıca bu tür sistemlerle çalışan ekipmanların uzun vadede ne gibi zararlar verebileceğinin araştırmasını yapmak ve bu araştırmaları yaparken doğrudan hasta verilerini kullanarak aletlerin insan sağlığına olan etkisin ortaya koymaktır.
+
+### 🔎 Medikal Biyofizik ve Biyomedikal fizik
+
+Bazı fizik bölümleri ya da bu bölümlere bağlı programlar medikal biyofizik ve biyomedikal fizik başlığı altında ikiye bölünmüşlerdir. Genel olarak bu iki program biyoloji ve fizik alanını ortak çatı altında birleştirmiştir. Bu tür bölümler lisans öğrencilerini medikal fizik, biyofizik ve tıp alanlarında yetiştirmektedirler.
+
 **Maddenin ana başlıkları:** Medikal fizikçilerin görevleri · Medikal Biyofizik ve Biyomedikal fizik · Özel Alanlar · Eğitim · Kurumlar
 
 **Komşu kavramlar:**
@@ -139,4 +157,5 @@ Medikal fizik ya da tıbbi fizik, genellikle fizik konu, teori ve yöntemlerinin
 - [Lisansüstü ve Akademik Kariyer — Radyoterapi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Radyoterapi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

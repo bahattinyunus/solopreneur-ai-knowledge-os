@@ -2,7 +2,7 @@
 
 # 🧩 Finansal Okuryazarlık ve Yatırım — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -101,6 +101,18 @@ Metal paraları inceleyen bilim dalına "nümismatik" denir. Yunanca "nomisma" v
 
 Eski metal paralar "sikke" biçiminde adlandırılır. Kazılarda, temel altında veya duvar harcı içinde bulunmuş herhangi bir sikke tabakanın tespit edilmesi için önemli veri sağlar.
 
+### 🔎 Para
+
+Para, malların alım ve satımında kullanılan en yaygın değişim aracıdır. Para, fiyatları ve değerleri ifade eden bir araçtır. İnsanlar ve ülkeler arasında el değiştirerek ticari etkinliklerin yürütülmesini sağlar. Bununla birlikte temel bir zenginlik ölçüsüdür. Taşıma ve ölçme kolaylığı sağlamak gibi özellikleri bulunan paranın asıl önemi, biçiminden ve yapıldığı madenden çok mal ve hizmet alımında herkesin benimsediği bir ödeme aracı olmasıdır. Eskiden, aralarında deniz kabuğu, boncuk, taş ve sığırın da bulunduğu bazı değerli nesneler para gibi kullanılıyordu. MÖ 8. yüzyılda Çin'de, para yerine çapa, tırmık gibi bazı tarım aletlerinin küçük modellerinin yapılıp kullanıldığı bilinmektedir.
+
+Metal paraları inceleyen bilim dalına "nümismatik" denir. Yunanca "nomisma" ve Latince "numisma" sözcüklerinden türetilmiştir.
+
+### 🔎 Sikke
+
+Eski metal paralar "sikke" biçiminde adlandırılır. Kazılarda, temel altında veya duvar harcı içinde bulunmuş herhangi bir sikke tabakanın tespit edilmesi için önemli veri sağlar. Aynı zamanda devletin adını, bölgesini ve döneminin özelliklerini yansıtır. Sikkelerin incelenmesiyle sayısız tarihî olay ve gerçekler ortaya çıkar. Ortadan kalkmış şehirlerin isimlerini, kaybolmuş bir heykeli, yıkılmış bir binayı veya o zaman var olan ancak bugün yetişmeyen bir bitkiyi sikkelerdeki tasvirler sayesinde öğrenebiliriz.
+
+Sikke, devletin resmî damgasıyla garantilenmiş, kullanımı kolay, madenî bir ödeme aracıdır. Sikke, MÖ 7. yüzyılda Anadolu'da Lidyalılar tarafından ortaya çıkarılmıştır. İlk sikkeler, altın ve gümüş karışımından meydana gelen elektrondan yapılmıştır. Bu doğal elektronu ilk kez altın ve gümüşe ayırarak sikke bastıran Pers kralı Kyros'tur.
+
 **Maddenin ana başlıkları:** Para · Sikke · Malzemeler · İslam ülkelerinde · Literatür
 
 **Komşu kavramlar:**
@@ -138,4 +150,5 @@ Eski metal paralar "sikke" biçiminde adlandırılır. Kazılarda, temel altınd
 - [Lisansüstü ve Akademik Kariyer — Finansal Okuryazarlık ve Yatırım: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Finansal Okuryazarlık ve Yatırım: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

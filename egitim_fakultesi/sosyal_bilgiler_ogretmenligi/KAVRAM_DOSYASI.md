@@ -2,7 +2,7 @@
 
 # 🧩 Sosyal Bilgiler Öğretmenliği — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -64,6 +64,18 @@ Her anayasal ülkenin vatandaşlık gereklilikleri anayasalarında yazmaktadır.
 
 Tarihsel Gelişimi, vatandaşlık kavramının tarihine baktığımızda, kavramın ilk olarak antik çağda Yunan ve Roma uygarlıklarında kullanıldığını görmekteyiz. Modern vatandaşlık ise ulus devletin temel yapı taşı olarak önem kazanmış bir kavramdır.
 
+### 🔎 Kavramlar
+
+Uyrukluk (tabiyet, İngilizce: nationality), bir kişi ile bir devlet arasındaki hukuki bağdır; kişinin etnik kökeniyle ilgili değildir. Vatandaşlıkla ilgili olarak şu terimler geçer: uyrukluk, yurttaşlık, vatandaşlık, tabiiyet. Buradaki nationality'nin karşılığı milliyet değildir. Milliyet, hukuki kavram değildir. Kişiler için, uyrukluğundan söz edilir, uyruk denilmez. Kişilerin uyrukluğu olur. Uyrukluk tabiiyet, vatandaşlık yurttaşlık yerine kullanılmaktadır.
+
+ABD'de vatandaş ve uyruk aynı değildir. Uyruk, yurttaşları belirttiği gibi, sadakat yoluyla da uyruk olunabilmektedir. Amerikan Samoa ve Swan halkları böyledir (İngilizce: non-citizen nationals). Bazı hukukçulara göre yurttaş (İngilizce: citoyen, citizen) iç hukuku; uyrukluk (nationality, nationalite) uluslararası hukuku ilgilendirir. Uyrukluk konusunda Avrupa Sözleşmesi'nde ise uyrukluk ile yurttaşlık eş anlamlı kullanılmıştır.
+
+### 🔎 Türkiye'de vatandaşlık
+
+Türk vatandaşlığı kanunu, 11 Şubat 1964'te kabul edilmiş ve birkaç kere değişikliğe uğramıştır. İskân Kanunu ise 14 Haziran 1934'te kabul edilmiştir. Vatandaşlık işleri İçişleri Bakanlığı tarafından yürütülmektedir. Bakanlığın birimleri vatandaşlıkla yakından ilgilidir: Nüfus ve Vatandaşlık işleri gm, İller İdaresi gm, Mahalli İdareler gm, Sivil Savunma gm, Kaçakçılık ve İstihbarat Harekât ve Bilgi Toplama gm. Doğrudan birim, Vatandaşlık İşleri db'dır. Türkiye CIEC (Uluslararası Kişi Halleri Komisyonu) üyesidir (1953).
+
+TVK'ye göre Türk vatandaşlığına giriş üç yolladır: Kanunla, yetkili makam kararıyla, seçme hakkıyla. Yapılan değişikliklere göre Türk'le evlenen yabancılar, bakanlık kararıyla vatandaşlığa geçebilmektedirler. İskân Kanunu'na göre ise yurtsuzlar ve mültecilere dair hükümlerle bunların vatandaşlığa geçişleri düzenlenmiştir.
+
 **Maddenin ana başlıkları:** Kavramlar · Türkiye'de vatandaşlık
 
 **Komşu kavramlar:**
@@ -93,6 +105,12 @@ Bu haliyle harita, insandan (haritayı üreten kartograf) insana (harita kullan�
 Haritalar, basılı haritalar ve sayısal haritalar olmak üzere iki gruba ayrılabilir. Sayısal harita (vektör harita, raster harita, matris harita) niteliğindeki coğrafi veriler, Ulusal Coğrafi Veri Altyapısı'nın temel altlık verilerini oluşturur.
 
 Anadolu Medeniyetleri Müzesinde yer alan ve MÖ 6200 yıllarına tarihlenen Çatalhöyük kent planını gösteren harita, dünyanın bilinen en eski haritasıdır.
+
+### 🔎 Harita bilgileri
+
+Pafta indeksi, haritanın, haritası olduğu bölgenin kullanıcı tarafından konumunun algılanabilmesi için genel bir harita üzerinde bir çerçeve ile, bazen diğer harita paftaları ile komşuluklarını da göstererek haritanın kapsadığı alan ve nerenin haritası olduğu hakkında bilgi veren bir küçük haritadır.
+
+Uzunluk ölçeği, çizgisel ölçek olarak da tanımlanır. Harita üzerinde temsil ettiği mesafenin arazide gerçekte hangi uzunluğa karşılık geldiğini gösterir. Çizgisel ölçek üzerindeki rakamların hangi ölçü biriminde olduğu (km, m, mil vb). Ülkemizdeki haritalarda çizgisel ölçek birimi genelde m ve km biriminde verilir. Bazı ülkelerde mil kullanılmaktadır. Bu tür haritalarda genelde iki birim için iki ayrı ölçek çizgisi kullanılarak farklı birimlerle çalışmaya alışmış olan kullanıcıları için kolaylık sağlanır.
 
 **Maddenin ana başlıkları:** Harita bilgileri
 
@@ -130,4 +148,5 @@ Anadolu Medeniyetleri Müzesinde yer alan ve MÖ 6200 yıllarına tarihlenen Ça
 - [Lisansüstü ve Akademik Kariyer — Sosyal Bilgiler Öğretmenliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Sosyal Bilgiler Öğretmenliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

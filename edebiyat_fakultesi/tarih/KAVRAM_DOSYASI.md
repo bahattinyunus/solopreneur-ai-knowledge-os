@@ -2,7 +2,7 @@
 
 # 🧩 Tarih — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,28 @@ Tarihî inceleme, geçmiş zamandaki olaylara ilişkin tüm bilgilerin, olaylar�
 
 Tarihin nihai amacı, insanın kendini tanımasıdır. 20. yüzyıl tarihçisi R. G. Collingwood'un sözleriyle, "Tarihin değeri, insanın neler yaptığını, dolayısıyla insanın ne olduğunu bize öğretmesidir".
 
+### 🔎 Tarihin tarihçesi
+
+Tarihin kendi de bir tarihe sahiptir. Yazıyı bilen veya bilmeyen tüm toplumlar en başından beri kendi kökenleri veya geçmişleri hakkında genellikle tanrılar ve kahramanların eylemlerini merkez alan, hayal gücüne dayanan öyküler anlatmıştır. Yazıyı kullanan ilk uygarlıklar, kil tabletlere veya sarayların ve tapınakların duvarlarına kendi hükümdarlarının eylemlerini yazarak kayıt altına almıştır. Ama bu antik toplumlar, ilk başta geçmişin hakikatini sistemli bir biçimde araştırma girişiminde bulunmamış; gerçekte olan şeyler, mit ve efsanelerde anlatılan olaylardan ayırt edilmemiştir.
+
+Kanıtlar toplayıp yorumlar yaparak geçmiş hakkında soruları ilk araştıran kişiler, MÖ 5. yüzyılda yaşayan Antik Yunan yazarları Herodotos (MÖ 484–425) ve Thukydides'tir (MÖ 460–400).
+
+### 🔎 Tarihi kaynaklar ve yöntemler
+
+Tarihçiler, araştırmalarında çok çeşitli kaynaklar kullanırlar. Bu kaynakların önem sırasına göre belirli bir hiyerarşi içinde sınıflanması ve yorumlanması, tarihçinin temel çalışma yöntemidir.
+
+Yazılı kaynaklar tarihçilerin temel kaynaklarını teşkil eder.
+
+Arşiv belgeleri: (Kamuya ya da özel kişilere ait olan, belgelerin saklandığı yerlere arşiv denir. Arşivler, resmî kayıt ve yazışmalar gibi çok çeşitli belgeleri içerir.)
+
+Yayımlanmış resmî belgeler: Döneme ait kanunlar, kararnâmeler, kararlar vs.
+
+İncelenen döneme ait hatıralar, eserler, edebiyat çalışmaları
+
+Dönemin basın–yayın organları (gazeteler, dergiler vb.)
+
+Sözlü tarihin en büyük kaynağı insandır. En önemli özelliği ise yine tarihin nesnesi olan insan unsurunu kendine temel bilgi kaynağı olarak almasıdır.
+
 **Maddenin ana başlıkları:** Tarihin tarihçesi · Tarihi kaynaklar ve yöntemler · Tarih Yazıcılığı Çeşitleri · Diğer Bakışlar · Tarihin yararlandığı bilimler
 
 **Komşu kavramlar:**
@@ -69,6 +91,22 @@ Herodotos veya Herodot (Grekçe: Ἡρόδοτος, romanizasyon: Hēródotos; M
 Tarihler, esas olarak önemli kralların yaşamlarını ve Maraton, Termofil, Artemision, Plataia ve Mykale gibi ünlü muharebeleri konu alır. Eser, zaman zaman ana konudan saparak kültürel, etnografik, coğrafi ve tarihsel bir arka plan sunar. Bu arka plan, anlatının temel bir unsurunu oluşturur ve okuyucuya geniş bir ek bilgi kaynağı sağlar.
 
 Herodot, antik dönemde eserindeki "efsaneler ve hayalî hikayeler" nedeniyle eleştirilmiştir. Çağdaşı tarihçi Thukydides, onu eğlence için hikâyeler uydurmakla suçlamıştır. Herodot ise, sadece gördüklerini ve duyduklarını aktardığını savunmuştur. Modern tarihçiler ve arkeologlar tarafından Tarihler'in önemli bir kısmı doğrulanmıştır.
+
+### 🔎 Yaşamı
+
+Günümüz akademisyenleri, Herodot'un yaşamı hakkında güvenilir bilgi için genellikle onun kendi yazılarına başvurur, bu bilgiler, Bizans dönemine ait 10. yüzyıl ansiklopedisi Suda gibi arkaik ancak çok daha geç dönem kaynaklarıyla desteklenir; Suda'nın bilgileri muhtemelen geleneksel anlatılardan alınmıştır. Yine de zorluk büyüktür:
+
+Veriler çok azdır – bunlar çok geç ve zayıf bir otoriteye dayanır; öylesine olasılık dışı veya çelişkilidir ki, bunları bir biyografiye derlemek, eleştirinin ilk esintisiyle yıkılacak bir iskambil kulesi inşa etmeye benzer. Yine de bazı noktalar yaklaşık olarak belirlenebilir [...]
+
+Herodot, eserinin başında Anadolu'daki Halikarnas'ın yerlisi olduğunu belirtir ve genellikle MÖ 485 civarında orada doğduğu kabul edilir. Suda, ailesinin nüfuzlu olduğunu, Lyxes ve Dryo'nun oğlu, Theodoros'un kardeşi ve dönemin destansı şairi Panyassis ile akraba olduğunu söyler.
+
+### 🔎 Tarihteki yeri
+
+Herodot'un Tarihler adlı eserinin başında amacı ve anlatmak istedikleri şöyle açıklanmıştır:
+
+Bu kitap, Halikarnassoslu Herodot'un günümüz toplumuna ve gelecek kuşaklara sunduğu araştırmasıdır. Gerek insanoğlunun kahramanlıkları, gerekse Helenlerin ve barbarların çıkardıkları büyük işler ve harikalar zamanla unutulmasın, şanları yıllar boyu yürüsün; özellikle de birbirleriyle yaptıkları sonu gelmez savaşların sebepleri hatırlansın diye yazılmıştır.
+
+Herodot'un başkalarının başarılarını kaydetmesi, kendi içinde bir başarıydı, ancak bunun kapsamı tartışılmıştır. Herodot'un tarihteki yeri ve önemi, çalıştığı gelenekler çerçevesinde anlaşılabilir. Onun eseri, günümüze eksiksiz ulaşan en eski Yunan düzyazı eseridir.
 
 **Maddenin ana başlıkları:** Yaşamı · Tarihteki yeri · Dipnot
 
@@ -94,6 +132,14 @@ Bayeux İşlemesi, (Fransızca: Tapisserie de Bayeux, Eski İngilizce: Baius tæ
 
 Bayeux İşlemesi'ne kanaviçe anlamına gelen tapestry dense de aslında bez üzerine işlemedir. Yünlü keten kumaş üzerine işlenmiştir. Kumaş kısımlar halinde işlendikten sonra birleştirilmiştir. İki tür işleme yapılmıştır. Arka dikiş tekniğiyle resmedilen şeklin ana hatları oluşturulurken, şekillerin içleri daha sonra doldurulurdu. Kullanılan ana renkler toprak rengi, mavi, yeşil ve az miktarda siyah renkleri içerir. Sonraki dönemlerde yapılan restorasyonlar açık sarı ve turuncu renklerde yapılmıştır.
 
+### 🔎 Kökeni
+
+İşlemeler yapılan en eski atıf 1476 yılındaki Bayeux Katedrali sayımıdır. Ancak kökenlerine dair çok sayıda iddia bulunmaktadır. Bir iddiaya göre işleme I. William'ın eşi Matilda ve yardımcıları tarafından yapılmıştır. Diğer bir iddiaya göre William'ın akrabası Rahip Odo tarafından yapılmıştır. İşlemede Kıyamet Kitabı adlı dini kitaba referanslar verilmesi, Odo tarafından yapılan katedralde bulunması bu iddiayı kuvvetlendiren etkenlerdir. Ayrıca işleme tekniklerinden ve kullanılan malzemelerden yola çıkarak çeşitli farklı yorumlar yapılmaktadır.
+
+### 🔎 Yapımı ve kullanılan teknik
+
+Bayeux İşlemesi'ne kanaviçe anlamına gelen tapestry dense de aslında bez üzerine işlemedir. Yünlü keten kumaş üzerine işlenmiştir. Kumaş kısımlar halinde işlendikten sonra birleştirilmiştir. İki tür işleme yapılmıştır. Arka dikiş tekniğiyle resmedilen şeklin ana hatları oluşturulurken, şekillerin içleri daha sonra doldurulurdu. Kullanılan ana renkler toprak rengi, mavi, yeşil ve az miktarda siyah renkleri içerir. Sonraki dönemlerde yapılan restorasyonlar açık sarı ve turuncu renklerde yapılmıştır. Norman istilası döneminde armacılık gelişmediği için şövalyelerin kalkanlarında bağlı bulundukları kraliyet ailesini temsil eden simgeler bulunmamaktadır.
+
 **Maddenin ana başlıkları:** Kökeni · Yapımı ve kullanılan teknik · Öykü · Gizli kalan yanlar · Güvenilirlik · Aslının aynı kopyaları · Popüler kültürdeki yeri · Konuyla ilgili yazılan eserler
 
 **Komşu kavramlar:**
@@ -115,6 +161,16 @@ Bayeux İşlemesi'ne kanaviçe anlamına gelen tapestry dense de aslında bez ü
 İstanbul'un Fethi, Kostantiniyye'nin Fethi veya Konstantinopolis'in Düşüşü (Yunanca: Άλωση της Κωνσταντινούπολης), 6 Nisan - 29 Mayıs 1453 tarihleri arasında, 53 gün süren yoğun bir kuşatmanın sonucunda Osmanlı padişahı II. Mehmed komutasındaki Osmanlı ordusunun Bizans İmparatorluğu'nun başkenti olan Konstantinopolis'i ele geçirmesidir. Olayın sonucunda, bin yılı aşkın bir süredir varlığını sürdürmüş olan Doğu Roma İmparatorluğu yıkılmış ve Osmanlı Devleti bir imparatorluk hâline gelmiştir. Bu fetih, bazı modern tarihçiler tarafından Orta Çağ'ı sona erdirip Yeni Çağ'ı başlatan olaylardan biri kabul edilmektedir.
 
 İstanbul, jeopolitik konumu nedeniyle daha önce de defalarca kuşatılmıştı. 7. ve 8. yüzyıllarda Emevîler ve Abbâsîler tarafından kuşatıldı, ancak başarısız olundu. 1204 yılında, Dördüncü Haçlı Seferi sırasında Haçlılar, İstanbul'u kuşatıp zapt ettiler. Klasik Antik Çağ ve Orta Çağ'ın kültür hazineleriyle dolu olan şehri yakıp yok eden Haçlılar; 1204'te, kendi Orta Çağ ve Katolik inançlarına uyan Latin İmparatorluğu'nu kurdular ve Bizans İmparatorluğu'nun parçalanmasına neden oldular. Haçlıların bu yağmasından kaçan bazı Bizans aileleri, İznik ve Trabzon gibi bölgelere kaçıp orada bağımsız devletler kurdular. Katoliklerin şehirdeki hâkimiyeti, 1261'de İznik imparatoru VIII. Mihail Paleologos'un Konstantinopolis'i geri almasıyla sona erdi. Bu tarihten sonra Bizans İmparatorluğu, Paleologos Hanedanı'nın iktidarlığında varlığını sürdürmeye devam etti.
+
+### 🔎 Kuşatma öncesi
+
+Dördüncü Haçlı Seferi'nde zincir kullanan Bizans İmparatorluğu, bu kuşatmada da Haliç'e zincir gerdi. Dövme demirden imal edilen zincir farklı biçimdeki baklalardan oluşmaktaydı. Önceden farklı devletlerin saldırılarına maruz kalan Bizans, zincir kullanımıyla ilgili geçmişteki eksikleri giderebilmişti. 1204 yılındaki Haçlı saldırısında zincirin Galata'da bağlı olduğu kule Haçlılar tarafından ele geçirilmiş ve zincir saf dışı bırakılmıştı. Bundan dolayı Bizanslılar kuleyi güçlendirdi ve etrafını surlarla çevirdi. 1453 yılındaki kuşatma için Bizans donanması takviye edildi, Şubat 1453'te limandaki gemilerin kalması rica edildi fakat birçoğu şehirden kaçtı; sonuç olarak 2 Nisan 1453'te Bartalomeo Soligo tarafından yaptırılan zincir Kastellion ile Eugenios kuleleri arasına çekilerek Haliç kapatıldı ve zincirin arkasında Bizans donanması nöbete başladı.
+
+### 🔎 Kuşatma
+
+Kuşatmadan önce kentin çevresindeki bazı kaleler ve kasabalar Karaca Paşa komutasındaki 10.000 asker tarafından ele geçirildi. Bizans İmparatoru Konstantin, son diplomatik girişim olarak kent dışındaki Rum köylerinin ve bu köylerde yaşayan sivillerin zarar görmemesini rica etti ancak II. Mehmed tam aksini yaparak Rum köylerinde hayvanların otlanmasını ve rastlanılan köylülerin derhal öldürülmesini emretti. İmparator Konstantin'in tepkisi ise İstanbul kapılarını kapatmak ve kentteki Türkleri hapsetmek oldu. Konstantin'in kardeşleri tarafından yönetilen Mora Despotluğu üzerine Osmanlı saldırıları başladı.
+
+6 Nisan 1453'te Osmanlı kara ordusu, Haliç'ten Marmara'ya uzanacak şekilde surların önüne mevzilendi. Aynı gün, Bizans ve müttefikleri tarafından zayıf bulunan Adrianopolis Kapısına (Edirnekapı) Bizans İmparatoru Konstantin ve askerleri konuşlandı.
 
 **Maddenin ana başlıkları:** Kuşatma öncesi · Kuşatma · Son hücum · Sonuçları · Efsaneler ve söylentiler · İstanbul'un ismi · Popüler kültür
 
@@ -156,4 +212,5 @@ Bayeux İşlemesi'ne kanaviçe anlamına gelen tapestry dense de aslında bez ü
 - [Lisansüstü ve Akademik Kariyer — Tarih: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Tarih: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Akıllı Şebeke Bilgi ve Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -48,6 +48,18 @@ Alternatif akım ile çalışan elektrik şebekeleri ilk olarak 1886'da Great Ba
 
 Elektrik üretim santralleri genelde fosil yakıt rezervlerine yakın konumlandırılmıştır. Bunun yanında, ya madenlere ya petrol kuyularına ya da demir yolu, otoyol, liman gibi stratejik noktalara uzak olmayacak şekilde kurulmuşlardır.
 
+### 🔎 Tarihi
+
+Alternatif akım ile çalışan elektrik şebekeleri ilk olarak 1886'da Great Barrington, Massachusetts'de kurulmuştur. O sıralarda, şebekede tek yönlü elektrik enerjisi iletimi, dağıtımı ve talebe dayalı kontrol merkezde toplanmıştı.
+
+20. yüzyılda yerel şebekeler zamanla gelişti ve sonunda ekonomik ve güvenilirlik açısından birbirilerine bağlandılar. 1960'lara kadar, gelişmiş ülkelerin elektrik şebekeleri inanılmaz büyüme gösterdi ve pek çok enterkonnekte sistemler ile birbirine bağlandı. Binlerce merkezi üretim istasyonları evsel kullanım ve daha küçük endüstriyel bölgelere yüksek kapasiteli iletim hatları aracılığıyla çeşitli dallara ayrılarak elektriği tedarik etti. 1960'larda şebeke topolojileri güçlü ölçekteki ekonomilerin bir sonucuydu. Halen 1 GW (1000 MW) ile 3 GW arasındaki büyük ölçekli kömür ve gaz yakıtlı ve diğer çeşitli termik santraller maliyet açısından verimli bulunmaktadır.
+
+### 🔎 Akıllı şebekelerin özellikleri
+
+Akıllı şebeke, elektrik arzının zorluklarına karşı mevcut ve önerilen yanıtların tamamını temsil eder. Çok çeşitli faktörler nedeniyle evrensel bir tanım üzerinde anlaşma sağlanamamıştır. Bununla birlikte, burada olası bir sınıflandırma verilmiştir.
+
+Akıllı şebekeler, bir teknisyenin veya mühendisin müdahalesi olmaksızın kendi kendini onarmaya izin veren ve hata tespitini geliştirmeye yönelik durum tahmini yaparak teknolojik altyapıdan faydalanması anlamına gelmektedir. Bu, elektriğin doğal felaketler, çeşitli saldırılar ve hasar görebilirliği açısından tedarikinin sağlama alınması anlamına gelmektedir.
+
 **Maddenin ana başlıkları:** Tarihi · Akıllı şebekelerin özellikleri
 
 **Komşu kavramlar:**
@@ -86,6 +98,12 @@ Akıllı sayaç elektronik bir cihazdır. Elektrik enerjisi tüketimi, voltaj se
 
 Şalt sahaları çitle çevrilirler veya yeraltına inşa edilebilirler. Çok yüksek binaların içinde birkaç şalt odası olabilir. Trafo merkezleri transformatörlerden gelen sesi azaltmak, hava şartları veya nüfuzdan dolayı oluşabilecek zararlardan korumak için genellikle kentsel yerlerde yapılır.
 
+### 🔎 Şalt sahasının elemanları
+
+Şalt sahaları genellikle anahtarlar, koruma ve kontrol araçları ile bir veya daha fazla transformatörden oluşur. Büyük şalt sahasındaki kesiciler herhangi kısa devredeki akımı veya şebekede meydana gelebilecek aşırı akımları kesmek için kullanılır. Daha küçük dağıtım sahalarında otomatik devre kesicisi veya dağıtım devrelerinin korunması için sigortalar kullanılır. Her ne kadar elektrik santrali şalt sahasının yakınında olsa, şalt sahalarında genellikle generatörler bulunmaz. Güç faktörü kondansatörleri ve gerilim regülatörü gibi diğer aygıtlarda şalt sahasında olabilir.
+
+Şalt sahaları çitle çevrilirler veya yeraltına inşa edilebilirler. Çok yüksek binaların içinde birkaç şalt odası olabilir. Trafo merkezleri transformatörlerden gelen sesi azaltmak, hava şartları veya nüfuzdan dolayı oluşabilecek zararlardan korumak için genellikle kentsel yerlerde yapılır.
+
 **Maddenin ana başlıkları:** Şalt sahasının elemanları
 
 **Komşu kavramlar:**
@@ -111,6 +129,20 @@ Transmission lines transmit either alternating current (AC) or direct current (D
 A wide area synchronous grid, known as an interconnection in North America, directly connects generators delivering AC power with the same relative frequency to many consumers. North America has four major interconnections: Western, Eastern, Quebec and Texas. One grid connects most of continental Europe.
 
 Historically, transmission and distribution lines were often owned by the same company, but starting in the 1990s, many countries liberalized the regulation of the electricity market in ways that led to separate companies handling transmission and distribution.
+
+### 🔎 Systems
+
+Most North American transmission lines are high-voltage three-phase AC, although single phase AC is sometimes used in railway electrification systems. DC technology is used for greater efficiency over longer distances, typically hundreds of miles. High-voltage direct current (HVDC) technology is also used in submarine power cables (typically longer than 30 miles (50 km)), and in the interchange of power between grids that are not mutually synchronized. HVDC links stabilize power distribution networks where sudden new loads, or blackouts, in one part of a network might otherwise result in synchronization problems and cascading failures.
+
+Electricity is transmitted at high voltages to reduce the energy loss due to resistance that occurs over long distances. Power is usually transmitted through overhead power lines.
+
+### 🔎 History
+
+Commercial electric power was initially transmitted at the same voltage used by lighting and mechanical loads. This restricted the distance between generating plant and loads. In 1882, DC voltage could not easily be increased for long-distance transmission. Different classes of loads (for example, lighting, fixed motors, and traction/railway systems) required different voltages, and so used different generators and circuits.
+
+Thus, generators were sited near their loads, a practice that later became known as distributed generation using large numbers of small generators.
+
+Transmission of alternating current (AC) became possible after Lucien Gaulard and John Dixon Gibbs built what they called the secondary generator, an early transformer provided with 1:1 turn ratio and open magnetic circuit, in 1881.
 
 **Maddenin ana başlıkları:** Systems · History · Bulk transmission · Advantage of high-voltage transmission · Modeling · High-voltage direct current · Capacity · Control
 
@@ -151,4 +183,5 @@ Historically, transmission and distribution lines were often owned by the same c
 - [Lisansüstü ve Akademik Kariyer — Akıllı Şebeke Bilgi ve Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Akıllı Şebeke Bilgi ve Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

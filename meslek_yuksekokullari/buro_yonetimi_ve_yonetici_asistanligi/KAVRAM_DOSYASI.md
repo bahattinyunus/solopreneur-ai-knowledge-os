@@ -2,7 +2,7 @@
 
 # 🧩 Büro Yönetimi ve Yönetici Asistanlığı — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -37,6 +37,16 @@ flowchart LR
 Ofis veya büro, bir işletmeyi veya bir hizmeti yönetmek üzere organizasyonel faaliyetlerin yapıldığı iş yeri alanıdır. Bir kuruluşun çalışanları, kuruluşun amaçlarını ve hedeflerini desteklemek ve gerçekleştirmek için idari işler yapar. Ofiste genel idarecilik, departman ve şubeler, lobi, konferans odası, mutfak dolabı, kantin bulunmaktadır. Bu alan birkaç metrekare olabileceği gibi yüzbinlerce metrekare de olabilir. Modern anlamda ofis, genellikle beyaz yakalı işçilerin işlevlerini yerine getirdikleri yerdir. Ofis binaları amaca uygun olduğu sürece her yerde inşa edilebilir. Bir ofis odası küçük işletmelerde küçük veya büyük şirketlerde büyük boyutta olabilir.
 
 İşlemlerine göre ön ofis, arka ofis, mobil ofis, orta ofis, köşe ofis, açık ofis, sanal ofis gibi ofis türleri bulunuyor. Ofis odalarında yönetici, memur, müşavir, yönetici asistanı, kişisel asistan, resepsiyon memuru, süpervizör, operatör, sekreter, menajer, danışman, muhasebeci gibi elemanlar, ayrıca temizlikçi, teknisyen, aşçı gibi yardımcılar da çalışır.
+
+### 🔎 Sınıflandırma
+
+Bina Sahipleri ve Yöneticileri Kuruluşu (İngilizce: Building Owners and Managers Association veya kısaca BOMA) ofis alanlarını üç kategoriye ayırır.
+
+A Sınıfı: BOMA'ya göre A sınıfı ofis binaları en prestijli yapılar olup, bölgedeki ortalama kira bedelinin çok üzerinde değere sahiptirler. Bu sınıftaki ofislere ulaşım kolaydır ve mekanlarda yüksek kalitede mimari ve iç mimari malzemeler ve son teknoloji kullanılır.
+
+B Sınıfı: BOMA'ya göre bu sınıftaki ofisler ortalama ofis kira bedeline kiralanıyor olup, hitap ettiği grup da oldukça geniştir. Bu ofisler yeterli fonksiyonlara sahip olup; mimari ve iç mimari malzemeleri bulunduğu bölge için iyidir.
+
+C Sınıfı: BOMA'ya göre bu sınıftaki ofisler kullanıcıların ihtiyaçlarını bölgedeki ortalama kira bedelinin altında veren yerlerdir.
 
 **Maddenin ana başlıkları:** Sınıflandırma
 
@@ -82,6 +92,16 @@ Sholes'in yaptığı makineyi inceleyen Thomas Edison, elektrikle çalışabilec
 
 Çeşitli deneme ve üzerinde yapılan çalışmalardan sonra 1930 yılında seri halde elektrikli makinelerin satışına başlandı. Piyasada tutulması, seri iş yapması bunun üzerinde firmaların çalışmasını sağladı.
 
+### 🔎 Türleri
+
+Mekanik daktilo: Elektriksiz olup, mekanik olarak çalışırlar. Parmakla kuvvetle tuşa vurulunca, kaldıraç tertibatıyla tuşun bağlı olduğu harf kalkar ve şeride vurur. Şerit de sarılı olan kâğıt üzerinde o harfin izini bırakır. Harfler vuruldukça şaryo otomatik olarak ilerler. Yazının düzgün çıkması; şeride, vuruşun kuvvetine ve tuşlara iyi basılıp basılmamasına bağlıdır.
+
+Elektrikli daktilo: İşleme prensibi mekanik ile aynıdır. Tuşa basıldığında harfin şeride, dolayısıyla kağıda vurma işlemi elektrikli olarak gerçekleştirilir. Ancak sdnr 1961'de Selectric ismini verdiği modelle harflerin çubukları yerine, harflerin bulunduğu yazı topunu getirdi. Seçilen harfe göre bu yazı topu dönerek, kâğıt tarafına ilgili harfi getirebilmektedir. Yazı topunun değiştirilmesiyle, değişik türde harfleri kullanmak mümkündür.
+
+### 🔎 Günümüzde üretim
+
+Kullanırken elektriğe ihtiyaç duyulmadığı için günümüzde Latin Amerika, Hindistan ve Afrika'da yaygın olarak mekanik daktilolar hâlen kullanılmaktadır. Nisan 2011'de Hindistan Mumbai'de kurulu son daktilo üreticisi olan "Godrej and Boyce"un kapandığı, böylelikle dünyada son daktiloların da üretildiği yolundaki haberler derhal yalanlanmıştır. Dünyada hâlen daktilo üreten fabrikalar faaliyetlerini sürdürmektedirler.
+
 **Maddenin ana başlıkları:** Türleri · Günümüzde üretim · Resim galerisi
 
 **Komşu kavramlar:**
@@ -118,4 +138,5 @@ Sholes'in yaptığı makineyi inceleyen Thomas Edison, elektrikle çalışabilec
 - [Lisansüstü ve Akademik Kariyer — Büro Yönetimi ve Yönetici Asistanlığı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Büro Yönetimi ve Yönetici Asistanlığı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Bitki Koruma — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -87,6 +87,18 @@ Biyolojik zararlı mücadelesi ile ilgili üç temel strateji vardır: Klasik (d
 
 Biyolojik mücadele etmenleri olarak da bilinen, zararlı böceklerin doğal düşmanları, avcılar, parazitoitler, patojenler ve rakipleri içerir. Bitki hastalılarının biyolojik mücadele etmenleri genelde "antagonistler" olarak adlandırılır.
 
+### 🔎 Tarihçe
+
+"Biyolojik mücadele" kavramı, ilk olarak Kaliforniya'da 1919 yılında gerçekleşen Amerikan Ekonomik Entomologlar Birliği toplantısında Harry Scott Smith tarafından ortaya atılmıştır. Hayatı boyunca narenciye bitki zararlıları üzerinde çalışan bir entomolog olan Paul H. DeBach (1914-1993) tarafından daha yaygın bir şekilde kullanılmaya başlanmıştır. Ancak, aslında bu yöntem yüzyıllardır kullanılmaktadır. Bir zararlı ile mücadele etmek için bir böcek türünün kullanımına ilişkin yayınlanmış ilk rapor Çin Hanedanlığı (265-420) zamanında botanist Ji Han tarafından yazılmış "Güney Bölgelerinin Bitkileri" başlıklı eserdir. Eserde bu durumdan "Jiaozhi halkının ince pamuktan yapılmış zarflar gibi görünen çalıya asılı şekilde, normalden daha büyük kırmızı-sarı karıncaları yuvalarıyla beraber satarlar. Bu tür karıncalar olmadan, güney narenciye meyveleri büyük zarar görecek." şeklinde bahsedilir.
+
+### 🔎 Biyolojik Mücadele Türleri
+
+Üç temel biyolojik mücadele stratejisi vardır: dışarıdan getirme (klasik biyolojik kontrol), büyük miktarda zararlı düşmanının üretilip salınması ve konservatif yani doğal düşmanların kalmasını sağlayacak önlemler alınır.
+
+Dışarıdan getirme ya da klasik biyolojik mücadele bir zararlının doğal düşmanlarını normal olarak mevcut olmayan bir yere getirilmesi ile yapılır. İlk denemeler sıklıkla resmi değildi ve araştırmaya dayanmıyordu ve bazı türlerin kendileri ciddi zararlı haline geldi.
+
+Bir haşereyi kontrol etmede en etkili olabilmek, bir biyolojik mücadele etmeninin, zaman ve mekandaki habitat değişikliklerine ayak uydurabilecek şekilde kolonileşme yeteneği olmasını gerektirir. Eğer kontrol etmeni dayanıklı bir tür ise, mücadele en etkili halini alır çünkü hedef türlerin eksikliğinde bile popülasyonu koruyabilir.
+
 **Maddenin ana başlıkları:** Tarihçe · Biyolojik Mücadele Türleri · Biyolojik mücadele etmenleri · Zorluklar
 
 **Komşu kavramlar:**
@@ -122,4 +134,5 @@ Biyolojik mücadele etmenleri olarak da bilinen, zararlı böceklerin doğal dü
 - [Lisansüstü ve Akademik Kariyer — Bitki Koruma: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Bitki Koruma: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

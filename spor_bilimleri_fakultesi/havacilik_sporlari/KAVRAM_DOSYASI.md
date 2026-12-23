@@ -2,7 +2,7 @@
 
 # 🧩 Havacılık Sporları — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -49,6 +49,12 @@ Kullanılan malzemelerin ithal ve özel olması nedeniyle maliyeti oldukça yük
 
 Yamaç paraşütü genellikle tehlikeli bir spor olarak bilinse de, kurallarına uyulduğu ve ciddi bir eğitim alınarak yapıldığı takdirde tehlikeleri en alt düzeye indirilebilir.
 
+### 🔎 Ekipman
+
+Yamaç paraşütü takımı temel olarak 4 temel ekipmandan oluşur.
+
+Uçak paraşütlerinin aksine yamaç paraşütlerinin kumaş kısmına paraşüt değil "kanat" veya "kanopi" adı verilir. Temel olarak önlerinde açıklık bulunan iki kumaş katman arasına paraşütün ön kısmında bulunan hücre ağzı adı verilen açıklıklardan uçuş sırasında hava dolmasıyla havadaki şişkin şeklini muhafaza eder. Kanat Yelkenkanat ve planör gibi airfoil yapıdadır. Yan kesit şekli yarım bir su damlasını andırır. Bu özel yapı havanın Daniel Bernoulli prensiplerine göre kanadın altında ve üstünde farklı hızlarda akarak bir basınç farkı oluştururlar ve yamaç paraşütünün dikey hızını 0.8 m/s seviyelerine kadar düşürebilirler. Kumaş özel polimerlerden üretilir ve üstü silikonla kaplanır. Çok hafiftir (30-35 gr/m2). Hava geçirgenliği yeni bir kanatta sıfırdır. Aynı şekilde tamamen ıslanmadıkça suyu da geçirmez.
+
 **Maddenin ana başlıkları:** Ekipman · Resimler
 
 **Komşu kavramlar:**
@@ -77,6 +83,24 @@ Some competitive pilots fly in races around pre-defined courses. These gliding c
 
 Techniques to maximize a glider's speed around the day's task in a competition have been developed, including the optimum speed to fly, navigation using GPS and the carrying of water ballast. If the weather deteriorates pilots are sometimes unable to complete a cross-country flight. Consequently, they may need to land elsewhere, perhaps in a field, but motorglider pilots can avoid this by starting an engine.
 
+### 🔎 History
+
+The development of heavier-than-air flight in the half century between Sir George Cayley's coachman in 1853 and the Wright brothers in 1903 mainly involved gliders (see History of aviation). However, the sport of gliding only emerged after the First World War, as a result of the Treaty of Versailles, which imposed severe restrictions on the manufacture and use of single-seat powered aircraft in Germany's Weimar Republic. Thus, in the 1920s and 1930s, while aviators and aircraft makers in the rest of the world were working to improve the performance of powered aircraft, the Germans were designing, developing and flying ever more efficient gliders and discovering ways of using the natural forces in the atmosphere to make them fly farther and faster. With the active support of the German government, there were 50,000 glider pilots by 1937.
+
+### 🔎 Soaring
+
+Glider pilots can stay airborne for hours by flying through air that is ascending as fast or faster than the glider itself is descending, thus gaining potential energy.
+
+The most commonly used sources of rising air are
+
+ridge lift (found where the wind blows against the face of a hill and is forced to rise); and
+
+wave lift (standing waves in the atmosphere, analogous to the ripples on the surface of a stream).
+
+Ridge lift rarely allows pilots to climb much higher than about 600 metres (2,000 ft) above the terrain; thermals, depending on the climate and terrain, can allow climbs in excess of 3,000 metres (9,800 ft) in flat country and much higher above mountains; wave lift has allowed a glider to reach an altitude of 23,202 metres (76,122 ft).
+
+In a few countries such as the UK, gliders may continue to climb into the clouds in uncontrolled airspace,
+
 **Maddenin ana başlıkları:** History · Soaring · Launch methods · Cross-country · Aerobatic competitions · Hazards · Training and regulation · Challenges for the gliding movement
 
 **Komşu kavramlar:**
@@ -101,6 +125,14 @@ Paraşütçüler çoğunlukla uçaktan atlar ve genellikle düzlüklere ve açı
 
 Paraşütçüler, serbest düşüş sırasında bir araya gelebilir ve eşli çalışma olarak da bilinen formasyon atlayışını da gerçekleştirebilirler. Önceden yerde özenle çalıştıkları çeşitli düzenleri almak için kısa süreliğine çizgi -bazen yüzlercesi- bir araya gelirler. Açık kanat paraşütle eşli çalışma da denilen kanat oluşumlarında paraşütçüler kanatlarını atlar atlamaz açar. Çift kanat ya da baklava gibi grupları oluşturmak için kümelenirler.
 
+### 🔎 Yapılışı
+
+Paraşütçüler çoğunlukla uçaktan atlar ve genellikle düzlüklere ve açık bir göğe ihtiyaç duyarlar. paraşütçüler yaklaşık 2000 metre yükseklikte uçaktan atlarlar. Çoğunlukla "karın aşağı" pozisyonda bir süre serbest düşerler. Takla ve dönüşler gibi hava gösterileri yapabilirler. Sonunda, 760 metre civarında tam şişecek şekilde paraşütlerini açarlar. Paraşütçüler, belirlenmiş bir alana inmeyi amaçlar. Paraşütçüler serbest düşüş sırasında saatte 190 km ve üzeri hızlarda hareket eder. Kullandıkları paraşütler bu koşullarda açılmaya dayanabilecek biçimde tasarlanmış ve kendiliğinden şişen kanat paraşütleridir. Ana paraşüt bozulur veya açılmazsa kuşamdaki otomatik bir sistem devreye girer ve yedek paraşüt açılır. Paraşütler de serbest atlayışcıların süzülmeyi idare etmek ve yere güvenle inebilmek için kullandıkları yönlendirme kordonları ve kulpları vardır.
+
+### 🔎 Çeşitleri
+
+Dünyada bölgesel ve ulusal serbest atlayış yarışmaları serbest atlayış, serbest dalış, gece atlayışı, serbest uçuş gibi artistlik etkinliklerden, kanat oluşumları, hedefli atlayış ve gruplu atlayışa kadar birkaç paraşüt dalında gerçekleştirilir. Çoğunlukla kadın, erkek, takım ve gençler kategorileri vardır.
+
 **Maddenin ana başlıkları:** Yapılışı · Çeşitleri · Paraşütle atlama organizasyonları
 
 **Komşu kavramlar:**
@@ -120,6 +152,14 @@ Paraşütçüler, serbest düşüş sırasında bir araya gelebilir ve eşli ça
 Hot air ballooning is the recreational and competitive adventure sport of flying hot air balloons. Attractive aspects of ballooning include the exceptional quiet (except when the propane burners are firing), the lack of a feeling of movement, and the bird's-eye view. Since the balloon moves with the direction of the winds, the passengers feel absolutely no wind, except for brief periods during the flight when the balloon climbs or descends into air currents of different direction or speed.
 
 Hot air ballooning has been recognized by Fédération Aéronautique Internationale (FAI) as the safest air sport in aviation, and fatalities in hot air balloon accidents are rare, according to statistics from the National Transportation Safety Board (NTSB).
+
+### 🔎 History
+
+The first clearly recorded instance of a balloon carrying passengers used hot air to generate buoyancy and was built by the brothers Joseph-Michel and Jacques-Etienne Montgolfier in Annonay, France. After experimenting with unmanned balloons and flights with animals, the first tethered balloon flight with humans on board took place on October 19, 1783, with the scientist Jean-François Pilâtre de Rozier, the manufacture manager, Jean-Baptiste Réveillon and Giroud de Villette, at the Folie Titon in Paris. The first free flight with human passengers was on November 21, 1783. King Louis XVI had originally decreed that condemned criminals would be the first pilots, but de Rozier, along with Marquis Francois d'Arlandes, successfully petitioned for the honor.
+
+### 🔎 Flight techniques
+
+Most hot air balloon launches are made during the cooler hours of the day, at dawn or two to three hours before sunset. At these times of day, the winds are typically light making for easier launch and landing of the balloon. Flying at these times also avoids thermals, which are vertical air currents caused by ground heating that make it more difficult to control the balloon. In the extreme, the downdrafts associated with strong thermals can exceed the ability of a balloon to climb and can thus force a balloon into the ground.
 
 **Maddenin ana başlıkları:** History · Flight techniques · Events · Ballooning in the world
 
@@ -158,4 +198,5 @@ Hot air ballooning has been recognized by Fédération Aéronautique Internation
 - [Araştırma ve Bitirme — Havacılık Sporları: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
 - [Lisansüstü ve Akademik Kariyer — Havacılık Sporları: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Havacılık Sporları: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

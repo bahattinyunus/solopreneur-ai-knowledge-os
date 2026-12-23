@@ -2,7 +2,7 @@
 
 # 🧩 Patlayıcı Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -76,6 +76,20 @@ Nitrogliserin kendi başına çok kuvvetli bir patlayıcıdır ve saf hali şoka
 
 Dinamit, karabaruttan daha güçlü ve güvenle kullanılabilecek ilk patlayıcıydı. Keşfinin patentini Ekim 1867'de alan Nobel, buluşunu ilk defa Nobel'in Güvenli Patlayıcı Tozu adıyla satmıştır.
 
+### 🔎 Kullanım alanları
+
+Dinamitin ana kullanım alanları inşaat, madencilik ve yıkımdı ama son yıllarda daha üstün özelliklere sahip patlayıcıların piyasaya sürülmesiyle kullanımı azalmıştır. Şu anda, su altı yıkımlarında asıl patlayıcı ve diğer alanlarda da ek patlayıcı olarak kullanılmaktadır.
+
+Dinamit bazı silahlı güçler tarafından, düşmanı yavaşlatmak üzere yol ve köprülerin imha edilmesinde de kullanılmıştır.
+
+Yaygın inanışın aksine kasalar gibi korumalı eşya ve odaların patlatılmasında dinamit değil, dinamitin kaynatılıp oluşan sıvının üzerindeki nitrogliserin kaymağının alınmasıyla elde edilen nitrogliserin kullanılmaktaydı.
+
+### 🔎 İçindekiler
+
+Dinamit, 3 ölçü nitrogliserin, 1 ölçü diatomit ve küçük bir miktar sodyum karbonatın karıştırılmasıyla elde edilir. Hamur halinde olan karışım klasik çomak şekline getirilir ve kağıda sarılır.
+
+Nitrogliserin kendi başına çok kuvvetli bir patlayıcıdır ve saf hali şoka duyarlıdır. Yani ani hareketler patlamasına sebep olabilir. Nitrogliserin, üretimi üzerinden zaman geçtikçe daha da kararsız maddelere dönüşür ve taşınmasındaki tehlike artar. Diatomite adsorbe edildiği zaman nitrogliserinden doğan tehlike azaltılmış olur.
+
 **Maddenin ana başlıkları:** Kullanım alanları · İçindekiler · Tarihçe
 
 **Komşu kavramlar:**
@@ -104,6 +118,12 @@ Alfred Nobel, özel öğretmenler tarafından eğitildi. Doğa bilimleri, dil ve
 
 Babası onu kimya mühendisliği eğitimi görmesi için yurtdışına gönderdi. İki yıllık süre içinde İsveç, Almanya, Fransa ve ABD'de bulundu. Paris'te bulunduğu süre zarfında dönemin ünlü kimyageri T. J. Pelouze'nin laboratuvarında çalıştı. Burada ayrıca güçlü bir patlayıcı sıvı olan nitrogliserini keşfeden İtalyan kimyager Ascanio Sobrero ile tanıştı. Alfred Nobel de nitrogliserin ile ilgilendi. Nitrogliserin, baruttan daha güçlü olmasına karşın, basınç ve sıcaklığın etkisiyle kolayca patlamaktadır. Nobel'e göre bu durum nitrogliserinin pratik kullanımını sınırlandırmaktadır.
 
+### 🔎 Hayatı
+
+1833'te varlıklı bir aileden gelen anne Andriette Ahlsell ile mühendis baba Immanuel Nobel'in üçüncü oğlu olarak Stokholm'de dünyaya geldi. Alfred doğduğunda babası iflas etmişti, dolayısıyla ailesinin maddi durumu iyi değildi. Nobel ailesi 1837'de Finlandiya'ya, 1842 yılında ise Sankt-Peterburg'a taşındı. St. Petersburg'da babası Immanuel Nobel bir atölye açtı, annesi ise bir bakkal dükkânı işletti. Baba Nobel, Sankt-Peterburg'da büyük başarı kazandı ve Rus ordusu için silah üretmeye başladı.
+
+Alfred Nobel, özel öğretmenler tarafından eğitildi. Doğa bilimleri, dil ve edebiyat alanlarına yoğunlaştı. 17 yaşına geldiğinde İsveççe, Rusça, Fransızca, İngilizce ve Almancayı akıcı bir şekilde konuşmaya başladı. Fizik ve kimyanın yanı sıra, onun bir mühendis olmasını isteyen babasının pek hoşuna gitmese de Alfred İngiliz edebiyatına ve şiire de ilgi duyuyordu.
+
 **Maddenin ana başlıkları:** Hayatı
 
 **Komşu kavramlar:**
@@ -123,6 +143,12 @@ Babası onu kimya mühendisliği eğitimi görmesi için yurtdışına gönderdi
 ![Delme ve patlatma](../../assets/lessons/drilling_and_blasting.webp)
 
 Delme ve patlatma kayayı parçalayıp kazmak için delinen deliklerin patlayıcı maddeler ile doldurulup patlatılması sürecine verilen addır. En sık açık ocak ve yeraltı madenciliği ve baraj, tünel veya yol yapımı gibi inşaat uygulamalarında kullanılmaktadır.
+
+Madencilikte patlayıcı kullanımı, ilk kez Macaristan'daki Banská Štiavnica (şimdiki Slovakya) kasabasındaki mekanik aletler yerine barutun kullanıldığı 1627 yılına dayanmaktadır. Yenilik, Avrupa ve Amerika'da hızla yayıldı.
+
+Kayaların patlatılması için standart yöntem, bir deliği belli bir derinliğe kadar delmek ve deliğin içerisine barut yüklemesi yapmak ve daha sonra deliğin geri kalanını kil veya iyice sıkıştırılmış başka bir yumuşak mineral madde ile doldurmaktı.
+
+### 🔎 Tarihçe
 
 Madencilikte patlayıcı kullanımı, ilk kez Macaristan'daki Banská Štiavnica (şimdiki Slovakya) kasabasındaki mekanik aletler yerine barutun kullanıldığı 1627 yılına dayanmaktadır. Yenilik, Avrupa ve Amerika'da hızla yayıldı.
 
@@ -167,4 +193,5 @@ Kayaların patlatılması için standart yöntem, bir deliği belli bir derinli�
 - [Lisansüstü ve Akademik Kariyer — Patlayıcı Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Patlayıcı Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

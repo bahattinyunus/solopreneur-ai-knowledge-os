@@ -2,7 +2,7 @@
 
 # 🧩 İşletme Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,26 @@ Mühendislik Yönetimi, mühendislik ilkelerinin iş dünyasına ve örgütsel p
 Mühendislik Yönetimi, mühendisliğin teknolojik problem çözme becerisini ve kompleks işletmeleri fikirden sonuca götürmek için yönetimin organizasyonel, yönetimsel ve planlama becerilerini bir araya getiren bir meslektir. Mühendislik yönetimi yüksek lisansı bazen mühendislik yönetimi alanında kariyer yapmak isteyen ve nitelik kazanmak isteyen profesyoneller tarafından İşletme Yönetimi Yüksek Lisansı (MBA) ile karşılaştırılır.
 
 Mühendislik yönetimi Endüstri Mühendisliği / Sistem Mühendisliği tekniğinden ve araçlarından faydalanır. Başarılı mühendislik yöneticileri olmak için genel olarak iş, yönetim ve mühendislikte eğitim ve tecrübe gerekir. Teknik olarak beceriksiz yöneticiler teknik ekiplerinin desteğinden mahrum olma, ticari olmayan yöneticiler ise piyasa ekonomisinde ticari sezgiden yoksun olma eğilimindedirler. Mühendislik yöneticileri büyük ölçüde girişimcilik ruhu olmayan mühendisleri yönetirler, bu nedenle mühendislik yöneticilerinin koçluk, rehberlik ve teknik uzmanları motive eden beceriye ihtiyaçları vardır. İmalat firmalarına katılan mühendislik uzmanları bir süre sonra kendiliğinden mühendislik yöneticileri haline gelirler. Yönetim becerilerini geliştirmede genellikle etkili olmayan bir yol olsa da, mühendislik yöneticileri göreve geldiklerinde nasıl yöneteceklerini öğrenirler.
+
+### 🔎 Tarihçe
+
+1908 yılında işletme mühendisliği okulu olarak kurulan Stevens_Institute_of_Technology 14 Aralık 2020 tarihinde Wayback Machine sitesinde arşivlendi. ’nin mühendislik yönetimi bölümü olan en eski okul olduğuna inanılır. Bu bölüm daha sonra Mühendislik Yönetimi (BEEM) programı Mühendislik Lisansı (Bachelor of Engineering in Engineering Management)(BEEM) olarak anıldı ve Sistemler ve İşletmeler Okuluna (School of Systems and Enterprises) taşındı.
+
+Syracuse Üniversitesi ABD'de ilk olarak 1957'de sunulan ilk lisansüstü mühendislik yönetimi derecesini kurdu.
+
+1967'de "Mühendislik Yönetimi" başlıklı ilk üniversite bölümü Missouri Bilim ve Teknoloji Üniversitesi 'nde (Missouri S&T eski adıyla Missouri-Rolla Üniversitesi, Missouri Maden Okulu) kuruldu.
+
+### 🔎 Alanları
+
+Mühendislik Yönetimi geniş bir alandır ve çok çeşitli teknik ve yönetimsel konuları kapsayabilir. Önemli bir kaynak Mühendislik Yönetimi Bilgi Kütüğüdür (EMBoK). Aşağıdaki konular alandaki tipik konuları temsil eder.
+
+Liderlik ve organizasyon yönetimi teknik organizasyonların olumlu yönünü ve çalışanların motivasyonunu içeren becerilerle ilgilenir.
+
+Operasyon Yönetimi üretim sürecinin tasarlanması ve kontrol edilmesi ve malların veya hizmetlerin üretiminde işletme operasyonlarının yeniden tasarlanması ile ilgilidir.
+
+Yöneylem araştırması karmaşık operasyonların sayısal modellerini ele alır ve bu modelleri herhangi bir endüstri sektöründe veya kamu hizmetlerinde karar vermeyi desteklemek için kullanır.
+
+Tedarik zinciri yönetimi başlangıç noktasından tüketim noktasına kadar malların, hizmetlerin ve ilgili bilgilerin akışını planlama, uygulama ve yönetme sürecidir.
 
 **Maddenin ana başlıkları:** Tarihçe · Alanları · Eğitim · Mühendislik Yönetim Danışmanlığı · Meslek Kuruluşları
 
@@ -85,6 +105,22 @@ Projeler belirli özgün hedef ve amaçlara ulaşmak, faydalı bir değişim get
 
 Proje yönetiminde gösterilen temel çaba, proje hedef ve amaçlarına ulaşmaya çalışırken önceden belirlenmiş proje kısıtlarının da dışına çıkmamaktadır. Tipik proje kısıtları kapsam, zaman ve bütçedir.
 
+### 🔎 Tarihçe
+
+Proje yönetimi tarihin ilk medeniyetlerinden itibaren uygulanmıştır. 19. yüzyıla kadar inşaat mühendisliği projeleri genellikle mimar ve mühendislerin kendileri tarafından yönetilmiştir. 1950'lerden itibaren organizasyonlar karmaşık mühendislik projeleri için proje yönetimi araç ve tekniklerini kullanmaya başlamışlardır.
+
+Bir disiplin olarak proje yönetimi, inşaat, mühendislik ve ağır savunma aktivitelerinin uygulamalarından geliştirilmiştir. Proje yönetiminin en önemli fikir babalarından biri, Gantt çizelgesini tasarlamış olması ile ünlü olan Henry Gantt'tır. Diğer bir önemli fikir babası ise proje yönetiminde 5 yönetim fonksiyonunu kullanan Henri Fayol'dur.
+
+1950'li yıllar, temel mühendislik alanlarının birlikte yürütüldüğü modern proje yönetimi döneminin başlangıcını oluşturmuştur.
+
+### 🔎 Yaklaşımlar
+
+Proje aktivitelerini yönetmek için pek çok farklı yaklaşım vardır. Fakat hangi metodoloji kullanılmış olursa olsun, genel olarak projenin hedefleri, zaman çizelgesi ve maliyetine dikkatli bir şekilde özen gösterilmeli, projenin katılımcılarının rol ve sorumlulukları da kesinlikle gözden kaçırılmamalıdır.
+
+Geleneksel bir aşamalı yaklaşımda bir projenin tamamlanması için bitirilmesi gereken adımlar dizisi vardır. Bu tür gelenek yaklaşımda projenin geliştirilmesi için 5 bileşen sayılabilir.
+
+Bütün projeler bu aşamalardan geçmezler, bazı projeler bitirilmeden iptal edilebilir. Bazı projeler bu tür yapılandırılmış planlama ve gözetleme aşamalarından da geçmeyebilirler. Başka projelerde planlama, yürütme ve gözetleme aşamalarından defalarca geçebilirler. Pek çok endüstri bu proje aşamalarının varyasyonlarını kullanmaktadır.
+
 **Maddenin ana başlıkları:** Tarihçe · Yaklaşımlar · Aşamalar
 
 **Komşu kavramlar:**
@@ -109,6 +145,34 @@ Yöneylem araştırmasının İngilizce adındaki "operation" kavramı II. Düny
 Kavramsal açıdan Yöneylem Araştırması ile Yönetim Bilimi (Management Science) modern bilim açısından aynı anlamdadır. Yönetim Bilimi (ya da Yöneylem Araştırması), işletmecilik alanındaki örgütsel çalışmaları ele alan Yönetim Bilimleri ile birbirlerinden kuramsal olarak ayrılan dallar olarak ele alınmaktadır.
 
 Yöneylem araştırması endüstri mühendisliği ile yakından ilişkilidir. Endüstri mühendisliği mühendis bakış açısıyla yöneylem araştırması tekniklerini başlıca araç olarak düşünürler.
+
+### 🔎 Yöneylem araştırmasının kapsamı
+
+Yöneylem araştırmasının kullanıldığı birkaç uygulama örneği:
+
+Verimli bir madde akışı için fabrikanın yerleşim planını tasarlarken
+
+Belirli bağlantılar çok meşgul ya da hasarlı ise QoS ya da QuE'yi garanti ederek telekomünikasyon ağını kurarken
+
+Araç sayısını mümkün olduğunca indirebilmek için toplu taşıma araçlarının güzergahını belirlerken
+
+Bilgisayar çipinin üretim zamanını ve maliyetini azaltmak için tasarımını değiştirirken
+
+Tedarik zincirinde bitmiş ürünler için belirsiz talep söz konusu olduğunda hammadde ve ürün akışını yönetirken
+
+Müşteriyle verimli bir iletişim ve geri bildirim için
+
+İnsanla yönetilen süreçlerin robotlaştırılması ve otomasyonunda
+
+Ucuz madde, işgücü, yer ve diğer üretkenlik girdilerinde avantaj sağlamak için operasyon süreçlerini küreselleştirirken
+
+Ağ veri trafiğinde: bunlar kuyruk modeli olarak da bilinir.
+
+### 🔎 Tarihçe
+
+Yöneylem araştırmasının modern alanı II. Dünya Savaşı sırasında ortaya çıktı. İngiltere'de (Patrick Blackett, Cecil Gordon, C. H. Waddington, Owen Wansbrough-Jones ve Frank Yates de aralarındaydı) ve ABD'deki (George Dantzig) bilimciler lojistik ve talim çizelgelerinde daha iyi kararlar verebilmek için yollar aramaya başladılar. Savaştan sonra endüstrideki benzer problemlere uygulanmaya başladı.
+
+Blackett'in ekibi savaş çabasını amaçlayan bir dizi can alıcı analiz yaptı. Britanya sevkiyat kayıplarını azaltmak için konvoy sistemini tanıttı. Ancak savaş gemilerini kullanma ilkesine karşın ticari gemilere eşlik etmeleri genel olarak kabul edilse de, konvoyların küçük ya da büyük olmasının daha iyi mi kötü mü olduğu açık değildi. Konvoylar en yavaş üyenin hızına göre yol alıyordu bu yüzden küçük konvoylar daha hızlı yol alabilirdi.
 
 **Maddenin ana başlıkları:** Yöneylem araştırmasının kapsamı · Tarihçe · Matematiksel modeller · Topluluklar · Makaleler
 
@@ -149,4 +213,5 @@ Yöneylem araştırması endüstri mühendisliği ile yakından ilişkilidir. En
 - [Lisansüstü ve Akademik Kariyer — İşletme Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — İşletme Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

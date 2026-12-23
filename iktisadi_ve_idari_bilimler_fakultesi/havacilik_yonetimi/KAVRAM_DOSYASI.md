@@ -2,7 +2,7 @@
 
 # 🧩 Havacılık Yönetimi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,10 @@ Havaalanı veya heliport niteliğinde olmayıp hava araçlarının performanslar
 
 Çoğu dilde uçakların destinasyonuna iniş yapması, gemilerin limana yanaşmasına benzetilerek iniş kalkış yapılan yere "hava limanı" denir (örneğin airport, aéroport, flughafen, vs.). Bir havaalanının havalimanı teriminin kullanılabilmesi yerel sivil havacılık kurumunun tesciline bağlıdır (örneğin ABD'de Federal Havacılık İdaresi FAA veya Türkiye'de Devlet Hava Meydanları İşletmesi (DHMİ)). Türkiye'de bir havaalanının DHMİ tarafından havalimanı olarak tescil edilebilmesi için birden fazla pisti ve uçak yanaşma yeri bulunması, gece uçuşlarına açık, gerekli teknik donanım ve malzemeye sahip, hava trafiği yoğun olması gerekmektedir.
 
+### 🔎 Terminoloji
+
+Türkçede havaalanları için hava meydanı, uçak alanı, havalimanı terimleri de kullanılabilir, bunların en yaygın olanı havaalanıdır ('uçak alanı' Kuzey Kıbrıs'ta kullanılanılır). Tarihsel nedenlerden dolayı havaalanları ile ilgili resmî kuruluşların adlarında "hava meydanı" geçer (Türkiye Cumhuriyeti Ulaştırma ve Altyapı Bakanlığı'na bağlı Demiryollar, Limanlar ve Hava Meydanları İnşaatı Genel Müdürlüğü ve Devlet Hava Meydanları İşletmesi) ve pek çok kanun ve yönetmelikte havaalanlarından "hava meydanı" terimi kullanılır. Türkiye'deki hava meydanlarının işletmesinden sorumlu olan DHMİ, bunları hava limanı ve havaalanı olarak ikiye ayırır.
+
 **Maddenin ana başlıkları:** Terminoloji
 
 **Komşu kavramlar:**
@@ -68,6 +72,14 @@ ATC hizmetleri uluslararası şekilde İngilizce olarak yerine getirilir. ATC bi
 
 Herhangi bir hava trafik hizmet biriminin görevini belirtmeyen (yanıltıcı) bir çağrı adı kullanması suç teşkil eder.
 
+### 🔎 Hava trafik kontrolörleri
+
+ATC'ler Ulaştırma Bakanlığı Sivil Havacılık genel Müdürlüğü tarafından yapılan lisans sınavı sonucunda lisanslandırılmış lisanslı kişilerdir. Türkiye'deki ilgili kurum Ulaştırma Bakanlığı Devlet Hava Meydanları İşletmesi'dir.
+
+Hava trafik kontrolörleri lisanslarına ek olarak aşağıdaki alanlarda derece sınavlarına girerler ve bu sınavlarda başarılı oldukları takdirde dereceleriyle ilgili hava trafik hizmeti görevini yerine getirirler.İlgili dereceler şunlardır:
+
+Hava trafik kontrolörleri, iyi derece İngilizce bilmek ve her sene, çalıştıkları bölgeyle ilgili derece yenileme sınavlarına girmek zorundadırlar. Bu sınavlara girebilmek için her sene SHGM tarafından yetkilendirmiş havacılık tıp merkezlerinden ICAO Ek-1 Sınıf 3'e uygun heyet raporu almak zorunlulukları vardır.
+
 **Maddenin ana başlıkları:** Görevler · Hava trafik kontrolörleri
 
 **Komşu kavramlar:**
@@ -85,6 +97,20 @@ Herhangi bir hava trafik hizmet biriminin görevini belirtmeyen (yanıltıcı) b
 Havayolu ya da hava yolu, hava taşıtlarıyla (büyük oranda uçaklarla), insan ve yük taşımacılığı yapan ticari şirket. Hızlı bir taşıma türü olan havayolu taşımacılığı diğer ulaşım metotlarına göre daha masraflıdır. Havayolu taşımacılığının önemli bir kısmı ekspres ve kurye kargo taşımacılığıdır.
 
 Havayolu ulaşımı, I. Dünya Savaşı'ndan sonra hızla gelişti. İlk seferler 1919'da Fransa'da başladı. Atlantik seferleri 1930'da başladı. Havayolu ulaşımı uçak, yakıt, havaalanı, yol, vs. unsurlarını kapsar. Havaalanları büyük, küçük, hafif, basit uçakları kabul etmelerine göre sınıflandırılırlar.
+
+Hav yolu sektöründe başlıca dört farklı iş modeli bulunmaktadır:
+
+Hibrit (Network ve Düşük Maliyetli İş Modelinin Karışımı)
+
+Bununla birlikte, önümüzdeki yıllarda bu iş modellerinin farklılaşacağı ve charter tipi iş modelinin tamamen ortadan kalkarken, ultra düşükten, premium hizmete kadar beş farklı iş modelinin sektöre hâkim olacağı belirtilmektedir.
+
+Günümüzde, network taşıyıcılara örnek olarak Türk Hava Yolları, düşük maliyetli taşıyıcılara örnek olarak ise Ryanair gösterilebilir. Amerika Birleşik Devletleri'de jetBlue ve Avrupa'da airberlin ise, hibrit iş modelini takip eden havayolu şirketlerindendir.
+
+### 🔎 Tarihçe
+
+Havayolu ulaşımı, I. Dünya Savaşı'ndan sonra hızla gelişti. İlk seferler 1919'da Fransa'da başladı. Atlantik seferleri 1930'da başladı. Havayolu ulaşımı uçak, yakıt, havaalanı, yol, vs. unsurlarını kapsar. Havaalanları büyük, küçük, hafif, basit uçakları kabul etmelerine göre sınıflandırılırlar.
+
+### 🔎 İş Modelleri
 
 Hav yolu sektöründe başlıca dört farklı iş modeli bulunmaktadır:
 
@@ -115,6 +141,14 @@ Hava trafik kontrol hizmeti (ATC), hava araçlarının manevra sahasında, apron
 ATC hizmetleri uluslararası şekilde İngilizce olarak yerine getirilir. ATC birimleri fonksiyonlarına göre şu çağrı adlarından birini alırlar:
 
 Herhangi bir hava trafik hizmet biriminin görevini belirtmeyen (yanıltıcı) bir çağrı adı kullanması suç teşkil eder.
+
+### 🔎 Hava trafik kontrolörleri
+
+ATC'ler Ulaştırma Bakanlığı Sivil Havacılık genel Müdürlüğü tarafından yapılan lisans sınavı sonucunda lisanslandırılmış lisanslı kişilerdir. Türkiye'deki ilgili kurum Ulaştırma Bakanlığı Devlet Hava Meydanları İşletmesi'dir.
+
+Hava trafik kontrolörleri lisanslarına ek olarak aşağıdaki alanlarda derece sınavlarına girerler ve bu sınavlarda başarılı oldukları takdirde dereceleriyle ilgili hava trafik hizmeti görevini yerine getirirler.İlgili dereceler şunlardır:
+
+Hava trafik kontrolörleri, iyi derece İngilizce bilmek ve her sene, çalıştıkları bölgeyle ilgili derece yenileme sınavlarına girmek zorundadırlar. Bu sınavlara girebilmek için her sene SHGM tarafından yetkilendirmiş havacılık tıp merkezlerinden ICAO Ek-1 Sınıf 3'e uygun heyet raporu almak zorunlulukları vardır.
 
 **Maddenin ana başlıkları:** Görevler · Hava trafik kontrolörleri
 
@@ -152,4 +186,5 @@ Herhangi bir hava trafik hizmet biriminin görevini belirtmeyen (yanıltıcı) b
 - [Lisansüstü ve Akademik Kariyer — Havacılık Yönetimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Havacılık Yönetimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

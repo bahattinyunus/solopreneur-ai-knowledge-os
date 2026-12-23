@@ -2,7 +2,7 @@
 
 # 🧩 Biyoistatistik — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -67,6 +67,20 @@ Doğa ve davranış bilimleri içinde bulunan birçok fenomenin niceliksel model
 
 Normal dağılım istatistik biliminin birçok alanında kullanılmaktadır. Örneğin örneklem ortalaması için örnek dağılımı, örneğin kaynağı olan anakütle için dağılımın normal olmadığı gayet açık olsa bile, yaklaşık olarak normal dağılım göstermektedir.
 
+### 🔎 Tarihçe
+
+İstatistik ve olasılığın önemli dağılımlarından biri olan normal dağılım, ilk olarak 1733'te Abraham de Moivre tarafından yayınlanan bir yazıda ilk ortaya çıkartılmıştır ve 1738'de yayınlanan The Doctrine of Chances (Şanslar Doktrini) adlı kitabının ikinci baskısında p değişmemek koşuluyla n değerinin artısıyla binom dağılımının limit şekli yaklaşım olarak gösterilmiştir. De Moivre'in bu sonucu Laplace tarafından 1812'de bastırılan Analytical Theory of Probabilities (Olasılıklar İçin Analitik Teori) geliştirilmiştir ve bu sonuç şimdi de Moivre-Laplace teoremi olarak isimlendirilmektedir.
+
+Laplace normal dağılımı incelemekte olduğu deneylemelerde hataların analizi konusunda uygulamıştır. 1805'te Legendre çok önemli olan en küçük kareler yöntemini ortaya atmıştır.
+
+### 🔎 Karakteristikler
+
+Bir olasılık dağılımını çeşitli şekilde matematiksel ifadelerle karakterize etmek mümkündür. Bunlar arasında göze en iyi hitap edeni olasılık yoğunluk fonksiyonu ile olur. Dağılımın özellikleri ayrıca birikimli dağılım fonksiyonu,momentler, kümülantlar, karakteristik fonksiyon, moment üreten fonksiyon, kümülant üreten fonksiyon ve Maxwell'in teoremi vasıtasıyla da belirtilebilir. Bu kavramların ayrıntıları için olasılık dağılımları maddesine bakınız.
+
+Matematiksel notasyon kullanılması ile, X rassal değeri için ortalama değeri μ ve varyansı σ² ≥ 0, olan bir normal dağılımın bulunduğu şöyle ifade edilir:
+
+Normal dağılım için fazla kullanılmayan bir değişik parametreleme şekli de bulunmaktadır. Bu (bir üssü varyans yani 1/ σ²), değerine eşit olan kesinlik parametresi τ kullanılarak yapılır.
+
 **Maddenin ana başlıkları:** Tarihçe · Karakteristikler · Özellikleri · İlişkili dağılımlar · Betimsel ve çıkarımsal istatistikler
 
 **Komşu kavramlar:**
@@ -93,6 +107,20 @@ The estimator of the survival function S(t) (the probability that life is longer
 
 with ti a time when at least one event happened, di the number of events (e.g., deaths) that happened at time ti, and ni the individuals known to have survived (have not yet had an event or been censored) up to time ti.
 
+### 🔎 Basic concepts
+
+A plot of the Kaplan–Meier estimator is a series of declining horizontal steps which, with a large enough sample size, approaches the true survival function for that population. The value of the survival function between successive distinct sampled observations ("clicks") is assumed to be constant.
+
+An important advantage of the Kaplan–Meier curve is that the method can take into account some types of censored data, particularly right-censoring, which occurs if a patient withdraws from a study, is lost to follow-up, or is alive without event occurrence at last follow-up. On the plot, small vertical tick-marks state individual patients whose survival times have been right-censored. When no truncation or censoring occurs, the Kaplan–Meier curve is the complement of the empirical distribution function.
+
+### 🔎 Problem definition
+
+Let τ≥0 be a random variable as the time that passes between the start of the possible exposure period, t0, and the time that the event of interest takes place, t1. As indicated above, the goal is to estimate the survival function S underlying τ. Recall that this function is defined as
+
+S(t)=Prob⁡(τ>t), where t=0,1,… is the time.
+
+Let τ1,…,τn≥0 be independent, identically distributed random variables, whose common distribution is that of τ: τj is the random time when some event j happened. The data available for estimating S is not (τj)j=1,…,n, but the list of pairs ((τ~j,cj))j=1,…,n where for j∈[n]:={1,2,…,n}, cj≥0 is a fixed, deterministic integer, the censoring time of event j and τ~j=min⁡(τj,cj). In particular, the information available about the timing of event j is whether the event happened before the fixed time cj and if so, then the actual time of the event is also available.
+
 **Maddenin ana başlıkları:** Basic concepts · Problem definition · Derivation of the Kaplan–Meier estimator · Benefits and limitations · Statistical considerations · Software
 
 **Komşu kavramlar:**
@@ -116,6 +144,16 @@ Klinik çalışmalar veya klinik deneyler, yeni tedaviler (yeni aşılar, ilaçl
 Ürün türüne ve geliştirme aşamasına bağlı olarak, araştırmacılar başlangıçta gönüllüleri veya hastaları küçük pilot çalışmalara kaydeder ve daha sonra aşamalı olarak daha büyük ölçekli karşılaştırmalı çalışmalar yürütürler. Klinik çalışmalar boyut ve maliyet açısından farklılık gösterebilir ve tek bir ülkede veya birden fazla ülkede tek bir araştırma merkezini veya birden fazla merkezi içerebilir. Klinik çalışma tasarımı, sonuçların bilimsel geçerliliğini ve tekrarlanabilirliğini sağlamayı amaçlar.
 
 Klinik çalışmaların maliyetleri onaylanan ilaç başına milyarlarca dolar arasında değişebilir ve tamamlanması 11-14 yıl sürer. Destekleyici bir kamu kuruluşu veya bir ilaç, biyoteknoloji veya tıbbi cihaz şirketi olabilir. İzleme ve laboratuvar çalışmaları gibi deneme için gerekli bazı işlevler, sözleşmeli araştırma kuruluşu veya merkezi bir laboratuvar gibi dış kaynaklı bir ortak tarafından yönetilebilir.
+
+### 🔎 Genel bakış
+
+Bazı klinik çalışmalar, önceden herhangi bir tıbbi durumu olmayan sağlıklı denekleri kapsar. Diğer klinik çalışmalar, deneysel bir tedaviyi denemek isteyen belirli sağlık sorunları olan kişilerle ilgilidir. Pilot deneyler, takip edecek klinik çalışmanın tasarımı için fikir edinmek amacıyla yürütülür.
+
+Tıbbi tedavileri test etmenin iki amacı vardır: yeterince iyi çalışıp çalışmadıklarını öğrenmek, buna "etkinlik" veya "etkililik" denir; ve yeterince güvenli olup olmadıklarını öğrenmek, buna "güvenlik" denir. Her ikisi de mutlak bir kriter değildir; hem güvenlik hem de etkinlik, tedavinin nasıl kullanılacağı, başka hangi tedavilerin mevcut olduğu ve hastalığın veya durumun ciddiyetine göre değerlendirilir.
+
+### 🔎 Tarihçe
+
+Erken dönem tıbbi deneyler sıklıkla yapılmasına rağmen, müdahalenin etkinliğinin gösterilmesi için doğru bir karşılaştırma sağlayacak bir kontrol grubunun kullanılması genellikle eksikti. Örneğin, çiçek hastalığını önlemek için inokülasyonun (o zamanlar variolasyon olarak adlandırılıyordu) başlatılması için kampanya yürüten Mary Wortley Montagu, ölüm cezasına çarptırılmış yedi mahkûmun hayatları karşılığında variolasyona tabi tutulmasını ayarladı. Hayatta kalmalarına ve çiçek hastalığına yakalanmamalarına rağmen, bu sonucun inokülasyondan mı yoksa başka bir faktörden mi kaynaklandığını değerlendirecek bir kontrol grubu yoktu. Edward Jenner tarafından çiçek aşısı üzerinde yapılan benzer deneyler de kavramsal olarak aynı derecede kusurluydu.
 
 **Maddenin ana başlıkları:** Genel bakış · Tarihçe · Türler · Çalışma tasarımı · Yönetim · Analiz · Etik konular · Güvenlik
 
@@ -156,4 +194,5 @@ Klinik çalışmaların maliyetleri onaylanan ilaç başına milyarlarca dolar a
 - [Lisansüstü ve Akademik Kariyer — Biyoistatistik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Biyoistatistik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

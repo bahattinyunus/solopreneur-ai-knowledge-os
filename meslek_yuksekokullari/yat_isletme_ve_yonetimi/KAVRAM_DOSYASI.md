@@ -2,7 +2,7 @@
 
 # 🧩 Yat İşletme ve Yönetimi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -39,6 +39,20 @@ flowchart LR
 ![Yat](../../assets/lessons/yacht.webp)
 
 Yat, deniz seyahatlerinde genelde gezi ve iş amaçlı kullanılan lüks teknelerdır. Motor veya yelken gücüyle sayahat etme yeteneğıne sahip olur. Geleneksel yapı malzemesi lifli polimer, fiberglas, kompozit, ahşap, çelik, alüminyumdur. İlk yatlar Hollanda Kraliyet ailesi tarafından kullanılmıştır. Yatlar, deniz yoluyla dünyayı dolaşmak için idealdir. Günümüzde yat turları iyi bir gelir kaynağıdır.
+
+Denize elverişlilik: açık deniz yatları, iç su yatları
+
+Gövde tipi: klasik tek gövdeli tekneler, katamaranlar, trimaranlar
+
+A yatları, okyanus geçişlerinde ve uzun yolculuklarda karşılaşılan 8-40 knot (21 m/s) rüzgar kuvvetini ve 13 fit (4 m) maksimum dalga yüksekliklerini aşan koşullara uygundur.
+
+B yatları, okyanus geçişlerinde ve uzun yolculuklarda karşılaşılan 8-40 knot (21 m/s) rüzgar kuvvetini ve 13 fit (4 m) maksimum dalga yüksekliklerini aşan koşullara uygundur.
+
+C yatları, açık kıyı sularında, koylarda, göllerde ve nehirlerde karşılaşılan 6-27 knot (14 m/s) rüzgar kuvvetini ve 6,6 fit (2 m) maksimum dalga yüksekliklerini aşan koşullara uygundur.
+
+D yatları, korunaklı kıyı sularında, koylarda, göllerde ve nehirlerde karşılaşılan 4-16 knot (8,2 m/s) rüzgar kuvvetini ve 1,6 fit (0,5 m) maksimum dalga yüksekliklerini aşan koşullara uygundur.
+
+### 🔎 Sınıflandırma
 
 Denize elverişlilik: açık deniz yatları, iç su yatları
 
@@ -119,6 +133,22 @@ Most bareboat charter companies require clients to own a licence proving compete
 
 Charter companies may also provide skippered charters, which include a skipper, but no additional crew.
 
+### 🔎 Types
+
+Several factors determine the cost of a yacht charter, including the size of the yacht, its age, the builder, the number of crew, the season, and the cruising region. Charter rates also vary depending on whether it is peak season or off-peak, and certain destinations may be more expensive due to popularity or exclusivity.
+
+The worldwide range of charter prices (per person per week) is estimated to be from around US\$1,000 to over US\$30,000, depending on the level of luxury and services provided.
+
+For large yachts and superyachts over approximately 150 feet (46 m) in length, weekly base charter rates typically range from about US\$80,000 to more than US\$1,000,000, depending on size, amenities, and season.
+
+### 🔎 Crewed charter
+
+Crewed charter means that the yacht is rented with a full crew. Usually, the crew is based on a specific yacht. A captain, a chef, a deck's hand and a hostess are a typical crew.
+
+Most crewed yacht charters take place on motor yachts, while catamarans have gained significant popularity in the last decade due to their large capacity and fuel efficiency.
+
+In the eastern Mediterranean, particularly along the Turkish and Greek coasts, traditional wooden motor-sailing yachts known as gulets are a common choice for crewed charters. Originally built in coastal Turkish towns such as Bodrum and Marmaris, gulets typically accommodate 6 to 16 guests and are widely used for multi-day cruises along the Aegean and Mediterranean shores, a regional practice often referred to as a Blue Cruise.
+
 **Maddenin ana başlıkları:** Types · Crewed charter · Skippered charter · Bareboat charter
 
 **Komşu kavramlar:**
@@ -156,4 +186,5 @@ Charter companies may also provide skippered charters, which include a skipper, 
 - [Araştırma ve Bitirme — Yat İşletme ve Yönetimi: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
 - [Lisansüstü ve Akademik Kariyer — Yat İşletme ve Yönetimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Yat İşletme ve Yönetimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

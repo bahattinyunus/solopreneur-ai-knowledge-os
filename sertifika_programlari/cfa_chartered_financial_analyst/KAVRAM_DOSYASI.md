@@ -2,7 +2,7 @@
 
 # 🧩 CFA (Chartered Financial Analyst) — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,22 @@ The Chartered Financial Analyst (CFA) program is a postgraduate professional cer
 
 A candidate who successfully completes the program and meets other professional requirements is awarded the "CFA charter" and becomes a "CFA charterholder". Successful candidates take an average of four years to earn their CFA charter.
 
+### 🔎 History
+
+The predecessor of the CFA Institute, the Financial Analysts Federation (FAF), was established in 1947 as a service organization for investment professionals. The FAF founded the Institute of Chartered Financial Analysts in 1962; the earliest CFA charterholders were "grandfathered" in through work experience only, but then a series of three examinations was established along with a requirement to be a practitioner for several years before taking the exams. In 1990, in the hopes of boosting the credential's public profile, the CFA Institute (formerly the Association for Investment Management and Research) merged with the FAF and the Institute of Chartered Financial Analysts.
+
+The CFA exam was first administered in 1963 and began in the United States and Canada, but has become global with many people becoming charterholders across Europe, Asia, and Australia.
+
+### 🔎 CFA Charter
+
+The CFA designation is designed to demonstrate a strong foundation in advanced investment analysis and portfolio management, accompanied by a strict emphasis on ethical practice.
+
+A charterholder is held to the highest ethical standards. Once an investment professional obtains the charter, this individual also makes an annual commitment to uphold and abide by a strict professional code of conduct and ethical standards. Violations of the CFA Code of Ethics may result in industry-related sanctions, suspension of the right to use the CFA designation, or a revocation of membership.
+
+To become a CFA charterholder, candidates must satisfy the following requirements:
+
+Have obtained a bachelor's degree or equivalent or be an undergraduate whose selected examination window is no more than 23 months before graduation.
+
 **Maddenin ana başlıkları:** History · CFA Charter · Curriculum · Efficacy of the CFA program · Global regulatory and legal recognition · Trademark disputes · List of CFA charterholders
 
 **Komşu kavramlar:**
@@ -68,6 +84,10 @@ Cadde, 17. yüzyılda New Amsterdam'ın bir parçasıyken Hollandaca'da Het Cing
 
 Wall Street bölgesi, toplam piyasa değeri bakımından dünyanın en büyük borsası olan New York Menkul Kıymetler Borsası'na, New York Federal Rezerv Bankası'na, ticari bankalara ve sigorta şirketlerine ev sahipliği yapmaktadır.
 
+### 🔎 Popüler kültürde önemi
+
+2013 yapımı Para Avcısı (The Wolf of Wall Street) filmi, New Yorklu bir borsacı olan Jordan Belfort'un hikâyesini anlatan kara mizah türünde bir filmdir. Belfort, 1987'den 1998'e kadar Wall Street'te menkul kıymet dolandırıcılığı ve yolsuzluk yapan Lake Success, New York merkezli bir firma olan Stratton Oakmont'u yönetmiştir.
+
 **Maddenin ana başlıkları:** Popüler kültürde önemi
 
 **Komşu kavramlar:**
@@ -89,6 +109,10 @@ Wall Street bölgesi, toplam piyasa değeri bakımından dünyanın en büyük b
 Tahvil, anonim şirketlerin kaynak bulmak amacıyla, ticaret ya da sermaye piyasası kanunlarına göre, itibarî kıymetleri eşit ve ibareleri aynı olmak üzere çıkardıkları, vadesi bir yıldan uzun borç senedidir.
 
 Üzerinde bulunan kupon ve/veya anapara vadesi geldiğinde, borçlu olan şirketin borçlarını ödemesi esasına dayanan bu menkul değerler, şirketlere ucuz ve uzun vadeli kaynak sağlama amacını taşımaktadır. Devlet tahvillerinde bulunan vade ve faiz riskinin yanı sıra, özel şirketlerin çıkardıkları menkul kıymetler, devlet tahvillerinde sembolik olan müşteri riskini, daha geniş olarak bünyesinde bulundurmaktadır. Bu nedenle tahvili alınacak şirketin, sağlam bir malî analiz sürecinden geçirilmesi şarttır.
+
+### 🔎 Genel bakış
+
+Her şirket, tahvil ihracı ihraç eden firma ile, yatırımcı arasında yapılan bir anlaşmayı içerir. Tahvillerin ihraç koşulları, genel olarak ihraç edildiği ülke ve pazarların özel koşullarına ve düzenlemelerine tabidir. Tahvillerin türleri, nasıl ihraç edileceği, halka arz edilen tahvillerdeki arz koşulları ile borsalara kotasyon koşul ve yöntemleri, teminatlarının neler olacağı, geri çağrılma koşulları, faiz ve diğer menfaatlerin sağlanma biçim ve şekilleri, tahvil sahiplerinin hakları ve ihraç eden şirketin yükümlülükleri başta ticaret hukuku ve sermaye piyasası hukuku düzenlemeleri olmak üzere, ayrıntılı bir biçimde düzenlenmektedir.
 
 **Maddenin ana başlıkları:** Genel bakış · Türkiye'de
 
@@ -112,6 +136,20 @@ A candlestick chart (also called Japanese candlestick chart or K-line) is a styl
 While similar in appearance to a bar chart, each "candle" represents four important pieces of information for a day: open and close in the thick body, and high and low in the "candle wick". Being densely packed with information, it tends to represent trading patterns over short periods of time, often a few days or a few trading sessions.
 
 Candlestick charts are most often used in technical analysis of equity and currency price patterns. They are used by traders to determine possible price movement based on past patterns, and who use the opening price, closing price, high and low of that time period. They are visually similar to box plots, though box plots show different information.
+
+### 🔎 History
+
+Candlestick charts are thought to have been developed in the 18th century by Munehisa Homma, a Japanese rice trader. They were introduced to the Western world by Steve Nison in his book Japanese Candlestick Charting Techniques, first published in 1991. They are often used today in stock analysis along with other analytical tools such as Fibonacci analysis.
+
+However, based on my research, it is unlikely that Homma used candle charts. As will be seen later, when I discuss the evolution of the candle charts, it was more likely that candle charts were developed in the early part of the Meiji period in Japan (in the late 1800s).
+
+### 🔎 Description
+
+The area between the open and the close is called the real body, price excursions above and below the real body are shadows (also called wicks). Wicks illustrate the highest and lowest traded prices of an asset during the time interval represented. The body illustrates the opening and closing trades.
+
+The price range is the distance between the top of the upper shadow and the bottom of the lower shadow moved through during the time frame of the candlestick. The range is calculated by subtracting the low price from the high price.
+
+The fill or the color of the candle's body represent the price change during the period. Normally, if the asset closed higher than it opened, the body is displayed as hollow (or the green color is used), with the opening price at the bottom of the body and the closing price at the top.
 
 **Maddenin ana başlıkları:** History · Description · Usage · Heikin-Ashi candlesticks
 
@@ -153,4 +191,5 @@ Candlestick charts are most often used in technical analysis of equity and curre
 - [Lisansüstü ve Akademik Kariyer — CFA (Chartered Financial Analyst): Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — CFA (Chartered Financial Analyst): Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

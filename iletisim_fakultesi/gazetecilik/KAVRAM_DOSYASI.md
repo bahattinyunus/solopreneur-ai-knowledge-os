@@ -2,7 +2,7 @@
 
 # 🧩 Gazetecilik — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,22 @@ Gazetecilik için uygun rol ülkeden ülkeye değiştiği gibi, mesleğe ilişki
 
 İnternet ve akıllı telefonların yaygınlaşması, 21. yüzyılın başından bu yana medya ortamına önemli değişiklikler getirmiştir. Bu durum yazılı medya kanallarının tüketiminde bir değişim yaratmıştır; zira insanlar daha geleneksel formatlar olan gazete, dergi ya da televizyon haber kanalları yerine e-okuyucu, akıllı telefon ve diğer kişisel elektronik cihazlar aracılığıyla giderek daha fazla haber tüketmektedir.
 
+### 🔎 Genel bakış
+
+Gazetecilik, yüksek öğretim kurumlarında verilen dört yıllık lisans eğitimi sonucu edinilen bir meslektir. Üniversitede Gazetecilik bölümü okuyanlar, akademik olarak da başarılı olabilir, serbest piyasada veya kurum çatısı altında da çalışabilirler.
+
+Gazetecilik gelenekleri ve kuralları ülkelere göre değişir. Amerika Birleşik Devletleri'nde gazetecilik medya kuruluşları ya da bireyler tarafından yapılır. Blog yazarları genellikle gazeteci olarak kabul edilir. Federal Ticaret Komisyonu, promosyon hediyesi olarak alınan ürünler hakkında yazan blog yazarlarının, ürünleri ücretsiz olarak aldıklarını açıklamalarını şart koşmaktadır. Bunun amacı çıkar çatışmalarını ortadan kaldırmak ve tüketicileri korumaktır.
+
+ABD'de birçok güvenilir haber kuruluşu anonim şirketlerdir, bir yayın kuruluna sahiptir ve ayrı editoryal ve reklam departmanları vardır.
+
+### 🔎 Gazetecilik türleri
+
+Farklı kitlelere hitap eden çeşitli gazetecilik türleri vardır. Tek bir yayın (örneğin bir gazete), her biri farklı formatlarda sunulabilen birçok gazetecilik biçimini içerir. Bir gazete, dergi veya web sitesinin her bölümü farklı bir kitleye hitap edebilir.
+
+Haberciliğe daha ciddi yaklaşan gazeteler okuyucularına dünyada olup bitenlere ilişkin olabildiğince fazla ve doğru bilgi vermek amacındadır. Gazetecilik, haberi doğru kaynaktan almakla yükümlüdür ve kulaktan dolma bilgilerle yapılmaz. Şantaj, karalama, kirletme, yalan haber, yıpratma gibi unsurları içermez.
+
+Gazetecilik içinde muhabir, araştırmacı, yorumcu, köşe yazarı, röportajcı, editör, grafikçi, foto muhabiri, yazı işleri müdürü, sorumlu yazı işleri müdürü, genel yayın yönetmeni gibi unvanlar yer alır. Televizyonlarda da haber programları yapabilir, gazete ve dergilerde de çalışabilirler.
+
 **Maddenin ana başlıkları:** Genel bakış · Gazetecilik türleri · Gazetecilik etiği · Gazetecilik alanları
 
 **Komşu kavramlar:**
@@ -65,6 +81,24 @@ Gazetecilik için uygun rol ülkeden ülkeye değiştiği gibi, mesleğe ilişki
 ![Gazete](../../assets/lessons/newspaper.webp)
 
 Gazete, haber, bilgi, bulmaca ve reklam içeren, genellikle düşük maliyetli kâğıt kullanılarak basılan ve dağıtımı yapılan bir yayım olup, halka güncel olaylara ilişkin bilgi verme amacı gütmektedir. Genel olarak yayınlandığı gibi, özel bir konu üzerine de yayınlanabilir ve genellikle günlük ya da haftalık olarak yayınlanır. Gazete anlamında Osmanlı döneminde Arapça kökenli ceride sözcüğünün yanında günlük gazete anlamında Farsça rûznâme sözcüğünün de kullanıldığı ve geçmişte günlük olayları kaydetmek üzere günnâme, aylık olayları kaydetmek üzere aynâme yazıldığı da belirtilir. Gazete sözcüğünün Türkçe eş anlamlısı ise yenün sözcüğüdür.
+
+### 🔎 Gazetenin tarihi
+
+İlk haber toplama ve dağıtma gazetesi, MÖ 59 yılında 2.000 kopya olarak Roma Senatosu'nca çıkarılıp imparatorluğun değişik köşelerine dağıtılan Acta Diurna'dır. Fethedilen toprakları, siyasi gelişmeleri, toplumsal olayları ve gladyatör dövüşlerinin sonuçlarını içeren Acta Duirna'yı; okuma bilen Roma vatandaşları yüksek sesle okuyarak okuma bilmeyenlere duyururdu. Çin'de Tang Hanedanı döneminde dağıtılmaya başlayan Kai Yuan Za Bao adlı saray genelgesi de mandarinlerin başarıları konusunda haberlere yer verdiği için bu yönüyle bir gazete sayılabilir. 15. yüzyılda matbaanın keşfi gazete ve dergilerin hızla gelişmesine yol açmıştır. 16. yüzyılda Avrupa'da savaşlara tanıklık etmiş kimselerin birinci elden aktardığı birkaç sayfalık savaş haberleri yayımlandıktan sonra, süreli yayımlanan ilk gazeteler ise 17.
+
+### 🔎 Gazete tipleri
+
+Gazeteler yayım saati, yayım süresi, konuları ve dağıtıldıkları bölgelere göre gruplandırılabilirler.
+
+Yayımlandığı saate göre sabah gazetesi, akşam gazetesi, yayımlanma sıklığına göre günlük gazete, haftalık gazete gibi bölümlere ayrılabilir.
+
+Hitap ettiği kitleye göre ve dağıtımının yapıldığı alana göre yerel, ulusal ya da uluslararası gazete, olarak.
+
+Genel olaylarla ilgili haber ve bilgi veren genel içerikli gazetelerin yanı sıra yalnızca belirli konuları işleyen veya kesimleri ilgilendiren gazeteler de vardır. (Spor, din, magazin, ekonomi, siyaset)
+
+Dijital gazete - basılı gazetenin dijital versiyonudur
+
+Elektronik gazete - elektronik ortamda yayın yapan gazetelere verilen ad
 
 **Maddenin ana başlıkları:** Gazetenin tarihi · Gazete tipleri · Basım · Gazete formatları
 
@@ -108,6 +142,16 @@ In a print publication's newsroom, reporters sit at desks, gather information, a
 
 Once finished, editors write a headline for the story and begin to lay it out (see publishing) on a newspaper or magazine page. Editors also review photographs, maps, charts or other graphics to be used with a story. At many newspapers, copy editors who review stories for publication work together at what is called a copy desk, supervised by a copy desk chief, night editor, or news editor. Assignment editors, including the city editor, who supervise reporters' work, may or may not work with the copy desk.
 
+### 🔎 Print publication newsrooms
+
+In a print publication's newsroom, reporters sit at desks, gather information, and write articles or stories, in the past on typewriters, in the 1970s sometimes on specialized terminals, then after the early 1980s on personal computers or workstations. These stories are submitted to editors, who usually sit together at one large desk, where the stories are reviewed and possibly rewritten. Reporters generally used the inverted pyramid method for writing their stories, although some journalistic writing used other methods. Some of the work of Tom Wolfe is an example of reporting that did not follow that style.
+
+Once finished, editors write a headline for the story and begin to lay it out (see publishing) on a newspaper or magazine page. Editors also review photographs, maps, charts or other graphics to be used with a story.
+
+### 🔎 Changes in newsrooms
+
+The modern American newsroom has gone through several changes in the last 50 years, with computers replacing typewriters and the Internet replacing Teletype terminals. More ethnic minority groups as well as women are working as reporters and editors, including many managerial positions. Many newspapers have internet editions, and at some, reporters are required to meet tighter deadlines to have their stories posted on the newspaper website, even before the print edition is printed and circulated. However, some things haven't changed; many reporters still use paper reporter's notebooks and the telephone to gather information, although the computer has become another essential tool for reporting.
+
 **Maddenin ana başlıkları:** Print publication newsrooms · Changes in newsrooms · Broadcast newsrooms · Newsroom Computer Systems (NRCS) · Newsrooms in popular culture
 
 **Komşu kavramlar:**
@@ -147,4 +191,5 @@ Once finished, editors write a headline for the story and begin to lay it out (s
 - [Lisansüstü ve Akademik Kariyer — Gazetecilik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Gazetecilik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

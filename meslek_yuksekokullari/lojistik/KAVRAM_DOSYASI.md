@@ -2,7 +2,7 @@
 
 # 🧩 Lojistik — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,26 @@ Lojistik kelimesinin Türk Dil Kurumu sözlüğüne göre anlamı, "geri hizmet"
 
 Lojistik, doğru zamanda doğru fiyatla, doğru miktara sahip olmak olarak tanımlanabilir. Lojistik bir proses bilimidir. Tüm endüstriyel sektörlerde, verimlilik, tedarik zinciri ve proje devreye alma sürelerinin istenen düzeyde olup olmadığı denetlenir. Lojistik, askerlerin ihtiyaçlarının kendileri tarafından karşılanması sürecinden doğmuş bir konsepttir ve bu temelden yola çıkarak çok daha ileriye gitmiştir. Antik Yunan, Roma ve Bizans uygarlıklarında ihtiyaçların dağıtımı ve finanse edilmesinden sorumlu Logistikas denen bölümler ve subaylar vardı. Oxford Üniversitesi, sözlüğünde lojistik kelimesi; ‘Askerlik biliminin personel, teçhizat, malzeme taşıma ve bakım ile ilgili bir dalı’ olarak tarif edilir.
 
+### 🔎 Meslek eğitimi
+
+Lojistik, özellikle akademik düzeyde endüstriyel ve ticari meslekler için ilginç bir meslek alanı haline gelmiştir. Dünya Bankası'nın yaptığı güncel bir çalışma olan 2014 Lojistik Performans Endeksi, lojistik uzmanlarının ve tedarik zinciri yönetimi uzmanlarının eğitimini küresel ekonominin işleyişi bakımından en önemli görevlerden biri olarak görmektedir.
+
+Orta veya üst yönetim düzeyinde liderlik pozisyonları, hammadde tedarikçilerinden nihai tüketiciye kadar olan küresel tedarik zincirlerini kontrol ve optimize etmek amacıyla bugün akademik derecesine gerek duymaktadır. Lojistik ve tedarik zinciri yönetimi alanında uzmanlaşma sunan çok sayıda üniversite, lisans veya yüksek lisans programı bulunmaktadır.
+
+Tedarik zinciri yönetimi ve lojistik konusunda araştırma ve eğitim üzerine yoğunlaşan dünyanın tek üniversitesi Hamburg'daki (Almanya) Kühne Lojistik Üniversitesi'dir.
+
+### 🔎 (3PL) 3. parti lojistik
+
+Günümüz ekonomik koşullarında şirketlerin asıl üretim (uzmanlık) alanlarının dışından çekilerek, maliyet azaltmayı hedeflemeleri nedeni ile bu sektör gelişimini hızlandırmıştır. 3.parti denmesinin nedeni aşağıdadır:
+
+1. parti; Üretici, imalatçı, gönderici, toptancı vs. malın ve/veya hizmetin üreticisidir.
+
+2. parti; Birinci partinin doğrudan müşterisi veya akışa göre tedarikçisi olan işletmedir.
+
+3. parti; Dolayısıyla bu iki taraf arasındaki mal ve hizmet akışına giren şirkettir.
+
+Kelime anlamıyla, lojistik hizmetlerinde dış kaynak kullanımı veya 3. Parti Lojistik tanımı geleneksel olarak halihazırda şirket bünyesindeki lojistik aktivitelerinin gerçekleştirmesi işinin 3. bir şirkete devredilmesidir. Bu bağlamda şirketler uluslararası nakliye, depolama, stok kontrolü, paketleme, etiketleme, sevkiyat, dağıtım vb.
+
 **Maddenin ana başlıkları:** Meslek eğitimi · (3PL) 3. parti lojistik · Lojistiğin alanları
 
 **Komşu kavramlar:**
@@ -65,6 +85,16 @@ Lojistik, doğru zamanda doğru fiyatla, doğru miktara sahip olmak olarak tanı
 Palet, dış ambalajın en önemli parçası olup, paketlenmiş ürünlerin forklift ya da transpalet aracılığı ile kolaylıkla taşınabilmesi için ahşap, plastik, metal veya bunların bileşiminden hazırlanmış malzemelerdir.
 
 Genellikle ahşap malzemeden üretilen paletler, daha dayanıklı olması için nervürlü özel çivilerle birleştirilir. Dış ticaret ile artan palet dolaşımında, paletler zararlı böcek ve haşeratın bir diğer ülkeye ulaşıp o ülkenin bitki sağlığına zarar vermemesi için fumigasyon ya da ısıl işleme tabi tutularak zararlılardan temizlenmektedir. Bu konu ile ilgili uluslararası katı kurallar getirilmiştir.
+
+### 🔎 Palet Standartları
+
+Palet için verilen ilk ölçü uzunlamasına destek olarak konulan boyuna parçanın uzunluğunu, ikinci ölçü ise genişlik ölçüsünü verir. Kare ya da kareye yakın paletlerdeki yükün devrilmeye karşı direnci daha fazladır.
+
+Evrensel olarak standartlaştırılmış bir palet ölçüsü yoktur, şirketler ve organizasyonlar kendi ihtiyaçlarına göre çeşitli ölçülerde paletler kullanmaktadırlar. Fakat bazı palet ölçüleri diğerlerine nazaran oldukça yaygın kullanılmaktadır.
+
+ISO, yayımlamış olduğu 6780 nolu (ISO 6780: kıtalararası madde taşımacılığındaki düz paletler -- temel ölçüler ve töleranslar) standardıyla 6 çeşit palet ölçüsü standardize etmiştir.
+
+Kuzey Amerika'da kullanılan paletlerin açık farkla çoğu ki bu rakam ABD'de üretilen ağaç paletlerin % 30'unu oluşturur, Süpermarketçiler Birliği denilebilecek (Grocery Manufacturers' Association GMA ) paletidir.
 
 **Maddenin ana başlıkları:** Palet türleri · Palet Standartları
 
@@ -143,4 +173,5 @@ Depo ya da ambar, Ticari değeri olan mal ve ürünlerin muhafazası amacıyla y
 - [Lisansüstü ve Akademik Kariyer — Lojistik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Lojistik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

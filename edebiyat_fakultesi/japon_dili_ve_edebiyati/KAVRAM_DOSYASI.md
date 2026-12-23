@@ -2,7 +2,7 @@
 
 # 🧩 Japon Dili ve Edebiyatı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -64,6 +64,16 @@ Modern Japon yazı sistemi, logografik kanji, heceyazısı kana ve rōmaji (lati
 
 Japonca dikey veya yatay olarak yazılabilmektedir. Dikey olarak yazılan metinlerde satırlar sağdan sola doğru olup II. Dünya Savaşı'ndan sonra metinlerin yatay yönde yazılmasıyla yaygın hale gelmiştir. Gazeteler ve edebi metinler genellikle dikey yönde yazılı olup genel olarak işaretler, kullanma kılavuzları ve web siteleri yatay yönde yazılıdır.
 
+### 🔎 Örnekler
+
+Dört yazı sistemininde kullanıldığı 19 Nisan 2004 tarihli bir Asahi Shimbun gazetesi başlığı örneği: (kanji (kırmızı), hiragana (mavi), katakana (yeşil) ve rōmaji ile sayılar (siyah)):
+
+Radokurifu, Marason gorin daihyō ni, ichi-man mētoru shutsujō ni mo fukumi
+
+"Olimpiyat maratonuna katılan Radcliffe ayrıca 10,000 metre mesafede koşabilir"
+
+Kelimelerin farklı yazı sistemlerde yazılışı;
+
 **Maddenin ana başlıkları:** Örnekler
 
 **Komşu kavramlar:**
@@ -89,6 +99,26 @@ En önemli haiku şairleri arasında Matsuo Bashō (1644-1694), Yosa Buson (1716
 Japon Haiku'ları çoğunlukla 5-7-5 ölçülü üçlü kelime öbeklerinden oluşup kelimeler sütun halinde yan yana sıralanır. Haiku'nun vazgeçilmez bir unsuru da somutluğu ve halihazıra olan bağlantısıdır. Bilhassa geleneksel Haikular Kigo ile mevsimlere imada bulunurlar. Temel özellikleri olarak okuyanın kendi tecrübesiyle tamamladığı bitmemiş, açık metin karakteri de gösterilebilir. Metinde her şey söylenmezken duygular nadiren isimlendirilir ve bunların şiirde yer alan somut şeyler ve bağlamdan çıkarılmaları lazım gelir.
 
 Modern Haiku ekolleri tüm dünyada sadece geleneksel şekilleri değil, aynı zamanda bazı metin biçimlendirme kurallarını da sorgulayıp yeni yollar bulmaya çalışıyorlar.
+
+### 🔎 Yapı
+
+Japon şiiri hece ölçüsünden ziyade niceliğe bakar. Geleneksel örneklere göre bir Haiku her biri beş, yedi ve beş Japon ses birimi olan üç kelimeden müteşekkil birer mısradan oluşur: 5-7-5.
+
+Bir Japon hecesi, kısa sesli ve sonu açık bitiyorsa bir birim taşır. Uzun sesler iki birim taşır. Hece sonunda n harfi veya çift sessiz varsa da tek birim gelir. Saf Japonca kelimelerin çoğu tek birimli hecelerden oluşur. Çoklu birimi olan heceler genelde Sino-Japon kökenlidir.
+
+Nippon wa bir Haiku'nun ilk hecesidir ve aşağıdaki gibi beş birimden oluşur:
+
+### 🔎 Genel bilgiler
+
+905 yılında yazılmış Kokinshu'da (eski ve yeni şiirler derlemesi) şu alıntı yer alır:
+
+Japon şiirinin tohumu insan kalbidir ve ondan kelimelerin sayısız yaprakları yeşerir. İnsanlar hayatta birçok şeyi kavrarlar: sonra da hislerini, görüp duyduklarından aldıkları resimlerle ifadeye çalışırlar.
+
+Dietrich Krusche geleneksel Haiku'nun kuralları arasında şu prensipleri zikreder: Haiku somuttur. Haiku'nun konusu insan tabiatının dışındaki bir tabiat cismidir. Bir defalık bir durum veya olay tasvir edilir. Bu durum veya olay şimdi oluyormuş gibi gösterilir. Haiku'da mevsimlere bağlantı bulunur.
+
+Mevsimlere bağlantı Japonya'da genelde belli bir mevsimle irtibatlandırılan özel kelimeler veya deyişler anlamındaki Kigo ile sağlanır.
+
+Gösterilen şeyler yaşanmış anların ve bunlara bağlı duyguların temsilleridir. Tabiat ruhu yansıtır. Nesneler temsili ve semboliktir.
 
 **Maddenin ana başlıkları:** Yapı · Genel bilgiler · Tarihi · Bazı haiku şairleri (genel) · Farklı okuma türlerine açıklık
 
@@ -145,4 +175,5 @@ Matsuo Bashō (松尾 芭蕉; Japonca telaffuz: [ma.tsɯ.o (\|) ba.ɕoː], 1644 
 - [Araştırma ve Bitirme — Japon Dili ve Edebiyatı: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
 - [Lisansüstü ve Akademik Kariyer — Japon Dili ve Edebiyatı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Japon Dili ve Edebiyatı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

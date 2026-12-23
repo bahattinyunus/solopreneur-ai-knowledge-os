@@ -2,7 +2,7 @@
 
 # 🧩 Odyoloji — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -58,6 +58,38 @@ Kulağa implante edilen cihazlarda (kohlear implant) ameliyat sırasında ve son
 
 İşitme ile ilgili eğitim programlarının hazırlanmasında görev alır.[1] 2 Ağustos 2021 tarihinde Wayback Machine sitesinde arşivlendi.
 
+### 🔎 Odyoloji alt alanları
+
+İşitme sistemi içerisinde işitme kaybının yerini tayin eder (dış kulak, orta kulak, iç kulak, vestibülokoklear sinir ve merkezi sinir sistemi) tanıya gider.
+
+Odyolojik bulgular diğer medikal bulgularla birleştirilerek ‘asıl tanı’ konur.
+
+Gerekli olan odyolojik tedaviyi belirler, uygulama takibini kontrol eder.
+
+Tanı koyma sürecinde davranışsal işitme testleri, otoakustik emisyon ölçüm testleri ve elektrofizyolojik testlerden yararlanır. Bu testlerden bazıları ABR, OAE, EcochG, ASSR.
+
+Denge bozukluklarıyla (vestibüler sistem) ilgili tanı, takip ve rehabilitasyon süreçleriyle birebir ilgilenir takibinde rol oynar.
+
+Çınlama (tinnitus) şikayeti olan hastalara uygun tedavi ve rehabilitasyon programları uygular.
+
+İşitme kaybı tanısı alan hastalara uygun işitme cihazları ve işitsel implantları belirlemede yol gösterici görevi üstlenir.
+
+### 🔎 Odyolojinin diğer alanlarla ilişkisi
+
+Odyologlar sağlık sektörü içerisindeki diğer uzmanlarla karşılıklı etkileşim içerisindedir. Bu uzmanlarla karşılıklı pozitif bir iletişim kurmak, hem hastaların tüm ihtiyaçlarının karşılanmasında hem de sabit bir yönlendirmenin sağlanmasında önemli rol oynamaktadır.
+
+Sadece Kulak burun boğaz doktorları ile değil, tüm tıp bilimleri alanlarındaki uzmanlarla karşılıklı yönlendirmenin sağlanması gereklidir.
+
+Kulak Burun Boğaz: Tamamen koopere çalışma gereklidir.
+
+Pediyatri: Bebek ve çocuklar ortak alanımızdır.
+
+Psikiyatri: Testlerde simülasyon yapan hastalar ortak alanımızdır.
+
+Nöroloji: İşitme sinir sistemi, İşitme kaybı ile ilgili görülen nörolojik problemler her iki bölümü de içermektedir.
+
+Anatomi-Fizyoloji: İnsan organizması ve işleyişi, özellikle kulak ve beyin dahil olacak tüm mekanizma ortak alanımızdır.
+
 **Maddenin ana başlıkları:** Odyoloji alanları · Odyoloji alt alanları · Odyolojinin diğer alanlarla ilişkisi · Odyoloji çalışma alanları · Hasta Yaşı · Dünyada odyolojinin tarihsel gelişimi · Türkiye’de odyolojinin tarihsel gelişimi · Odyoloji alanına duyulan ihtiyaç
 
 **Komşu kavramlar:**
@@ -81,6 +113,18 @@ Kulak (auris), işitme işlevini gören ve denge organını içinde bulunduran a
 İki kısımdan oluşur. Dışa doğru çıkıntı yapan kısmına kulak kepçesi (Auricula) adı verilir. Kulak kepçesi sesin yönünün belirlenmesinde işlev görür. Burayı orta kulağa bağlayan kanal ikinci kısmı yapar ve dış kulak yolu (Meatus Acusticus Externus) adını alır. Dıştan içe doğru uzanan bu kanal yaklaşık 2,5 cm kadardır ve S harfi şeklinde kıvrılmıştır. Kıkırdak kısım (Meatus Acusticus Externus Cartilagineus) üzerinde tragi adı verilen kıllar vardır. Kanal içinde bezlerin salgısı ve bunların üzerine binen tozlar sonucu kulak kirleri (buşon) oluşur. Bu kirler birleşip kuruduğu zaman kanalı tıkayabilir ve işitmeye engel olabilir.
 
 Dış kulak yolu Concha Auricularis (kulak kepçesi) ile Membrana Tympanica (kulak zarı) arasında uzanır. Yolun ⅓ dış kısmı kıkırdak, ⅔ iç kısmı ise kemiktir. Dış kulak yolu kıkırdak ve kemiğe sıkıca yapışık ince bir deri ile örtülüdür. Bu deri Membrana Tympanica üzerinde yalnız epidermis tabakası olarak devam eder. Dış kulak yolunun biri kıkırdak kısmının sonuna doğru, diğeri ise kemik kısmında olmak üzere iki yerde darlığı vardır. Dış kulak yolunun kıkırdak kısmı 8 mm. uzunluğundadır. Kıkırdak kısım tam boru değildir, arka üst kısmı bağ dokusu ile kaplıdır. Kemik parçası (Meatus Acusticus Externus Osseus) 16 mm. uzunluğundadır. Ön-alt ve arka-alt kısımlarını temporal kemiğin timpanik parçası oluşturur. Arka-üst kısmını ise temporal kemiğin squamo parçası oluşturur.
+
+### 🔎 Yapı
+
+İki kısımdan oluşur. Dışa doğru çıkıntı yapan kısmına kulak kepçesi (Auricula) adı verilir. Kulak kepçesi sesin yönünün belirlenmesinde işlev görür. Burayı orta kulağa bağlayan kanal ikinci kısmı yapar ve dış kulak yolu (Meatus Acusticus Externus) adını alır. Dıştan içe doğru uzanan bu kanal yaklaşık 2,5 cm kadardır ve S harfi şeklinde kıvrılmıştır. Kıkırdak kısım (Meatus Acusticus Externus Cartilagineus) üzerinde tragi adı verilen kıllar vardır. Kanal içinde bezlerin salgısı ve bunların üzerine binen tozlar sonucu kulak kirleri (buşon) oluşur. Bu kirler birleşip kuruduğu zaman kanalı tıkayabilir ve işitmeye engel olabilir.
+
+Dış kulak yolu Concha Auricularis (kulak kepçesi) ile Membrana Tympanica (kulak zarı) arasında uzanır. Yolun ⅓ dış kısmı kıkırdak, ⅔ iç kısmı ise kemiktir. Dış kulak yolu kıkırdak ve kemiğe sıkıca yapışık ince bir deri ile örtülüdür.
+
+### 🔎 İşlev
+
+İç kulakta yer alan diğer duyu reseptörleri denge ve başın uzaydaki pozisyonu ile ilgilidir. Bu reseptörlerin bazısı semisirküler kanalların tabanında yerleşmiştir. Bunlar tamamen denge ile ilgilidir. Bir diğer kısmı ise vestibulumda yer alan sacculus ve utriculus isimli iki küçük zar kese içindedir. Semisirküler kanallar sacculus ve utriculus ile bağlantı hâlindedir.
+
+Bu keselerden biri başın uzaydaki pozisyonu ile ilgili bilgi alır. Diğeri denge duyusu olup kılların (silialar) hareketi ile ortaya çıkar. Baş hareket ettiği zaman, siliaların pozisyona kilitlenmesi ile sinir impulsu başlar. Buradan ve kanallardan başlayan denge siniri (n. vestibularis), işitme sinirine (n. cochlearis) katılarak n. vestibulocochlearis'i oluşturur.
 
 **Maddenin ana başlıkları:** Yapı · İşlev · Kulak gelişim deformiteleri
 
@@ -108,6 +152,16 @@ The frequencies displayed on the audiogram are octaves, which represent a doubli
 
 Hearing thresholds of humans and other mammals can be found with behavioural hearing tests or physiological tests used in audiometry. For adults, a behavioural hearing test involves a tester who presents tones at specific frequencies (pitches) and intensities (loudnesses). When the testee hears the sound he or she responds (e.g., by raising a hand or pressing a button). The tester records the lowest intensity sound the testee can hear.
 
+### 🔎 Testing Hearing
+
+With children, an audiologist makes a game out of the hearing test by replacing the feedback device with activity-related toys such as blocks or pegs. This is referred to as conditioned play audiometry. Visual reinforcement audiometry is also used with children. When the child hears the sound, he or she looks in the direction the sound came from and are reinforced with a light and/or animated toy. A similar technique can be used when testing some animals but instead of a toy, food can be used as a reward for responding to the sound.
+
+Physiological tests do not need the patient to respond (Katz 2002). For example, when performing the brainstem auditory evoked potentials the patient's brainstem responses are being measured when a sound is played into their ear, or otoacoustic emissions which are generated by a healthy inner ear either spontaneously or evoked by an outside stimulus.
+
+### 🔎 Measurement
+
+Audiograms are produced using a piece of test equipment called an audiometer, and this allows different frequencies to be presented to the subject, usually over calibrated headphones, at any specified level. The levels are, however, not absolute, but weighted with frequency relative to a standard graph known as the minimum audibility curve which is intended to represent a 'typical' hearing. This is not the best threshold found for all subjects, under ideal test conditions, which is represented by around 0 Phon or the threshold of hearing on the equal-loudness contours, but is standardised in an ANSI standard to a level somewhat higher at 1 kHz. There are several definitions of the minimal audibility curve, defined in different international standards, and they differ significantly, giving rise to differences in audiograms according to the audiometer used.
+
 **Maddenin ana başlıkları:** Testing Hearing · Measurement · Reading Audiograms · Type, Degree, and Configuration · Additional Information · Constraints
 
 **Komşu kavramlar:**
@@ -133,6 +187,18 @@ KI iki temel parçadan oluşmaktadır. Bu parçalardan biri kulağın hemen arka
 Cerrahi işlem genel anestezi altında yapılır. Cerrahi riskler düşüktür fakat kulak çınlaması, fasiyal sinir paralizileri, baş dönmesi şikayetleri ortaya çıkabilir.
 
 1970 ve 1980'lerden itibaren implantlar ile konuşma algılama işlemleri giderek geliştirilmiştir. Günümüzde iyi bir dudak okuma eğitimi sonrası hastaların çok ciddi oranlarda konuşma algılama yetenekleri geliştirdiği bilinmektedir. Dil eğitimi almadan KI kullanılan hastalarda başarısız olma ihtimalleri % 30'a kadar çıkmaktadır.
+
+### 🔎 Tarihçe
+
+André Djourno ve Charles Eyriès ilk kohlear implantı 1957'de icat etmiştir. Bu ilk modelde tek kanallı iletim mevcuttu. 2 yıl sonra kişisel ve profesyonel anlamda farklılıklar nedeniyle yollarını ayırmışlardır.
+
+William F. House 1961'de kohlear implantı geliştiren bir diğer bilim adamıdır. 1964'te ise Blair Simmons ve Robert J. White Stanford Üniversitesinde ilk kez bir hastaya tek kanallı kohlear implant yerleştirmişlerdir. Takılan bu tek kanallı implantların zayıf noktaları mevcuttu. Bu ilk implantlar aynı anda kohleanın farklı noktalarını uyaramadıkları için konuşma esnasında oluşan farklı frekanslı seslerin algılanamamasına neden olmaktaydı.
+
+NASA mühendislerinden Adam Kissiah mevcut KI'larda ne gibi modern geliştirmeler yapılabileceği ile ilgili 1970'in ortalarında çalışmalar yürütmüştür. Bu çalışmalarını NASA'da asıl işi olan elektronik devreler üzerine çalışırken gerçekleştirdi.
+
+### 🔎 Parçalar
+
+Kohlear implantlar işitme yolundaki dış iletimin çoğunun baypas edilmesini ve uyarının iç kulaktaki tüysü hücreleri uyarmasını sağlar:Bu uyarı iç kulaktaki kohleada bulunan tüysü hücrelerindeki tüylerin hareket etmesini sağlar. Bu hareketle tüysü hücrelerin içerisinde potasyum iyonu artar. Bu sayede oluşan uyarı koklear sinirde uyarı oluşumuna ve glutamat isimli nörotransmitterin salgılanmasını sağlar. Uyarı koklear sinir ile beyin sapına oradan da ses olarak algılanmasını sağlayan beyin bölgelerine gider. Sesin iç kulağa kadar olan mekanik iletimi yerine bu implant dışardan aldığı ses iletisini elektronik veriye dönüştürür ve bunu iç kulağa, kohleaya kadar iletir. Böylece kohleada oluşan sinyal değişiklikleri ile kohlar sinirde uyartı oluşturulur ve ses bilgisi beyine iletilir.
 
 **Maddenin ana başlıkları:** Tarihçe · Parçalar · Cerrahi işlem · Etkinlik · Toplum ve kültür · Maliyet · Üreticiler · Eleştiri ve tartışmalar
 
@@ -172,4 +238,5 @@ Cerrahi işlem genel anestezi altında yapılır. Cerrahi riskler düşüktür f
 - [Lisansüstü ve Akademik Kariyer — Odyoloji: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Odyoloji: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

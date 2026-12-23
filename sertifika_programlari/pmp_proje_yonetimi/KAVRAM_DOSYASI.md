@@ -2,7 +2,7 @@
 
 # 🧩 PMP Proje Yönetimi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,22 @@ Projeler belirli özgün hedef ve amaçlara ulaşmak, faydalı bir değişim get
 
 Proje yönetiminde gösterilen temel çaba, proje hedef ve amaçlarına ulaşmaya çalışırken önceden belirlenmiş proje kısıtlarının da dışına çıkmamaktadır. Tipik proje kısıtları kapsam, zaman ve bütçedir.
 
+### 🔎 Tarihçe
+
+Proje yönetimi tarihin ilk medeniyetlerinden itibaren uygulanmıştır. 19. yüzyıla kadar inşaat mühendisliği projeleri genellikle mimar ve mühendislerin kendileri tarafından yönetilmiştir. 1950'lerden itibaren organizasyonlar karmaşık mühendislik projeleri için proje yönetimi araç ve tekniklerini kullanmaya başlamışlardır.
+
+Bir disiplin olarak proje yönetimi, inşaat, mühendislik ve ağır savunma aktivitelerinin uygulamalarından geliştirilmiştir. Proje yönetiminin en önemli fikir babalarından biri, Gantt çizelgesini tasarlamış olması ile ünlü olan Henry Gantt'tır. Diğer bir önemli fikir babası ise proje yönetiminde 5 yönetim fonksiyonunu kullanan Henri Fayol'dur.
+
+1950'li yıllar, temel mühendislik alanlarının birlikte yürütüldüğü modern proje yönetimi döneminin başlangıcını oluşturmuştur.
+
+### 🔎 Yaklaşımlar
+
+Proje aktivitelerini yönetmek için pek çok farklı yaklaşım vardır. Fakat hangi metodoloji kullanılmış olursa olsun, genel olarak projenin hedefleri, zaman çizelgesi ve maliyetine dikkatli bir şekilde özen gösterilmeli, projenin katılımcılarının rol ve sorumlulukları da kesinlikle gözden kaçırılmamalıdır.
+
+Geleneksel bir aşamalı yaklaşımda bir projenin tamamlanması için bitirilmesi gereken adımlar dizisi vardır. Bu tür gelenek yaklaşımda projenin geliştirilmesi için 5 bileşen sayılabilir.
+
+Bütün projeler bu aşamalardan geçmezler, bazı projeler bitirilmeden iptal edilebilir. Bazı projeler bu tür yapılandırılmış planlama ve gözetleme aşamalarından da geçmeyebilirler. Başka projelerde planlama, yürütme ve gözetleme aşamalarından defalarca geçebilirler. Pek çok endüstri bu proje aşamalarının varyasyonlarını kullanmaktadır.
+
 **Maddenin ana başlıkları:** Tarihçe · Yaklaşımlar · Aşamalar
 
 **Komşu kavramlar:**
@@ -60,6 +76,22 @@ Proje yönetiminde gösterilen temel çaba, proje hedef ve amaçlarına ulaşmay
 ![Gantt çizelgesi](../../assets/lessons/gantt_chart.webp)
 
 Gantt çizelgesi, Henry Gantt tarafından tasarlanan, iş yönetiminde planlılığı sağlamaya yönelik grafik tasarımıdır. Gantt çizelgeleri, yükleme ve planlamada yararlı olan görsel yardımcılardır. Grafikler, iş merkezleri ve işgücü gibi kaynakların kullanımını göstermektedir. Yüklemede kullanıldığında, Gantt çizelgeleri çeşitli bölümlerin, makinelerin veya tesislerin yükleme ve boşta kalma sürelerini göstermektedir. Yöneticinin hangi ayarlamaların uygun olduğunu bilmesi için sistemdeki ilgili iş yüklerini görüntülemekle yükümlüdür. Örneğin, bir iş merkezi aşırı yüklendiğinde, iş gücünü artırmak için düşük yüklü bir merkezden çalışanlar geçici olarak transfer edilebilmektedir. Veya bekleyen işler farklı iş merkezlerinde işlenebilirse, yüksek yüklü merkezlerdeki bazı işler düşük yüklü merkezlere aktarılabilmektedir. Çok yönlü ekipman da merkezler arasında transfer edilebilmektedir. Gantt yük çizelgesinin önemli bir sınırlaması vardır: beklenmedik arızalar veya bir işin yeniden işlenmesini gerektiren insan hataları gibi üretim değişkenliğini hesaba katmaz. Sonuç olarak, yeni işleri ve revize edilmiş zaman tahminlerini hesaba katmak için çizelge de düzenli olarak güncellenmelidir. Devam eden işleri izlemek için bir Gantt zaman çizelgesi grafiği kullanılmaktadır. Ayrıca proje zamanlaması için de kullanılmaktadır. Hangi işlerin programa uygun olduğunu ve hangilerinin programın ilerisinde veya gerisinde olduğunu göstermektedir. Uygulamada, grafiğin birçok versiyonu bulunmaktadır.
+
+### 🔎 İşlevleri ve yapısı
+
+Gantt birçok farklı çizelge oluşturmuştur. O çizelgelerini öyle tasarladı ki ustabaşları veya diğer idareciler çabukça; üretimin program dahilinde, programın ilerisinde veya programın arkasında olup olmadığı bilebilir duruma gelmiştir. Bugün modern tasarım yazılımları bile bu önemli işlevi içermektedir.
+
+Gantt (1903) dengeyi iki şekilde açıklar:
+
+"insanın kaydı", her işçinin ne yapması gerektiğini ve yapılan verileri göstermektedir.
+
+"günlük çalışma dengesi", yapılan çalışmanın miktarını ve yapılması gereken ortalamayı göstermektedir.
+
+Gantt, tamamlanması birçok günü gerektirecek olan emirlerden örneklem uzay oluşturmaktadır. Günlük dengeyi, her gün boyunca sıralamaktadır. Her parça veya her çalışma için sütunlar oluşturmaktadır. Her sütunun üstünde ihtiyaç duyulup duyulmadığı tespit edilmektedir.
+
+### 🔎 Proje çizelgesi
+
+Proje çizelgeleme, tüm proje faaliyetlerine zaman ayırmayı ve sıralamayı içermektedir. Bu aşamada yöneticiler, her bir faaliyetin ne kadar süreceğine karar vermektedir. Ayrıca üretimin her aşamasında ihtiyaç duyulan kaynakları hesaplamaktadır. Yöneticiler aynı zamanda beceri türüne (örneğin yönetim, mühendislik veya beton dökme) ve malzeme ihtiyaçlarına göre personel ihtiyaçları için ayrı programlar çizebilmektedir. Popüler bir proje çizelgeleme yaklaşımı Gantt çizelgesidir. Gantt çizelgeleri, yöneticilere (1) faaliyetlerin planlandığından, (2) performans sırasının belgelendiğinden, (3) faaliyet süresi tahminlerinin kaydedildiğinden ve (4) genel proje süresinin geliştirildiğinden emin olmalarına yardımcı olan düşük maliyetli araçlardır. Şekil 3.4'ün gösterdiği gibi, Gantt çizelgelerinin anlaşılması kolaydır.
 
 **Maddenin ana başlıkları:** İşlevleri ve yapısı · Proje çizelgesi · Avantajlar ve sınırlamalar
 
@@ -81,6 +113,16 @@ Gantt çizelgesi, Henry Gantt tarafından tasarlanan, iş yönetiminde planlıl�
 A work-breakdown structure (WBS) in project management and systems engineering is a breakdown of a project into smaller components. It is a key project management element that organizes the team's work into manageable sections. The Project Management Body of Knowledge defines the work-breakdown structure as a "hierarchical decomposition of the total scope of work to be carried out by the project team to accomplish the project objectives and create the required deliverables."
 
 A WBS provides the necessary framework for detailed cost estimation and control while providing guidance for schedule development and control.
+
+### 🔎 Overview
+
+WBS is a hierarchical and incremental decomposition of the project into deliverables (from major ones such as phases to the smallest ones, sometimes known as work packages). It is a tree structure, which shows a subdivision of effort required to achieve an objective, for example, a program, project, and contract. In a project or contract, the WBS is developed by starting with the end objective and successively subdividing it into manageable components in terms of size, duration, and responsibility (e.g., systems, subsystems, components, tasks, subtasks, and work packages) which include all steps necessary to achieve the objective.
+
+### 🔎 History
+
+The concept of work breakdown structure was developed with the Program Evaluation and Review Technique (PERT) by the United States Department of Defense (DoD). PERT was introduced by the U.S. Navy in 1957 to support the development of its Polaris missile program. While the term "work breakdown structure" was not used, this first implementation of PERT did organize the tasks into product-oriented categories.
+
+By June 1962, DoD, NASA, and the aerospace industry published a document for the PERT/COST system, which described the WBS approach. This guide was endorsed by the Secretary of Defense for adoption by all services. In 1968, the DoD issued "Work Breakdown Structures for Defense Materiel Items" (MIL-STD-881), a military standard requiring the use of work breakdown structures across the DoD.
 
 **Maddenin ana başlıkları:** Overview · History · Design principles · Example
 
@@ -108,6 +150,26 @@ The CPM is a project-modeling technique developed in the late 1950s by Morgan R.
 Critical path analysis is commonly used with all forms of projects, including construction, aerospace and defense, software development, research projects, product development, engineering, and plant maintenance, among others. Any project with interdependent activities can apply this method of mathematical analysis. CPM was used for the first time in 1966 for the major skyscraper development of constructing the former World Trade Center Twin Towers in New York City. Although the original CPM program and approach is no longer used, the term is generally applied to any approach used to analyze a project network logic diagram.
 
 The essential technique for using CPM is to construct a model of the project that includes:
+
+### 🔎 History
+
+The CPM is a project-modeling technique developed in the late 1950s by Morgan R. Walker of DuPont and James E. Kelley Jr. of Remington Rand. Kelley and Walker related their memories of the development of CPM in 1989. Kelley attributed the term "critical path" to the developers of the PERT, which was developed at about the same time by Booz Allen Hamilton and the U.S. Navy. The precursors of what came to be known as critical path were developed and put into practice by DuPont between 1940 and 1943 and contributed to the success of the Manhattan Project.
+
+Critical path analysis is commonly used with all forms of projects, including construction, aerospace and defense, software development, research projects, product development, engineering, and plant maintenance, among others. Any project with interdependent activities can apply this method of mathematical analysis.
+
+### 🔎 Basic techniques
+
+The essential technique for using CPM is to construct a model of the project that includes:
+
+A list of all activities required to complete the project (typically categorized within a work breakdown structure)
+
+The time (duration) that each activity will take to complete
+
+Logical end points such as milestones or deliverable items
+
+Using these values, CPM calculates the longest path of planned activities to logical end points or to the end of the project, and the earliest and latest that each activity can start and finish without making the project longer. This process determines which activities are "critical" (i.e., on the longest path) and which have no float/slack or "total float" zero (i.e., can not be delayed without making the project longer).
+
+A project can have several, parallel, near-critical paths, and some or all of the tasks could have free float and/or total float.
 
 **Maddenin ana başlıkları:** History · Basic techniques · Usage · In popular culture
 
@@ -147,4 +209,5 @@ The essential technique for using CPM is to construct a model of the project tha
 - [Lisansüstü ve Akademik Kariyer — PMP Proje Yönetimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — PMP Proje Yönetimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

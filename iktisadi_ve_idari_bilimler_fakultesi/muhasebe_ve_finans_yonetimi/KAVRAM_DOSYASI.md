@@ -2,7 +2,7 @@
 
 # 🧩 Muhasebe ve Finans Yönetimi — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -47,6 +47,20 @@ Daha sonra bu kayıtlarla ilgili sanat ve onun kuralları geliştirildi. Bankac�
 Türkiye'de muhasebe cumhuriyetin ilanından sonra 1932 yılında kanunlara girmiş, uzun yıllar ve uğraşlar sonucunda AB standartları kalitesine getirilmiştir.
 
 Muhasebeye neden gerek duyulduğu, hangi ihtiyaçlara çözüm olarak getirildiği ve kimlere hitap ettiği şöyle sıralanabilir:
+
+### 🔎 Tarihi
+
+Yazının Mezopotamya'da icadı ile toplanan vergilerin kaydedilmesi yan yana gitmiştir. İran, Mısır, Babil ve Roma döneminden kalma muhasebe kayıtları bulunmuştur.
+
+Ticari hesapların parmak ya da abaküs ile yapılmasından vazgeçilip, cebir ile ve her aşamasının yazılı kayıt altına alınması batıda Fibonaccinin büyük eseri Liber Abaci kitabı ve onun daha kısa ve daha popüler versiyonunda, tüccar babasıyla arap şehirlerine yaptığı gezilerde görüp öğrendiği, kâğıt üzerinde hint-arap rakamlarıyla yazılı yapılan aritmetik işlemlerini anlatmasıyla başlamıştır. Bunun İtalya'da kabul buluşunun ticari sebebi hesap yapanla kayıt edenin aynı kişi olması sayesinde daha az adam çalıştırma ve hesapların sonradan da kontrol olanağı sayesinde daha çok çalışan idare edebilme idi.
+
+### 🔎 Muhasebenin amacı, yararları ve ilgilenenleri
+
+Muhasebeye neden gerek duyulduğu, hangi ihtiyaçlara çözüm olarak getirildiği ve kimlere hitap ettiği şöyle sıralanabilir:
+
+DEVLET: Kanun şart koşar, çünkü devletin ticaret yapılabilmesi için sağladığı huzur, altyapı (örn. yol, para, şirket tüzel kişilik altyapısı) ve ticareti düzenleyen kanunlar, anlaşmazlıklarda hâkimlik gibi hizmetleri sürdürmek için gerekli geliri vergi olarak alırken adaletli davranabilmesine yarar.
+
+İDARECİLER: İş karmaşık ise, başkalarını çalıştırmak gerekiyorsa iş sahibi, ortakları ve diğer yöneticilerce istenir, çünkü çalışanların yaptıklarını kontrol etmeye, hangi yapılanın daha kârlı hangisinin zarara sebep olduğunu anlamaya, daha da güzel sonuçlar yönünde daha hesaplı düzeltmeler yapmaya olanak verir. Günlük telaş içinde fark edilmesi mümkün olmayan ama uzun süreyi kapsayan yüksek sayıda veriye (bkz. büyük veri) örn.
 
 **Maddenin ana başlıkları:** Tarihi · Muhasebenin amacı, yararları ve ilgilenenleri · Muhasebenin temel kavramları · Muhasebenin İşlevleri
 
@@ -104,6 +118,20 @@ Varlıklar kolonu ile Kaynaklar kolonunun dip toplamları her zaman birbirine e�
 
 Tekdüzen Hesap Planı bilanço hesaplarını beş grupta toplamıştır.
 
+### 🔎 Bilanço eşitliği
+
+Bilanço eşitliği genel olarak Varlıklar = Borçlar + Özkaynaklar şeklinde ifade edilir. Bir kuruluşun varlıklarını ve bu varlıkların kaynaklarını belirli bir tarih itibarıyla gösteren hesap özetidir.
+
+Bilançoda aktifler ile borçlar arasındaki fark öz sermayeyi oluşturur, öz sermaye bu şekilde tespit edildikten sonra pasife yazılır ve böylece aktif-pasif denkliği sağlanmış olur. Esasında öz sermaye gerçek anlamda bir borç değildir ve pasifte yer almamalıdır; ancak bu kısım işletmenin kendi kendine olan borcu olarak nitelendirilerek pasife aktarılır ve aktifler ve pasifler toplamı her zaman birbirine eşit olur.
+
+Varlıklar kolonu ile Kaynaklar kolonunun dip toplamları her zaman birbirine eşittir. Bu eşitliğin nedeni varlığın elde edilme kaynağının özkaynak mı yoksa borç mu sorusuna yanıt vermesinden kaynaklanır. Özkaynaklar =Varlıklar-Borçlar şeklinde hesaplanır.
+
+### 🔎 Mali Bilanço
+
+Vergi yasalarına göre hazırlanan bilanço, mali bilanço (ya da vergi bilançosu) dur. Ticaret hukuku ile vergi hukuku kurallarının birbirinden farklılaştığı noktalar vardır: bunların başında değerleme hükümleri gelir. Ayrıca gelirden indirilebilecek ve indirilemeyecek olan unsurlar da birbirinden farklıdır (örnek.yedek akçe). Amortisman hükümleri ile vergi avantajları olan istisna ve muafiyetlerin göz önünde bulundurulması gibi farklılıklar iki farklı bilançonun ortaya çıkmasına sebep olmaktadır. Ticari bilançodan ayrılarak vergi yasalarının hükümlerine uyulmasıyla mali bilanço ortaya çıkar. Ancak ticari bilanço hazırlanırken vergi yasalarına uyulmuşsa tek bilanço yapılır.
+
+Bankalar, kredi taleplerini incelerken mali bilançoya bakarak karar verirler.
+
 **Maddenin ana başlıkları:** Bilanço eşitliği · Mali Bilanço
 
 **Komşu kavramlar:**
@@ -138,4 +166,5 @@ Tekdüzen Hesap Planı bilanço hesaplarını beş grupta toplamıştır.
 - [Lisansüstü ve Akademik Kariyer — Muhasebe ve Finans Yönetimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Muhasebe ve Finans Yönetimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

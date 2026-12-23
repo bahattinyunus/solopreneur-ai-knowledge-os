@@ -2,7 +2,7 @@
 
 # 🧩 Siber Güvenlik Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -64,6 +64,40 @@ NIST'in dijital kimlik doğrulama rehberi, kullanıcıların parolalarını yaln
 
 Bilgisayar teknolojilerinde yer alan bilgisayar güvenliğinin amacı ise: "Kişi ve kurumların bu teknolojilerini kullanırken karşılaşabilecekleri tehdit ve tehlikelerin incelemelerinin yapılarak gerekli önlemlerin önceden alınmasıdır". Bilgi ve bilgisayar güvenliği daha genel anlamda, güvenlik konularını detaylı olarak ele alan "güvenlik mühendisliği"nin bir alt alanı olarak görülmektedir.
 
+### 🔎 Temel ilkeler
+
+Bilgi sistemlerinin güvenliğinde üç temel hedef gizlilik, bütünlük ve kullanılabilirliktir:
+
+açıklanmasının yetkili kişilerle sınırlandırılmasıdır.
+
+Bütünlük: Bilginin yetkisiz veya uygunsuz
+
+biçimde değiştirilmesine ve yok edilmesine karşı korunmasıdır.
+
+Kullanılabilirlik: Yetkili kullanıcıların
+
+bilgiye ve sistemlere zamanında ve güvenilir biçimde erişebilmesidir.
+
+Bunun sağlanması için duruma uygun güvenlik politikasının belirlenmesi ve uygulanması gereklidir.
+
+Yazılım güncellemeleri ve güvenlik açıklarının yönetimi.
+
+Güvenlik olaylarına müdahale ve kurtarma.
+
+Kullanıcı eğitimi ve kurumsal politikalar.
+
+NIST'in dijital kimlik doğrulama rehberi, kullanıcıların parolalarını yalnızca belirli bir süre geçtiği için değiştirmeye zorlanmamasını; parolanın ele geçirildiğine ilişkin kanıt bulunması durumunda ise değiştirilmesini öngörür.
+
+### 🔎 Bilgisayar güvenlik mimarisi
+
+Bilgisayar güvenlik mimarisi, bilgisayar sistemlerinin ve ağların güvenliğini sağlamak için tasarlanmış bir yapı veya planlama sürecini ifade eder. Temel olarak, bilgisayar güvenliği mimarisi, bilgisayar sistemlerinin ve ağların korunması için kullanılan önlemleri ve bu önlemlerin nasıl uygulanacağını belirleyen bir disiplindir.
+
+Bir bilgisayar güvenlik mimarisi genellikle aşağıdaki unsurları içerir:
+
+Güvenlik Politikaları ve Standartlar: Bir organizasyonun veya sistemlerin güvenlik gereksinimlerini tanımlayan ve belirleyen politika ve standartların oluşturulması.
+
+Güvenlik Mekanizmaları ve Kontrolleri: Bilgisayar sistemlerinde ve ağlarda kullanılan güvenlik önlemleri, teknik mekanizmalar ve kontroller. Örneğin, kimlik doğrulama, yetkilendirme, şifreleme, güvenlik duvarları, virüs taraması gibi.
+
 **Maddenin ana başlıkları:** Temel ilkeler · Bilgisayar güvenlik mimarisi · Risk yönetimi
 
 **Komşu kavramlar:**
@@ -85,6 +119,22 @@ Güvenlik duvarı veya ateş duvarı, (İngilizce: Firewall), güvenlik duvarı 
 Birçok kişisel bilgisayar işletim sistemleri, internetten gelen tehditlerine karşı korumak için yazılım tabanlı güvenlik duvarları içerir. Ağlar arasında veri aktaran birçok yönlendirici güvenlik duvarı bileşenleri içerir ve, birçok güvenlik duvarı temel yönlendirme işlevlerini gerçekleştirebilir.
 
 İnternet küresel kullanım ve bağlantı açısından oldukça yeni bir teknoloji iken, bugün güvenlik duvarı teknolojisinin ilk örneği olarak kabul edilen güvenlik duvarı yazılımı 1988'de Digital Equipment Corporation tarafından piyasaya sunulmuştur. Paket filtrelemeli güvenlik duvarı olan bu ilk güvenlik duvarı teknolojisi, bugün birinci nesil adıyla da anılır. Günümüzde daha yaygın olarak yeni nesil olarak adlandırılan güvenlik duvarları ise üçüncü nesile dahildir.
+
+### 🔎 Güvenlik duvarının türleri
+
+Paket filtrelemeli güvenlik duvarları (İngilizce: Packet Filters Firewall)
+
+Durumlu denetim güvenlik duvarları (İngilizce: Stateful Inspection Firewall)
+
+Uygulama katmanı güvenlik duvarları (İngilizce: Application Layer Firewall)
+
+Devre düzeyli geçit yolu (İngilizce: Circuit Level Firewall)
+
+Paket filtreleri, internet üzerindeki bilgisayarlar arasında transfer edilen paket başlıklarını inceleyerek hareket eder. Bir paket güvenlik duvarından geçtiği sırada eğer başlık bilgisi, güvenlik duvarı üzerinde daha önceden tanımlanmış olan, "güvenlik duvarı paket filtresi" ile eşleşirse, ya paket atılır ya da reddedilerek kaynağa hata mesajları gönderilir.
+
+Bu tür paket filtreleme, paketin mevcut ağ akışının bir parçası olup olmadığına bakmaz.
+
+Paket filtrelemeli güvenlik duvarı OSI Modeli'nin ilk 3 katmanında çalışır. Paket başlığındaki bilgilerin hepsini baz alarak filtreleme işlemi gerçekleştirilebilir.
 
 **Maddenin ana başlıkları:** Güvenlik duvarının türleri
 
@@ -114,6 +164,20 @@ Enigma şifresinin bazı zayıf yanları olmakla birlikte, aslında diğer fakt�
 
 II. Dünya Savaşında Bletchley Park - Birleşik Krallık'ta üslenen Amerikalı ve İngiliz şifre çözücüler, o zamanın en yetenekli ve en değerli bilim insanı, matematikçi ve mühendis lerinden oluşmaktaydı.Bunlardan bazıları, daha sonra Bilgisayar biliminin kurucularından sayılacak Alan Mathison Turing ve dünyanın ilk dijital ve programlanabilir bilgisayarı olan Colossus'u yapan Thomas Harold Flowers'dır. Birçok Colossus bilgisayarı, II.
 
+### 🔎 İkinci Dünya Savaşı'nda Kullanımı ve Deşifre Süreci
+
+Enigma'nın güvenliği, sadece rotorların dönmesine değil, aynı zamanda karmaşık bir kombinasyon ağına dayanıyordu. Bir mühendislik harikası olan bu cihazda üç temel katman bulunmaktaydı:
+
+\*\*Rotor Sistemi:\*\* Genellikle üç veya dört adet hareketli rotordan oluşan bu sistem, her tuşa basıldığında elektrik devresini değiştirerek her harf için farklı bir yol oluştururdu.
+
+\*\*Fiş Panosu (Steckerbrett):\*\* Cihazın ön kısmında bulunan bu pano, harf çiftlerini birbirine bağlayarak olasılık sayısını devasa bir seviyeye çıkarırdı. Sadece bu pano sayesinde elde edilen teorik kombinasyon sayısı 1.5×1014 üzerindeydi.
+
+\*\*Yansıtıcı (Reflector):\*\* Elektrik sinyalini geri gönderen bu parça, şifreleme ve deşifre işleminin aynı ayarlar ile yapılmasını sağlıyordu. Ancak bu durum, bir harfin asla kendisiyle şifrelenememesi gibi kritik bir mantıksal zayıflığa yol açmıştır.
+
+### 🔎 Çalışma sistemi
+
+Diğer Rotor makineleri gibi Enigma da Elektro-Mekanik bir sistemdir. Temel olarak, rotor mekanizması sayesinde olasılık üreten bir mekanizmadır. Daktilo klavyesine benzer her bir klavye tuşuna basıldığında, rotorlar döner. Belirgin olarak tüm Enigma sistemlerinde öncelikle en sağdaki rotor döner, daha sonra ona komşu olan rotorlar bir veya daha fazla adım atabilir. Rotorun dişli mekanizması her algoritma programlanmadan önce sökülür ve farklı bir konumda takılırdı. Ayrıca her mesaj çekiminden önce operatör tarafından alt bölümdeki elektrik soketlerini farklı şekilde dizerek şifrenin çözümünü daha da zorlaştırırdı. Mekanik sisteme bağlı elektrik sistemi, operatöre gösterge bölümünde hangi harfin basıldığını ışıklı olarak gösterirdi.
+
 **Maddenin ana başlıkları:** İkinci Dünya Savaşı'nda Kullanımı ve Deşifre Süreci · Çalışma sistemi · Diğer Enigma makineleri
 
 **Komşu kavramlar:**
@@ -139,6 +203,18 @@ Gizli anahtarın sadece bir sahibi vardır. Gizli anahtara sahip olan taraf gizl
 Açık anahtar herkesin erişimine açıktır. Anahtarlar birbirlerinden farklı olsalar da, matematiksel olarak birbirleriyle ilişkilidirler. Açık anahtarla, bilgiler sadece gizli anahtarın sahibi tarafından çözülebilecek şekilde şifrelenebilir ya da gizli anahtar sahibinin dijital imzasının ve dolayısıyla kimliğinin doğruluğu kontrol edilebilir.
 
 Açık anahtarlı şifrelemenin uygulanmasında asimetrik anahtar algoritmaları kullanıldığı için asimetrik şifreleme olarak da adlandırılır. Simetrik şifreleme algoritmalarının aksine, asimetrik şifreleme algoritmalarında güvenli bir "ilk anahtar değişimi" ihtiyacı bulunmamaktadır. Bu algoritmaların çalışma şekli anahtarların oluşturulmasını, açık anahtarla şifreleme ve gizli anahtarla deşifreleme yapılmasını kolayca gerçekleştirirken yalnızca açık anahtarı bilerek gizli anahtarın bulunmasını zor kılar. Bu zorluğu anahtarlar arasındaki matematiksel ilişki (öne çıkanları örnekleri çarpanlara ayırma ve ayrık logaritma) sağlar.
+
+### 🔎 Yapısı
+
+Eğer bir anahtar mesajı şifrelemede kullanılmış ise, o takdirde şifreyi çözmek için sadece o çiftin diğer anahtarı kullanılabilir. Her ne kadar, açık ve gizli anahtar çiftleri matematiksel olarak birbirlerine bağlı olsalar da, bir anahtardan diğerinin elde edilmesi pratikte mümkün değildir. Bir başka deyişle, bir kişi açık anahtarı bilse de, gizli anahtar kopyalanmaktan ya da değiştirilmekten korunmuş durumdadır. Bu sebeple açık anahtarınızı rahatça herkesin kullanımına sunabilirsiniz, ancak gizli anahtarınızın gizli kalması çok önemlidir. Açık anahtar, gizli anahtar ile imzalanmış mesajın doğrulanmasında veya sadece gizli anahtarın şifresini çözebileceği şekilde mesajı şifrelemede kullanılır. Eğer birisi size şifreli mesaj yollamak istiyorsa, sizin açık anahtarınızı kullanarak şifreler ve siz, anahtar çiftinin gizli anahtara sahip olan tek kişisi olarak mesajı deşifre edersiniz.
+
+### 🔎 Uygulama alanları
+
+Güvenli bir iletişim kanalına sahip olmayan iki tarafın kullanacakları bir anahtarı güvenli olarak belirlenmesi (Diffie-Hellman, ElGamal) ya da var olan bir simetrik anahtarın güvenli olarak değiş tokuş edilmesi
+
+Sayısal imzalar (RSA, DSA, Merkle) aracılığıyla kimlik doğrulama (authentication) ve bilgi bütünlüğünün korunması (integrity)
+
+Bilginin şifrelenmesi (örneğin bankacılık sistemlerinde)
 
 **Maddenin ana başlıkları:** Yapısı · Uygulama alanları · Avantajları · Dezavantajları · Örnekler
 
@@ -180,4 +256,5 @@ Açık anahtarlı şifrelemenin uygulanmasında asimetrik anahtar algoritmaları
 - [Lisansüstü ve Akademik Kariyer — Lisansüstü Siber Güvenlik Literatürü ve Bilimsel Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Siber Güvenlikte Endüstriyel Standartlar ve Küresel Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

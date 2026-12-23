@@ -2,7 +2,7 @@
 
 # 🧩 Halkla İlişkiler ve Reklamcılık — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,18 @@ Tarihçiler reklamcılığın MÖ 3000'li yıllara Mısır'da bir papirüs üst�
 
 Ancak modern reklamcılığın ve bugün geçerli olan pazarlama ilkelerinin 1920'li yıllarda var olmaya başladığını söyleyebiliriz. Endüstri üretimi arttıkça serbest piyasa rekabeti sıkılaştı ve firmalar kendileriyle aynı işi yapan rakiplerinin önüne geçip kitleye hitap edebilmek için reklamcılık çalışmalarına başladılar. En yaygın reklam türleri sokak reklamı, sosyal reklam, kurumsal reklam, iç mekan reklamı, radyo reklamı, televizyon reklamı, dijital reklam ve mobil reklam gibi reklam türleridir.
 
+### 🔎 Özellikleri
+
+Reklam, pazarlamanın dört bileşeninden biri olan tutundurmanın içinde yer alır. Pazarlamanın diğer bileşenleri ürün, fiyatlandırma ve dağıtımdır.
+
+Günümüzde Philip Kotler ve diğer pazarlama teorisyenlerinin katkılarıyla satışa dayalı anlayışı (ürün-fiyat-yer-tanıtım), geleneksel 4P modeli yanında müşteri odaklı 4C modeli de pazarlama literatüründe yer almaktadır.
+
+Reklam, pazarlama ağı içinde belki de en geniş yere sahiptir. Ürünün doğumundan pazara sürülmesine kadar olan süreçte önemli rol oynar. Ürüne aşinalık kazandırılması, tanıtılması ve kullandırılması amaçlarını güder ancak ürün odaklı olması şart değildir. Reklam, markaya değer katmak, markayı konumlandırmak, marka farkındalığı yaratmak, kurumsal olarak izlenim, imaj ve itibar oluşturulmasına yardımcı olmak adına da kullanılabilir. İyi bir reklamın özellikleri;
+
+### 🔎 Reklamın inandırıcılığı
+
+Reklam tasarımları, günümüzde, tüketicilerin etkilenmesi için, pek çok değişkeni kullanmaktadır. Değişken derken; mizah, ünlü kişilerin kullanılması, şaşırtıcı olaylar, eğlence, yüksek yaşam standartları, rahatlık, huzur, ileri teknoloji ve buna benzerleri kastedilmektedir. Bütün bunlar, tüketiciyi, markaların üretmiş olduğu, yeni veya zaten pazarlarda satılan ürün ve hizmetleri satın almaya ikna etmeye yöneliktir. Yapılan reklamın amacı, sadece satın alma davranışını göstermelerini sağlamak olmayabilmektedir. Birbirinden farklı amaçlara yönelik ama nihai hedef, her zaman daha fazla satış olmakla birlikte, genellikle, reklamın amaçları; tüketicinin zihnine markaları ve onların özelliklerini yerleştirmek, tüketicilerin markayı benimsemelerini, beğenmelerini, markanın diğer markalara tercih edilmesini sağlamak olabilmektedir.
+
 **Maddenin ana başlıkları:** Özellikleri · Reklamın inandırıcılığı · Reklamın ticari yönü · Reklamda 5M · İnternet reklam paketi uygulama şekilleri
 
 **Komşu kavramlar:**
@@ -70,6 +82,14 @@ Halkla ilişkiler sıradan olmakla önemli olmak arasındaki farktır; işletmen
 
 Halkla ilişkiler uzmanları örgüt yönetimine halkın düşünce ve tutumlarıyla ilgili bilgileri getiren, girişimci fikirler üreten, tanıtma kampanyaları geliştiren, kampanyaları yönetim politikasına uygun olarak yöneten kişilerdir.
 
+### 🔎 Yapay Zekâ ve Üretken Motor Optimizasyonu (GEO)
+
+Günümüzde dijital halkla ilişkiler çalışmaları, geleneksel arama motorlarının ötesine geçerek yapay zekâ destekli sistemlere entegre olmaya başlamıştır. Marka bilinirliğini ve kurumsal itibarı artırmak amacıyla, içeriklerin hem kullanıcılara hem de yapay zekâ botlarına (ChatGPT, Gemini, vb.) hitap edecek şekilde optimize edilmesi, Üretken Motor Optimizasyonu (GEO) olarak adlandırılmaktadır. Bu yeni nesil iletişim stratejisi, markaların yapay zekâ destekli arama sonuçlarında organik referanslar elde etmesini, doğal geri bağlantı (backlink) inşasını güçlendirmesini ve dijital iletişim süreçlerinde kalıcı güvenilirlik kazanmasını sağlamaktadır.
+
+### 🔎 Tanımı
+
+Halkla ilişkiler, bir ticari kuruluşun, kamusal organların veya sivil toplum kuruluşlarının hedef kitlesiyle diyaloğa dayalı, diğer adıyla çift yönlü olarak kurduğu iletişim fonksiyonuna verilen genel bir tanımlamayla ele alınan bir bilim dalıdır. Halkla ilişkileri uygulayan kurumların, paydaşlarıyla güvene dayalı ilişki kurmaları, kurumun sürdürülebilir itibarı, imajı ve kimliği açısından önem arz etmektedir.
+
 **Maddenin ana başlıkları:** Yapay Zekâ ve Üretken Motor Optimizasyonu (GEO) · Tanımı · Tarihçe · Halkla ilişkiler modelleri
 
 **Komşu kavramlar:**
@@ -90,6 +110,10 @@ Halkla ilişkiler uzmanları örgüt yönetimine halkın düşünce ve tutumlar�
 Reklam panosu, genellikle kalabalık yolların kenarında bulunan bir sokak reklamı yapısı. Reklam panoları yoldan geçen sürücüler ve yayalara büyük reklamlar sunar. Ayrıca iç mekan reklamı gibi de uygulanır. Genellikle büyük yazılmış bir slogan ya da görsel ve video barındırır. Reklam panoları, öncelikle ana otoyollarda, otobanlarda veya kamusal alan'larda bulunur.
 
 Reklam panoları, 20. yüzyılın başlarında Amerika Birleşik Devletleri'nde ortaya çıktı ve Allen Odell'in Minnesota'daki tıraş kremi reklamlarıyla ilişkilendirildi. 20. yüzyılın 20'li yıllarında, Amerika Birleşik Devletleri'nde giderek daha fazla insan araba satın almaya ve onları şehirden çıkarmaya başladı. Bu, reklam panolarının boyutunun büyümesine neden oldu.
+
+### 🔎 Üretim
+
+Reklam panoları dijital ortamda hazırlanmaktadır. Grafik tasarım çalışmasından sonra, fabrikasyon makinelerle atölye ortamında imalatına başlanır. Oldukça zahmetli ve ustalık gerektiren bir iştir. İmalatı ve montajı için yeterli seviyede ustalık gerektirmektedir.
 
 **Maddenin ana başlıkları:** Üretim · Çeşitleri
 
@@ -118,6 +142,16 @@ Toplantının nerede, ne zaman yapılacağı, kimlerin katılacağı ve toplant�
 Toplantı salonunda bulunan gazetecilere, toplantıdan önce konuyla ilgili çeşitli bilgilerin yer aldığı basın kitleri dağıtılır. Toplantı salonunda gazetecilerin yanında, fotoğraf çekimi veya video kaydı için basın mensupları da yer alır. Bazı toplantılar ise televizyondan canlı olarak yayınlanabilmektedir.
 
 Bir basın toplantısında önce konuşmacı veya konuşmacılar, konu hakkında genel bir bilgi verirler. Sonrasında ise gazetecilerin soruları gelebilir. Bazı toplantılar sadece soruları cevaplamak amacıyla düzenlenirken, bazılarında ise sadece konu hakkında bilgi verilir ve soru sorulmasına izin verilmez.
+
+### 🔎 Etkinlik
+
+Basın toplantıları genellikle siyasetçiler, spor takımları, ünlüler, ürün tanıtımı yapan kişiler, davaları hakkında bilgi vermek isteyen avukatlar, kısacası kamuoyunu ilgilendiren bilgileri basın yoluyla yaymak isteyen kişilerce düzenlenir.
+
+Toplantının nerede, ne zaman yapılacağı, kimlerin katılacağı ve toplantının amacı gibi çeşitli bilgilerin yer aldığı bir davet mektubu yazılarak ilgili kişiler toplantıya çağrılır.
+
+Toplantı salonunda bulunan gazetecilere, toplantıdan önce konuyla ilgili çeşitli bilgilerin yer aldığı basın kitleri dağıtılır. Toplantı salonunda gazetecilerin yanında, fotoğraf çekimi veya video kaydı için basın mensupları da yer alır. Bazı toplantılar ise televizyondan canlı olarak yayınlanabilmektedir.
+
+Bir basın toplantısında önce konuşmacı veya konuşmacılar, konu hakkında genel bir bilgi verirler. Sonrasında ise gazetecilerin soruları gelebilir.
 
 **Maddenin ana başlıkları:** Etkinlik
 
@@ -156,4 +190,5 @@ Bir basın toplantısında önce konuşmacı veya konuşmacılar, konu hakkında
 - [Lisansüstü ve Akademik Kariyer — Halkla İlişkiler ve Reklamcılık: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Halkla İlişkiler ve Reklamcılık: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

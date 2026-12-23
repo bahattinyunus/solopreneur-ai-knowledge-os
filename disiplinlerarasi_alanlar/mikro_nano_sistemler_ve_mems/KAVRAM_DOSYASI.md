@@ -2,7 +2,7 @@
 
 # 🧩 Mikro-Nano Sistemler ve MEMS — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -39,6 +39,14 @@ flowchart LR
 ![Mikro elektro-mekanik sistemler](../../assets/lessons/mems.webp)
 
 Mikroelektro-mekanik sistemler (MEMS) günümüzde var olan mekanik ve elektrik sistemlerin entegre ve minyatürize versiyonları olup mikron boyutlarında olan bu sistemleri nanoelektromekanik sistemler (NEMS) vasıtası ile nanoteknoloji uygulamaları için de kullanmak da mümkündür. MEMS kavramı ilk olarak 1987 yılında bir mikrodinamik çalıştayı esnasında telaffuz edilmiştir. Fakat MEMS kavramının ortaya çıkması esas olarak entegre devre çalışmalarında yaşanan gelişmeler ışığında olmuştur. Bu gelişmeler içinde kalıba alma, kaplama teknolojileri, ıslak oyma metotları, kuru oyma metotlarında yaşanan gelişmeler mikro aygıt yapımını mümkün kılmıştır. Küçük aygıtların yapılması konusunda ortaya çıkan ilk fikir ünlü fizikçi Richard Feynman tarafından 1959 yılında yapılan "There's plenty of room at the bottom" isimli konuşmada ortaya atılmıştır. Mikro-elektromekanik sistemlerin boyutları 1 ile 100 mikrometre arasında değişim gösterir. Bu küçük boyutlarda standart fizik kuralları genellikle geçersizdir. MEMS yapılarında yüzey alanının hacme oranı oldukça yüksektir bu sebep ile yüzey etkileri (elektrostatik kuvvetler,ıslatma) hacim etkilerine (eylemsizlik,termal kütle) baskın gelir. Mikro elektro-mekanik sistem yapıları üç bölümden oluşur. Bu bölümler mekanik bölüm, mekanik bölümü çalıştıran tahrik bölümü ve mekanik hareketin davranışını inceleyen algılama bölümü olarak özetlenebilir. MEMS tahrik mekanizmaları verilen tahrik tipine göre farklılık gösterir. MEMS yapıları termal, elektrostatik, manyetik, pnömatik ve optik olarak tahrik edilebilir. Algılama işlemi ise genellikle optik ve elektronik sinyaller vasıtası ile yapılır.
+
+### 🔎 Minimizasyon kavramı
+
+MEMS aygıt tasarımı entegre devre üretiminde gerçekleşen yenilikler ışığında ortaya çıkmıştır. Entegre devre üretiminde ortaya çıkan gereksinimlerden doğan aygıtları küçültme fikri sayesinde küçük aygıt tasarımlarına olanak veren üretim metotları geliştirilmiş ve ilk olarak entegre devre endüstrisinde kullanılmıştır. Entegre devrelerde önemli bir yer teşkil eden transistörün küçültülmesi günümüz modern işlemcilerinin performansına önemli bir katkı sağlamıştır. Günümüzde 45 nanometre boyutunda transistörler hemen hemen bütün işlemcilerde kullanılmaktadır. Entegre devrelerin geneli silikon materyalinden üretilir. Silikon mekanik ve elektronik özellikleri itibarı ile entegre devre yapımına en uygun malzeme olarak göze çarpmaktadır. Entegre devre üretim tekniklerinin büyük bir kısmı silikona yönelik tasarlandığı için silikon MEMS yapıları için de vazgeçilmez bir materyaldir.
+
+### 🔎 Temel üretim teknikleri
+
+MEMS teknolojisinde yer alan ilk üretim aşaması ince film kaplamasıdır. Bu filmlerin ince tabakalar halinde oluşturulması için kullanılan standart metotlar Kimyasal Buhar ile Kaplama (CVD), Fiziksel Buhar ile Kaplama (PVD) olarak sınıflandırılabilir. Bu metotların tercihi elde edilecek aygıtın yapısı, kullanılacak malzeme ve diğer aşamalarda kullanılacak metotlar ile doğrudan ilişkilidir. Fiziksel buhar ile kaplama metotları: Isı ile Buharlaştırma, Saçınım ile kaplama, Elektron demeti ile kaplama, Kathodik Ark ile kaplama, Lazer ile kaplama, Molekül Demeti ile Kaplama, Oksidasyon. Kimyasal buhar ile kaplama metotları: Düşük sıcaklıkta Kimyasal Buhar ile Kaplama, Yüksek sıcaklıkta Kimyasal Buhar ile Kaplama, Düşük basınç altında Kimyasal Buhar ile Kaplama, Plazma destekli Kimyasal Buhar ile Kaplama, Lazer destekli Kimyasal Buhar ile Kaplama, Metal organik Kimyasal Buhar ile Kaplama.
 
 **Maddenin ana başlıkları:** Minimizasyon kavramı · Temel üretim teknikleri · Uygulamaları · Limitleri · Geleceği · Sonuçlar · Konu ile ilgili diğer başlıklar
 
@@ -82,6 +90,16 @@ A cleanroom or clean room is an engineered space that maintains a very low conce
 A cleanroom can also prevent the escape of materials. This is often the primary aim in hazardous biology, nuclear work, pharmaceutics, and virology.
 
 Cleanrooms typically come with a cleanliness level quantified by the number of particles per cubic meter at a predetermined molecule measure. The ambient outdoor air in a typical urban area contains 35,000,000 particles for each cubic meter in the size range 0.5 μm and bigger, equivalent to an ISO 9 certified cleanroom. By comparison, an ISO 14644-1 level 1 certified cleanroom permits no particles in that size range, and just 12 particles for each cubic meter of 0.3 μm and smaller. Semiconductor facilities often get by with level 7 or 5, while level 1 facilities are exceedingly rare.
+
+### 🔎 History
+
+The modern cleanroom was invented by American physicist Willis Whitfield. As an employee of the Sandia National Laboratories, Whitfield created the initial plans for the cleanroom in 1960. Prior to Whitfield's invention, earlier cleanrooms often had problems with particles and unpredictable airflows. Whitfield designed his cleanroom with a constant, highly filtered airflow to flush out impurities. Within a few years of its invention in the 1960s, Whitfield's modern cleanroom had generated more than US\$50 billion in sales worldwide (approximately \$511 billion today).
+
+### 🔎 Overview
+
+A cleanroom is a necessity in the manufacturing of semiconductors, rechargeable batteries, pharmaceutical products, and any other field that is highly sensitive to environmental contamination.
+
+Cleanrooms can range from the very small to the very large. On the one hand, a single-user laboratory can be built to cleanroom standards within several square meters, and on the other, entire manufacturing facilities can be contained within a cleanroom with factory floors covering thousands of square meters. Between the large and the small, there are also modular cleanrooms. They have been argued to lower costs of scaling the technology, and to be less susceptible to catastrophic failure.
 
 **Maddenin ana başlıkları:** History · Overview · Basic construction · Aseptic and sterile processing · Operating procedure · Cleanroom classification and standardization · Ramifications and further applications
 
@@ -147,4 +165,5 @@ Elektronikte, wafer yarı iletken silikon kristallerinden yapılmış, mikroçip
 - [Lisansüstü ve Akademik Kariyer — Mikro-Nano Sistemler ve MEMS: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Mikro-Nano Sistemler ve MEMS: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

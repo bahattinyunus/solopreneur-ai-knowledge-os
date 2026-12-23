@@ -2,7 +2,7 @@
 
 # 🧩 Nükleer Eczacılık — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,18 @@ flowchart LR
 
 Nuclear pharmacy, also known as radiopharmacy, involves preparation of radioactive materials for patient administration that will be used to diagnose and treat specific diseases in nuclear medicine. It generally involves the practice of combining a radionuclide tracer with a pharmaceutical component that determines the biological localization in the patient. Radiopharmaceuticals compounded in hospitals are generally not designed to have a therapeutic effect themselves, but there is a risk to staff from radiation exposure and to patients from possible contamination in production. Due to these intersecting risks, nuclear pharmacy is a heavily regulated field. The majority of diagnostic nuclear medicine investigations are performed using technetium-99m.
 
+### 🔎 History
+
+The concept of nuclear pharmacy was first described in 1960 by Captain William H. Briner while at the National Institutes of Health (NIH) in Bethesda, Maryland. Along with Mr. Briner, John E. Christian, who was a professor in the School of Pharmacy at Purdue University, had written articles and contributed in other ways to set the stage of nuclear pharmacy. William Briner started the NIH Radiopharmacy in 1958. John Christian and William Briner were both active on key national committees responsible for the development, regulation and utilization of radiopharmaceuticals. A technetium-99m generator was commercially available, followed by the availability of a number of Tc-99m based radiopharmaceuticals.
+
+In the United States nuclear pharmacy was the first pharmacy specialty established in 1978 by the Board of Pharmacy Specialties.
+
+### 🔎 Operation
+
+A few basic steps are typically involved in technetium-based preparations. First the active technetium is obtained from a radionuclide generator on site, which is then added to a non-radioactive kit containing the pharmaceutical component. Further steps may be required, depending on the materials in question, to ensure full binding of the two components. These procedures are usually carried out in a clean room or isolator to provide radiation shielding and sterile conditions.
+
+For positron emission tomography (PET), fludeoxyglucose (18F) is the most common radiopharmaceutical, with the radioactive component usually obtained from a cyclotron. The short half-life of Fluorine-18 and many other PET isotopes necessitates rapid production. PET radiopharmaceuticals are now often produced by automated computer-controlled systems to reduce complexity and radiation doses to staff.
+
 **Maddenin ana başlıkları:** History · Operation · Training and regulation
 
 **Komşu kavramlar:**
@@ -70,6 +82,14 @@ Bir maddedeki (özellikle bir organizmanın dokusundaki) sabit bir pozitronun or
 
 Alternatif tıbbi görüntüleme yöntemleri arasında tek foton emisyonlu bilgisayarlı tomografi (SPECT), Bilgisayarlı Tomografi (BT), manyetik rezonans görüntüleme (MRI) ve fonksiyonel manyetik rezonans görüntüleme (fMRI) ve ultrason yer alır. SPECT, PET'e benzer bir görüntüleme tekniğidir.
 
+### 🔎 Kullanımlar
+
+PET, hem tıbbi hem de araştırma aracı olarak klinik ortamlarda kullanılır. Klinik onkoloji alanında tümörlerin görüntülenmesi ve metastazların araştırılmasında yaygın olarak kullanılır. Ayrıca çeşitli demans türlerine neden olan beyin hastalıklarının klinik teşhisinde de önemlidir.
+
+PET, hayvanlar üzerinde yapılan özel klinik çalışmalarda da kullanılır. Aynı denekler üzerinde zamanla tekrarlanan araştırmalar yapılmasına olanak tanıyarak, deneklerin kendi kontrol grupları gibi hareket etmelerini sağlar ve bir çalışmada gereken hayvan sayısını önemli ölçüde azaltır. Bu yaklaşım, daha az örneklem büyüklüğü ile çalışmayı mümkün kılar ve sonuçların istatistiksel kalitesini artırır.
+
+PET, biyokimyasal süreçleri ve bazı proteinlerin ifadesini tespit edebildiği için, herhangi bir anatomik değişiklik görünmeden önce moleküler düzeyde bilgi sağlayabilir.
+
 **Maddenin ana başlıkları:** Kullanımlar · Pozitron emisyon tomografisi terimleri
 
 **Komşu kavramlar:**
@@ -96,6 +116,20 @@ Technetium-99m is used as a radioactive tracer and can be detected in the body b
 
 Technetium-99m was discovered as a product of cyclotron bombardment of molybdenum. This procedure produced molybdenum-99, a radionuclide with a longer half-life (2.75 days), which decays to 99mTc. This longer decay time allows for 99Mo to be shipped to medical facilities, where 99mTc is extracted from the sample as it is produced. In turn, the 99Mo is usually created by fission of highly enriched uranium in a small number of research and material testing nuclear reactors in several countries.
 
+### 🔎 History
+
+In 1938, Emilio Segrè and Glenn T. Seaborg isolated for the first time the metastable isotope technetium-99m, after bombarding natural molybdenum with 8 MeV deuterons in the 37-inch (940 mm) cyclotron of Ernest Orlando Lawrence's Radiation laboratory. In 1970 Seaborg explained that:
+
+we discovered an isotope of great scientific interest, because it decayed by means of an isomeric transition with emission of a line spectrum of electrons coming from an almost completely internally converted gamma ray transition. [actually, only 12% of the decays are by internal conversion] (...) This was a form of radioactive decay which had never been observed before this time.
+
+### 🔎 Nuclear properties
+
+Technetium-99m is a metastable nuclear isomer, as indicated by the "m" after its mass number 99. This means it is a nuclide in an excited (metastable) state that lasts much longer than is typical. The nucleus will eventually relax (i.e., de-excite) to its ground state through the emission of gamma rays or internal conversion electrons. These decays do not change the number of protons or neutrons, but only give them a lower-energy 'arrangement', which here is the ground state.
+
+The excitation energy above the ground state is 142.7 keV, but 99% of the time, it relaxes first to a slightly lower state (140.5 keV) by internal conversion (and the rate of this transition determines the uncertainty in half-life), which decays at once.
+
+These gammas are the radiations that are picked up by a gamma camera when 99mTc is used as a radioactive tracer for medical imaging.
+
 **Maddenin ana başlıkları:** History · Nuclear properties · Production · Medical uses
 
 **Komşu kavramlar:**
@@ -117,6 +151,10 @@ Technetium-99m was discovered as a product of cyclotron bombardment of molybdenu
 Radyofarmasötikler, radyoaktif izotoplar içeren bir ilaç grubudur. Teşhis ve tedavi ajanı olarak kullanılabilirler. Radyofarmasötikler, dış elektromanyetizmayı veya ultrasonu emen veya değiştiren kontrast maddeden farklı olarak radyasyonu kendileri yayarlar. Radyofarmakoloji, bu ajanlar üzerine uzmanlaşmış bir farmakoloji dalıdır.
 
 Bu bileşiklerin ana grubu, vücut dokularındaki fonksiyon kaybını teşhis etmek için kullanılan radyoizleyicilerdir. Tüm tıbbi izotoplar radyoaktif olmasa da, radyofarmasötikler bu tür ilaçların en eski ve en yaygın olanlarıdır.
+
+Diğer farmasötik ilaçlarda olduğu gibi, çeşitli standartlar bir arada bulunmasına rağmen, radyofarmasötikler için de ilaç terminolojisinde bir standardizasyon mevcuttur. Bu ajanlar için INN, Amerikan Farmakopesi (USP) adları ve IUPAC adları, önemsiz biçim farklılıkları dışında genellikle benzerdir.
+
+### 🔎 İlaç isimlendirme
 
 Diğer farmasötik ilaçlarda olduğu gibi, çeşitli standartlar bir arada bulunmasına rağmen, radyofarmasötikler için de ilaç terminolojisinde bir standardizasyon mevcuttur. Bu ajanlar için INN, Amerikan Farmakopesi (USP) adları ve IUPAC adları, önemsiz biçim farklılıkları dışında genellikle benzerdir.
 
@@ -160,4 +198,5 @@ Diğer farmasötik ilaçlarda olduğu gibi, çeşitli standartlar bir arada bulu
 - [Lisansüstü ve Akademik Kariyer — Nükleer Eczacılık: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Nükleer Eczacılık: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

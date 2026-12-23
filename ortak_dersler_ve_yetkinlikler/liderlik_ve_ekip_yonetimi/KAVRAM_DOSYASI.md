@@ -2,7 +2,7 @@
 
 # 🧩 Liderlik ve Ekip Yönetimi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -71,6 +71,26 @@ Teams need to be able to leverage resources to be productive (i.e. playing field
 
 Among the requirements for effective teamwork are an adequate team size. The context is important, and team sizes can vary depending upon the objective. A team must include at least two members, and most teams range in size from two to 100. Sports teams generally have fixed sizes based upon set rules, and work teams may change in size depending upon the phase and complexity of the objective.
 
+### 🔎 History
+
+The Oxford English Dictionary records the use of "team-work" in the context of a team of draught animals as early as 1800.
+
+Even though collaborative work among groups of individuals is very prominent today, that was not the case over half a century ago. The shift from the typical assembly line to organizational models that contained increasing amounts of teamwork first came about during World War I and World War II, in an effort for countries to unite their people. The movement towards teamwork was mostly due to the Hawthorne studies, a set of studies conducted in the 1920s and 1930s that suggested positive aspects of teamwork in an organizational setting. After organizations recognized the value of teamwork and the positive effects it had on companies, entire fields of work shifted from the typical assembly line to the contemporary High Performance Organizational Model.
+
+### 🔎 Effective teamwork characteristics
+
+A team must have certain interrelated characteristics to work effectively.
+
+Among these is strong group cohesion. There is a positive relationship between group cohesion and performance.
+
+Communication is another vital characteristic for effective teamwork. Members must be able to effectively communicate with each other to overcome obstacles, resolve conflict, and avoid confusion. Communication increases cohesion.
+
+Communication helps to clearly define the team's purpose so that there is a common goal. Having a common goal increases cohesion because all members are striving for the same objective and will help each other achieve their goals.
+
+Commitment occurs when members are focused on achieving the team's common goal.
+
+Accountability is necessary to ensure milestones are reached and that all members are participating. Holding members accountable increases commitment within team relations.
+
 **Maddenin ana başlıkları:** History · Effective teamwork characteristics · Basic team dynamics · Processes · Training to improve teamwork · Drawbacks and benefits
 
 **Komşu kavramlar:**
@@ -99,6 +119,24 @@ Başarılı bir kürekçi olmak için gereken eğitim ve vücut üzerinde fiziks
 
 Kürek sporu, sporcuların birbirleri ile yarışarak göl, nehir ve denizde kürekler vasıtası ile hareketin sağlandığı özel olarak üretilmiş tekneler ile gerçekleştirilen bir takım sporudur. Sporcuların yarışabilecekleri, bireysel bir tekneden (tek kürek), coxswain (coxed sekiz) ile sekiz kişilik bir tekne arasında değişen birkaç farklı tekne sınıfı vardır.
 
+### 🔎 Tarih
+
+İlk kez Romalılar ve Eski Mısırlılar tarafından kullanılmış olan küreğin tarihçesi MÖ 25. yüzyıla kadar inmektedir. Kullanıldığı ilk bölgeler ise Akdeniz ve Nil Nehri çevreleridir. Asur ve Mısırlılar'dan kalan kabartmalarda üç kürekçili sandallar görülmektedir. Vikingler ise kürekle dünyayı ilk kez dolaşanlar olurken Ming Hanedanı döneminde aynı şeyi Çinliler tekrarlamışlardır.
+
+Kürek, insanoğlunun denizlere açılmasıyla birlikte ulaşımın önemli bir parçası durumuna gelirken tüccarlar, balina avcıları, balıkçılar ve kılavuzlar geçimlerini sağlamak için kürekten yararlandılar. Eski Çağ'ın üç sıra kürekli gemileri yerini zamanla yalnızca rüzgara bağlı kalmamak için yapılan kadırgalara bıraktı. Boyları 35 metreye ulaşan bu gemiler, her oturağında üç kişi bulunan ve her biri tek bir kürek kullanan 150 kürekçi (galiot) tarafından yürütüldü. 16.
+
+### 🔎 Kürek sporu uygulama çeşitleri
+
+Performans küreği de denilebileceği gibi yarışma küreği Dünya'da ve Türkiye'de en çok uygulanan çeşittir. Sporcular sene boyunca teknik ve kondisyon antrenmanları ile yarışlara hazırlanarak performanslarını geliştirir ve rakip sporcularla yarışırlar.
+
+Bu branşta kullanılan tekneler ve kürekler oldukça sağlam ve hafif malzemelerden üretilir.
+
+Çift kürek sınıfı: 1x (tek çifte), 2x (iki çifte), 4x (dört çifte), 8x (sekiz çifte-Türkiye'de kullanılmamaktadır.)
+
+Tek kürek sınıfı: 2- (iki tek), 2+ (dümencili İki tek) (Türkiye de bu sınıfta yarış düzenlenmemektedir), 4- (dört tek), 4+ (dümencili dört tek)(Türkiye de bu sınıfta yarış düzenlenmemektedir), 8+ (sekiz tek dümencili-tüm sekiz teklerde dümenci bulunmaktadır.)
+
+Rekreasyon küreği boş zamanları değerlendirme, sağlıklı yaşam sporu ve eğlence amacı ile yapılır.
+
 **Maddenin ana başlıkları:** Tarih · Kürek sporu uygulama çeşitleri · Kurallar · Olimpiyatlarda kürek
 
 **Komşu kavramlar:**
@@ -119,6 +157,16 @@ Kürek sporu, sporcuların birbirleri ile yarışarak göl, nehir ve denizde kü
 Conducting is the art of directing a musical performance, such as an orchestral or choral concert. It has been defined as "the art of directing the simultaneous performance of several players or singers by the use of gesture". The main duties of the conductor are to interpret the score in a way that reflects the specific indications in that score, set the tempo, ensure correct entries by ensemble members, and "shape" the phrasing where appropriate. Conductors communicate with their musicians primarily through hand gestures, usually with the aid of a baton, and may use other gestures or signals such as facial expression and eye contact. A conductor usually supplements his direction with verbal instructions to his musicians in rehearsal.
 
 The conductor typically stands on a raised podium with a large music stand for the full score, which contains the musical notation for all the instruments or voices. Since the mid-19th century, most conductors have not played an instrument when conducting, although in earlier periods of classical music history, leading an ensemble while playing an instrument was common. In Baroque music, the group would typically be led by the harpsichordist or first violinist (concertmaster), an approach that in modern times has been revived by several music directors for music from this period. Conducting while playing a piano or synthesizer may also be done with musical theatre pit orchestras. Instrumentalists may perform challenging works while conducting – for instance, it is not uncommon to see a pianist perform a concerto while also conducting the orchestra. Communication is typically non-verbal during a performance.
+
+### 🔎 Nomenclature
+
+The principal conductor of an orchestra or opera company is referred to as a music director, or chief conductor, or by the German words Kapellmeister, or Dirigent (in the feminine, Dirigentin). Conductors of choirs or choruses are sometimes referred to as choral director, chorus master, or choirmaster, particularly for choirs associated with an orchestra. Conductors of concert bands, military bands, marching bands and other bands may hold the title of band director, bandmaster, or drum major. Respected senior conductors are sometimes referred to by the Italian word maestro (feminine, maestra), which translates as "master" or "teacher".
+
+### 🔎 History
+
+The beginnings of conducting as a form of beat-keeping can be traced back to ancient times in the Egyptian, Greek, and Roman societies. Through examining historical records – notably hieroglyphics – there is evidence that points to many early societies using visual and aural cuing to maintain a sense of beat, rhythm, and shape. The earliest documented forms of conducting arose out of a variety of musical needs in regions around the world.
+
+An early example of using gesture to influence a performance was cheironomy. Documented as early as the 11th century, the practice entailed a leader using subtle motions of their fingers and/or hands to dictate melodic shape and contour. Typically a theme in vocal music, the practice predated many notated forms of rhythm and therefore acted as a way for performers to visually understand when to move together, although it was also used to memorize music.
 
 **Maddenin ana başlıkları:** Nomenclature · History · Technique · Field conducting · Roles · Training and education
 
@@ -159,4 +207,5 @@ The conductor typically stands on a raised podium with a large music stand for t
 - [Lisansüstü ve Akademik Kariyer — Liderlik ve Ekip Yönetimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Liderlik ve Ekip Yönetimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

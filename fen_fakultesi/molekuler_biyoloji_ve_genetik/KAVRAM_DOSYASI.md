@@ -2,7 +2,7 @@
 
 # 🧩 Moleküler Biyoloji ve Genetik — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -64,6 +64,16 @@ PCR yaygın olarak tıbbi ve biyolojik araştırma laboratuvarlarında kalıtsal
 
 PCR yöntemine dayalı olarak birçok primer olarak adlandırılan başlatıcı DNA dizileri geliştirilmiştir. Bu başlatıcı DNA'lar belli dizilere sahip ve sentetik olarak üretilebilen moleküllerdir. Günümüzde başlatıcı diziler çoğaltılacak olan DNA dizisi için özellikle tasarlanır. PCR'a dayalı ARMS, RAPD, AFLP, SSR ve ISSR gibi çeşitli moleküler teknikler geliştirilmiştir. Bu teknikler birçok bitki ve hayvanda genetik akrabalığın teşhisinde tür içi ve türler arasında kullanılmaktadır.
 
+### 🔎 Aşamalar
+
+PCR yöntemi, genellikle yaklaşık 30 denatürasyon-tavlama-uzama döngüsünden oluşmakla birlikte döngülerden önce yaklaşık 5 dakikalık bir denatürasyon süreci ve sonrasında yine yaklaşık 5 dakikalık bir uzama süreci içerir. Bu süreçler PCR'dan önce DNA zincirlerinin birbirinden ayrılmış olduğundan ve sonrasında zincirlerin tamamlandığından emin olunmasını sağlar.
+
+DNA dizisinin çoğaltılması için iki zincirin ayırılması gerekmektedir, bunun için de 20-30 saniye boyunca yaklaşık 95 °C sıcaklıklarına maruz bırakılması gerekmektedir. Çoğu enzim bu sıcaklıklarda denatürasyona uğrayacağı için kullanılamaz. PCR yönteminin gelişmesinde en büyük katkıyı kullanılan yüksek sıcaklıklara dayanabilen Taq polimeraz enziminin bulunması yapmıştır. Bu enzim ilk olarak Yellowstone Millî Parkı'nda bir kaplıcada yaşayan Thermus aquaticus bakterisinden izole edilmiştir.
+
+### 🔎 Çeşitler
+
+RT-PCR DNA yerine bir mRNA dizisinin çoğaltılmasını sağlamak için kullanılan PCR yöntemidir. Bu yöntemde ters transkriptaz (İng. reverse transcriptase, RT) enzimi mRNA dizisini cDNA (İng. complementary DNA, tamamlayıcı DNA) dizisine dönüştürmek için kullanılır ve cDNA üzerine PCR uygulanır. Bir adımlı ve iki adımlı olarak ayrılır. Ters transkriptaz enzimi için başlatıcı dizi olarak duruma bağlı olacak şekilde rastgele heksamerler, oligo-d(T) dizileri ya da özel hazırlanmış diziler kullanılabilir. Bir adımlı RT-PCR'da özel başlatıcı diziler kullanılmalıdır çünkü hem mRNA hem de cDNA dizilerine bağlanmaları gerekmektedir. Buna karşın, iki adımlı RT-PCR'da ters transkripsiyon ve PCR aşamaları ayrı başlatıcı diziler kullanılarak sırayla yapılır ve ters transkripsiyon adımı için üç çeşit başlatıcı diziden herhangi biri kullanılabilir.
+
 **Maddenin ana başlıkları:** Aşamalar · Çeşitler
 
 **Komşu kavramlar:**
@@ -85,6 +95,12 @@ PCR yöntemine dayalı olarak birçok primer olarak adlandırılan başlatıcı 
 Kromozom (Yunanca: chromos (renk), soma (vücut)); DNA'nın "histon" proteinleri etrafına sarılmasıyla, yoğunlaşarak oluşturduğu, canlılarda kalıtımı sağlayan genetik birimlerdir. Kromozomlar mikrometre boyutunda olup hücre bölünmesinin metafaz aşamasında ışık mikroskobu ile görüntülenebilmektedirler.
 
 Hücre, bitkisel ya da hayvansal her türlü yaşam biçiminin en küçük birimidir. Her hücre bir sitoplazma ve çekirdekten meydana gelir. (Prokaryot canlılar hariç) Kromozomlar hücre çekirdeği içinde bulunurlar ve ipliksi yapıdadırlar. Kromozomlar, molekül yapıları çok iyi bilinen DNA (deoksiribo nükleik asit) zinciri ile histon denilen protein zincirinden oluşur. DNA zincirleri de özgül proteinleri sentezlemekle görevli gen adı verilen birimlerden oluşur.
+
+### 🔎 İnsan Kromozomları
+
+Hücrede bölünme zamanının dışındaki dönemlerde uzun ve ipliksi şekil alır. Bu şekle "kromatin ağ" denir. Bölünme esnasında kromatin ağ kısalır ve kalınlaşır. Böylece kromozomu oluşturur. Kromozomun yapısında DNA ve protein vardır. Kromozomların şekli, büyüklüğü ve sayısı her tür için farklı ve sabittir. Aynı kromozom sayısına sahip olma iki canlının birbirine benzemesini gerektirmez. Canlıların benzerliği farklılık ve gelişmişlik kromozom sayısına değil DNA'daki bazı dizilişlere bağlıdır.
+
+İnsan hücresinde 46 adet kromozom bulunur. Bunların içerdiği baz sayıları şöyledir:
 
 **Maddenin ana başlıkları:** Oluşum · İnsan Kromozomları
 
@@ -113,6 +129,24 @@ CRISPR, bakterilerin kendilerini virüslerden kaynaklanan saldırılara karşı 
 CRISPR gen teknolojisi insan geleceği için önemli olsa da bazı ülkeler karşı çıkmıştır.
 
 CRISPR gen teknolojisi tarım alanında büyük ölçüde katkıda bulunmaktadır.
+
+### 🔎 Tarihçe
+
+CRISPR kümeleri 1980'den beri bilinmektedir. Ancak 2005 yılında CRISPR genleri ile çalışan 3 farklı grubun keşifleriyle CRISPR'nin canlının savunma mekanizmasındaki rolünü kanıtlanmıştır. Araştırmaların sonucu CRISPR kümelerinde bulunan aralık genlerin canlıyı enfekte eden bazı virüsler ile aynı dizilime sahip olduğunu göstermektedir. Bir virüs DNA'sı ile aynı dizilimde olan aralık genine sahip olmak, o virüse karşı direnç oluşumunun göstergesidir.
+
+Yıllarca süren araştırmalar sonucunda, CRISPR sisteminin bir bağışıklık mekanizması olabileceği hipotezi oluşturuldu ve bu hipotez büyük ölçüde doğrulandı.
+
+2012 yılında Jennifer Doudna ve ekibi bir canlının DNA'sını kesebilecek ve düzenleyebilecek bir uygulama geliştirdi. DNA dizisini yüksek hassaslıkta kesebilecek bir makasa ihtiyaçları vardı.
+
+### 🔎 Çalışma mekanizması
+
+DNA'da değişiklik yaratan iki önemli molekül mevcuttur. Bunlar Cas9 enzimi ve rehber RNA'dır. CRISPR-Cas9 teknolojisi bu iki önemli moleküle dayanmaktadır.
+
+Moleküler bir makas görevini gerçekleştiren Cas9, genomun belirli yerlerinden iki DNA iplikçiğini kesmektedir. Böylece DNA parçaları eklenmektedir ve çıkarılabilmektedir.
+
+Uzun bir RNA iskeletin içindeki yaklaşık 20 bazlık bir RNA dizilimidir. Uzun RNA iskeleti DNA'ya bağlanarak Cas9'un genomun doğru noktasına gitmesine rehberlik etmektedir. Bu sayede Cas9 enzimi genomdaki doğru noktaları kesmektedir.
+
+Genomdaki hedef DNA dizilimin bütünleyici RNA bazlarına sahip olan rehber RNA, DNA'daki belirli bir dizilimi bulup bağlanmak için tasarlanmaktadır. Cas9 enzimi ise rehber RNA'yı izlemektedir. Kısaca rehber RNA Cas9'a rehberlik ederek DNA'daki ilgili yere gitmesini ve DNA'nın iki iplikçiğinde kesik oluşturmasını sağlamaktadır.
 
 **Maddenin ana başlıkları:** Tarihçe · Çalışma mekanizması · CRISPR ve evrim · Kullanım alanları · Biyoteknoloji endüstrisine etkileri · Etik, hukuki ve sosyal boyutları · Tartışmalar
 
@@ -144,4 +178,5 @@ CRISPR gen teknolojisi tarım alanında büyük ölçüde katkıda bulunmaktadı
 - [Lisansüstü ve Akademik Kariyer — Moleküler Biyoloji ve Genetik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Moleküler Biyoloji ve Genetik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

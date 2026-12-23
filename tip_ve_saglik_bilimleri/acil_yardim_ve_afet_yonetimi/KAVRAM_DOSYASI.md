@@ -2,7 +2,7 @@
 
 # 🧩 Acil Yardım ve Afet Yönetimi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,18 @@ Afet ve acil durum yönetimi, afet yönetimi veya acil durum yönetimi, meydana 
 
 Afet ve acil durum yönetiminin odaklandığı konu, meydana gelen olayları önlemek veya ortadan kaldırmak değil, etkilerini azaltmak için çalışmalar yapmaktır. Planlama ve uygulamada yapılan hatalar, kitlesel ölüm ve yaralanmalara sebep olabilir. Afet ve acil durum yönetimi kapsamındaki olaylar terör, yangın, tehlikeli madde olayları, deprem, sel, tsunami, fırtına, kasırga, ayaklanma, kıtlık, kuraklık veya büyük kazalar gibi çeşitli olaylar olabilir. Risk yönetimi kapsamında tüm aşamalar için mevcut kaynakları kullanarak, karar vererek, planlayarak, analiz ederek ölüm ve yaralanmaları önlemek ile çevre ve mülkü korumak, afet ve acil durum yönetiminin temel amacıdır.
 
+### 🔎 Acil durum planlama amaçları
+
+Acil durum planlaması, acil durumların oluşmasını önlemeyi amaçlar ve bunda başarısız olursa, herhangi bir acil durumun sonuçlarını ve etkilerini azaltmak için etkili bir eylem planı başlatır. Acil durum planlarının geliştirilmesi döngüsel bir süreçtir ve iş sürekliliği ve güvenlik risk yönetimi gibi birçok risk yönetimi bilim dalında ortaktır ve burada risklerin tanınması veya tanımlanması ve ayrıca risklerin sıralanması veya değerlendirilmesi afete hazırlanmak için önemlidir. ASIS, Ulusal Yangından Korunma Derneği (NFPA) ve Uluslararası Acil Durum Yöneticileri Birliği (IAEM) gibi profesyonel kuruluşlar tarafından yayınlanan acil durum planlamasına ilişkin bir dizi kılavuz ve yayın vardır.
+
+Acil durum yönetim planları ve prosedürleri, bir acil durum meydana geldiğinde karar vermekten sorumlu uygun şekilde eğitilmiş personelin belirlenmesini içermelidir.
+
+### 🔎 Aşamalar
+
+Nispeten yakın zamanda tartışılmaya başlanmış olmakla birlikte, afetler ve dolayısıyla acil durum yönetimi de dört aşamadan oluşur. Bunlar önlem, hazırlık, müdahale ve iyileştirme aşamalarıdır. Belirtilen bu dört aşamanın kısıtlayıcı bir yaklaşım olduğu öne sürülse de, bu süreçlere ilişkin geçerli ve kullanışlı olduğu yaygın biçimde kabul edilmiş bir başka model bulunmamaktadır.
+
+Önlem; yapı, tesisat, eşya ve çevresel risklerin tespit edilerek asgari düzeye indirgenmesini içeren süreçtir. Kimi kaynaklarda "zarar azaltma" olarak da anılmaktayken, bazı kaynaklarda ise "önlem ve zarar azaltma" olarak birlikte ele alınmaktadır. Önlem acil durumun oluşmasını engellemek için alınan tedbirlerdir. Bunun mümkün olmadığı durumlarda can ve mal kaybını en aza indirmek için alınan tedbirler ise zarar azaltma olarak adlandırılır.
+
 **Maddenin ana başlıkları:** Acil durum planlama amaçları · Aşamalar · Ulusal kurumlar
 
 **Komşu kavramlar:**
@@ -71,6 +83,26 @@ Ambulanslar (İspanyolcada Ambulancias) ilk olarak 1487'de Granada Emirliği'ne 
 Türkiye'deki ambulanslar kara, hava ve deniz ambulansları olmak üzere üç ana başlıkta incelenebilirler.
 
 Kara Ambulansları: acil yardım Ambulansı, hasta nakil Ambulansı, 4 sedyeli yoğun bakım ambulansı, yenidoğan ambulansı, obez Ambulansı, motorize ambulans ve özel donanımlı paletli kar ambulansı olarak görev yapmaktadır.
+
+### 🔎 Etimoloji
+
+Ambulans sözcüğü Türkçeye İngilizce Ambulance sözcüğünden geçmiştir. Kelimenin kökeni Latince ambulare'dir ve yürümek ya da hareket etmek anlamına gelmektedir ve bu eski tarihlerdeki tıbbi müdahaleler için hastaların taşınarak ya da tekerlekli sandalye benzeri bir şekilde itilerek götürülmesinden gelmektedir. Kelimenin orijinali bir ordunun peşinde hareket eden hareketli hastane anlamında kullanılmıştır.
+
+Ambulanslar (İspanyolcada Ambulancias) ilk olarak 1487'de Granada Emirliği'ne karşı Malaga kuşatması sırasında İspanyol kuvvetleri tarafından acil ulaşım için kullanıldı. Amerikan İç Savaşı sırasında, yaralıları savaş alanından çıkarmak için kullanılan araçlara ambulans vagonları deniyordu. 1870 Fransa-Prusya Savaşı sırasında ve 1876 Sırp-Türk savaşında sahra hastanelerine ambulans deniyordu, ancak vagonlar ilk kez 1854'te Kırım Savaşı sırasında ambulans olarak adlandırıldı.
+
+### 🔎 Türkiye'deki ambulanslar
+
+Türkiye'deki ambulanslar kara, hava ve deniz ambulansları olmak üzere üç ana başlıkta incelenebilirler.
+
+Kara Ambulansları: acil yardım Ambulansı, hasta nakil Ambulansı, 4 sedyeli yoğun bakım ambulansı, yenidoğan ambulansı, obez Ambulansı, motorize ambulans ve özel donanımlı paletli kar ambulansı olarak görev yapmaktadır.
+
+Acil yardım ambulansı: Beyaz renkte olmak üzere 20–30 cm kalınlığında kırmızı reflektör kuşakla kaplı özel donanımlı müdahale araçlarıdır.
+
+Acil yardım ambulanslarında; 1 Doktor - 1 Acil Tıp Teknisyeni -1 Sürücü ya da
+
+1 Paramedik -1 Acil Tıp Teknisyeni - 1 Sürücü olmak üzere 3 eğitimli personel görev alır.
+
+Türkiye'de son yıllarda Ambulans Sürücülerinin, Sağlık Personeli Olmasına özen gösterilmektedir.
 
 **Maddenin ana başlıkları:** Etimoloji · Türkiye'deki ambulanslar · Ambulans türleri
 
@@ -112,6 +144,18 @@ Arama-kurtarma, herhangi bir doğal ya da insan kaynaklı acil durum veya afet e
 
 Arama-kurtarma ekipleri facianın türüne göre daha çabuk ve etkili hizmet sunabilmek için çeşitli alt sınıflara ayrılmıştır. Bunların arasında; dağ, deniz, deprem, sel ve çatışma bölgesi arama-kurtarma ekipleri sayılabilir. Yöntemlerine göre dağ arama-kurtarma; kara arama-kurtarma; muharebe arama-kurtarma; kentsel arama-kurtarma; su yüzeyi aramaları ve hava-suda arama-kurtarma türleri bulunuyor.
 
+### 🔎 Türleri
+
+Arazi arama ve kurtarma, karada veya iç su yollarında kaybolan veya tehlikede olan kişilerin aranmasıdır. İnsanlar çeşitli nedenlerle kaybolabilir. Bazıları aile içi şiddet gibi sorunlar nedeniyle kendi isteğiyle kaybolabilir. Bazıları ise akıl hastalığı, kaybolma, kaza, bulunamayacakları bir yerde ölüm veya daha nadiren kaçırma gibi istem dışı nedenlerle ortadan kaybolur. Kentsel alanlarda gerçekleştirilen karada arama ve kurtarma görevleri, birçok yargı alanında insanların çöken binalardan veya diğer tuzaklardan çıkarılması ve yerlerinin belirlenmesi anlamına gelen "kentsel arama ve kurtarma" ile karıştırılmamalıdır.
+
+Bazı ülkelerde polis karada kaybolmuş bir kişiyi aramak için ilk teşkilattır. Bazı yerlerde, bu aramalara yardımcı olmak için çağrılabilecek gönüllü arama ve kurtarma ekipleri vardır.
+
+### 🔎 Çalışanların sağlığı ve güvenliği
+
+Felaket kurtarma sırasında temizlik birçok mesleki tehlikeleri içerir. Çoğu zaman, bu tehlikeler, doğal afet sonucunda yerel çevre koşullarınca daha da şiddetlenir. İşverenler, potansiyel tehlikelerin tanımlanması ve kapsamlı bir şekilde değerlendirilmesi, uygun kişisel koruyucu ekipmanın (KKE) kullanılması ve işin güvenli bir şekilde yapılmasını sağlamak için diğer ilgili bilgilerin dağıtılması dahil olmak üzere, bu tehlikelere maruz kalmayı en aza indirmekten ve mümkün olduğunda çalışanları korumaktan sorumludur.
+
+Sel felaketleri genellikle işçileri, kesiklere ve açık ve kapalı kırıklara neden olan, bulanık suların altına gizlenmiş keskin ve küt nesnelerden kaynaklanan travmaya maruz bırakır. Bu yaralanmalar, sıklıkla kirlenmiş sulara maruz kalındığında daha da kötüleşir ve enfeksiyon riskinin artmasına yol açar.
+
 **Maddenin ana başlıkları:** Türleri · Çalışanların sağlığı ve güvenliği
 
 **Komşu kavramlar:**
@@ -151,4 +195,5 @@ Arama-kurtarma ekipleri facianın türüne göre daha çabuk ve etkili hizmet su
 - [Lisansüstü ve Akademik Kariyer — Lisansüstü Afet Bilimleri Literatürü ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Uluslararası Afet Standartları, ISO 22301 ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

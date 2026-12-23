@@ -2,7 +2,7 @@
 
 # 🧩 Uzay Zaman Bilgi Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,20 @@ GPS projesi, öncelindeki navigasyon sistemlerinin kısıtlı işlevselliklerini
 
 GPS sistemi, var olan sistem üzerinde teknoloji ilerlemeleriyle ve yeni taleplerle artık yenileştirilme ve Yeni Nesil Operasyonel Kontrol Sistemi (OCX) destekli, gelişmiş GPS III uydularının hayata geçirilmesi çabalarına yol açmıştır. Beyaz Saray ve Başkan Yardımcısı Al Gore 1998 yılında duyurular ile bu değişimi başlattı. 2000 yılından beri, GPS III yenileştirilmeleriyle ilgili kararlarda ABD Kongresi yetkilidir.
 
+### 🔎 Tarihi
+
+GPS sistemi ilk askeri gereksinimler için tasarlanmıştı. Tasarımı kısmen 1940'lı yılların başlarında geliştirilen, II. Dünya Savaşı sırasında kullanılan ve daha sonra da uzun süre kullanılmış o dönem için bir çözüm olan LORAN (LORAN - Long Range Navigation) ve Decca Gezgini gibi benzer yer tabanlı radyo-seyir sistemlerine dayanmaktadır. GPS'in ilk kullanımı İkinci Dünya Savaşı'nın hemen sonrasına dayanır. Sistem, sinyal alıcıları ile yön bulmakta, askeri planlarda ve konum hesaplamalarında ve güdümlü roketlerin kontrolünde kullanılmak üzere tasarlanmıştı. GPS sistemi, ancak 1980'lerde sivil kullanıma açılmıştır.
+
+1956 yılında, Alman-Amerikan fizikçi Friedwardt Winterberg yapay uydular içinde yörüngeye yerleştirilen hassas atom saatleri kullanılarak genel görelilik denemesi (güçlü bir yerçekimi alanındaki yavaşlayan süre için) önerdi.
+
+### 🔎 Temel GPS kavramı
+
+Bir GPS alıcısı Dünyanın yükseklerinden GPS uyduları tarafından gönderilen hassas zamanlama sinyalleri ile konumunu hesaplar. Her uydu sürekli GPS sinyali iletileri iletir ve:
+
+mesaj iletimi sırasında uydu konumu bildirilir.
+
+Alıcı her mesajın geçiş süresini belirlemek için aldığı iletileri kullanır ve ışık hızını kullanarak her uyduya olan mesafeyi hesaplar. Bu uzaklıkları ve uydusunun konumlarını her bir kürede tanımlar. Bu uzaklıklar ve uydusunun konumları konumlama denklemleri kullanılarak alıcının konumunu hesaplamak için kullanılır. Bu konum sonra belki hareketli bir harita ekranında veya enlem ve boylam ile gösterilir; yükseklik verisi ya da yükseklik bilgisi jeoidin (örneğin EGM96) yukarıdaki yüksekliğine göre dâhil edilebilir.
+
 **Maddenin ana başlıkları:** Tarihi · Temel GPS kavramı · Yapısı · Uygulama alanları · İletişim
 
 **Komşu kavramlar:**
@@ -71,6 +85,10 @@ CBS, kavramsal bir sınıflamada hiyerarşik olarak öncelikle Sistem, sonra Bil
 Coğrafi bilgi sistemi, coğrafya, haritacılık ve bilgisayar bilimleri ile ilgili bir teknoloji olup Coğrafi Veri Altyapısı bileşenlerinden Bilgi Teknolojileri kapsamında yer alır. Görsel tabanlı verilerin işlenip amaca uygun kullanılmasında olanak sağlar.
 
 Coğrafi bilgi sistemleri (CBS), İngilizce Geographical Information Systems (GIS) ifadesinin Türkçeye çevrilmiş hali olup kullanıcıların çok farklı disiplinlerden olması nedeniyle, bu kavram da değişik şekillerde tanımlanmaktadır.
+
+### 🔎 Kullanım alanları
+
+CBS teknolojisi bilimsel araştırmalar, kaynak yönetimi, varlık yönetimi, alt yapılar (doğalgaz, elektrik, su, vb.), arkeoloji, jeoloji, jeokimya, çevresel etki değerlendirmesi, peyzaj mimarlığı, kentsel planlama, kartografya, kriminoloji, coğrafi tarih, pazarlama, lojistik, maden haritalama, haritacılık, tarım (ekili tarım alanlarının tespiti ve toplam mahsulün hesaplanması, tarımsal ürünler için en uygun yerlerin belirlenmesi), askeri uygulamalar, hayvancılık (hayvancılığın yapılabileceği en uygun arazilerin tespiti), hava, deniz ve kara trafiği izleme (araç takip sistemleri), meteoroloji, arama kurtarma ve diğer amaçlar için kullanılabilir. Örneğin, CBS doğal afetlerde acil müdahaleleri kolaylaştırmak için hesaplamalar yapmaya olanak tanır. CBS yeni sulak alanların bulunmasında ve bu alanların korunmasında kullanılabilir.
 
 **Maddenin ana başlıkları:** Kullanım alanları · Tarihi
 
@@ -126,6 +144,18 @@ Uzaktan algılamanın anlaşılabilmesi için kendi beş duyumuzun algı özelli
 
 Uzaktan algılamanın gerçekleşebilmesi için 7 şartın yerine gelmesi gerekmektedir.
 
+### 🔎 Özellikleri
+
+Doğal çevrenin önemli bir bölümünün dinamik nitelikte olması bunların bir kez belirlenmesi ile yetinilmeyip sık sık takip edilmelerini gerektirmektedir. Bunun için de, modern havacılık ve uzay teknolojisinden yararlanılır. Uzaktan algılama adı verilen yöntemle havadan ve uzaydan elde edilen görüntüler yorumlanabilir.
+
+Hava fotoğrafları, fotogrametrik yöntemle harita yapımında kullanılmakla birlikte, çeşitli mühendislik çalışmaları ve özellikle fotointerpretasyon (foto-yorumlama) yöntemi ile doğal kaynakların bulunmasında da kullanılmakta ve böylece, Uzaktan Algılama yönteminin en önemli verilerinden birini oluşturmaktadır.
+
+### 🔎 Algılama
+
+Uzaktan algılamanın temelini oluşturan esas olay algılamadır. Algılayıcıların tipine göre sınıflandırılır. Uydular algılama tekniğinde kullandıkları enerji kaynaklarına göre Aktif algılama ve Pasif algılama olmak üzere ikiye ayrılırlar.
+
+Pasif algılamada Güneş gibi başka bir kaynaktan gelen ışınların cisimlere çarptıktan sonra uyduya ulaşarak elde edilen algılama yöntemidir. Bu yöntemde gece ve gündüz olması başarımı direkt etkileyeceği gibi meteorolojik etmenlerde etkilidir. Bu tip algılama yapan algılayıcılar güneşin gönderdiği ışınlar vasıtasıyla yansıyan cisim ışınlarını ölçerler. Bu tip algılayıcıların önemli 2 özelliği vardır. İlk olarak yalnızca güneş varlığında algılama yaparlar, hava bulutlu ise algılama yapamazlar. İkinci önemli özelliği de bedava enerji kullanmaları ve bu sayede enerji tasarrufu sağlamaktadırlar.
+
 **Maddenin ana başlıkları:** Özellikleri · Algılama · Algılayıcılar · Tarihçe · Kullanım alanları
 
 **Komşu kavramlar:**
@@ -163,4 +193,5 @@ Uzaktan algılamanın gerçekleşebilmesi için 7 şartın yerine gelmesi gerekm
 - [Lisansüstü ve Akademik Kariyer — Uzay Zaman Bilgi Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Uzay Zaman Bilgi Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

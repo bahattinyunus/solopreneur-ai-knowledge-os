@@ -2,7 +2,7 @@
 
 # 🧩 Büyükbaş Hayvan Yetiştiriciliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -41,6 +41,16 @@ flowchart LR
 Sığır (Latince: Bos primigenius taurus veya Bos taurus), memeliler (Mammalia) sınıfının, çift toynaklılar (Artiodactyla) takımının, boynuzlugiller (Bovidae) familyasının sığırlar (Bovinae) alt familyasından evcil büyükbaş hayvan. Çoğunlukla evcil olan, kaba ve hantal yapılı, kuyrukları püsküllü, boynuzlu büyükbaş hayvanlardır. Mideleri dört gözlüdür ve geviş getirirler. Üst çenelerinde kesici dişleri bulunmaz. Otları alt çenelerinin dişleriyle keserler. Boynuzları daimidir. Kırıldığında bir daha yeniden çıkmaz. Esas olarak 2 yönde - süt ineği ve etçi sığır olarak yetiştirilir. Sığırlar çiftlik, ahır, ambar, beslenme yeri, yaylak, bozkır, yayla, çayırlık, ova, meralarda; otsu bitkiler, saman balyası, karma yem, silaj, kepekli yemlerle beslenirler.
 
 Boğa damızlık olarak, öküz ise iş ve besi hayvanı olarak kullanılır. Ortalama 800 kg gelebilen öküz, 4500 kg'lık yükü rahatça çekebilir. Traktörün giremediği yerlerde ziraatın temel direğidir. Sığır eti, dana eti ve inek sütü insan için en iyi bir besin kaynağı olduğu gibi derisinden de gön ve kösele yapılır. Boynuz ve kemikleri sanayide, gübresi tarlalarda kullanılır. Yayıldıkları merayı at, keçi ve koyun gibi kuvvetten düşürmez, bilakis düzenli otlayarak ıslahını sağlarlar.
+
+### 🔎 İsimlendirme
+
+Sığır kelimesi, halk arasında geniş manada geviş getiren, etinden, sütünden ve hizmet hayvanı olarak faydalanılan büyükbaş evcil hayvanlar için kullanılır. Dar manada ise, evcilleştirilen ve etinden, sütünden veya gücünden faydalanılan ve birçok soyu üretilen evcil boğadır (Bos taurus).
+
+Sığırın doğumundan altı aylığa kadar olan erkek ve dişi yavrularına buzağı veya süt danası; altı aylıktan bir yıllığa kadar olan erkek ve dişi yavrularına dana; boğaya gelmemiş, 1-2 yaşında dişi sığır ya da buzağıdan büyük, ortalama 12 aylıktan ilk buzağısına sahip oluncaya kadarki dönemdeki dişi sığıra düve; bir yıllıktan babalık dönemine kadar erkeklerine tosun; damızlık erkeğine boğa; yavrulayan dişiye inek; iğdiş edilmiş erkeğine öküz denir.
+
+### 🔎 Evcilleştirilme
+
+Arkeolojik ve genetik veriler, sığırların ilk olarak yaklaşık 10.500 yıl önce yabani yaban öküzünden (Bos primigenius) evcilleştirildiğini göstermektedir. İki ana evcilleştirme alanı vardı: Biri Yakın Doğu'da (özellikle Orta Anadolu, Levant ve Batı İran), taurin hattını ortaya çıkardı ve ikincisi, şimdi Pakistan olan bölgede, indisin hattına yol açtı. Modern mitokondriyal DNA varyasyonu, taurin hattının, Mezopotamya'nın üst kesimlerinde, şu anda Türkiye'nin güneydoğusundaki Çayönü Tepesi ve şu anda Suriye'nin kuzeyinde bulunan Dja'de el-Mughara köylerinin yakınında evcilleştirilen 80 kadar az yaban öküzünden kaynaklanmış olabileceğini gösteriyor.
 
 **Maddenin ana başlıkları:** İsimlendirme · Evcilleştirilme
 
@@ -136,4 +146,5 @@ Etçi sığır et (sığır eti ve dana eti) üretimi, damızlık ve dölleme i�
 - [Lisansüstü ve Akademik Kariyer — Büyükbaş Hayvan Yetiştiriciliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Büyükbaş Hayvan Yetiştiriciliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

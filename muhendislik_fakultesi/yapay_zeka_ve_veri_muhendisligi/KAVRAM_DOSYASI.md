@@ -2,7 +2,7 @@
 
 # 🧩 Yapay Zeka ve Veri Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,12 @@ Yapay sinir ağları (YSA), insan beyninin bilgi işleme tekniğinden esinlenere
 
 Biyolojik sistemlerde öğrenme, nöronlar arasındaki sinaptik bağlantıların ayarlanması ile olur. Yani, insanlar doğumlarından itibaren bir yaşayarak öğrenme süreci içerisine girerler. Bu süreç içinde beyin sürekli bir gelişme göstermektedir. Yaşayıp tecrübe ettikçe sinaptik bağlantılar ayarlanır ve hatta yeni bağlantılar oluşur. Bu sayede öğrenme gerçekleşir. Bu durum YSA için de geçerlidir. Öğrenme, eğitme yoluyla örnekler kullanarak olur; başka bir deyişle, gerçekleşme girdi/çıktı verilerinin işlenmesiyle, yani eğitme algoritmasının bu verileri kullanarak bağlantı ağırlıklarını bir yakınsama sağlanana kadar, tekrar tekrar ayarlamasıyla olur.
 
+### 🔎 Nörobilgisayar
+
+Nörobilgisayar, genellikle çok hız gerektiren ve büyük boyuttaki problemlerin çözülmesi için tamamen yapay sinir ağı teknolojisine dayanarak geliştirilmiş bilgisayar türüdür.
+
+Siemens tarafından geliştirilmiş synapse 1 nörobilgisayarı, bir ana bilgisayara ethernet kartı ile bağlanıp çalışabilen bir bilgisayardır. 8 Tane MA-16 sistolik dizi yongası kullanmaktadır. Bu bilgisayarın performansı 25 mhz ile saniyede 3.2 milyar çarpım (16 bit\*16 bit) ve toplama işlemi yapabilecek bir güce sahiptir.
+
 **Maddenin ana başlıkları:** Nörobilgisayar
 
 **Komşu kavramlar:**
@@ -70,6 +76,18 @@ Teorik bir bakış açısından bakıldığında, muhtemelen yüksek olasılıkl
 
 Makine öğrenimi araştırmalarının odaklandığı konu bilgisayarlara karmaşık örüntüleri algılama ve veriye dayalı akılcı kararlar verebilme becerisi kazandırmaktır.
 
+### 🔎 Özet
+
+Makine öğrenimi, bilgisayarların, açıkça programlanmadan karmaşık görevleri otomatikleştirmeyi öğrenmelerini sağlar. Belirli görevleri yerine getirmeleri için sağlanan verilerdeki örüntüleri ve ilişkileri keşfederek bu örüntüleri yeni durumlara uygulama yeteneği kazandırır. Bilgisayarlara atanan basit görevler için, makineye eldeki sorunu çözmek için gereken tüm adımları nasıl uygulayacağını bildiren algoritmalar programlamak mümkündür; bilgisayar tarafında öğrenmeye gerek yoktur. Daha gelişmiş görevlerde insan için gerekli algoritmaları elle yapmak zor olabilir. Uygulamada, insan programcıların gerekli her adımı belirlemesinden ziyade, makinenin kendi algoritmasını geliştirmesine yardımcı olmak daha etkili olabilir.
+
+Makine öğrenimi disiplini, bilgisayarlara tam olarak tatmin edici bir algoritmanın bulunmadığı görevleri gerçekleştirmeyi öğretmek için çeşitli yaklaşımlar kullanır.
+
+### 🔎 Tarihçe
+
+Makine öğrenimi terimi 1959'da bilgisayar oyunları ve yapay zeka alanında öncü ve IBM çalışanı olan Amerikalı Arthur Samuel tarafından icat edildi. 1960'larda makine öğrenimi araştırmasının temsili bir kitabı, Nilsson'un Öğrenme Makineleri hakkındaki kitabıydı ve çoğunlukla örüntü sınıflandırması için makine öğrenimi ile ilgiliydi. Model tanıma ile ilgili ilgi, 1973'te Duda ve Hart tarafından tanımlandığı gibi 1970'lerde de devam etti.
+
+1981'de, bir sinir ağı 'nın bilgisayar terminalinden 40 karakteri (26 harf, 10 rakam ve 4 özel sembol) tanımayı öğrenmesi için öğretme stratejilerinin kullanımına ilişkin bir rapor verildi.
+
 **Maddenin ana başlıkları:** Özet · Tarihçe · Diğer alanlarla ilişkiler · Teori · Uygulamalar · İnsan etkileşimi · Öğrenme yaklaşımları
 
 **Komşu kavramlar:**
@@ -91,6 +109,20 @@ Makine öğrenimi araştırmalarının odaklandığı konu bilgisayarlara karma�
 Grafik işlemci birimi ya da kısaca GPU (İngilizce'de Graphics Processing Unit kelimelerin kısaltılmışı), kişisel bilgisayar, iş istasyonları veya oyun konsollarında grafik yaratımı için kullanılan aygıttır. Çağdaş GPU'lar bilgisayar grafiklerini işleme ve göstermekte son derece verimlidir ve yüksek paralel yapıları kompleks algoritmalar için CPU'dan daha etkin kılar. GPU ekran kartının hemen üstünde olabileceği gibi anakarta entegrede halde de olabilir. Yeni masaüstü bilgisayarların ve laptopların %90'ından fazlasında özel GPU'lardan çok daha güçsüz olan entegre GPU'lar kullanılmaktadır.
 
 Sayısal görüntü işleme ve bilgisayar grafiklerini hızlandırmak için tasarlanmış olup, ayrı bir grafik kartında bir bileşen olarak veya anakartlara, cep telefonlarına, kişisel bilgisayarlara, iş istasyonlarına ve oyun konsollarına gömülü olarak mevcuttur. Daha sonra, paralel yapıları nedeniyle utanç verici derecede paralel problemleri içeren grafik dışı hesaplamalar için kullanışlı oldukları keşfedilmiştir. GPU'ların çok sayıda hesaplamayı hızla gerçekleştirebilme yeteneği, veri yoğun ve hesaplama gerektiren görevlerin üstesinden gelmede üstün oldukları yapay zeka (YZ) da dahil olmak üzere çeşitli alanlarda benimsenmelerine yol açmıştır. Diğer grafik dışı kullanımlar arasında sinir ağlarının eğitimi ve kripto para madenciliği yer almaktadır.
+
+### 🔎 Grafik hızlandırıcılar
+
+GPU kayan nokta ve benzeri işlemleri hesaplamak için ekran kartına eklenmiş bir tip CPU'dur.
+
+Grafik Hızlandırıcı grafik yaratımında kullanılan özel matematiksel işlemleri içeren yongalar barındırır.
+
+GPU, CPU'dan direkt ekrana çizimden daha hızlı çalışacak temel işlemler uygular.
+
+### 🔎 Özel grafik kartları
+
+GPU'ların en kuvvetli tipi olup, genellikle anakart üstündeki PCI Express (PCIe) ya da Accelerated Graphics Port (AGP) gibi genişleme slotlarına takılır ve bu sayede kolayca değiştirilebilir veya üst bir sürüme yükseltilebilir. Çok az grafik kartı şu anda Peripheral Component Interconnect (PCI) slotlarını kullanmaktadır. Bunun nedeni bant genişliklerinin çok sınırlı olmasıdır. Bu nedenle sadece PCIe ya da AGP slotu bulunmadığında tercih edilir.
+
+Nvidia'nın SLI ya da AMD'nin CrossFire teknolojisi birden fazla grafik kartının aynı anda kullanılıp işlem gücünün arttırılmasına olanak sağlamaktadır.
 
 **Maddenin ana başlıkları:** Grafik hızlandırıcılar · Özel grafik kartları
 
@@ -119,6 +151,18 @@ Derin öğrenme gözetimli, yarı gözetimli veya gözetimsiz olarak gerçekleş
 Yapay sinir ağları, biyolojik sistemlerdeki bilgi işleme ve dağıtılmış iletişim düğümlerinden esinlenilmiştir.
 
 Yapay sinir ağlarının biyolojik beyinlerden çeşitli farklılıkları vardır. Özellikle, sinir ağları statik ve sembolik olma eğilimindeyken, çoğu canlı organizmanın biyolojik beyni dinamik(plastik) ve analogtur.
+
+### 🔎 Tarihçe
+
+Derin öğrenme kavramı, 1940'lardan beri geliştirilen sinir ağlarına dayanmaktadır. 1980'ler ve 1990'lar boyunca, araştırmacılar geri yayılım (backpropagation) ve destek vektör makineleri gibi daha gelişmiş tekniklerle sinir ağları üzerinde çalıştılar. 2000'lerde, büyük miktarda etiketli verinin ve daha güçlü donanımların kullanılabilir hale gelmesiyle, derin öğrenme alanında büyük ilerlemeler kaydedildi. Bu dönemde, yapay sinir ağları ve derin öğrenme, tanıma ve sınıflandırma görevlerinde insan seviyesinde performans sergilemeye başladı.
+
+### 🔎 Derin Öğrenme Modelleri ve Teknikleri
+
+Derin öğrenme modelleri, farklı yapı ve işlevlere sahip çeşitli sinir ağlarından oluşur. Başlıca derin öğrenme modelleri şunlardır:
+
+Derin öğrenme algoritmaları, büyük veri kümesi üzerinde eğitilerek başarılı tahminler yapabilirler. Bu süreçte sıkça kullanılan teknikler şunlardır:
+
+Dropout ve düzenlileştirme (Regularization)
 
 **Maddenin ana başlıkları:** Tarihçe · Derin Öğrenme Modelleri ve Teknikleri · Uygulama Alanları
 
@@ -160,4 +204,5 @@ Yapay sinir ağlarının biyolojik beyinlerden çeşitli farklılıkları vardı
 - [Lisansüstü ve Akademik Kariyer — Lisansüstü Yapay Zeka Literatürü ve Bilimsel Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Yapay Zeka ve Veri Mühendisliğinde Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

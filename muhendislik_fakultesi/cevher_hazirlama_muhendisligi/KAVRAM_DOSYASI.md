@@ -2,7 +2,7 @@
 
 # 🧩 Cevher Hazırlama Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,14 @@ Cevher hazırlama, temel olarak, kıymetli mineralleri cevherden ayırma işlemi
 
 Cevher hazırlama genel olarak dört aşamadan oluşur. Boyut küçültme, sınıflandırma, zenginleştirme ve susuzlandırmadır. Bununla birlikte cevher hazırlamada kullanılacak ekipmanların boyutlandırılması da cevher hazırlama başlığı altında incelenebilir. Ayrıca birçok tesiste zenginleştirme için hidrometalurjik ve pirometalurjik yöntemlerden de yararlanılmaktadır.
 
+### 🔎 Cevher hazırlama aşamaları
+
+Boyut küçültme işlemi, malzemenin ileri prosesler için hazırlanması için yapılır. Kırıcılarda yapılan işleme kırma denir. Kırma işlemi genelde tüvenan cevhere uygulanır. Değirmenlerde yapılan boyut küçültme işlemi ise mineral taneciklerinin serbestleşmesi için yapılır. Bu işleme de öğütme adı verilir. Boyut küçültme işlemi susuz yapılabileceği gibi malzemeyi suyla karıştırarak pulp şeklinde de yapılabilir.
+
+Sınıflandırma temel olarak malzemeyi boyutlarına göre ayırma işlemidir.
+
+En temel sınıflandırma eleklerle yapılır. Bu işlem için bir veya daha çok elek kullanılabilir. Bu elekler titreşimli veya sabit olabilir. Sabit elekler genelde çok iri malzemeler için tercih edilir. Sınıflandırmada taneciklerin genelde fiziksel özellikleri veya taneciklere uygulanan yerçekimi, merkezkaç gibi kuvvetlerden yararlanılır.
+
 **Maddenin ana başlıkları:** Cevher hazırlama aşamaları
 
 **Komşu kavramlar:**
@@ -73,6 +81,24 @@ Hidrofobik mineraller hava kabarcıklarıyla taşınabilmelidirler.
 
 Flotasyon sıvısı, yüzey gerilimini aktif yapan maddeler içermelidir.
 
+### 🔎 Hidrofobi ve Hidrofili
+
+Hidrofobi ve hidrofili tanımları, flotasyon için en önemli özelliklerdir. Flotasyonda kolay yüzen taneciklere hidrofobik (su sevmeyen) denir. Eğer mineral taneciği hidrofobik değilse ve yine de yüzdürülmek isteniyorsa, yüzey kimyasının reaktiflerle değiştirilmesi gerekir. Bu taneciklerinin yüzmesinin sebebi; yüzey kimyasının doğal özelliği sayesinde, hava kabarcıklarına kolayca tutunması ve yüzeye çıkmasıdır. Bu da, tanecik ile kabarcık arasındaki adhezyon kuvvetinden kaynaklanır. Hidrofilik özellikteki minerallerde ise, hava ile tanecik arasında adhezyon kuvveti çok düşük olduğundan veya hiç olmadığından, tanecik kabarcığa tutunamamakta ve sonuç olarak batmaktadır.
+
+### 🔎 Flotasyon Reaktifleri
+
+Kollektörlerin esas görevi, minerali hidrofobik yapmaktır. İki grupta toplanabilirler:
+
+Temel olarak; anyon aktif grubu sülfür flotasyonunda, katyon aktif grubu ise oksit flotasyonunda kullanılır.
+
+Ksantatlar genelde sülfürlü minerallerin flotasyonunda kullanılır. Ksantatlar asidik ortamda hidrolize olur ve bu nedenle alkali ortamda etkili olur. Ticari isimlerinden bazıları: KEX, SEX, NaIPX, KAX.
+
+Ksantatların kullanıldığı cevher tiplerinde tercih edilir. Bu toplayıcı ksantatlarla beraber kullanılırsa, flotasyon veriminde artış sağlanabilir. Ksantatların aksine, asidik ortamda kullanılabilir. Sıvı hâlde satılır.
+
+Endüstriyel hammaddelerin (metalik olmayan) flotasyonunda tercih edilir.
+
+Flotasyonun ortamının pH'ını değiştirmek amacıyla kullanılır. Minerallerin yüzdürülüp batırılmasında pH önemli bir değişken olduğundan, flotasyon işlemi boyunca kontrol edilmeli ve düzenlenmelidir.
+
 **Maddenin ana başlıkları:** Hidrofobi ve Hidrofili · Flotasyon Reaktifleri · Kolon Flotasyonu
 
 **Komşu kavramlar:**
@@ -98,6 +124,14 @@ A ball mill is a type of grinder filled with grinding balls, used to grind or bl
 A ball mill consists of a hollow cylindrical shell rotating about its axis. The axis of the shell may be either horizontal or at a small angle to the horizontal. It is partially filled with balls. The grinding media are the balls, which may be made of steel (chrome steel), stainless steel, ceramic, or rubber. The inner surface of the cylindrical shell is usually lined with an abrasion-resistant material such as manganese steel or rubber lining. Less wear takes place in rubber lined mills. The length of the mill is approximately equal to its diameter.
 
 The general idea behind the ball mill is an ancient one, but it was not until the Industrial Revolution and the invention of steam power that an effective ball milling machine could be built. It is reported to have been used for grinding flint for pottery in 1870.
+
+### 🔎 Working
+
+In case of continuously operated ball mill, the material to be ground is fed from the left through a 60° cone and the product is discharged through a 30° cone to the right. As the shell rotates, the balls are lifted up on the rising side of the shell and then they cascade down (or drop down on to the feed), from near the top of the shell. In doing so, the solid particles in between the balls and ground are reduced in size by impact.
+
+### 🔎 Applications
+
+Ball mills are used for grinding materials such as mining ores, coal, pigments, and feldspar for pottery. Grinding can be carried out wet or dry, but the former is performed at low speed. Ball mills are used often in scientific work to reduce the particle size, eliminate agglomeration, change the shape of particles, provide for mechanical alloying, mixing, producing powders and changing materials properties. An open source ball mill has been designed that can be fabricated with a 3D printer for a few hundred dollars. It is able to be operated both on grid for lab work and off grid with solar photovoltaics and a battery for field work. Blending of explosives is an example of an application for rubber balls. For systems with multiple components, ball milling has been shown to be effective in increasing solid-state chemical reactivity.
 
 **Maddenin ana başlıkları:** Working · Applications · Description · Advantages of the ball mill · Varieties
 
@@ -156,4 +190,5 @@ Kırıcı, madenlerde ortaya çıkan ürünün işlenmesinde ilk aşama sayılı
 - [Lisansüstü ve Akademik Kariyer — Cevher Hazırlama Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Cevher Hazırlama Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

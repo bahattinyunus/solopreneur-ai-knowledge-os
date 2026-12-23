@@ -2,7 +2,7 @@
 
 # 🧩 Tarım Makineleri ve Teknolojileri Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -70,6 +70,14 @@ Biçerdöverler icat edilmeden önce hasat işlemleri insan ve hayvan gücüyle 
 
 Biçerdöverlerin icadı tarımın köklü bir biçimde değişmesini sağlamıştır ve ekonomik açıdan en önemli emek tasarrufu icatlarından biri olup önemli ölçüde tarımla uğraşan gereken kesimi azaltmıştır.
 
+### 🔎 Tarihçe
+
+Biçerdöverler icat edilmeden önce hasat işlemleri insan ve hayvan gücüyle yapılmaktaydı. Sanayi Devrimi ile birlikte tarım alanında da önemli gelişmeler yaşandı ve ilk olarak tarımı kolaylaştıracak küçük aletler ve makineler üretildi. İlk biçerdöver 1835 yılında ABD'de Hiram Moore tarafından icat edildi.
+
+1911 yılında Holt Manufacturing Company ilk motorlu biçerdöveri üretti. I. Dünya Savaşı'nın ortalarında tarım işçisi eksikliğinden dolayı biçerdöverlerin kullanımı yaygınlaştı.
+
+Biçerdöverlerin icadı tarımın köklü bir biçimde değişmesini sağlamıştır ve ekonomik açıdan en önemli emek tasarrufu icatlarından biri olup önemli ölçüde tarımla uğraşan gereken kesimi azaltmıştır.
+
 **Maddenin ana başlıkları:** Tarihçe
 
 **Komşu kavramlar:**
@@ -94,6 +102,10 @@ Tarım makineleri tarım ve çiftlik faaliyetlerinde kullanılan makinelerdir. T
 
 Industry of Machinery and Tractors (IMT)
 
+### 🔎 Tarihçe
+
+Önceleri insan ve hayvan gücüyle yapılan tarım yöntemleri Sanayi Devrimi ile birlikte daha karmaşık makinelerin gelişmesiyle birlikte büyük bir sıçrama yapmıştır. İlk traktörler 19. yüzyılın sonlarında ortaya çıktı. Makineler ilk başta buharla çalışmaktaydılar ve daha sonra içten yanmalı motorların gelişmesiyle biçerdöverler ve patozlar gelişmiştir.
+
 **Maddenin ana başlıkları:** Tarihçe · En büyük üreticiler
 
 **Komşu kavramlar:**
@@ -115,6 +127,12 @@ Industry of Machinery and Tractors (IMT)
 Saban, tarımda yararlanılan tarlayı ekme öncesi toprağı havalandırmakta kullanılan bir alettir. Büyük sabanlara köten ya da kotan adı verilir ve bu adlandırma aynı anlamdaki Gürcüce "gutani" (გუთანი) kelimesinden gelir. Çok dişli ve genellikle motorlu araçlarla çekilen sabanlara pulluk denir. Sabanlar ayrıca yer altına kablo döşemek gibi endüstri amaçlı olarak da kullanılmaktadır.
 
 Saban, basit olarak kazma veya bahçıvan beline benzer bir alettir. Sabanlar, ilk geliştirildiğinde insanlar tarafından çekilirken, zamanla yük ve binek hayvanları kullanılmaya başlanmıştır. Modern sabanlar ise traktörler tarafından çekilmektedir ve pulluk olarak da adlandırılmaktadır.
+
+### 🔎 Pulluk
+
+Toprağı devirip parçalayarak fiziksel yapısını kültür bitkileri için elverişli yapan aletlerdir. Pulluk ile yapılan toprak işlemeye çift sürme denilir.
+
+Pulluklar işleyici gövdelerin şekillerine göre, Kulaklı Pulluklar ve Diskli Pulluklar olmak üzere ikiye ayrılır. Kulaklı pulluklar en çok kullanılan pulluk tipidir. Uç demiri, kulak, keski demiri, payanda gibi parçalardan oluşturulmuştur. Diskli pulluğun işleyici gövdesi ise içbükey bir diskten oluşturulmuştur. Bu disk, iş verimini artırması için belirli açılarla monte edilmiştir. Diskli pulluk toprağı iyi parçalar fakat kesip kaldırdığı toprağı tam deviremez. Kulaklı pulluk devirme işini daha iyi yerine getirir.
 
 **Maddenin ana başlıkları:** Pulluk
 
@@ -154,4 +172,5 @@ Saban, basit olarak kazma veya bahçıvan beline benzer bir alettir. Sabanlar, i
 - [Lisansüstü ve Akademik Kariyer — Tarım Makineleri ve Teknolojileri Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Tarım Makineleri ve Teknolojileri Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

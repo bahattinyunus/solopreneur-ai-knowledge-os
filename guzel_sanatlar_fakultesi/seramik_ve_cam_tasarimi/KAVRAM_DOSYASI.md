@@ -2,7 +2,7 @@
 
 # 🧩 Seramik ve Cam Tasarımı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -71,6 +71,18 @@ Glassblowing is a glassforming technique that involves inflating molten glass in
 As a novel glass forming technique created in the middle of the 1st century BC, glassblowing exploited a working property of glass that was previously unknown to glassworkers: inflation, which is the expansion of a molten blob of glass by introducing a small amount of air into it. That is based on the liquid structure of glass where the atoms are held together by strong chemical bonds in a disordered and random network; therefore molten glass is viscous enough to be blown and gradually hardens as it loses heat.
 
 To increase the stiffness of the molten glass, which in turn makes the process of blowing easier, there was a subtle change in the composition of glass. With reference to their studies of the ancient glass assemblages from Sepphoris of Israel, Fischer and McCray postulated that the concentration of natron, which acts as flux in glass, is slightly lower in blown vessels than those manufactured by casting. Lower concentration of natron would have allowed the glass to be stiffer for blowing.
+
+### 🔎 Technology
+
+As a novel glass forming technique created in the middle of the 1st century BC, glassblowing exploited a working property of glass that was previously unknown to glassworkers: inflation, which is the expansion of a molten blob of glass by introducing a small amount of air into it. That is based on the liquid structure of glass where the atoms are held together by strong chemical bonds in a disordered and random network; therefore molten glass is viscous enough to be blown and gradually hardens as it loses heat.
+
+To increase the stiffness of the molten glass, which in turn makes the process of blowing easier, there was a subtle change in the composition of glass.
+
+### 🔎 History
+
+In the first century BC, Phoenician and Syrian craftsmen developed the technique of blowing air into molten glass with a blowpipe, making it into a bubble and thence moulding it into a great variety of forms. Such inventions swiftly eclipsed all other traditional methods, such as casting and core-forming, in working glass.
+
+The invention of glassblowing coincided with the establishment of the Roman Empire in the 1st century BC, which enhanced the spread and dominance of this new technology. Blown glass has been found in many areas of the Roman world. On the eastern borders of the Empire, the first large glass workshops were set up by the Phoenicians in the birthplace of glassblowing in contemporary Lebanon and Israel as well as in the neighbouring province of Cyprus.
 
 **Maddenin ana başlıkları:** Technology · History
 
@@ -155,4 +167,5 @@ Jiggerleme ve jolleying teknikleri çömlekçi çarkının uzantıları olarak g
 - [Araştırma ve Bitirme — Seramik ve Cam Tasarımı: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
 - [Lisansüstü ve Akademik Kariyer — Seramik ve Cam Tasarımı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Seramik ve Cam Tasarımı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

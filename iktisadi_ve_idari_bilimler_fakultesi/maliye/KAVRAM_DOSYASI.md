@@ -2,7 +2,7 @@
 
 # 🧩 Maliye — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -48,6 +48,18 @@ Maliye'nin bir bilim olarak ortaya çıkışı, insanlık tarihi açısından ye
 
 Maliye'ye yönelik en ayrıntılı tanımlama Henry Carter Adams'a aittir. Bu tanıma göre, kamu maliyesinin mali mevzuat ve mali yönetim ilkeleri ile kamu gelir kaynaklarını ilgilendirdiğini, kamu harcamalarını, bütçeyi, mali kuruluşları, devlet mallarını, vergilemeyi ve devlet borçlanmasını kapsadığını ortaya koymaktadır.
 
+### 🔎 Etimoloji
+
+Maliye, kavramsal olarak finansla aynı anlamda olmasına rağmen, amaç ve uygulama yönünden kazandığı anlam itibarıyla farklı kullanılmaktadır. Maliye; İngilizcede "public finance", Fransızcada ise "finance publique" olarak kullanılmaktadır.
+
+Maliye kelimesi ise dilimize Tanzimattan önceki yıllarda girmiştir. Kelimenin kökü ise "mal" teriminden kaynaklanmaktadır. 1837 yılında kurulan Umur-ı Maliye Nezareti (Maliye Bakanlığı) ile "maliye" kelimesi Türkçeye yerleşmiş ve yaygınlaşmıştır.
+
+### 🔎 Tarihçe
+
+Maliye'nin bir bilim olarak ortaya çıkışı, insanlık tarihi açısından yeni sayılır. 17. ve 18. yüzyılda Avrupa'daki gelişmelere bağlı olarak ortaya çıkan "maliye", özellikle 1929 ekonomik buhranı ile önemi artarak ekonomi ve hukuku da içinde barındıran bir disiplin halini aldı. Klasik liberal politikalardaki piyasalara devlet müdahalesinin olmaması anlayışı -özellikle 1929 yılında yaşanan ekonomik buhranla birlikte- ekonomik sorunların maliye politikaları ile çözülmesi gerekliliği fikri nedeniyle etkinliğini yitirdi. Bu gelişmeler maliye biliminin önemini artırdı.
+
+Maliye'ye yönelik en ayrıntılı tanımlama Henry Carter Adams'a aittir. Bu tanıma göre, kamu maliyesinin mali mevzuat ve mali yönetim ilkeleri ile kamu gelir kaynaklarını ilgilendirdiğini, kamu harcamalarını, bütçeyi, mali kuruluşları, devlet mallarını, vergilemeyi ve devlet borçlanmasını kapsadığını ortaya koymaktadır.
+
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · Kamu Maliyesinin Amaçları · Kamu Maliyesinin Araçları
 
 **Komşu kavramlar:**
@@ -67,6 +79,16 @@ Maliye'ye yönelik en ayrıntılı tanımlama Henry Carter Adams'a aittir. Bu ta
 ![Vergi](../../assets/lessons/tax.webp)
 
 Vergi, bir kamu otoritesinin vergiye tâbi olan bir alışveriş gerçekleştiren herkesten tahsil ettiği karşılıksız bir ödemedir. Vergi mükelleffiyeti, hem gerçek kişileri, hem de tüzel kişileri kapsar. Gelir elde etmek ikincil bir amaç olabilir. Ücretler ve katkı payları ise belirli görevler ve hizmetler için kullanılır. Kamu hizmeti yapmak durumunda olan devlet, bunu yaparken mal ve hizmet üretiminde bulunur. Gerekli üretim faktörlerini sağlarken kamu fonlarını kullanır. Bu fonlar içerisinde vergi gelirlerinin oranı yüksektir. Sanayileşmiş toplumlarda %100'e ulaşmaktadır. Devlet, belirtilen temel amaç dışında kamu faaliyetlerine paralel diğer bazı fonksiyonları da vergilere yükleyebilir. Bu arada gelir dağılımının kontrolü, piyasada fiyat istikrarının sağlanması gibi fonksiyonlar da kısmen vergiye yüklenebilir.
+
+### 🔎 Zorunlu ve karşılıksız
+
+Tanımdan da anlaşılacağı üzere, verginin niteliğinden ayrılamayan aynı zamanda, onu devletin diğer gelir türlerinden ayıran iki unsur vardır. Bunlardan birincisi verginin cebri (zorunlu) bir ödeme olması, diğeri karşılıksız bulunmasıdır.
+
+Vergi siyasi cebir altında tahsil edilmekte, yani kanunla konulmakta ve kanuna uyulması müeyyidelere (yaptırımlara) bağlanmış bulunmaktadır. Gerçekten devlet, bu kanunlara dayanarak vergi yükümlülüğünü tek taraflı olarak koymaktadır. Ekonomik birimin mükellef olarak vergileme faaliyetine katılması, devlete yardım, devletin işini kolaylaştırma anlamındadır; yoksa vergileme faaliyetinde "yetki paylaşma" anlamında değildir. Zaten bu faaliyete katılmanın şeklini de maliyetini de kanun düzenlemiş ve onu mükellef için yapılması zorunlu bir görev şekline sokmuştur.
+
+### 🔎 Verginin amacı
+
+Devlet, vergi adı altında çok çeşitli araçlar kullanmakta, daha doğrusu bireylerin ödeme gücünden, türlü fırsatlardan yararlanarak pay almaktadır. Bireylerin gelir elde etmesi, kurumların kazanç sağlaması, gelirlerin harcanması, istihsal ve satış nedenleriyle ya da miras ve hibe yoluyla malların el değiştirmesi, bir servete sahip olma, sahip olunan servetin değerinde artış görülmesi gibi olaylar, devletin vergi koymasının belli başlı fırsat ve nedenlerini oluşturmaktadır.
 
 **Maddenin ana başlıkları:** Zorunlu ve karşılıksız · Verginin amacı · Dolaylı ve dolaysız vergiler · Verginin tarhı ve tahakkuku · Tarh türleri
 
@@ -102,6 +124,26 @@ Bütçe açıklarının uzun vadeli borçlanmalarla karşılanması, faizlerin a
 
 Genel Bütçe: Devlet tüzel kişiliğine dahil olan kamu kurumlarının bütçesidir. (Örnekler: TBMM, Adalet Bakanlığı, Millî Güvenlik Kurulu Genel Sekreterliği, Jandarma Genel Komutanlığı, Emniyet Genel Müdürlüğü, Diyanet İşleri Başkanlığı vb.)
 
+### 🔎 Maliye politikaları
+
+Bütçenin tasarımında sosyal ve ekonomik faktörler etkili olur. Devletin kendine belirlediği hedeflerde maliye politikaları önemli bir araç oluşturur:
+
+Bir yandan, bütçe harcama ve gelirlerinin miktar ve bileşimi,
+
+diğer yandan harcama ve gelirler arasındaki ilişki, yani bütçenin açık, fazla vermesi ya da denk olması,
+
+devletin kullanabileceği önemli araçlar olur. Para politikası ile para arzını etkilemek yoluyla üretim, istihdam, millî gelir ve fiyat seviyesi yöneltilir.
+
+Bütçe açıklarının uzun vadeli borçlanmalarla karşılanması, faizlerin aşırı oynaklığıyla yaratılacak istikrarsızlıklar yüzünden, kısa vadeli borçlanmalara gidilmemesi önem taşır.
+
+### 🔎 Bütçe Türleri
+
+2003'te kabul edilip 2004'te yürürlüğe giren 5018 Sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre Devlet Bütçesi aşağıdaki şekilde tanımlanan farklı bütçelerden oluşur:
+
+Genel Bütçe: Devlet tüzel kişiliğine dahil olan kamu kurumlarının bütçesidir. (Örnekler: TBMM, Adalet Bakanlığı, Millî Güvenlik Kurulu Genel Sekreterliği, Jandarma Genel Komutanlığı, Emniyet Genel Müdürlüğü, Diyanet İşleri Başkanlığı vb.)
+
+Özel Bütçe: Bir bakanlığa bağlı veya ilgili olarak, belirli bir kamu hizmetini yürütmek üzere kurulan, gelir tahsis edilen, bu gelirlerden harcama yapma yetkisi verilen, kuruluş ve çalışma esasları özel kanunla düzenlenen kamu idarelerinin bütçesidir. (Örnekler: YÖK-Yükseköğretim Kurulu, Türk Dil Kurumu Başkanlığı, TÜBİTAK-Türkiye Bilimsel ve Teknik Araştırma Kurumu, TSE-Türk Standartları Enstitüsü, TOKİ-Toplu Konut İdaresi Başkanlığı vb.)
+
 **Maddenin ana başlıkları:** Maliye politikaları · Bütçe Türleri · Gider Bütçesi · Gelir Bütçesi · Bütçe istatistikleri · Devlet bütçesi kavramları
 
 **Komşu kavramlar:**
@@ -121,6 +163,28 @@ Genel Bütçe: Devlet tüzel kişiliğine dahil olan kamu kurumlarının bütçe
 Merkez bankası (rezerv bankası, para otoritesi), bir ülkenin ya da ülkeler grubunun para politikasından sorumlu kurumdur. Merkez bankasının temel amacı para biriminin ve para arzının istikrarının sürdürülmesidir. Fakat merkez bankalarının bunun dışında bankacılık sektörünün son kredi mercii olmak, faiz haddinin kontrolü gibi görevleri de vardır. Bunun yanında merkez bankasının, bankalar ve diğer finansal kurumları, tedbirsizlik ve dolandırıcılığa karşı denetlemek gibi yetkileri de olabilir.
 
 Günümüzde birçok gelişmiş ülkenin, siyasi müdahaleleri engelleyen yasalarla çalışan, bağımsız merkez bankaları bulunmaktadır. Federal Reserve (FED), Avrupa Merkez Bankası, İngiltere Bankası, Türkiye Cumhuriyet Merkez Bankası, Şili Merkez Bankası, Avustralya Rezerv Bankası, Hindistan Rezerv Bankası, Kanada Bankası, Kolombiya Cumhuriyeti Bankası, Norveç Merkez Bankası ve günümüz bağımsız merkez bankası örnekleridir. Bazı merkez bankalarının sahibi kamu iken, bazıları teoride, özel mülkiyettedir. Pratikte kamu mülkiyeti ve özel mülkiyet arasındaki fark çok küçüktür çünkü ikinci durumda bankanın elde ettiği kârın tamamına yakını hükûmete vergi olarak ödenmektedir.
+
+### 🔎 Faaliyet ve sorumluluklar
+
+Merkez bankasının işlevleri (bu işlevlerin tümü tüm merkez bankaları için geçerli değildir) şunlardır:
+
+hükûmetin ve bankaların bankası (son kredi mercii) olma,
+
+ülkenin döviz ve altın rezervlerini yönetme,
+
+bankacılık sektörünün düzenlenmesi ve denetlenmesi,
+
+resmî faiz oranını -enflasyon ve ülkenin döviz kurunu yönetmek amacıyla- belirlemek ve bu oranın çeşitli politika mekanizmaları aracılığıyla piyasada etkili olmasını temin etmek.
+
+Merkez bankasının amaçları (bu işlevlerin tümü tüm merkez bankaları için geçerli değildir, amaçlardan bazıları birbirleriyle çelişkili olabilir) şunlardır:
+
+Merkez bankaları, ülkenin seçilen para politikasını uygular. Bu temel olarak ülkenin ne tür bir para birimi olacağını içerir. Kâğıt (itibari) para, banknot (altına dayalı para - IMF üyesi ülkelerde izin verilmez), para kurulu ya da para birliği.
+
+### 🔎 Bağımsızlık
+
+Merkez Bankası bağımsızlığı ile, merkez bankasının para politikası ile ilgili kararların alınmasında ve uygulamasında doğrudan politik baskılardan uzak hareket edebilme yeteneği kastedilmektedir. Son yıllarda birçok ülkede merkez bankalarının bağımsızlığı büyük ilgi odağı haline gelmiştir ve siyasi iktidarlardan bağımsız, özerk bir merkez bankacılığı anlayışı giderek yaygınlaşmaktadır. Bağımsızlık kavramı, para ve banka sisteminin işleyiş ve denetiminde ortaya çıkan ve sürekli artış gösteren karmaşık problemlere çözüm olarak ortaya çıkmış; her ülkenin sosyal, politik, ekonomik ve kurumsal özelliklerine göre zamanla uygulanış aşamasında farklılık göstermiştir.
+
+Literatürde merkez bankasının bağımsızlığı; siyasi iktidardan bağımsızlık, başka bir deyişle, hükûmetin merkez bankası üzerinde etkinliğinin kalmaması olarak yorumlanmaktadır.
 
 **Maddenin ana başlıkları:** Faaliyet ve sorumluluklar · Politika araçları · Banka düzenleme ve diğer faaliyetler · Bağımsızlık · Tarihçe · Adlandırma
 
@@ -162,4 +226,5 @@ Günümüzde birçok gelişmiş ülkenin, siyasi müdahaleleri engelleyen yasala
 - [Lisansüstü ve Akademik Kariyer — Maliye: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Maliye: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

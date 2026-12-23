@@ -2,7 +2,7 @@
 
 # 🧩 Yurtdışı Çıkarların Güvenliği ve Korunması — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -67,6 +67,16 @@ The United Nations is not the only organisation to implement peacekeeping missio
 
 Under international law, peacekeepers are non-combatants due to their neutral stance in the conflict between two or more belligerent parties (to the same extent as neutral personnel and properties outside of peacekeeping duties) and are to be protected from attacks at all times.
 
+### 🔎 Definitions and types of peacekeeping operations
+
+There is a range of various types of operations encompassed in peacekeeping. In Page Fortna's book Does Peacekeeping Work?, for instance, she distinguishes four different types of peacekeeping operations. Importantly, these types of missions and how they are conducted are heavily influenced by the mandate in which they are authorized. Three of Fortna's four types are consent-based missions, i.e., so-called "Chapter VI" missions, with the fourth being a "Chapter VII" Mission.
+
+Chapter VI missions are consent-based; therefore they require the consent of the belligerent factions involved in order to operate. Should they lose that consent, Peacekeepers would be compelled to withdraw. Chapter VII missions, by contrast, do not require consent, though they may have it. If consent is lost at any point, Chapter VII missions would not be required to withdraw.
+
+### 🔎 Brief history
+
+United Nations Peacekeeping started in 1948 when the United Nations Security Council authorised the deployment of UN unarmed military observers to the Middle East in order to monitor the armistice agreement that was signed between Israel and its Arab neighbours in the wake of the Arab-Israeli War. This operation was called the United Nations Truce Supervision Organization (UNTSO) and is still in operation today. With the passage of resolution 73 (1949) by the Security Council in August 1949, UNTSO was given the task of fulfilling four Armistice Agreements between the state of Israel and the Arab states which had participated in the war. Thus, UNTSO's operations were spread through five states in the region—Israel, Egypt, Jordan, Lebanon and the Syrian Arab Republic.
+
 **Maddenin ana başlıkları:** Definitions and types of peacekeeping operations · Brief history · Composition of peacekeeping forces · Theoretical basis for peacekeeping · Effectiveness of peacekeeping missions · Impacts of peacekeeping on participating forces · Criticism · Proposed reform
 
 **Komşu kavramlar:**
@@ -92,6 +102,16 @@ Boğazın kuzey kıyısında İran, güney kıyısında ise Umman toprakları bu
 Hürmüz Boğazı bir "dar nokta" olarak kabul edilir. Çünkü sular, boğazın genişliği boyunca petrol tankerleri için yeterince derin değildir. Derinliği Musandam Yarımadası'nın yakınında en fazladır ve kuzeye İran kıyılarına doğru ilerledikçe incelir. Bununla birlikte, her biri üç km olan denizcilik şeritlerinin genişlikleri çok daha dardır. Boğazdan geçen ticari trafik genel olarak Musandam Yarımadası'nın kuzeyindeki belirlenmiş olan bu şeritlerden geçer. Bu alandaki derinlikler 200 metrenin üzerine çıkmaktadır.
 
 Hava yıl boyunca kuru ve sıcaktır. Temmuz ve ağustos ayları özellikle en sıcak aylardır. Bu nedenle kum fırtınaları, sabah sisi ve pus, Boğaz'da görüşü zorlaştırmaktadır. Kum fırtınaları, özellikle kurak yaz aylarında İran'ın güney kıyılarında oldukça yaygındır. Açık denizdeki rüzgarlar hem nem hem de toz taşıyarak Körfez'deki petrol tankerlerinin yükleme ve boşaltma operasyonları için tehlike oluşturabilmektedir.
+
+### 🔎 Deniz trafiği
+
+Hürmüz Boğazı bir "dar nokta" olarak kabul edilir. Çünkü sular, boğazın genişliği boyunca petrol tankerleri için yeterince derin değildir. Derinliği Musandam Yarımadası'nın yakınında en fazladır ve kuzeye İran kıyılarına doğru ilerledikçe incelir. Bununla birlikte, her biri üç km olan denizcilik şeritlerinin genişlikleri çok daha dardır. Boğazdan geçen ticari trafik genel olarak Musandam Yarımadası'nın kuzeyindeki belirlenmiş olan bu şeritlerden geçer. Bu alandaki derinlikler 200 metrenin üzerine çıkmaktadır.
+
+Hava yıl boyunca kuru ve sıcaktır. Temmuz ve ağustos ayları özellikle en sıcak aylardır. Bu nedenle kum fırtınaları, sabah sisi ve pus, Boğaz'da görüşü zorlaştırmaktadır. Kum fırtınaları, özellikle kurak yaz aylarında İran'ın güney kıyılarında oldukça yaygındır.
+
+### 🔎 Ticari değeri
+
+2011 yılı verilerine göre, günlük yaklaşık 17 milyon varil petrol veya dünyada ticareti yapılan petrolün neredeyse % 20'si, yıllık toplamda altı milyar varilden fazla petrole karşılık gelen bir miktar Hürmüz Boğazı'ndan gemilerle aktarılmıştır. Kuveyt, Irak, İran, Suudi Arabistan, Bahreyn, Birleşik Arap Emirlikleri ve Katar ihraç ettikleri petrolü Hürmüz üzerinden uluslararası pazarlara ulaştırmaktadır. Aynı zamanda dünya sıvılaştırılmış gaz (LNG) ihracatının da %66'sı Hürmüz Boğazından geçmektedir.
 
 **Maddenin ana başlıkları:** Deniz trafiği · Ticari değeri · Jeopolitik durumu
 
@@ -148,4 +168,5 @@ Somali'de korsanlık, Somali kıyılarında gerçekleşen ve Somali İç Savaş�
 - [Araştırma ve Bitirme — Yurtdışı Çıkarların Güvenliği ve Korunması: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
 - [Lisansüstü ve Akademik Kariyer — Yurtdışı Çıkarların Güvenliği ve Korunması: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Yurtdışı Çıkarların Güvenliği ve Korunması: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

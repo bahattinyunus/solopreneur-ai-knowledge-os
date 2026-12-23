@@ -2,7 +2,7 @@
 
 # 🧩 Enerji Sistemleri Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,20 @@ Sürükleme kuvveti, cisim üzerinde akış yönünde oluşan bir kuvvettir. Ör
 
 Kaldırma kuvveti ise, akış yönüne dik olarak oluşan kuvvettir. Uçakların yerden havalanmasına da bu kuvvet sebep olduğu için kaldırma kuvveti denilir.
 
+### 🔎 Tarihçe
+
+İskenderiyeli Heron'un (10 M.S. – 70 CE) rüzgar çarkı, tarihte bir makineye rüzgar gücü sağlayan ilk kayıtlı örneklerdendi. Ancak, bilinen ilk pratik rüzgar enerjisi santralleri, 7. yüzyıldan itibaren Pers (şimdiki İran)'ın doğu eyaleti Sistan'da inşa edildi. Bu "Panemone yel değirmeni", dikdörtgen kanatlı uzun dikey tahrik milli ve dikey eksenli yel değirmenleriydi.
+
+Kamıştan hasır veya kumaş malzemeyle kaplı altı ila on iki yelkenden yapılmış bu yel değirmenleri tahıl öğütmek veya su çekmek için değirmencilikte ve şeker kamışı sanayiinde kullanıldı.
+
+Rüzgar enerjisi ilk olarak Avrupa'da Orta Çağ'da ortaya çıktı. İngiltere'de kullanımlarına ilişkin ilk tarihsel kayıtlar 11. veya 12. yüzyıllara aittir. Alman haçlıların yel değirmeni yapma becerilerini 1190 civarında Suriye'ye götürdüğüne dair raporlar vardır. 14.
+
+### 🔎 Rüzgar gücü yoğunluğu
+
+Rüzgâr Enerjisi Yoğunluğu (WPD), herhangi bir yerde mevcut olan rüzgar enerjisinin niceliksel bir ölçüsüdür. Bir türbinin taranan alanının metrekaresi başına elde edilen ortalama yıllık güçtür ve yerden farklı yükseklikler için hesaplanır. Rüzgâr gücü yoğunluğunun hesaplanması, rüzgar hızı ve hava yoğunluğunun etkisini içerir.
+
+Rüzgar türbinleri, A'dan C'ye rüzgarın türbülans yoğunluğuna atıfta bulunularak, tasarlandıkları rüzgar hızına göre sınıf I'den sınıf III'e kadar sınıflandırılır.
+
 **Maddenin ana başlıkları:** Tarihçe · Rüzgar gücü yoğunluğu · Verimlilik · Türler · Uçan rüzgâr türbini · Tasarım ve yapım · Küçük rüzgâr türbinleri · Rüzgâr gücünün hesaplanması
 
 **Komşu kavramlar:**
@@ -73,6 +87,18 @@ Solar panels are usually arranged in groups called arrays forming part of a comp
 Solar panels use sunlight as a renewable and clean source of energy production, reducing greenhouse gas emissions as compared to hydrocarbon-sourced energy. Solar panels are widely used for residential, commercial, and industrial, and space power production.
 
 Solar panel power production depends on the availability and intensity of sunlight and a clean surface to allow the sun to penetrate. Solar panels in a PV system can be combined with batteries to store energy for power production at night when sunlight is unavailable or during times of low intensity sunlight..
+
+### 🔎 History
+
+Falling costs are considered one of the biggest factors in the rapid growth of renewable energy. The decreasing cost of solar panels is driving an increase in solar energy use in the Global South countries, which many rely on expensive fossil fuel imports. Many homes and businesses are switching to solar energy to save money Adjusting for inflation, it cost \$96 per watt for a solar panels in the mid-1970s. Automated process improvements allowing for a very large boost in production have brought that figure down more than 99%, to 30¢ per watt in 2018and as low as 20¢ per watt in 2020. Between 2010 (solar and wind made up 1.7% of global electricity generation) and 2021 (where they made up 8.7%) alone, cost declines accelerated as the cost of solar photovoltaic electricity fell 85%.
+
+### 🔎 Solar cell Technology
+
+Most solar modules are currently produced from crystalline silicon (c-Si) solar cells made of polycrystalline or monocrystalline silicon. In 2021, crystalline silicon accounted for 95% of worldwide PV production, while the rest of the overall market is made up of thin-film technologies using cadmium telluride (CdTe), copper indium gallium selenide, and amorphous silicon (a-Si).
+
+Bifacial cells produce energy on both sides which increases the total output of the module, this boost depends on the reflectivity of the surroundings and benefits from raised constructions since more light can reach the rear side.
+
+High-cost, high-efficiency, and close-packed rectangular multi-junction solar cells are usually used in solar panels on spacecraft, as they offer the highest ratio of generated power per kilogram lifted into space.
 
 **Maddenin ana başlıkları:** History · Solar cell Technology · Construction and interconnection theory · Efficiency · Performance and degradation · Mounting and tracking · Maintenance · Waste and recycling
 
@@ -120,6 +146,14 @@ Enerji santralları yakıt kaynaklarına erişim olan yerlerde, baraj bölgeleri
 
 İkincil(indirici) merkeze ulaşan elektrik enerjisi, iletim hattı gerilim seviyelerinden dağıtım gerilimi seviyesine indirilir. İndirici merkez çıkışında elektrik enerjisi dağıtım şebekesine aktarılır. Son olarak da servis merkezine ulaşan elektrik enerjisi dağıtım gerilimi seviyesinden gereksinim duyulan servis gerilim(ler)ine indirilir.
 
+### 🔎 Şebeke
+
+Şebeke terimi genel olarak bütünleşik bir ağ anlamında kullanılır ve belirli bir fiziksel nitelik ya da ölçeği ifade etmez. Tüm bir kıtanın elektrik ağını ifade edebileceği gibi bir sistem operatörüne ait iletim ağını ya da yerel bir dağıtım ağını da ifade edebilir.
+
+### 🔎 Tarihçe
+
+Sanayi Devrimi ile birlikte öncelikle birbirinden tecrit edilmiş ve belirli bir coğrafi alanı kapsayacak şekilde kurulan elektrik şebekeleri, zaman içinde genişleyerek pek çok alanı kapsayan bütünleşik ağlara dönüşmüştür. Önceleri tüm enerji üretimi talep merkezleri yakınında yapılmaktaydı. 19. yüzyıl başlarında elektrik enerjisi, buhar, hidrolik güç, ısı enerjisi, ışık ve en önemlisi doğalgaz ile rekabet edebilecek yenilikçi bir buluş haline gelmişti. Bu dönemde doğal gazın üretim ve dağıtımı çağdaş enerji endüstrisinin başlıca unsuruydu. Gaz üretimi öncelikle kullanıcının mülkiyetinde olarak başlamış, daha sonra büyük ölçekli gaz üretim tesisleri kurulmuştur. Konutlardaki enerji tüketimi ağırlıklı olarak gaza dayalı olduğundan, Amerika Birleşik Devletleri'nde hemen her kent belediyesinin bir gaz dağıtım sistemi mevcuttu.
+
 **Maddenin ana başlıkları:** Şebeke · Tarihçe · Özellikler · Yaşlanan altyapı · Modern eğilimler · Geleceğin eğilimleri · Akıllı şebekelerin ortaya çıkması
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Elektrik_%C5%9Febekesi) · CC BY-SA 4.0 — Görsel: United States Department of Energy, SVG version by User:J JMesserly · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Electricity_grid_simple-_North_America.svg)*
@@ -150,4 +184,5 @@ Enerji santralları yakıt kaynaklarına erişim olan yerlerde, baraj bölgeleri
 - [Lisansüstü ve Akademik Kariyer — Enerji Sistemleri Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Enerji Sistemleri Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

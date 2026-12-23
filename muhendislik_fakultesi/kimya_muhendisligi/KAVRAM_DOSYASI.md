@@ -2,7 +2,7 @@
 
 # 🧩 Kimya Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,14 @@ Kimya mühendisliği, kimya, matematik, fizik, biyoloji, mikrobiyoloji, biyokimy
 Kimya mühendisleri, güvenlik ve tehlike değerlendirmeleri, işletme talimatları, yapım tanımlamaları, proses tasarımı ve analizi, ünite operasyonları, modelleme, kontrol mühendisliği, kimyasal reaksiyon mühendisliği, nükleer mühendislik ve biyomühendislik gibi tesis tasarım ve işletmesinin birçok alanında yer almaktadır.
 
 Kimya mühendisleri genellikle "kimya mühendisliği" veya "proses mühendisliği" alanında diploma sahibidir. Kimya mühendisleri uzmanlık sertifikaları alabilir ve profesyonel kuruluşların akredite edilmiş üyeleri olabilirler. Bu kurumlar arasında Kimya Mühendisleri Enstitüsü (IChemE), Amerikan Kimya Mühendisleri Enstitüsü (AIChE) gibi birçok kurum bulunmaktadır. Kimya mühendisliği diploması, diğer tüm mühendislik disiplinleriyle çeşitli kapsamlarda doğrudan bağlantılıdır.
+
+### 🔎 Kelime kökeni
+
+1996 tarihli bir British Journal for the History of Science makalesi, 1839 yılında sülfürik asitin üretimi ile alakalı olarak kimya mühendisliği teriminden bahsetmesi dolayısıyla James F. Donnelly'ye atıfta bulunur. Ancak yine aynı makalede, kimya mühendisliği teriminin ilk olarak bir İngiliz danışman olan George E. Davis tarafından bulunduğu bahsedilmektedir. Davis aynı zamanda bir Kimya Mühendisliği Derneği kurmaya çalışmıştı ancak bunun yerine derneğin ismi Kimya Endüstrisi Derneği olmuştu, kendisi de derneğin ilk sekreteriydi. The History of Science in United States: An Encyclopedia, kimya mühendisliği teriminin ilk kullanımını 1890'lara tarihler. Kimya endüstrisinde mekanik ekipmanların kullanımı olarak tanımlanan "kimya mühendisliği", 1850'den sonra İngiltere'de yaygın olarak kullanılan kelimelerden biri haline geldi.
+
+### 🔎 Tarihçe
+
+Kimya mühendisliği, günümüzde bu disiplinin temel bir kavramı olan ünite operasyonlarının gelişmesiyle ortaya çıkmıştır. Yazarların çoğu, Davis'in ünite operasyonları kavramını esasen kendisi geliştirmemiş olsa da, icat ettiğini kabul eder. Davis, kimya mühendisliği konusunda en eskilerden biri olarak kabul edilen Manchester Teknik Okulu'nda (daha sonra Manchester Üniversitesi'nin bir parçası haline gelecekti) 1887'de ünite operasyonları üzerine bir dizi ders verdi. Davis'in derslerinden üç yıl önceyse, Henry Edward Armstrong, City and Guilds of London Institute'te kimya mühendisliği alanında lisans dersi verdi. Armstrong'un kursu başarısız olmuştu, çünkü mezunları işverenlerin ilgisini çeker nitelikte değildi. Zamanın işverenleri, kimyagerleri ve makine mühendislerini işe almayı tercih ediyorlardı.
 
 **Maddenin ana başlıkları:** Kelime kökeni · Tarihçe · Kavramlar · Uygulamalar ve pratik · Kuruluşlar
 
@@ -92,6 +100,16 @@ Damıtmanın gerçekleştirilebilmesi için temel şart, denge durumuna erişmi�
 
 Damıtma, özellikle organik bileşiklerin saflaştırılması ve ayrılmasında en çok kullanılan yöntemlerden biridir. Kaynama noktasında bulunan bir sıvıya daha fazla ısı verilirse sıvının sıcaklığı artmaz, verilen ısı sıvının buhar haline dönüşmesini sağlar. Sıcaklık, sıvının tamamen buhar halinde uzaklaşmasına kadar sabit kalır. Bu yöntemle buhar basınçları farklı olan sıvılar birbirinden ayrılabilir.
 
+### 🔎 Türleri
+
+Normal damıtma: Kaynama sıcaklığına yakın sıcaklıklarda bozunmayan maddelere uygulanır.
+
+Fraksiyonlu damıtma: Kaynama noktaları birbirine yakın maddelerin ayrılmasında kullanılır.
+
+Su buharı damıtması: Suda çözünmeyen ve miktarı az olan maddeleri uçucu olmayan karışımlardan ayırmak için özellikle madde 100 °C'nin üzerinde kaynıyorsa ve kaynama noktasına yakın sıcaklıklarda bozunuyorsa su buharı destilasyonu kullanılır. Kaynama sıcaklıklarının altında bozunabilen maddeler için de kullanılır.
+
+Kuru damıtma: Katı maddelerin ısı etkisiyle parçalanıp damıtılabilir maddeler vermesi ve bunların damıtılması esasına dayanır. En büyük sakıncası katı maddelerin ısıyı iyi iletmemesi ve parçalanma sonucu istenmeyen ürünlerin de oluşmasıdır. Çalışma şekli normal damıtma olduğu gibidir. Ayırma ve saflaştırmadan çok sentez tekniği (örneğin keton sentezi) olarak önem taşır.
+
 **Maddenin ana başlıkları:** Türleri
 
 **Komşu kavramlar:**
@@ -113,6 +131,26 @@ Damıtma, özellikle organik bileşiklerin saflaştırılması ve ayrılmasında
 Kimyasal reaktörler bir kimyasal reaksiyonun gerçekleştirildiği proses ekipmanlarıdır. Kimya mühendisliğinde proses tasarımı ve analizinde sık kullanılan klasik bir ünite prosesidir. Bir kimyasal reaktörün tasarımı, kimya mühendisliğinin birden fazla unsurunun kullanılmasını gerektirir. Reaktörler proseste ham maddelerin ürünlere dönüştüğü oldukça temel bir ekipman olduğundan proses tasarımı açısından büyük önem arz eder. Kimya mühendisleri bir reaksiyonun net bugünkü değerini en üst düzeye çıkarmak için reaktörler tasarlar. Tasarımcılar satın alma ve işletme maliyetini en düşük seviyelerde tutarken bir yandan da üretilen ürün miktarını en yüksek seviyede tutmak için reaksiyonun ürünler yönünde mümkün olan en yüksek verimle devamlılığını sağlarlar. Enerji girişi, enerji çıkışı, ham madde maliyetleri, işçilik vb. işletme giderlerine örnek olarak verilebilir. Isıtma, soğutma, basıncı artırmak için pompalama, sürtünmeden kaynaklı basınç düşüşü ve çöktürme gibi durumlar da enerji değişimlerine birer örnektir.
 
 Kimyasal reaktörlerin tasarımı ve reaksiyon kinetiğinin incelenmesi, üretim süreçleri için önemli bir konudur. Kimyasal reaksiyon mühendisliği, kimyasal reaktörlerin tasarımı ve özellikle de kimyasal kinetiğin endüstriyel sistemlere uygulanmasıyla ilgilenen bir kimya mühendisliği dalıdır.
+
+### 🔎 Genel bakış
+
+En sık kullanılan temel kimyasal reaktör çeşitleri tank ve boru (laminer akışlı ve piston akışlı reaktörler) tipi reaktörlerdir.
+
+İki çeşit de hem sürekli hem de kesikli reaktör olarak kullanılabilir ve bir veya birden fazla katı madde içerebilir (reaktanlar, katalizörler veya diğer inert maddeler). Ancak reaktanlar ve ürünler büyük çoğunlukla sıvı veya gaz hâldeki akışkanlardır. Sürekli proseslerde reaktörler genellikle yatışkın hâlde çalıştırılırken, kesikli proseslerde geçiş hâlinde çalıştırılmalıdırlar. Bir reaktör ilk kez çalıştırılacağı veya kapatılacağı zaman geçiş halindedir ve ana proses değişkenleri zamanla değişir.
+
+Çeşitli kimyasal reaktörlerin en önemli proses değişkenlerinin tahmin edilebilmesi için kullanılan üç idealleştirilmiş temel model vardır:
+
+Sürekli karıştırmalı tank reaktör modeli (CSTR),
+
+### 🔎 Başlıca reaktör çeşitleri
+
+Reaktörler birçok değişkene göre sınıflandırılabilirler. Reaktörlerin sınıflandırılmasında net ayrımlar bulunmadığından birkaç duruma göre çeşitlere ayrılabilirler.
+
+Kimyasal reaktörler çalışma prensiplerine göre sınıflandırıldığında üç ana gruba ayrılırlar. Bunlar kesikli, yarı kesikli ve sürekli reaktörlerdir.
+
+Kesikli reaktörler en temel reaktör çeşididir. Kesikli reaktörler genelde küçük ölçekli üretim faaliyetlerinde ve geliştirilmekte olan yeni proseslerin test edilmesinde kullanılmaktadır. Aynı zamanda pahalı ürünlerin üretiminde ve sürekli operasyona çevrilmesi zor olan proseslerde de kullanılırlar. Pigment, boyar madde, polimer üretimi; süt sanayisi, içecek endüstrisi ve ilaç endüstrisi kesikli reaktörün kullanıldığı alanlardan bazılarıdır.
+
+Kesikli reaktörler yatışkın olmayan hâlde çalışırlar. Reaksiyonun gerçekleştiği süre boyunca reaktöre herhangi bir ürün giriş çıkışı yoktur.
 
 **Maddenin ana başlıkları:** Genel bakış · Başlıca reaktör çeşitleri
 
@@ -154,4 +192,5 @@ Kimyasal reaktörlerin tasarımı ve reaksiyon kinetiğinin incelenmesi, üretim
 - [Lisansüstü ve Akademik Kariyer — Kimya Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Kimya Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

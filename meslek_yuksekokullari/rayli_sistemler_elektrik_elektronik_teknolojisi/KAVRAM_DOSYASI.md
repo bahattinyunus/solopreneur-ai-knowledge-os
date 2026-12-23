@@ -2,7 +2,7 @@
 
 # 🧩 Raylı Sistemler Elektrik Elektronik Teknolojisi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -48,6 +48,14 @@ Katener sistemleri, tasarım özellikleri, işletme hızı ve kullanım alanlar�
 
 Basit katener sistemi, temas telinin doğrudan taşıyıcı tel tarafından desteklendiği ve genellikle düşük hızlı demiryolu hatlarında kullanılan katener türüdür.
 
+### 🔎 Yapısı
+
+Katener sistemi; temas teli, taşıyıcı tel, askı elemanları, izolatörler, konsollar ve destek direklerinden oluşur. Taşıyıcı tel, temas telinin belirli bir yükseklik ve geometride tutulmasını sağlarken askı elemanları ise taşıyıcı tel ile temas teli arasındaki mekanik bağlantıyı sağlar. Elektrikli demiryolu araçları üzerindeki pantograf, temas teline temas ederek gerekli elektrik enerjisini alır.
+
+### 🔎 Çalışma prensibi
+
+Katener sistemi, elektrik enerjisinin havai temas hattı aracılığıyla demiryolu aracına iletilmesi esasına göre çalışır. Araç üzerindeki pantograf, temas teliyle sürekli temas hâlinde kalarak elektrik enerjisini alır ve cer sistemine iletir. Sistemin mekanik tasarımı, pantograf ile temas teli arasındaki sürekli temasın farklı işletme hızlarında korunmasını sağlayacak şekilde yapılır.
+
 **Maddenin ana başlıkları:** Yapısı · Çalışma prensibi · Kataner türleri · Rijit katener
 
 **Komşu kavramlar:**
@@ -69,6 +77,22 @@ Demiryolu elektrifikasyonu, trenlerin hareketini sağlamak için elektrik enerji
 Elektrik enerjisi tipik olarak büyük ve verimli santrallerde üretildikten sonra demiryolu ağına iletilir ve buradan da trenlere dağıtılır. Bazı demiryolları kendi elektrik üretim ve iletim hatlarına sahip olsa da, çoğu elektriği genel elektrik şirketlerinden satın alır. Demiryolu şirketi ise genellikle kendi elektrik dağıtım hatlarını, şalterlerini ve transformatörlerini kurar. Hareket halindeki trenlere elektrik, ray boyunca uzanan sürekli bir elektrik hattı aracılığıyla sağlanır. Bu genellikle iki temel yöntemle gerçekleşir: rayların üzerinde direkler veya tünel tavanlarına asılı duran ve trenin üzerindeki pantograf adı verilen bir düzenekle temas eden havai hat sistemi ya da ray seviyesine monte edilmiş ve trenin altındaki kayıcı bir akım alıcısıyla temas eden üçüncü ray sistemi. Çoğu zaman hem havai hat hem de üçüncü ray sistemlerinde trenin kullandığı raylar elektriğin geri dönüş yolu olarak işlev görürken, bazı sistemlerde bu amaç için ayrı bir dördüncü ray kullanılır.
 
 Dizel motorlu trenlere kıyaslandığında, elektrikli demiryolları önemli ölçüde daha yüksek enerji verimliliği, daha düşük emisyon seviyeleri ve daha ekonomik işletme maliyetleri sunar. Elektrikli lokomotifler genellikle dizel muadillerine göre daha sessiz, daha güçlü, daha hızlı tepki veren ve daha güvenilirdir.
+
+### 🔎 Tarihçe
+
+Demiryolu elektrifikasyonu, trenleri ve lokomotifleri dizel veya buhar yerine elektrikle çalıştırma fikrinin gelişimidir. Bu alandaki ilk adımlar 19. yüzyılın sonlarına doğru atıldı. Berlin, Londra ve New York gibi şehirlerde ilk elektrikli tramvayların ortaya çıkmasıyla bu süreç başladı. 1881'de Almanya'nın Berlin şehrindeki Gross-Lichterfelde Tramvayı, dünyadaki ilk kalıcı demiryolu elektrifikasyonu oldu. Havai hat elektrifikasyonunun başarılı bir şekilde ilk uygulaması ise 1887-1888 yıllarında Frank Sprague tarafından Richmond, Virginia'da gerçekleştirildi. Bu başarı, 1890'ların başlarına kadar yüzlerce şehir içi tramvay sisteminin elektriklenmesine öncülük etti. Ana hat demiryolunun ilk elektrifikasyonu ise 1895-96 yıllarında Amerika Birleşik Devletleri'ndeki Baltimore ve Ohio Demiryolu'nun Baltimore Belt Hattı'nda yapıldı.
+
+### 🔎 Sınıflandırılması
+
+Elektrikli demiryolu sistemleri temel olarak üç ana parametreye göre sınıflandırılır:
+
+Voltaj (Gerilim): Kullanılan elektrik enerjisinin potansiyel farkı.
+
+Akım Türü: Elektriğin akış yönünün sabit (Doğru Akım - DC) mi yoksa periyodik olarak değişen (Alternatif Akım - AC) mi olduğu. AC sistemlerde ayrıca frekans (saniyedeki değişim sayısı) da önemli bir parametredir.
+
+Temas Sistemi: Elektriğin hareket eden trene nasıl ulaştırıldığı. Bu genellikle havai hatlar (katener sistemleri), üçüncü ray, dördüncü ray veya yer seviyesinden güç beslemesi şeklinde olabilir.
+
+Bir elektrifikasyon sisteminin seçimi, enerji tedarikinin maliyeti, bakım giderleri ve ilk yatırım maliyetlerinin, yük ve yolcu taşımacılığından elde edilen gelire kıyasla ekonomik olup olmamasına dayanır. Şehir içi ve şehirlerarası bölgeler için farklı sistemler kullanılabilir.
 
 **Maddenin ana başlıkları:** Tarihçe · Sınıflandırılması · Doğru akım · Alternatif akım · Karşılaştırma
 
@@ -141,4 +165,5 @@ Demiryolu sinyalizasyonu, demiryolu hattının yanında, makinistlere ilerideki 
 - [Lisansüstü ve Akademik Kariyer — Raylı Sistemler Elektrik Elektronik Teknolojisi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Raylı Sistemler Elektrik Elektronik Teknolojisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

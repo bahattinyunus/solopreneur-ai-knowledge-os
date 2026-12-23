@@ -2,7 +2,7 @@
 
 # 🧩 Biyokimya Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -48,6 +48,18 @@ On the basis of mode of operation, a bioreactor may be classified as batch, fed 
 
 Organisms or biochemically active substances growing in bioreactors may be submerged in liquid medium or may be anchored to the surface of a solid medium. Submerged cultures may be suspended or immobilized. Suspension bioreactors may support a wider variety of organisms, since special attachment surfaces are not needed, and can operate at a much larger scale than immobilized cultures. However, in a continuously operated process the organisms will be removed from the reactor with the effluent. Immobilization is a general term describing a wide variety of methods for cell or particle attachment or entrapment. It can be applied to basically all types of
 
+### 🔎 Design
+
+Bioreactor design is a relatively complex engineering task, which is studied in the discipline of biochemical/bioprocess engineering. Under optimum conditions, the microorganisms or cells are able to perform their desired function with limited production of impurities. The environmental conditions inside the bioreactor, such as temperature, nutrient concentrations, pH, and dissolved gases (especially oxygen for aerobic fermentations) affect the growth and productivity of the organisms. The temperature of the fermentation medium is maintained by a cooling jacket, coils, or both. Particularly exothermic fermentations may require the use of external heat exchangers. Nutrients may be continuously added to the fermenter, as in a fed-batch system, or may be charged into the reactor at the beginning of fermentation.
+
+### 🔎 Types
+
+A photobioreactor (PBR) is a bioreactor which incorporates some type of light source (that may be natural sunlight or artificial illumination). Virtually any translucent container could be called a PBR, however the term is more commonly used to define a closed system, as opposed to an open storage tank or pond.
+
+Photobioreactors are used to grow small phototrophic organisms such as cyanobacteria, algae, or moss plants. These organisms use light through photosynthesis as their energy source and do not require sugars or lipids as energy
+
+source. Consequently, risk of contamination with other organisms like bacteria or fungi is lower in photobioreactors when compared to bioreactors for heterotroph organisms.
+
 **Maddenin ana başlıkları:** Design · Types · Modelling
 
 **Komşu kavramlar:**
@@ -73,6 +85,18 @@ Her katalizör gibi enzimler de bir tepkimenin aktivasyon enerjisini (Ea veya Δ
 Enzimlerin büyük çoğunluğu protein olmakla beraber, ribozim adlı bazı RNA molekülleri de tepkimeleri katalizler, bunun en iyi bilinen örneği ribozomu oluşturan bazı RNA'lardır.
 
 Enzimlerin etkinliği başka moleküller tarafından etkilenebilir. İnhibitörler enzim aktivitesini azaltan moleküllerdir, aktivatörler ise enzim aktivitesi artıran moleküllerdir. Etkinlik ayrıca sıcaklık, kimyasal ortam (örneğin pH) ve substrat konsantrasyonu tarafından etkilenir. Bazı enzimler endüstriyel amaçla kullanılırlar, örneğin antibiyotik sentezinde.
+
+### 🔎 Etimoloji ve tarih
+
+1700'lerin sonlarında mide salgıları tarafından etin sindirildiği, tükürük ve bazı bitki özütlerinin nişastayı şekerlere dönüştürdüğü biliniyordu. Ancak, bunun hangi mekanizmayla olduğu bilinmiyordu.
+
+19. yüzyılda, Louis Pasteur, maya tarafından şekerin alkole dönüşmesini (fermantasyonu) araştırırken, fermantasyonun maya hücrelerinde bulunan bir canlı güç tarafından meydana geldiği sonucuna vardı. "Ferment" diye adlandırdığı bu etmenler sadece canlılarda işlev gördüğü düşünülüyordu. Pasteur, "alkol fermantasyonu yaşam ve maya hücrelerinin organizasyonu ile bağıntılıdır, hücrelerin ölüm ve çürümesiyle değil" diye yazmıştır.
+
+1878'de Alman fizyolog Wilhelm Kühne (1837-1900) ilk defa wikt:enzim terimini kullandı; sözcük Yunanca ἔνζυμον'den ("maya içinde") türetilmişti, söz konusu süreci betimlemek için.
+
+### 🔎 Adlandırma ve terminoloji
+
+Bir enzimin adı çoklukla substratı veya katalizlediği reaksiyonun adından türetilir, sözcüğün sonuna -az eki getirilerek. Bunun örnekleri laktaz, alkol dehidrojenaz ve DNA polimerazdır. Bu adlandırma yöntemi ile, aynı tepkimeyi katalizleyen farklı enzimler aynı temel ada sahip olabilir, bunlara izoenzim denir. İzoenzimlerin amino asit dizileri birbirinden farklı olur ve optimal pH'leri, kinetik özellikleri ve immünolojik özellikleri ile ayırt edilebilirler. Ayrıca, yapay şartlar altında bir enzimin katalizlediği tepkime, fizyolojik şartlarda katalizlediğiyle aynı olmayabilir. Bu yüzden bazen aynı enzimin iki farklı adla tanımlandığı olur. Örneğin, endüstride glukozu fruktoz tatlandırıcısına dönüştürmek için kullanılan glukoz izomeraz, hücre ortamında (in vivo) ksiloz izomeraz olarak adlandırılır.
 
 **Maddenin ana başlıkları:** Etimoloji ve tarih · Adlandırma ve terminoloji · Yapılar ve mekanizmalar · Kofaktörler ve koenzimler · Termodinamik · Kinetik · İnhibisyon · Biyolojik işlev
 
@@ -101,6 +125,28 @@ Fermantasyonda glukoz (veya başka bir bileşik) hidrojenlerini teker teker kayb
 Fermantasyonun son adımı (pirüvatın fermantasyon ürünlerine dönüşmesi) enerji üretmese dahi, bu süreç anaerobik bir hücre için önemlidir çünkü glikozun pirüvata dönüşmesi sırasında harcanan nikotinamit adenin dinükleotit'in (NAD+) yenilenmesini sağlar; glikolizin devamı için bu gereklidir. Örneğin alkol fermantasyonunda pirüvattan oluşan asetaldehit, NADH + H+ tarafından etanola dönüşür, bu da hücreden dışarı atılır.
 
 Mikroorganizmalarda, fermantasyon, organik besinlerin anaerobik olarak bozunmasıyla adenosin trifosfat üretmenin birincil yoludur. İnsanlar, Neolitik çağdan beri yiyecek ve içecek üretmek için fermantasyonu kullandılar. Fermantasyon, turşu yapımı, yoğurt yapımı gibi süreçlerle gıdaları muhafaza etmek ve ayrıca şarap ve bira gibi alkollü içecekler üretmek için kullanılır. Fermantasyon, insanlar da dahil olmak üzere tüm hayvanların mide-bağırsak sistemlerinde de gerçekleşir.
+
+### 🔎 Fermantasyonun Biyokimyası
+
+Fermantasyon reaksiyonları, ilgili yakıt molekülüne ve son ürüne göre değişir. Aşağıdaki kimyasal denklemde şeker glikozdur.
+
+C6H12O6 → 2C2H5OH + 2CO2 + 2 ATP (Elde edilen enerji: 118 kJ mol−1)
+
+Denklem sözlü olarak aşağıdaki gibi yazılabilir:
+
+Şeker (glikoz, fruktoz veya sükroz) → Alkol (etanol) + Karbon Dioksit + Enerji (ATP)
+
+En katı anlamıyla fermantasyon, glikoz gibi bir besin molekülünün net oksidasyon olmadan anaerobik metabolik parçalanmasıdır. Fermantasyon, bir moleküldeki tüm mevcut enerjiyi serbest bırakmaz; sadece glikolizin (glikoz başına iki ATP veren bir süreç) indirgenmiş koenzimleri yenileyerek devam etmesine izin verir.
+
+Fermantasyon ürünleri kimyasal enerji içerir, (yani tamamen oksitlenmezler), ancak oksijen (veya diğer daha yüksek oranda oksitlenmiş elektron alıcıları) kullanılmadan daha fazla metabolize edilemeyecekleri için atık ürünler olarak kabul edilirler.
+
+### 🔎 Türleri
+
+Glikoz fermantasyonu sırasında pirüvat çeşitli bileşiklere dönüşür:
+
+Alkol Fermantasyonu: Bilinen başka bir fermantasyon işlemi, etanol üreten alkol fermantasyonudur. Birinci reaksiyonda piruvat dekarboksilaz enzimi piruvattan bir karboksil grubu çıkarır, iki karbonlu asetaldehit molekülü üretirken CO2 gazı açığa çıkar. Alkol dehidrojenaz enzimi tarafından katalize edilen ikinci reaksiyon, NADH'den asetaldehite bir elektronu transfer eder, etanol ve NAD+ üretir. Saccharomyces cerevisiae tarafından piruvat'ın etanol fermantasyonu alkollü içeceklerin yapımında kullanılır ve CO2 salımı nedeniyle ekmeklik ürünlerin kabarmasını sağlar. Gıda endüstrisinin dışında, bitki ürünlerinin etanol fermantasyonu biyoyakıt üretimi için de önemlidir.
+
+Laktik Asit Fermentasyonu:Laktik asit bakterileri, sağlıklı gıdaların korunmasında ve üretilmesinde önemli bir rol oynar.
 
 **Maddenin ana başlıkları:** Fermantasyonun Biyokimyası · Türleri · Fermantasyon Teknolojisinde Kullanılan Mikroorganizmalar · Fermantasyon Teknolojisinin Çalışma Alanları · Endüstriyel Fermantasyon Yöntemleri · Tarihçe
 
@@ -133,6 +179,18 @@ Hareket halindeki bileşikler durağan katı bir evre yüzeyine bağlanır (bağ
 Kimyasal ve fiziksel özellikleri birbirine çok yakın olan bileşiklerden oluşan karışımları damıtma ve ayrımsal kristallendirme ile birbirinden ayırmak zor olabilir. Bu tür maddeler için çeşitli kromatografi yöntemleri kullanılarak başarılı ayrımlar yapılabilir.
 
 Kromatografi, bir karışımın gözenekli bir ortamda, hareketli bir çözücü etkisiyle, karışım bileşenlerinin farklı harkeketleri sonucu birbirinden ayrılması olgusuna dayanır. Hareket eden faza hareketli faz, bahsedilen gözenekli ortama ise adsorban veya sabit faz denir.
+
+### 🔎 Kromatografi türleri
+
+Adsorpsiyon Kromatografisi (Moleküllerin katı bir yüzeye yapışması, tek molekül tabakasından oluşan bir yüzey tabakasının oluşması)
+
+Sıvı - Katı: Kolon ve İnce Tabaka Kromatografisi
+
+Sıvı - Sıvı: Kolon ve Kâğıt Kromatografisi
+
+Gaz - Sıvı: Kolon ve Gaz Kromatografisi (GLC)
+
+Jel Filtrasyon (Moleküler eleme) Kromatografisi
 
 **Maddenin ana başlıkları:** Kromatografi türleri
 
@@ -173,4 +231,5 @@ Kromatografi, bir karışımın gözenekli bir ortamda, hareketli bir çözücü
 - [Lisansüstü ve Akademik Kariyer — Biyokimya Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Biyokimya Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

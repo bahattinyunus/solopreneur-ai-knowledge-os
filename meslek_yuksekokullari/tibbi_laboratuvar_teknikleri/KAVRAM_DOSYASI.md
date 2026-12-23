@@ -2,7 +2,7 @@
 
 # 🧩 Tıbbi Laboratuvar Teknikleri — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -84,6 +84,20 @@ Nitekim dünyanın güneş etrafında döndüğünü açıkladığı için, engi
 
 Genel olarak mikroskop iki büyük kısma ayrılarak incelenir: mekanik kısım ve optik kısım.
 
+### 🔎 Stereoskopik mikroskoplar
+
+Cisimlerin üç boyutlu görüntülerini temin etmek maksadıyla stereoskopik mikroskoplar yapılmıştır. İki mikroskop optik sisteminin bir dürbün şeklinde bir sehpa üstüne montesinden ibarettir. Bu mikroskoplar biyoloji laboratuvarları için elverişlidir. Objeyi inceleyebilme ve diseksiyon yapma imkânı verebilen, iki gözle bakılarak üç boyutlu görüntü sağlanan mikroskoplardır. Bir Carl-Zeiss stereomikroskopta bulunan x6,3 büyütmeli objektif ve x10 büyütmeli oküler ile örneği 63 kez büyüterek dıştan, total olarak incelemek mümkündür.
+
+Döner bir tabla ile iki nicol prizma veya iki polarıcı çuhayla donatılmış bir optik mikroskoptur. Tablanın altına yerleştirilen polarıcı nicol, cismin üzerine polarılmış ışık gönderir; analizleyici nicol ise, objektifin biraz üzerine yerleştirilmiştir.
+
+### 🔎 İnterferens mikroskobu
+
+Faz kontras mikroskobunun iyi bir versiyonudur. Aralarında bulunan tek fark ışık demetinin kullanımdan kaynaklanır. Bir ışık demeti örnekten geçerken diğeri ise ışıktan geçemeyen ışık demetidir, değişik bölgelerin farklı yoğunlukları sayesinde kırılma indisleri ile farklılıkları ortaya koyar ve renkli bir görüntü oluşumunu sağlar. Diferansiyel İnterferens mikroskop: Hücre yüzeyinin daha iyi gösterilmesini sağlar ve benzer bir mikroskoptur.
+
+Maden parçaları ışığı geçirmediği için mikroskoba kuvvetli bir ışık kaynağı ilave edilmiştir. Kaynaktan gelen ışık incelenecek cisme çarptırılarak objektife yansıyan ışıklardan inceleme yapılır.
+
+Elektron mikroskobu genel olarak cisimden saçılan elektronların görüntülenmesi üzerine kuruludur. Maddeyle etkileşen elektronların dalgaboyu bu görüntülemenin nanometre boyutlarında yapılmasına olanak sağlar.
+
 **Maddenin ana başlıkları:** Stereoskopik mikroskoplar · İnterferens mikroskobu · Mikroskobun kullanım talimatları[5] · Mikroskobun mekanik parçaları · Mikroskop resimleri galerisi
 
 **Komşu kavramlar:**
@@ -107,6 +121,16 @@ Petri kabı veya kültür kabı, biyologların kültür hücreleri ya da küçü
 Modern Petri kaplarının üst bölümünde genellikle ufak çıkıntılı halkalar vardır. Böylece üst üste konulan Petri kaplarının arasından birisinin, aradan çıkartılması kolaylaşır. Daha düzenli saklama için, birden fazla Petri kabı tek bir plastik kap içerisine yerleştirilebilir.
 
 Petri kapları içerisine genellikle kültür bakterileri koyulur.
+
+### 🔎 Mikrobiyoloji
+
+Petri kapları mikrobiyoloji çalışmalarında genellikle agar plakaları yapmak için kullanılır. Sıcak sıvı içeren agar kabı kısmen besin maddeleri, kan, tuzlar, karbohidratlar, indikatörler, boyalar, amino asitler ve antibiyotikler gibi belirli maddelerin karışımını içeren içerik ile doldurulur. Daha sonra agar soğur ve katılaşır ve plaka aşılama olarak bilinen sürece uygun hale gelir. Virüs veya faj kültürleri için, iki aşamalı bir aşılama gereklidir. Bakteriler ilk ana viral inokülümü sağlamak üzere yetiştirilmektedir.
+
+Petri kaplarındaki agar, havadaki partiküllerin dibe çökerek kültürlenmiş mikroplara bulaşma riskini azaltmak ve kültür ortamını bozan su yoğuşmasını önlemek amacıyla baş aşağıya döndürülerek inkübe edilir.
+
+### 🔎 Diğer kullanım alanları
+
+Petri kapları aynı zamanda sıvı bir ortamda veya katı agar kullanılarak, ökaryotik hücre kültürü için de kullanılabilir. Boş Petri kapları bitki çimlenmesi, küçük hayvan davranışlarının incelenmesi ya da bu tür örnekleri fırında kurutma, taşıma veya depolama gibi çeşitli amaçlarla kullanılmaktadır. Petri kapları şeffaf ve düz olduğu için özellikle sıvılı ortamları mikroskop altında incelemek amacıyla kullanılabilir.
 
 **Maddenin ana başlıkları:** Mikrobiyoloji · Diğer kullanım alanları
 
@@ -147,4 +171,5 @@ Petri kapları içerisine genellikle kültür bakterileri koyulur.
 - [Lisansüstü ve Akademik Kariyer — Tıbbi Laboratuvar Teknikleri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Tıbbi Laboratuvar Teknikleri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

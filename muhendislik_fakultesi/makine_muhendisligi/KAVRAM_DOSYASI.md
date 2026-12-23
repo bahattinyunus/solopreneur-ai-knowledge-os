@@ -2,7 +2,7 @@
 
 # 🧩 Makine Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -50,6 +50,24 @@ Makine mühendisliği, makinelerin tasarımını, üretimini ve işletimini içe
 
 Makine mühendisliği, 18. yüzyılda Avrupa'da Sanayi Devrimi sırasında bir alan olarak ortaya çıktı; ancak gelişimi dünyada birkaç bin yıl öncesine kadar izlenebilir. 19. yüzyılda fizik alanındaki gelişmeler makine mühendisliği bilimlerinin gelişmesine yol açtı. Alan, gelişmeleri dahil etmek için sürekli olarak gelişti; bugün makine mühendisleri kompozit malzemeler, mekatronik ve nanoteknoloji gibi alanlardaki gelişmeleri takip ediyor. Aynı zamanda havacılık ve uzay mühendisliği, metalurji mühendisliği, inşaat mühendisliği, elektrik mühendisliği, imalat mühendisliği, kimya mühendisliği, endüstri mühendisliği ile ve diğer mühendislik disiplinlerinde değişen miktarlarda örtüşür.
 
+### 🔎 Ana faaliyet alanları
+
+Mühendislik faaliyetlerinin en eskisi ve en geniş mühendislik alanı olan makine mühendisliği, makineler, enerji ve imalat yöntemleri ile ilgilenir. Makine mühendisleri takım tezgâhlarının yanı sıra endüstrinin tüm dalları için makineler ve donanımlar tasarlar ve imal ederler. Örneğin; türbinler, presler, hafriyat makineleri, gıda işleyiciler, iklimlendirme ve soğutma sistemleri, yapay kalpler ve uzuvlar, uçaklar, Dizel lokomotifler, otomobiller, kamyonlar, kitle ulaşım araçları için motorlar vb.
+
+Makine mühendisi çalıştığı kurumun yapısına göre, mekanik sistemlerin, gaz, buhar ve rüzgar tribünlerinin, kompresörlerin, nükleer reaktörlerin, içten yanmalı motorların, soğutma, ısıtma, havalandırma sistemlerinin tasarımını yapar, geliştirir. Bunu yaparken fayda ve maliyet faktörlerini göz önünde bulundurur.
+
+### 🔎 Eğitim
+
+Makine mühendisliği dereceleri dünyada çeşitli üniversitelerde verilir.
+
+Türkiye'de teknik üniversitelerin makine mühendisliği bölümünün 4 yıllık lisans dersleri başarıyla tamamlandığında makine mühendisi olunur. İyi mühendislik eğitimi veren üniversitelerin mühendislik bölümleri eğitim kalitelerini ABET, MÜDEK vb. kuruluşlara denetleterek akreditite olurlar.
+
+Alınan derslerin dışında atölyede imal usulleri gösterilip uygulamalı öğretilerek atölye stajı yapılır. Ayrıca ders yılı sonunda fabrikalarda imalat usulleri ve fabrika yönetimi stajları yapılır.
+
+Yunanistan'da program beş yıllık müfredata ve tamamlandığında B.Sc. yerine "Diploma" verilen "Diploma" Tezi şartına dayanır.
+
+Amerika Birleşik Devletleri'nde çoğu makine mühendisliği lisans programı, üniversiteler arasında benzer ders standartlarını sağlamak için ABET tarafından akredite edilmiştir.
+
 **Maddenin ana başlıkları:** Ana faaliyet alanları · Eğitim · Makine mühendisliği ders programı · Makine mühendisinin çalışma alanları · Görevler
 
 **Komşu kavramlar:**
@@ -74,6 +92,16 @@ Beraber çalışan iki veya daha fazla birbirine geçen dişlilere dişli takım
 
 Dişli çarkların bir avantajı, dişlerin kaymayı önlemesidir.
 
+### 🔎 Tarih
+
+Dişlilerin bilinen en eski örnekleri Çin'de bulunmuştur ve MÖ 4. yüzyıldan kalmadır. Bu örnek şu anda Çin'in Henan Bölgesi Luoyang Müzesi'nde sergilenmektedir. Avrupa'da bulunan en eski dişliler ise, astronomik konumları hesaplamaya yarayan Antikythera Düzeneği'nin içinde bulunmuştur. Üretim tarihinin MÖ 100 ila 150 yılları arasında olduğu tahmin edilmektedir. Dişliler MS 50 yılının Roma Mısırı'nda İskenderiyeli Heron'un çalışmalarında da görülmektedir fakat kökenleri MÖ 3. yüzyıldaki Ptolemaios Krallığı'ndaki İskenderiye Kütüphanesi'nin iç mekaniğine kadar izlenebilmektedir ve Yunan matematikçi Arşimet (MÖ 287-212) tarafından büyük ölçüde geliştirilmiştir.
+
+MS 6. yüzyılın başlarında Bizans İmparatorluğu'nda, ayın evrelerini, ayın günlerini ve Güneş ile Ay'ın astrolojik konumlarını gösteren karmaşık bir dişli takvim cihazı icat edilmiştir. Sonsuz dişli, Hindistan alt kıtasında 13-14.
+
+### 🔎 Avantaj ve Dezavantajları
+
+Dişlerin dişlilere kazandırdığı kesin oran, saatler gibi hassas makinelerde diğer tahriklere (örneğin, çekiş tahrikleri ve V kayışları) göre bir avantaj sağlar. Bu avantaj, hassas hız kontrolü gerektiren uygulamalarda önemlidir. Ayrıca, sürücü ve takipçinin yakın olduğu durumlarda dişliler, gerekli parça sayısının azaltılması açısından diğer tahriklere göre avantajlıdır. Ancak, dişlilerin üretiminin daha pahalı olması ve yağlama gereksinimlerinin saat başına daha yüksek bir işletme maliyeti getirebilmesi gibi dezavantajları bulunmaktadır. Bu nedenle, dişli tahrik sistemleri kullanılırken maliyet ve performans dengesi göz önünde bulundurulmalıdır.
+
 **Maddenin ana başlıkları:** Tarih · Avantaj ve Dezavantajları · Formülü
 
 **Komşu kavramlar:**
@@ -97,6 +125,14 @@ Buhar makinesi, buharın içinde var olan ısı enerjisini, mekanik enerjiye dö
 Bir buhar makinesi basınç altında buhar üretmek için suyu kaynatacak bir kazana ihtiyaç duyar. Herhangi bir ısı kaynağı kullanılabilir, fakat genelde odun, kömür veya petrol türevi yakıtların yakılmasından elde edilen ateş kullanılır.
 
 Çalışma prensibi olarak, ısı enerjisini alan su buharlaşarak genişler ve bir odacığa alınır, odacık soğutulduğunda sıvı hale geçen buhar vakum yaratır böylece mekanizmaların hareket alması ile mekanik enerjiye yani işe dönüşür.
+
+### 🔎 İlk örnek
+
+Bilinen ilk buhar makinesi diyebileceğimiz örnek Mısırlı mühendis Heron'nun birinci yüzyılda 50 yıllarına doğru Mısır İskenderiye'de uçları birbirlerine göre zıt yönleri gösteren iki eğik tüpün yerleştirildiği oyuk bir küreden yaptığı türbin'dir. Kürede su kaynatıldığında buhar borulardan dışarı çıkmakta günümüzde etki tepki kanunu dediğimiz şeyin sonucunda kürenin dönmesine yol açmakta idi. Hero buharlı bir türbin ya da motor icat etmesine rağmen toplumda bir etki yaratmadığından bunu motor aygıtının icadı olarak görülmemektedir
+
+### 🔎 Buhar gücünün ilk faydalı uygulaması
+
+Buhar gücünün Heron tarafından uygulamasından sonra 1679 yılında ilk faydalı uygulama Fransız fizikçi Denis Papin'den (1647-1712) geldi. İçinde suyun kaynadığı ve biriken buharın suyun kaynama noktasını yükselttiği sıkıca kapanan bir kapağı olan düdüklü tencere icat edilmişti. Papin'in dikkat ettiği şey daha yüksek ısıda kemikler yumuşuyor ve et daha çabuk pişiyordu. Tencereye buhar basıncının çok yükselmesine karşın bir de güvenlik vanası eklenmişti.
 
 **Maddenin ana başlıkları:** İlk örnek · Buhar gücünün ilk faydalı uygulaması · Buhar makineleri · Buhar makinesinin verimi · Buharlı ulaşım araçları · Buhar makinesi tipleri · Bağlantılar
 
@@ -125,6 +161,26 @@ Bu motorlara içten yanmalı motor adının verilmesinin sebebi, yanma olayını
 İçten yanmalı motorlarda yanma odasının motorun içine taşınmasıyla birlikte oldukça kompakt motorlar üretilebilmiştir ve otomobillerin oluşması sağlanmıştır.
 
 Bir enerji formunu (elektrik, kimyasal enerji, benzin, tiner, LPG vb.) mekanik enerjiye çeviren makineye "motor" denir.
+
+### 🔎 Sınıflandırma
+
+İçten yanmalı motorlar birkaç şekilde sınıflandırılır:
+
+Kıvılcım ateşlemeli motor (genellikle benzinli motor olarak bulunur)
+
+Genellikle değişken hatveli, kanalsız pervaneli Turboprop
+
+İtme kuvveti yerine mekanik tork üretmesi için optimize edilmiş gaz türbini, Turboşaft
+
+Ramjet, turbojet'e benzer ancak havayı sıkıştırmak için kompresör yerine araç hızını kullanılır.
+
+Scramjet, süpersonik yanma kullanan bir ramjet çeşidi.
+
+### 🔎 Pistonlu motorlar
+
+Pistonlu içten yanmalı motorun gövdesi, genellikle dökme demir (aşınmaya karşı direnci ve düşük maliyeti nedeniyle) veya alüminyum'dan yapılan motor bloku'dur. Alüminyum motor blokunda, silindir gömlekleri dökme demirden veya çelikten veya nikasil veya alusil gibi kaplamalardan yapılır. Motor bloku silindirleri içerir. Birden çok silindirli motorlarda genellikle ya 1 sıra (düz motor) veya 2 sıra (Boksör tipi motor veya V tipi motor) düzenlenir; Çağdaş motorlarda ara sıra 3 sıra (W tipi motor) kullanılır.
+
+Tek silindirli motorlar, motosikletlerde ve hafif makine motorlarında kullanılır. Silindirin dış tarafında soğutma sıvısı içeren pasajlar motor blokunun içine basınçlı dökümle dökülürken, bazı ağır hizmet motorlarında ise pasajlar sökülebilir ve değiştirilebilen silindir kovanı tipleridir.
 
 **Maddenin ana başlıkları:** Sınıflandırma · Pistonlu motorlar · Çalışma prensibi · Enerji verimi · Diğer bileşenler
 
@@ -166,4 +222,5 @@ Bir enerji formunu (elektrik, kimyasal enerji, benzin, tiner, LPG vb.) mekanik e
 - [Lisansüstü ve Akademik Kariyer — Makine Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Makine Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

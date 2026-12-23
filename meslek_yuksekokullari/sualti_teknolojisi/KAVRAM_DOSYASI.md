@@ -2,7 +2,7 @@
 
 # 🧩 Sualtı Teknolojisi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,18 @@ Dalgıçlık veya dalıcılık, su altında kalmak üzere suya dalma sporu. Bu s
 
 Ortam basıncında dalışta, dalgıç doğrudan çevredeki suyun basıncına maruz kalır. Ortam basıncında dalış yapanlar nefeslerini tutarak (serbest dalış) veya tüplü dalışta kullanılan solunum cihazlarını kullanarak ya da yüzeyden beslemeli dalış yaparak dalış yapabilirler. Doygunluk dalışı tekniği ise uzun süreli derin dalışlardan sonra dekompresyon hastalığı (DCS) riskini azaltır. Atmosferik dalış kıyafetleri (ADS), dalgıcı yüksek ortam basıncından izole etmek için kullanılabilir. Mürettebatlı denizaltılar, derinlik aralığını okyanusun tam derinliğine kadar genişletebilir ve uzaktan kumandalı veya robotik makineler insanlara yönelik riski azaltabilir.
 
+### 🔎 Tarihi
+
+İnsanlar çok eski çağlardan beri değişik aparatlar kullanarak su altında daha uzun süreler kalmayı denemiştir. MÖ 500 yıllarına ait resimlerde su altında, hayvan derilerinden yapılmış tulumlar içindeki havayı soluyarak avlanan Eski Yunan dalgıçlar betimlenmiştir. Özellikle Amerika'daki kolonilerden Avrupa'ya değerli eşyalar taşıyan gemilerin, korsanların ilgi odağı haline gelip birçok geminin batırılmasıyla, bu batan gemilerdeki yüklerin çıkartılması ihtiyacı insanoğlunu daha derine inmek ve orada daha uzun süre kalabilmek için yeni icatlar yapmaya itmiştir. Dalış Çanları'nın kullanılmaya başlanması bu yıllara dayanır. Bir sonraki gelişme yüzey destekli su altı soluma aparatlarıdır ki, Jules Verne'in Denizler Altında Yirmi Bin Fersah kitabı yayınlandığında bunlar 20 yıla yakın bir zamandır kullanılmaktaydı.
+
+### 🔎 Tüplü dalış donanımları
+
+Tüp; İçine yüksek basınçlı kompresörler vasıtası ile filtre edilerek soluduğumuz hava (%21 oksijen %78 azot %1 asal gazlar) nemi alınarak doldurulur, çelik ya da aluminyum'dan yapılır. Ortalama scuba dalışlar için kullanılan tüpler 350 bar olarak tasarlanmışlardır;fakat sağlıklı dalış gereği 200 bar doldurulur ve bu tüpler yılda bir kez dalış merkezi yetkilileri tarafından gözle her 5 yılda bir hidrostatikteste tabi tutulur. Testi geçen tüpler kullanımı devam ederken, geçemeyen tüpler imha edilir asla geri kullanılmaz veya iade edilmez.
+
+Regülatör; iki kademeden oluşur. Birinci kademe tüpten gelen sıkıştırılmış havanın ara basıncını alır. İkinci kademe ise tüpten gelen havayı ortam basıncına indirerek sağlıklı solunumu sağlar.
+
+Manometre; Regülatörün yüksek basınç çıkışlarından birine bağlıdır ve tüp içinde kalan havanın basıncını gösterir.
+
 **Maddenin ana başlıkları:** Tarihi · Nefes alma aygıtı olmadan dalış · Nefes alma aygıtlarını kapsayan dalışlar (SCUBA) · Tüplü dalış donanımları · Dalgıçlığın tehlikeleri · Dalış sporunun türleri (amaca göre) · Rekreasyonel dalışta eğitim seviyeleri · Rekreasyonel(Sportif) ve teknik dalgıç eğitim kuruluşları
 
 **Komşu kavramlar:**
@@ -65,6 +77,16 @@ Dünya'nın eski mesleklerinden biri olan sualtına dalma öncelerde batan gemil
 4- Satıhtan(Yüzeyden) destekli veya kasklı dalış, scuba dalışı
 
 Bugün bu yöntemlerin hepsi uygulanmaktadır.
+
+### 🔎 Tarihçe
+
+Askeri amaçlı dalışlar ise M.Ö. 1194 - 1195 yıllarında Truva savaşları sırasında başlamış olup ilk faaliyetler ise düşman gemilerinin halatlarını kesmek ya da gemilerin altında delikler açmaktan ibaretti. Romalılar zamanında ise dalgıçlara karşı gemiler halat yerine zincir kullanmaya başladılar. Tarihi kayıtlara göre Büyük İskender M.Ö. 332 yılında kuşattığı Tyre limanı (şimdiki Lübnan da) önündeki sualtı engellerini dalgıçlar kullanarak temizletmiş, hatta kendisinin de cam bir fanus içerisinde dalarak dalgıçları denetlemiştir. Bu çağda Doğu Akdeniz’de aktif sualtı arama kurtarma işleri bir düzene bağlanarak kanun kapsamına alındı. Derinlik ve risk faktörleri hesaplanarak ücret cetvelleri buna göre düzenlenmiştir. Yunan tarihçi Herodotos, Pers kralı Xerxes in batık bir defineyi çıkartması için esir dalgıç Scyllis’i kullandığından bahseder.
+
+### 🔎 Gerekli malzemeler
+
+Gerek nefes tutularak gerekse de aletli dalışta ile yapılan dalışlarda kullanılan en temel malzemeler maske, şnorkel ve palettir. Bu temel donanıma A B C adı verilir.
+
+Bu ekipmanların dışında sualtında hareket rahat hareket edebilmek ve keyifli bir dalış yapabilmek için suyun kaldırma kuvvetine karşı önlem almak gerekir. Dalıcılar dalış sırasında bir kemer yardımıyla ağırlık kullanarak dalışlarını gerçekleştirirler. Diğer malzemeler ise dalış elbisesi (ıslak-yarık kuru-kuru olmak üzere üç türdür) nefes kaynağı regülatör, hava göstergesi, derinlik göstergesi, navigasyon, BC ya da BCD (denge yeleği), pusula ve diğer elektronik aletlerdir.
 
 **Maddenin ana başlıkları:** Tarihçe · Gerekli malzemeler · Sualtında iletişim · Dalış hastalıkları
 
@@ -139,4 +161,5 @@ Dalgıç çanı suya battıkça kabın dışarıya uyguladığı hava basıncı 
 - [Lisansüstü ve Akademik Kariyer — Sualtı Teknolojisi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Sualtı Teknolojisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

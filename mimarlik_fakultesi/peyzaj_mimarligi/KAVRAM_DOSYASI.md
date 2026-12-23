@@ -2,7 +2,7 @@
 
 # 🧩 Peyzaj Mimarlığı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,30 @@ Peyzaj mimarlığı, doğal ve kültürel kaynakları ve fiziksel çevreyi insan
 Peyzaj mimarlığı doğası gereği bir Bilim, Teknoloji, Mühendislik ve Matematik disiplinidir. Peyzaj mimarları, doğal ve inşa edilmiş ortamın yöneticileri olarak, milyonlarca insanın yaşadığı, çalıştığı ve oynadığı alanların planlanması ve tasarımında düzenli olarak uygulamaktadır. Matematik, doğa bilimleri, mühendislik, bilgisayar ve bilgi bilimleri ile sosyal ve davranış bilimleri - psikoloji, ekonomi, sosyoloji ve siyaset bilimini içerir.
 
 Bugün, yeni milenyum eşiğinde, insanoğlunun doğal ortamı ve taşıma kapasitesiyle ilgili riskler ve ciddi sorunlar, gelecek yolunda belirleyici bir noktada duruyor. Peyzaj mimarlığı doğal çevrenin korunması yönünde şehir, kasaba ve köylerde insancıl yapılı bir çevrenin geliştirilmesi ve canlılığının sürdürülmesine katkıda bulunmak üzerine denir.(Arno Sighart Schmid - Leonberg, June 2000)
+
+### 🔎 Uluslararası Peyzaj Mimarlığı Federasyonu'na Göre Kapsayan Görevler
+
+Çokuluslu, ulusal, bölgesel, yerel düzeyde peyzaj planlama, tasarım ve yönetimi için yeni ya da geliştirilmiş kuramları, politikaları ve teorileri geliştirmek
+
+Ulusal, milli parklar ve diğer koruma ve rekreasyon alanları için yeni ya da geliştirilmiş teoriler ve yöntemlerin oluşturulmasıyla beraber bu alanlara ilişkin politika, plan, uygulama etki ve izleme yöntemlerinin geliştirilmesi
+
+Bahçeler, parklar, piknik alanları, kültürel ve/veya tarihi peyzajların onarımı, koruma ve yönetimi, restorasyonu, tasarımı ve planlanmanın üstlenilmesi; ve çevre bilincinin artırılması için yeni ya da geliştirilmiş teori ve kuramların oluşturulması,
+
+### 🔎 Proje ve Faaliyet alanları
+
+Peyzaj mimarlarıyla işbirliği içinde olan profesyonel görevlerin çeşitliliği çok kapsamlıdır. Ancak içerdiği bazı proje türlerinin örnekleri aşağıdaki gibidir:
+
+Planlama, form, ölçek ve yeni gelişmelerin konumlandırılması
+
+Kentsel donatı elemanlarının konstrüksiyonu, detaylandırılması, tasarımı ve projelendirilmesi(banklar, aydınlatma elemanları, çocuk oyun grupları, çatı örtüleri, gazebo, kameriye, plaj yapıları, türk bahçesi yapıları...gibi)
+
+Yağmur suyu yönetimi içinde yağmur bahçeleri, yeşil çatılar, yer altı suyu zenginleştirmesi ve sulak alan iyileştirilmesi
+
+Kamu kurumları bahçeleri ve kamu tesisleri için mekan ve kampüs tasarımı
+
+Parklar, botanik bahçeleri, arboretumlar, yeşil yollar ve doğa koruma
+
+Rekreasyon ve dinlenme tesisleri(çocuk oyun alanları, golf alanları, tema parklar ve spor tesisleri)
 
 **Maddenin ana başlıkları:** Uluslararası Peyzaj Mimarlığı Federasyonu'na Göre Kapsayan Görevler · Proje ve Faaliyet alanları · Peyzaj Planlama Hizmetleri · İlgili diğer meslekler · Peyzaj mimarlığı tarihi · Eğitim · Alt Disiplinleri · Peyzaj mimarlarının çalışma alanları
 
@@ -90,6 +114,18 @@ Central Park, New York şehrindeki Manhattan'ın Yukarı Batı Yakası ve Yukar�
 
 Manhattan'da büyük bir park oluşturulması ilk olarak 1840'larda önerildi ve 1853'te 778 dönümlük (315 hektar) bir park onaylandı. 1858'de peyzaj mimarları Frederick Law Olmsted ve Calvert Vaux, "Greensward Planı" ile park için bir tasarım yarışmasını kazandı. İnşaat 1857'de başladı; Seneca Köyü adlı çoğunluğu siyahi olan bir yerleşim yeri de dahil olmak üzere mevcut yapılar ve yerleşimler kamulaştırma yoluyla ele geçirildi ve yerle bir edildi. Parkın ilk alanları 1858'in sonlarında halka açıldı. Central Park'ın kuzey ucunda ek arazi 1859'da satın alındı ​​ve park 1876'da tamamlandı. 20. yüzyılın başlarındaki bir gerileme döneminden sonra, New York Şehri parklar komiseri Robert Moses, 1930'larda Central Park'ı temizlemek için bir program başlattı. 20.
 
+### 🔎 Tanım
+
+Central Park, 110. Cadde'de Central Park Kuzey, 59. Cadde'de Central Park Güney, 8. Bulvar'da Central Park Batı ve doğuda Beşinci Cadde ile sınırlıdır.
+
+Park, kuzeyde Harlem, güneyde Midtown Manhattan, batıda Upper West Side ve doğuda Upper East Side mahallelerine bitişiktir. Kuzeyden güneye 4.070 metre ve batıdan doğuya 860 metre ölçülerindedir.
+
+### 🔎 Tarihi
+
+New York şehrinin Manhattan ilçesinde bulunan hastalık saçan ve düzensiz alana sahip bir bataklık, şehir halkının nefes alabileceği, zaman geçirebileceği bir alana dönüştürülmek istenmiştir. Bunun için 1857 yılında Central Park komisyonu alan düzenleme yarışması yapmıştır. Frederick Law Olmsted ve ortağı Calvert Vaux bu yarışmaya katılmaya karar vermiş. Hazırladıkları proje 33 projeden birinci seçilmiştir. Olmsted mühendis olarak Central Park projesinin başına geçmiştir. Alanda yaşayan yaklaşık 1600 yoksul insan alanı boşaltmıştır.
+
+Barok tarzıyla (simetrik olmayan, doğala yakın) yapılan Central Park dünyadaki ilk peyzaj çalışmasıdır. Frederick Law Olmsted bu çalışmayla peyzaj mimarlığı ve peyzaj mimarı kavramlarını dünyaya tanıtmıştır. Bu nedenle peyzaj mimarlığının babası olarak kabul edilir.
+
 **Maddenin ana başlıkları:** Tanım · Tarihi · Doğal yaşam
 
 **Komşu kavramlar:**
@@ -115,6 +151,18 @@ The Gardens of Versailles (French: Jardins du château de Versailles [ʒaʁdɛ̃
 Administered by the Public Establishment of the Palace, Museum and National Estate of Versailles, an autonomous public entity operating under the aegis of the French Ministry of Culture, the gardens are now one of the most visited public sites in France, receiving more than six million visitors a year.
 
 In addition to the meticulous manicured lawns, parterres, and sculptures are the fountains, which are located throughout the garden. Dating from the time of Louis XIV and still using much of the same network of hydraulics as was used during the Ancien Régime, the fountains contribute to making the gardens of Versailles unique. On weekends from late spring to early autumn, the administration of the museum sponsors the Grandes Eaux – spectacles during which all the fountains in the gardens are in full play. Designed by André Le Nôtre, the Grand Canal is the masterpiece of the Gardens of Versailles.
+
+### 🔎 Louis XIII
+
+With Louis XIII's final purchase of lands from Jean-François de Gondi in 1632 and his assumption of the seigneurial role of Versailles in the 1630s, formal gardens were laid out west of the château. Records indicate that late in the decade Claude Mollet and Hilaire Masson designed the gardens, which remained relatively unchanged until the expansion ordered under Louis XIV in the 1660s. This early layout, which has survived in the so-called Du Bus plan of c. 1662, shows an established topography along which lines of the gardens evolved. This is evidenced in the clear definition of the main east–west and north–south axis that anchors the gardens' layout.
+
+### 🔎 Louis XIV
+
+In 1661, after the disgrace of the finance minister Nicolas Fouquet, who was accused by rivals of embezzling crown funds in order to build his luxurious château at Vaux-le-Vicomte, Louis XIV turned his attention to Versailles. With the aid of Fouquet's architect Louis Le Vau, painter Charles Le Brun, and landscape architect André Le Nôtre, Louis began an embellishment and expansion program at Versailles that would occupy his time and worries for the remainder of his reign.
+
+From this point forward, the expansion of the gardens of Versailles followed the expansions of the château. Accordingly, Louis XIV's building campaigns apply to the gardens as well. At every stage the prescribed tour was carefully managed, under the Sun King's directions.
+
+In 1662, minor modifications to the château were undertaken; however, greater attention was given to developing the gardens.
 
 **Maddenin ana başlıkları:** Planning diagram · Louis XIII · Louis XIV · Louis XV · Louis XVI · Revolution · Napoléon I · Restoration
 
@@ -156,4 +204,5 @@ In addition to the meticulous manicured lawns, parterres, and sculptures are the
 - [Lisansüstü ve Akademik Kariyer — Peyzaj Mimarlığı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Peyzaj Mimarlığı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Geleneksel Çin Tıbbi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -41,6 +41,16 @@ flowchart LR
 Geleneksel Çin Tıbbı (GÇT), (Klasik Çin Tıbbı veya Çin Tıbbı da denir) (Çince (basitleştirilmiş): 中医学; Çince (geleneksel): 中醫學; pinyin: Zhōngyī xué), Antik Çin'de ortaya çıkıp günümüze dek süregelen ve Doğu Asya'da yaygın olarak kullanılan, temeli Dao evren anlayışına dayanan hekimlik bilgilerinin tümüne denir. MÖ 2500-300 arasında binlerce yıl boyunca hekim ve çırak ilişkisiyle geliştirilen ve aktarılan bilgi ve deneyimler yığılarak birikmiştir. Qin Hanedanlığı'ndan itibaren ise tüm klasik eserler sistematik bir düzen içinde tekrar yazıya geçirilmiş ve Çin Tıbbı da bu klasikler arasında yer almıştır. Hekimlik alanında Huangdi Neijing (Sarı Hekim'in Dahiliye Tıbbı) adlı eser, yazılı en eski tıbbi kaynak olduğu gibi günümüzde de Çin Tıbbı'nda başvuru kitabı olarak kullanılmaktadır. Huangdi, efsanevi bir karakter olarak anlatılsa da özünde bu tıbbi eserin, birçok hekimin deneyim ve yöntemlerinin derlemesi olduğu görüşü hakimdir. Rahatsızlıkların kökeni incelenirken Dao evren anlayışı ilkelerini temel alır. Sinosfer'de binlerce yıldır yaygınca kullanılmaktadır. Çin Tıbbı'nda akupunktur, Çin Tıbbı bitkileri, Çin Tıbbı beslenmesi, çigong, tuina, kupa çekme vs. gibi tedavi yöntemleri bir bütün olarak uygulanır. Çin Tıbbı'nın kuramsal yapısını, Çi (Qi, 氣 ) ve Kan kuramı, Yin Yang ve Beş Unsur (karşıtlık ve döngüsellik ilkeleri), Zang Fu (organlar ve kanalları/ırmakları) Kuramı gibi kök kuramlar üzerine örülmüştür.
 
 Dao Kozmogonisi'ni temel alan GÇT'nin kökleri şamanik, göçebe, Avcı-Toplayıcı paleolitik ve neolitik topluluklara kadar uzandığı yapılan kazılarda çıkan materyallerden anlaşılmaktadır.
+
+### 🔎 Çin Tıbbı'nda Kuramlar, İlkeler ve Yöntemler
+
+Kainatın (Yer ve Gök/Tian Di) oluşumunda ve her aşamasında rol alan tetikleyici güce, enerjiye en genel anlamıyla Çi denir. Hareketin, değişim ve dönüşümün gerçekleşmesi Çi ile sağlanır ve her aşamasında farklı isimler alabilir. Organsal çiler; misal akciğer çisi, kanallardaki çi, besinsel çi, nefessel çi, savunmasal çi, vb. İnsan bedeni ve canı aynen diğer tüm varlıklar gibi bu evrenin bir parçasıdır ve evrenin tüm özelliklerini barındırırlar. Dolayısyla insan da Çi'nin başka bir biçim almış ve almakta olan hâlidir. İnsan bedeni (Yin Çi) ve canı (Yang Çi) içeriden ve dışarıdan gelen bozucu etkenlerle geçici veya süreğen olarak etkilenir. İçsel veya dışsal etkenlerle yin ve yang uyumsuzluğuna yol açan çideki değişmeler, rahatsızlıkların kökenidir. Bu rahatsızlıklar; uygun bitkiler, organ kanalları akupunkturu, çigong vb.
+
+### 🔎 Çin Tıbbı ve Modern Bilim/Tıp Tartışmaları
+
+Çin Tıbbı, bazı Modern Tıb akademisyenleri tarafından; qi, organ ve kanallar sistemi ve akupunktur gözeleri gibi kavramlar bilimsel kanıtlara dayanmıyor denerek reddedilir. Öte yandan, bu tutumun kendi başına bilimsel bir duruş olmadığı öne sürülmüştür: Çin Tıbbı'nda kullanılan yaklaşımların bilimsel geçerliliği hakkında olumlu veya olumsuz kesin bir hükmün, Avrupa Merkeziyetçi bilim ve felsefe tezlerine uymuyor denerek, ortaya konması olanaklı görünmemektedir.
+
+Çin Tıbbı, insan bedenini, organlar ve onların Çi Ağı (Qi kanalları) ile örülmüş görürken; Modern Tıp, beden anatomisini cisimsel varlığıyla sınıflandırmıştır. Modern Tıb savunucuları, Çi Ağı denilen şeyi tümüyle uydurma bulur ve işe yarıyor olmasını da plasebo etkisi olarak açıklamaktalar.
 
 **Maddenin ana başlıkları:** Çin Tıbbı'nda Kuramlar, İlkeler ve Yöntemler · Çin Tıbbı ve Modern Bilim/Tıp Tartışmaları · Tarihçe · Akupunktur ve moksibüsyon
 
@@ -90,6 +100,16 @@ Li compiled his entries not only from hundreds of earlier works in the bencao me
 
 Li's work contained errors and mistakes due to his limited scientific knowledge at the time. For example, Li claimed that all otters were male and that quicksilver (mercury) was not toxic.
 
+### 🔎 Name
+
+The title, translated as "Materia Medica, Arranged according to Drug Descriptions and Technical Aspects", uses two Chinese compound words. Bencao (Pen-ts'ao; "roots and herbs; based on herbs, pharmacopeia, materia medica") combines ben (本 'origin, basis') and cao (草 'grass, plant, herb'). Gangmu (Kang-mu; 'detailed outline; table of contents') combines gang (kang; 綱 'main rope, hawser; main threads, essential principles') and mu (目 'eye, look; category, division').
+
+The characters 綱 and 目 were later used as 'class' and 'order', respectively, in biological classification.
+
+### 🔎 History
+
+Li Shizhen travelled widely for his field study, combed through more than 800 works of literature, and compiled material from the copious historical bencao literature. He modelled his work on a Song dynasty compilation, especially its use of non-medical texts. He worked for more than three decades, with the help of his son, Li Jianyuan, who drew the illustrations. He finished a draft of the text in 1578, the printer began to carve the blocks in 1593, but it was not published until 1596, three years after Li died. Li Jianyuan presented a copy to the Ming dynasty emperor, who saw it but did not pay much attention. Further editions were then published in 1603, 1606, 1640, and then in many editions, with increasing numbers of illustrations, down to the 21st century.
+
 **Maddenin ana başlıkları:** Name · History · Contents · Errors · Evaluation · Translations
 
 **Komşu kavramlar:**
@@ -111,6 +131,16 @@ Li's work contained errors and mistakes due to his limited scientific knowledge 
 Yin ile yang, yin ve yang ya da yin-yang (Basitleştirilmiş Çince'de: 阴阳, Klasik Çince'de 陰陽) kuramı ve ilkeleri, bütün evrenin işleyişini ve hareketini açıklar. Çin'de ortaya çıkmış olan kuramın tarihi, tarım öncesi avcı-toplayıcı döneme kadar uzanmaktadır. Çin'de ve tarih boyunca etkili olduğu bölgelerde tıptan, astronomiye, kozmogoniden, tarıma, mühendisliğe kadar birçok alanda kullanılan temel bir ilke olmuştur. Bu kurama göre, Yin ve Yang kutupları hiçbir zaman durağan olmazlar. Bu yüzden mutlak değildirler. Aksine, sürekli olarak değişir ve dönüşürler. Karşıt kutuplar sürekli birlikte vardırlar. Kararlı ya da kararsız hallerde olabilirler. Karşıt kutbu olmayan hiçbir durum yoktur. Kutuplara örnekler, gece ve gündüz, aydınlık ve karanlık, büzüşme ve yayılma, soğuk ve sıcak, ön ve arka, iç ve dış, alçak ve yüksek, yavaş ve hızlı, yakın ve uzak, kısa ve uzun, taze ve kart, ham ve olgun gibidir. Yin ve Yang kuramı, insanlık tarihi boyunca ortaya çıkmış tüm bilgi ve inanç kaynakları üzerinde etki bırakmıştır.
 
 Kullanımı tarım öncesi toplumlara kadar uzandığı bilinen kuramın yazılı olarak ilk ele alındığı eser Fu Xi'nin Yi Çing (Değişimler Klasiği, Yi Jing, 易 經, MÖ 2800) eseri olmuştur. Yi Çing'de Yin ve Yang kuramı ayrıntılı bir şekilde incelenmiştir. Çin Tıbbı'nın da temel kuramı olan Yin ve Yang kuramı Huangdi'nin Dahiliye Klasiği / Huang Di - Nei Jing (黃帝內經, MÖ-3. yy) adlı derleme eserinde anlatılmıştır. Kaynak niteliği taşıyan bu yazılı eserde "Yin ve Yang" kuramının ilkeleri aşağıdaki başlıklarla sunulmuştur.
+
+### 🔎 Her kutup birbirine karşıttır
+
+Evrende her şeyin ve durumun birbirinden ayılmaz iki karşıt kutbu birlikte vardır. Yin Kutbu: içeri doğru, arka taraf, karanlık, gece, soğuk, büzüşüm, yavaş, vbg. özellikleri temsil eder. Yang Kutbu: dışa doğru, ön taraf, ışık, gündüz, sıcak, yayılmak, hızlı, vbg. özellikleri temsil eder. Kutuplar sabit olmazlar. Kutuplar hadlerine ulaşınca karşıtına dönüşür. En büzüşük hal yayılmayı, serpilip gelişmeyi tetikler. Manik hal zirvesine ulaşınca depresyonun tetiklenmesi beklenir. Çok baskıcı bir yönetişimin etkisi, olmayan yönetişime denkleşir; yani, etkisi soluklaşır.
+
+### 🔎 Kutuplar birbirine bağımlıdır ve birbirine dönüşürler
+
+Bu ilkeye göre, karşıtların biri oluşurken aynı anda diğeri de oluşur. Bir hareket başlıyorsa karşıt kutuplar da aynı anda devreye girer. Bir kutup haddine ulaşırsa, karşıt kutbuna evrilir. Gecenin en karanlık anında gündüz başlar. En uzun gündüz, uzamaya başlayan gecelere evrilir (21 Haziran Gündönümü) yani kış yaz mevsiminde başlar veya en uzun gece, uzamaya başlayan gündüzlere evrilir (21 Aralık Gündönümü) yani yaz, kış mevsiminde başlar.
+
+Bağımlılık ve Dönüşüm İlkesi Çin Tıbbı'na göre incelendiğinde, bir hastalık ateşli başlayıp devam ettikçe soğuk belirtili rahatsızlığa dönüşebilir ve bunun tersi de mümkündür. Yani, başlangıçta Yang etkili bir hastalık, Yin etkili bir hastalığa dönüşebilir; Yin etkili hastalık da, Yang etkili seyredebilir. Çin Tıbbı'nda hastalıkların Yin karakterli ya da Yang karakterli oluşu, tedavi stratejisini belirlemede de önemli bir etkendir.
 
 **Maddenin ana başlıkları:** Her kutup birbirine karşıttır · Kutuplar birbirine bağımlıdır ve birbirine dönüşürler · Kutuplar karşılıklı olarak üreten-tüketen veya destekleyen-kısıtlayan ilişkisi içindedir · Kutuplar karşıtını kesin olarak kendi içinde barındırır · Kutuplar kendi içlerinde de sonsuz alt kutupları barındırır · Yin-Yang imgesinin anlamı
 
@@ -151,4 +181,5 @@ Kullanımı tarım öncesi toplumlara kadar uzandığı bilinen kuramın yazıl�
 - [Lisansüstü ve Akademik Kariyer — Geleneksel Çin Tıbbi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Geleneksel Çin Tıbbi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Yapay Zeka Destekli 3B Baskı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -45,6 +45,20 @@ Farklı türlerde ve tekniklerde baskı yapabilen üç boyutlu yazıcılar vard�
 
 ham madde dökülerek üst üste gelecek şekilde basılmasına dayanır.
 
+### 🔎 Tarihçe
+
+3B baskı konsepti ilk olarak Murray Leinster tarafından 1945 tarihli "Things Pass By" adlı kısa öyküsünde tanımlanmıştır: “Ama bu yapıcı (constructor) hem verimli hem de esnektir. Bu hareketli kola manyetronik plastikleri günümüzde evler ve gemiler yapmak için kullanılan malzemeyi besliyorum. Kol, foto-hücrelerle taradığı çizimleri takip ederek havada çizimler yapıyor. Ancak çizim kolunun ucundan plastik çıkıyor ve çıkarken sertleşiyor… yalnızca çizimleri takip ederek.”
+
+Ayrıca Raymond F. Jones tarafından, Astounding Science Fiction dergisinin Kasım 1950 yılında yayımlanan "Mesleğin Araçları" adlı öyküsünde de tanımlanmıştır. Jones, öyküde buna "Moleküler püskürtme" adını vermiştir.
+
+### 🔎 Genel ilkeler
+
+Üç boyutlu tasarımlar bilgisayar ortamında CAD (Bilgisayar Destekli Tasarım) programları ile tasarlanabilir. Ayrıca herhangi bir obje üç boyutlu tarayıcılar ile taranıp sanal ortama üç boyutlu tasarım olarak geçirilebilir. Üç boyutlu tarama işlemi gerçek bir objenin analiz edilmesi ve veri toplanması ile yapılır. Bu sayede üç boyutlu taranan herhangi bir objenin dijital ikizini basmak mümkün hale gelmektedir.
+
+Bilgisayar ortamında 3B tasarım yapmak deneyim gerektirebilir. Shapeways, Thingiverse bu tasarımların bulunabileceği web sitelerinden bazılardır. Bu web siteleri üzerinde birçok baskıya hazır üç boyutlu tasarım ücretsiz olarak indirilebilir ve basılabilir.
+
+Konvansiyonel FDM tipi 3D yazıcılarda baskı işlemi bilgisayar ortamında başlayıp yazıcının baskıyı yapmasıyla tamamlanır.
+
 **Maddenin ana başlıkları:** Tarihçe · Genel ilkeler · Kullanım alanları
 
 **Komşu kavramlar:**
@@ -66,6 +80,22 @@ Fused filament fabrication (FFF), also known as fused deposition modeling (with 
 Fused filament printing has in the 2010s–2020s been the most popular process (by number of machines) for hobbyist-grade 3D printing because of its relatively low cost and ease of use. Other techniques such as photopolymerisation and powder sintering may offer better results, but they are much more costly.
 
 The 3D printer head or 3D printer extruder is a part in material extrusion additive manufacturing responsible for raw material melting or softening and forming it into a continuous profile.
+
+### 🔎 History and spread
+
+Fused deposition modeling was developed by S. Scott Crump, co-founder of Stratasys, in 1988.
+
+The patent on FDM technology expired in 2009, so people could use this type of printing without asking or paying Stratasys for the right to do so. Soon after, a large industry of commercial FFF-based 3D printers could flourish. Additionally, there would be a litany of DIY and open-source 3D printer designs popular with amateurs and institutions, including designs produced by RepRap. The expiry of the patent has been credited for enabling a two-orders-of-magnitude price drop since this technology's creation.
+
+As with Chevron's Techron, Stratasys still owns the trademark on the term "FDM," leading to the adoption of the alternative name FFF by RepRap and others.
+
+### 🔎 Process
+
+3D printing, also referred to as additive manufacturing (AM), involves manufacturing a part by depositing material layer by layer. There is a wide array of different AM technologies that can do this, including material extrusion, binder jetting, material jetting and directed energy deposition. These processes have varied types of extruders and extrude different materials to achieve the final product.
+
+Fused filament fabrication uses material extrusion to print items, where a feedstock material is pushed through an extruder. In most fused filament fabrication 3D printing machines, the feedstock material comes in the form of a filament wound onto a spool.
+
+The 3D printer liquefier is the component predominantly used in this type of printing. Extruders for these printers have a cold end and a hot end.
 
 **Maddenin ana başlıkları:** History and spread · Process · Applications · Print head kinematics · Ambient temperature · Health
 
@@ -91,6 +121,16 @@ Generative design is an iterative design process that uses software to generate 
 
 Generative design has become more important, largely due to new programming environments or scripting capabilities that have made it relatively easy, even for designers with little programming experience, to implement their ideas. Additionally, this process can create solutions to substantially complex problems that would otherwise be resource-exhaustive with an alternative approach, making it a more attractive option for problems with a large or unknown solution set. It is also facilitated with tools in commercially available CAD packages. Not only are implementation tools more accessible, but also tools leveraging generative design as a foundation.
 
+### 🔎 Use in architecture
+
+Generative design in architecture is an iterative design process that enables architects to explore a wider solution space with more possibility and creativity. Architectural design has long been regarded as a wicked problem. Compared with traditional top-down design approach, generative design can address design problems efficiently, by using a bottom-up paradigm that uses parametric-defined rules to generate complex solutions. The solution itself then evolves to a good, if not optimal, solution. The advantage of using generative design as a design tool is that it does not construct fixed geometries, but take a set of design rules that can generate an infinite set of possible design solutions. The generated design solutions can be more sensitive, responsive, and adaptive to the problem.
+
+### 🔎 Use in sustainable design
+
+Generative design in sustainable design is an effective approach addressing energy efficiency and climate change at the early design stage, recognizing buildings contribute to approximately one-third of global greenhouse gas emissions and 30%-40% of total building energy use. It integrates environmental principles with algorithms, enabling exploration of countless design alternatives to enhance energy performance, reduce carbon footprints, and minimize waste.
+
+A key feature of generative design in sustainable design is its ability to incorporate Building Performance Simulations (BPS) into the design process. Simulation programs such as EnergyPlus, Ladybug Tools,, and so on, combined with generative algorithms, can optimize design solutions for cost-effective energy use and zero-carbon building designs.
+
 **Maddenin ana başlıkları:** Use in architecture · Use in sustainable design · Use in additive manufacturing
 
 **Komşu kavramlar:**
@@ -112,6 +152,16 @@ Generative design has become more important, largely due to new programming envi
 > Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
 
 Stereolithography (SLA or SL; also known as vat photopolymerisation, optical fabrication, photo-solidification, or resin printing) is a form of 3D printing technology used for creating models, prototypes, patterns, and production parts in a layer-by-layer fashion using photochemical processes by which light causes chemical monomers and oligomers to cross-link together to form polymers. Those polymers then make up the body of a three-dimensional solid. Research in the area had been conducted during the 1970s, but the term was coined by Chuck Hull in 1984 when he applied for a patent on the process, which was granted in 1986. Stereolithography can be used to create prototypes for products in development, medical models, and computer hardware, as well as in many other applications.
+
+### 🔎 History
+
+Stereolithography is an early and widely-used 3D printing technology. In the early 1980s, Japanese researcher Hideo Kodama first invented the modern layered approach to stereolithography by using ultraviolet light to cure photosensitive polymers. In 1984, just before Chuck Hull filed his own patent, Alain Le Mehaute, Olivier de Witte, and Jean Claude André, filed a patent for the stereolithography process. The French inventors' patent application was abandoned by the French General Electric Company (now Alcatel-Alsthom) and CILAS (The Laser Consortium). Le Mehaute believes that the abandonment reflects a problem with innovation in France.
+
+The term “stereolithography” (Greek: stereo-solid and lithography) was coined in 1984 by Chuck Hull when he filed his patent for the process.
+
+### 🔎 Technology
+
+Stereolithography is an additive manufacturing process that, in its most common form, works by focusing an ultraviolet (UV) laser on to a vat of photopolymer resin. With the help of computer-aided manufacturing or computer-aided design (CAM/CAD) software, the UV laser is used to draw a pre-programmed design or shape on to the surface of the photopolymer vat. Photopolymers are sensitive to ultraviolet light, so the resin is photochemically solidified and forms a single layer of the desired 3D object. Then, the build platform lowers one layer and a blade recoats the top of the tank with resin. This process is repeated for each layer of the design until the 3D object is complete. Completed parts must be washed with a solvent to clean wet resin from their surfaces.
 
 **Maddenin ana başlıkları:** History · Technology · Materials · Uses · Advantages and disadvantages
 
@@ -153,4 +203,5 @@ Stereolithography (SLA or SL; also known as vat photopolymerisation, optical fab
 - [Lisansüstü ve Akademik Kariyer — Yapay Zeka Destekli 3B Baskı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Yapay Zeka Destekli 3B Baskı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

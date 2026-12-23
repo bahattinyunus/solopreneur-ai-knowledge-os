@@ -2,7 +2,7 @@
 
 # 🧩 Şehir ve Bölge Planlama — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -40,6 +40,16 @@ flowchart LR
 
 Üniversitelerde müstakil bir program olarak sunulan şehir ve bölge planlama, kentsel ve bölgesel bir planlama tasarlama esnasında, daha büyük ölçekli (bölge veya ülke) vaziyet ve planlamayı da dikkate almak durumundadır. Şehir ve bölge planlama, aynı zamanda kavramsal olarak kırsal toplulukların veya köylerin gelişimini de içerir. Daha mimarî yönelimli kentsel gelişim, özellikle kentsel planlamanın görünür ve tasarım yönleriyle ilgilenir.
 
+### 🔎 Kapsamı
+
+Şehir planlamasında yer alan uzmanlar (çoğunlukla şehir plancıları, aynı zamanda mimarlar, inşaat mühendisleri, coğrafyacılar, peyzaj mimarları ve trafik mühendisleri) şehir plancıları olarak adlandırılır. Şehir planlama, bazı üniversitelerde bağımsız bir alan olarak veya mimarlık, inşaat mühendisliği, coğrafya, mekânsal planlama veya ulaşım gibi ilgili eğitimlerde uzmanlık olarak öğretilen bir disiplindir. Şehir ve bölge planlamanın asıl görevi, şehirlerde, belediyelerde ve bunların alt alanlarında sürdürülebilir kentsel kalkınmayı idâme ettirmektir.
+
+### 🔎 Türkiye'de şehir ve bölge planlama
+
+1930'da çıkarılan 1580 sayılı Belediyeler Kanunu ve 1593 sayılı Umumî Hıfzıssıhhâ Kanunu ile belediyelere imar planı yaptır­ma yükümlülüğü getirildi. Cumhuriyet'in ilk yıllarında ise yabancı uzmanlara sipariş edilen kentsel tasarım ve şehir planlama tasarıları, II. Dünya Savaşı'ndan sonra tamamen Türkiye'de yetişmiş uzmanlar tarafından yapılmaya başladı. 1961'de Orta Doğu Teknik Üniversitesi'nde (ODTÜ) kurulan şehir ve bölge planlama bölümü, mimar ve mühendislerden bağımsız olarak faaliyet gösterecek, uzman şehir planlamacıları yetiştirilmesini hedefliyordu.
+
+II. Dünya Savaşı sonrasında değişen ekonomi politikaları, savaş sonrası değişen uluslararası denteknoloji ile birlikte ulaşım imkanlarının artması, gitgide hızlanan köyden şehre göçler, konut ve işyeri talebinin artmasına neden olmuş; bu olgu da şehirlerin kontrol edilemez bir şekilde değişmesini beraberinde getirmiştir.
+
 **Maddenin ana başlıkları:** Kapsamı · Türkiye'de şehir ve bölge planlama
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C5%9Eehir_planlamas%C4%B1) · CC BY-SA 4.0 — Görsel: The original uploader was MarianZubak at English Wikipedia. · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Partizanske4.jpg)*
@@ -53,6 +63,14 @@ flowchart LR
 Şehir veya kent, en büyük yerleşim birimidir. Şehirler genellikle barınma, emlak, sanitasyon, kamu hizmeti, temel kamu hizmetleri, arazi kullanımı, imalat, hizmet, toplu ulaşım, kavşak ve iletişim için kapsamlı altyapı ve sistemlere sahiptir. Şehirler eski ve modern mimariye sahiptir. Yoğunlukları insanlar, merkezî iş alanı, iş kümesi, devlet kurumları ve işletmeler arasındaki etkileşimi kolaylaştırır ve bazen mal ve hizmet dağıtımının verimliliğini artırır. Şehirler ayrıca önemli bir finans merkezi ve kültür merkezi de olabilirler.
 
 Tarihsel olarak, şehir sakinleri genel olarak insanlığın küçük bir kısmını oluşturmuştur, ancak iki yüzyıldır süren benzeri görülmemiş ve hızlı şehirleşmenin ardından, dünya nüfusunun yarısından fazlası artık şehirlerde yaşıyor. Günümüzün şehirleri genellikle daha büyük metropol, megapol, metropoliten alanların ve kentsel alanların çekirdeğini oluşturuyor; bu da iş, eğlence ve eğitim için şehir merkezlerine giden çok sayıda yolcu yaratıyor. Şehir idari bakımından birkaç ilçe, bölge veya kasabadan oluşabilir. Downtown, kenar mahalle, banliyö, şehir dışı alan, çekirdek şehir, uydu kent, kasaba, kenar şehir, şehir içi de şehir coğrafyası'na ait edilir. Şehirlerin aynı zamanda sürdürülebilir gelişme, iklim değişikliği ve küresel sağlık gibi küresel sorunlar üzerinde de önemli etkileri vardır.
+
+### 🔎 Etimolojik kökeni
+
+Soğdca kökenli olan kent ("kend") ve aslen Farsça olan şehir sözcükleri Türkçede aynı anlama gelecek şekilde kullanılır. Orta Asya Türklerinde "Taşkend", "Semizkend" (Semerkant), "Yarkend" örneklerinde olduğu gibi birçok büyük şehir bu adlarla anılmıştır. Eski Türkler bu sözcüğü Soğdlardan almadan önce şehir kelimesi karşılığı olarak "balık" kelimesi kullanılırdı. Bu kelime şehirleri korumak için yapılan surların yapıldığı "balçık" ile yakın ilişkilidir. Kent sözcüğü birçok dilde uygarlık anlamına gelen sözcüklerle ifade edilmiştir. Örneğin Yunancada "polis", Arapçada "medine", Fransızcada "cite", İtalyancada "citta", İspanyolcada "ciudad", Almanya'da "stad" ve Saksonya'dan İskandinavya'ya kadar kale ya da oturma alanı anlamında "burgh". Latincede ise yurttaşlık anlamındaki "urbs" ve "civitas" sözcükleriyle tanımlanır.
+
+### 🔎 Tanım
+
+Kent tarihin değişik dönemlerinde değişik anlamlara sahip olmuş, dinamik bir kavramdır. Bu yüzden genel bir geçerliği olacak şekilde tanımlamak oldukça zordur. Ayrıca sosyologlar, tarihçiler, şehir plancıları, hukukçular, iktisatçılar vb. kendi disiplinlerinin kavrayışı çerçevesinde farklı tanımlar getirirler. Tanımlar nüfus büyüklüğü, nüfus yoğunluğu, idari statü, nüfusun yapısı, yaşam maliyeti, yaşam kalitesi, iş bölümü ve uzmanlaşma, örgütlenme biçimi, işlev alanındaki farklılaşma, iş gücünün sektörel dağılımı, fiziksel doku, üretimin yapısı gibi farklı ölçütler kullanarak bu tanımlamalar yapılmaktadır. Tek başına bir tanım yeterli olmasa da şehir tanımı hukuki, ekonomik ve toplumsal bir birim olarak tanımlanır. Buna göre bir kent, aşağıdaki özelliklere sahiptir denebilir:
 
 **Maddenin ana başlıkları:** Etimolojik kökeni · Tanım · Kent sosyolojisi · Kentleşme
 
@@ -77,6 +95,20 @@ Tarihsel olarak, şehir sakinleri genel olarak insanlığın küçük bir kısm�
 In urban planning, zoning is a method in which a municipality or other tier of government divides land into land-use and building "zones", each of which has a set of regulations for new development that differs from other zones. Zones may be defined for a single use (e.g. residential, industrial), they may combine several compatible activities by use, or in the case of form-based zoning, the differing regulations may govern the density, size and shape of allowed buildings whatever their use. The planning rules for each zone determine whether planning permission for a given development may be granted. Zoning may specify a variety of outright and conditional uses of land. It may indicate the size and dimensions of lots that land may be subdivided into, or the form and scale of buildings. These guidelines are set in order to guide urban growth and development.
 
 Zoning is the most common regulatory urban planning method used by local governments in developed countries. Exceptions include the United Kingdom and the city of Houston, Texas. Most zoning systems have a procedure for granting variances (exceptions to the zoning rules), usually because of some perceived hardship caused by the particular nature of the property in question.
+
+### 🔎 History
+
+The origins of zoning districts can be traced back to antiquity. The ancient walled city was the predecessor for classifying and regulating land, based on use. Outside the city walls were the undesirable functions, which were usually based on noise and smell. The space between the walls is where unsanitary and dangerous activities occurred such as butchering, waste disposal, and brick-firing. Within the walls were civic and religious places, and where the majority of people lived.
+
+Beyond distinguishing between urban and non-urban land, most ancient cities further classified land types and uses inside their walls. This was practiced in many regions of the world – for example, in China during the Zhou Dynasty (1046 – 256 BC), in India during the Vedic Era (1500 – 500 BC), and in the military camps that spread throughout the Roman Empire (31 BC – 476 AD).
+
+### 🔎 Types
+
+There are a great variety of zoning types, some of which focus on regulating building form and the relation of buildings to the street with mixed uses, known as form-based, others with separating land uses, known as use-based, or a combination thereof. Use-based zoning systems can comprise single-use zones, mixed-use zones - where a compatible group of uses are allowed to co-exist - or a combination of both single and mixed-use zones in one system.
+
+The main approaches include use-based, form-based, performance and incentive zoning. There are also several additional zoning provisions used in combination with the main approaches.
+
+Use-based or functional zoning systems can comprise single-use zones, mixed-use zones—where a compatible group of uses are allowed to co-exist —or a combination of both single- and mixed-use zones in one system.
 
 **Maddenin ana başlıkları:** History · Types · Effectiveness and criticism · Alternatives · By country
 
@@ -133,4 +165,5 @@ Bahçeşehir (İngilizce: Garden city), ilk olarak 1898 yılında Birleşik Kral
 - [Lisansüstü ve Akademik Kariyer — Şehir ve Bölge Planlama: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Şehir ve Bölge Planlama: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

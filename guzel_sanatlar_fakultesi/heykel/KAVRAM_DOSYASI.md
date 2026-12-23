@@ -2,7 +2,7 @@
 
 # 🧩 Heykel — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,18 @@ Heykel, yontu veya skülptür, sanatsal bakış açısıyla meydana getirilmiş 
 
 Genellikle insan, hayvan ya da nesnelerin heykelleri yapılır. Taş ve ahşap gibi malzemelerden yontularak yapılabileceği gibi, kil, seramik, lif, cam, beton, balmumu, oyun hamuru gibi ara malzemelerden modellenerek, bronz ve tunç gibi metallerden de dökülebilir. Büst, rölyef, asamblaj, alçak rölyef, yüksek kabartma, hatıra plaketi, çevresel heykel, gotik heykel, bahçe heykeli, tunç heykel, taş heykel, mimari heykel, anıtsal heykel, sosyal heykel, yumuşak heykel, kubist heykel, mikro minyatür, heykelcik, mobil heykel, yontu, tors gibi heykel türleri vardır.
 
+### 🔎 Heykelin tarihçesi
+
+Heykel ve heykelciliğin tarihi eski zamanlara kadar uzanır. Dünyanın çeşitli yerlerinde yapılan kazılarda mermer, ağaç, taş, pişmiş toprak, maden gibi çok çeşitli malzemelerden yapılmış heykel ve heykelciklere rastlanmaktadır. Bunlar ve diğer heykeller üzerinde yapılan incelemelerden, heykellerin büyük bir kısmının çeşitli kavimlerin ilah olarak tanıdıkları varlıkları tasvir ettikleri, bazılarının kral-kraliçe gibi hükümdar ailelerini, kahramanları ve kahramanlık olaylarını, bilim, sanat ve sporda meşhur olmuş kimseleri, bir kısmının da çeşitli insan ve hayvanları tasvir ettikleri anlaşılmıştır. Tarihi araştırmalar, ilk heykelin ne zaman ve kimler tarafından yapıldığı hakkında herhangi bir netice vermemektedir.
+
+### 🔎 Mısır heykel sanatı
+
+Kültür alanında otuz yüzyıl boyunca süreklilik gösteren Mısır'da heykeltıraşlar ağaç, granit, bazalt, profir gibi dayanıklı malzemeler kullandılar. Tapınakların ve mezar anıtlarının iç ve dış cephelerini heykeller ve rölyeflerle süslemişlerdir.
+
+Mısır'da heykelcilikte zaman içinde gelişen bir üslupçuluk söz konusudur. Bu üsluplaşma özellikle figürlerin duruşlarında ve vücudu kaplayan kumaşların yapımında kendini gösterir.
+
+Figürler genel olarak durgun ve hareketsizdir. Frontal duruş hâkimdir. Ayakta duran figürlerde, vücut ağırlığı iki bacağa eşit olarak dağıtılır. Heykelin ortasından bir çizgi çekilirse iki eşit parça elde edilir. Kollar vücuda yapışık şekilde aşağıya sarkar, eller yumruk şeklindedir.
+
 **Maddenin ana başlıkları:** Heykelin tarihçesi · Mısır heykel sanatı · Antik Yunan heykel sanatı · Roma heykel sanatı · Heykelcilikte yöntem ve teknikler · Günümüzde heykel ve heykelcilik · Türkiye'de heykel ve heykelcilik
 
 **Komşu kavramlar:**
@@ -63,6 +75,12 @@ Genellikle insan, hayvan ya da nesnelerin heykelleri yapılır. Taş ve ahşap g
 Davut, 1501 ile 1504 yılları arasında Michelangelo tarafından yapılan, İtalyan Rönesans mimar sanatının mermerden bir şaheseridir. Davut, 5,17 metre (17 ft 0 in) yüksekliğiyle Yüksek Rönesans döneminde yapılan ilk devasa mermer heykeldir ve klasik antik çağdan bu yana 16. yüzyıl ve sonrası için bir emsal teşkil etmektedir. Davut, başlangıçta Floransa Katedrali'nin doğu ucunun çatı hattı boyunca konumlandırılmak üzere on iki peygamberden oluşan bir dizi heykelden biri olarak sipariş edildi, ancak bunun yerine Floransa'daki sivil yönetimin merkezi olan Palazzo della Signoria'nın önündeki halka açık meydana yerleştirildi ve burada 8 Eylül 1504'te açıldı. Heykel, 1873 yılında Floransa'daki Galleria dell'Accademia'ya taşındı ve 1910 yılında heykelin bir kopyası meydandaki orijinal yerine yerleştirildi.
 
 İncil'deki Davut figürü, Floransa sanatında tercih edilen bir konuydu. Temsil ettiği figürün doğası nedeniyle, heykel kısa süre sonra, her taraftan daha güçlü rakip devletler ve Medici ailesinin siyasi istekleri tarafından tehdit edilen bağımsız bir şehir devleti olan Floransa Cumhuriyeti'nin 1494 anayasasında yer alan sivil özgürlüklerin savunulmasını sembolize etmeye başladı.
+
+### 🔎 Tarihi
+
+Davut heykelinin tarihi, Michelangelo'nun 1501 ile 1504 yılları arasındaki çalışmasından önceye dayanır. Bu heykel, Medici Hanedanı'nın Floransa'dan kovulmasının ardından kurulan Floransa Cumhuriyeti'nin önemli bir döneminde sipariş edildi. Ancak demokratik yönetimin avantajları beklenildiği gibi gerçekleşmedi ve iç koşullar kötüleşirken dış tehlikeler arttı. Lorenzo de' Medici'nin halefleri ve onların destekçileri cumhuriyet için sürekli bir tehdit oluşturuyordu. İşte bu tehdide karşı duruşun bir simgesi olarak mermer bir Davut heykeli projesi yeniden gündeme geldi.
+
+Operai del Duomo olarak bilinen İşler Ofisi Gözetmenleri, Floransa'nın yeni katedralinin inşası ve bakımı ile görevlendirilen Opera di Santa Maria del Fiore'nin memurlarıydı. Operai, yarışmalar düzenleyen, en iyi katılımları seçen, kazanan sanatçıları görevlendiren ve bitmiş işleri ödeyen 12 üyeden oluşan bir komiteydi.
 
 **Maddenin ana başlıkları:** Tarihi
 
@@ -89,6 +107,20 @@ Dünyanın en ünlü heykellerinden birisi olan eser, genellikle felsefi düşü
 Rodin'in Cehennem Kapısı adlı eserinin üstüne yerleştirmek üzere alçıdan yaptığı küçük figürün, büyük boyutlu halidir. Rodin, pek çok versiyonunu ürettiği heykelin ilk bronz dökümünü 1904 yılında tamamlamıştır. Bu ilk versiyon, günümüzde Paris'teki Rodin Müzesi'ndedir.
 
 Dünyanın çeşitli yerlerindeki birçok önemli yapıda kopyaları bulunur. Türkiye'de 1951 yılında Bakırköy Ruh ve Sinir Hastalıkları Hastanesi'nin bahçesine hastalar tarafından bir kopyası yapılmış ve akıl hastalıklarının sembolü haline gelmiştir.
+
+### 🔎 Geçmişi
+
+Düşünen Adam heykelinin kaynağı, Rodin'in Cehennem Kapısı adlı bitiremediği dev eser için ürettiği bir figürdür. Paris'te yapılması planlanan Dekoratif Sanatlar Müzesi için Dante'nin İlahi Komedya'sındaki sahnelerle bezenecek bir kapı yapmak üzere 1880 yılında sipariş alan sanatçı, konu olarak şiirin Cehenem bölümünü seçmiş ve çalışırken sürekli küçük heykeller yaratmıştır.
+
+Rodin, kapının üstüne yerleştirmek için 1882'de yaptığı yaklaşık 70 cm.'lik küçük heykeli başlangıçta "Şair" olarak adlandırmıştı. Cehenem kapısındaki figürleri görmek için eğilmiş olan bu düşüncelere dalmış adam figürü, İlahi Komedya üzerine düşünen Dante'yi simgelemek üzere yapılmıştı.
+
+Kimileri Rodin'in eserindeki diğer figürleri seyreder vaziyette kendisini betimlediğini; kimileri ise bu kişinin Adem olabileceğini ileri sürmüştür.
+
+### 🔎 İstanbul'da "Düşünen Adam"
+
+"Düşünen Adam" heykelinin bir kopyası İstanbul'da Bakırköy Ruh ve Sinir Hastalıkları Hastanesi'nin bahçesinde bulunur. Hastanenin simgesi olan heykel, hastalar tarafından yapılmıştır.
+
+1951'de başhekim Fahri Celal Göktulga'nın isteği üzerine yapılmaya başlayan heykel iki aşamada tamamlanmıştır. 1932 yılında hastaneye yatan heykeltıraş Kemal Künmat, Bakırköy'deki taş ocaklarından çıkartılıp hastane bahçesine getirilen dev bir kireçtaşı kütlesini yontarak heykeli yapmaya başlamış; onun çalışmayı bırakması üzerine sağ kolu ve eli yapılmadan yarım kalmıştı. Heykelle hobi olarak ilgilenen Mehmed Pişdar adlı bir hasta heykelin eksik kolunu yapmayı üstlenerek eseri kırk bir günde tamamladı. 4 Aralık 1951'de bir törenle açılışı yapıldı.
 
 **Maddenin ana başlıkları:** Geçmişi · Kopyalarının bulunduğu yerler · İstanbul'da "Düşünen Adam"
 
@@ -148,4 +180,5 @@ Tunç alaşımları katılaşmadan hemen önce genişleme ve böylece yapıdaki 
 - [Lisansüstü ve Akademik Kariyer — Heykel: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Heykel: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

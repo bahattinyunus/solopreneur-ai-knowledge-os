@@ -2,7 +2,7 @@
 
 # 🧩 Hızlı Öğrenme Teknikleri — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -92,6 +92,16 @@ SM-algoritma ailesi(SuperMemo): SM-0 (kâğıt uygulaması) için SM-15 (SuperMe
 
 Yıllar boyunca, bellek zorlukları yaşayan bireylerin daha iyi yardımcı olmak için teknikler ve testler geliştirilmiştir. Aralıklı tekrarlama, bu sorunların üstesinden gelmek ve öğrenme süreçlerini optimize etmek için sunulan çözümlerden biridir.
 
+### 🔎 Aralıklı tekrarlama ile unutma eğrileri
+
+Aralıklı tekrarlama, birçok bağlamda kullanışlı olmasına rağmen, öğrencinin pek çok öğeyi öğrenmesi ve bunları sürekli hafızasında tutması gereken durumlarda özellikle yararlıdır. İkinci dil öğreniminde kelime öğreniminin bir parçası olarak oldukça uygundur. Öğrenme sürecini kolaylaştırmak için birçok aralıklı tekrarlama yazılımı programı geliştirilmiştir. Ayrıca, fiziksel kartlar kullanarak aralıklı tekrar yapmak da mümkündür. Test etme etkisi ve aralıklı tekrarlama, uzun vadeli belleği artırmak için bir araya getirilebilir.
+
+### 🔎 Tarih
+
+Yıllar boyunca, bellek zorlukları yaşayan bireylerin daha iyi yardımcı olmak için teknikler ve testler geliştirilmiştir. Aralıklı tekrarlama, bu sorunların üstesinden gelmek ve öğrenme süreçlerini optimize etmek için sunulan çözümlerden biridir. Bu, bellekten gerçeklere, bisiklet sürmeyi hatırlamaya ve çocukluk döneminden geçmiş olayları hatırlamaya kadar birçok farklı bellek alanında kullanılır. Geri alma pratiği, bir şeyi görüp öğrendikten hemen sonra bir kişinin bunu hatırlayıp hatırlayamayacağını görmek için kullanılır. Uzun vadeli belleği artırmak için genç çocuklar ve bellek sorunları yaşayan daha yaşlı bireyler için yaygın olarak kullanılır.
+
+1978'de Landauer ve Bjork tarafından yapılan bir deneyde, aralıklı tekrarlamanın yüz-nişane ilişkisini nasıl artırdığını göstermek amacıyla psikoloji öğrencilerinden oluşan bir grup toplandı. Bu, yüz-nişane ilişkisi olarak da bilinir.
+
 **Maddenin ana başlıkları:** Aralıklı tekrarlama ile unutma eğrileri · Algoritmalar · Tarih
 
 **Komşu kavramlar:**
@@ -113,6 +123,22 @@ A flashcard or flash card is a card bearing information on both sides, usually i
 Typically, each flashcard bears a question or definition on one side and an answer or target term on the other. As such, flashcards are often used to memorize vocabulary, historical dates, formulae, or any subject matter that can be learned via a question-and-answer format.
 
 Flashcards are an application of the testing effect, the finding that long-term memory is increased when some part of an individual's learning period is devoted to retrieving information through testing with proper feedback. Study habits affect the rate at which a flashcard user learns, and proper spacing of flashcards has been proven to accelerate learning.
+
+### 🔎 Format
+
+Physical flashcards are two-sided. They have a number of uses and can be simple or elaborate depending on the user's needs and preferences. One may also use two parallel decks in tandem, such as an English-Japanese deck in conjunction with a Japanese-English deck.
+
+An English-speaking student learning the Chinese word 人 (rén 'person' or 'people') may write a card with the following sides.
+
+Electronic flashcards may have a three-sided card. Such a card has three fields, Q, A, and A\*, where Q & A are reversed on flipping, but A\* is always in the answer—the two "sides" are thus Q/A,A\* and A/Q,A\*. These are most often used for learning foreign vocabulary, where the foreign pronunciation is not transparent from the foreign writing. In this case, the question (Q) is the native word, the answer (A) is the foreign word (written), and the pronunciation is always part of the answer (A\*).
+
+### 🔎 Psychology
+
+Flashcards specifically exercise the mental process of active recall: given a question, one must produce the correct answer. However, many have raised several questions regarding optimal usage of flashcards: how does one precisely use them, how frequently does one review, and how does one react to errors, either complete failures to recall or partial mistakes? Various systems have been developed, mostly based around spaced repetition, the technique of increasing time intervals between reviews whenever a card is recalled correctly.
+
+Spaced repetition is an evidence-based learning technique which incorporates increasing time intervals between each review of a flashcard in order to harness the spacing effect.
+
+Newly introduced and more difficult flashcards are shown more frequently, whereas older and less difficult flashcards are shown less frequently.
 
 **Maddenin ana başlıkları:** Format · Psychology · History
 
@@ -153,4 +179,5 @@ Flashcards are an application of the testing effect, the finding that long-term 
 - [Lisansüstü ve Akademik Kariyer — Hızlı Öğrenme Teknikleri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Hızlı Öğrenme Teknikleri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Uzay Madenciliği ve Lojistiği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,18 @@ Asteroit madenciliği ya da uzay madenciliği, asteroitlerden ve dünyaya yakın
 Spekülasyonlara göre; modern endüstrinin ana elementleri olan antimoni, bakır, kalay, çinko, gümüş, kurşun ve altın gibi rezervler gelişmekte olan ülkelerin artan tüketimine paralel olarak 50-60 yıl içerisinde dünya üzerinde tükenmiş olacak. Buna karşılık olarak platinyum ve kobalt gibi değerli elementlerin asteroitlerden çıkartılıp dünyaya gönderilebileceği önerildi.
 
 Aslında altın, kobalt, demir, manganez, molibden, nikel, osmiyum, paladyum, platin, renyum, rodyum, ruthenyum ve tungsten gibi ekonomik ve teknolojik gelişimde önemli yer tutan ve yer kabuğundan çıkarılan elementler, dünyaya çarpan asteroit yağmurları ile gelmiş ve yer kabuğunun soğumasıyla oluşmuşlardır. Çünkü dört milyar yıl önce yer kabuğu erimeye başladığında çekim kuvveti ile ağır siderofilik elementleri arzın merkezine doğru çekti. Böylece yer kabuğundaki değerli elementler çok azaldı veya tükendi. Astreoitlerin çarpmasıyla yer kabuğu tekrar metaller ile doldu.
+
+### 🔎 Amaç
+
+Spekülasyonlara göre; modern endüstrinin ana elementleri olan antimoni, bakır, kalay, çinko, gümüş, kurşun ve altın gibi rezervler gelişmekte olan ülkelerin artan tüketimine paralel olarak 50-60 yıl içerisinde dünya üzerinde tükenmiş olacak. Buna karşılık olarak platinyum ve kobalt gibi değerli elementlerin asteroitlerden çıkartılıp dünyaya gönderilebileceği önerildi.
+
+Aslında altın, kobalt, demir, manganez, molibden, nikel, osmiyum, paladyum, platin, renyum, rodyum, ruthenyum ve tungsten gibi ekonomik ve teknolojik gelişimde önemli yer tutan ve yer kabuğundan çıkarılan elementler, dünyaya çarpan asteroit yağmurları ile gelmiş ve yer kabuğunun soğumasıyla oluşmuşlardır. Çünkü dört milyar yıl önce yer kabuğu erimeye başladığında çekim kuvveti ile ağır siderofilik elementleri arzın merkezine doğru çekti. Böylece yer kabuğundaki değerli elementler çok azaldı veya tükendi.
+
+### 🔎 Ekonomik analizler
+
+Halihazırda, çıkarılacak madenin kalitesi, masraflar ve maden çıkarmak için gerekli ekipman net olarak bilinmiyor ve sadece speküle edilebilir durumda. Ekonomik analizlere göre asteroitten çıkarılacak madenlerin dünyaya getirilmesi için harcanan masraf pazar fiyatını karşılamıyor ve halihazırdaki uzay kargo masraflarının çok fazla olması yüzünden yatırımcıların pek ilgisini çekmiyor. Fakat madenler için potansiyel market belirlenebilir ve kar elde edilebilir. Örneğin uzay turizminde kullanılacak yörüngedeki roketler için birkaç ton suyun taşınması çok büyük kar sağlayabilir.
+
+1997 yılında, çapı 1.6 km olan küçük metalik bir asteroitte 20 trilyon dolardan fazla değerde endüstriyel metal olduğu söylentileri çıktı. Daha küçük bir M-tipi asteroit iki milyar ton demir-nikel madeni içerebilir.
 
 **Maddenin ana başlıkları:** Amaç · Ekonomik analizler · Asteroit seçimi
 
@@ -91,6 +103,20 @@ Asteroitin değişik yapısı, NEAR Shoemaker uzay aracından alınmış ve çif
 The Moon bears substantial natural resources which could be exploited in the future. Potential lunar resources may encompass processable materials such as volatiles and minerals, along with geologic structures such as lava tubes that, together, might enable lunar habitation. The in-situ use (ISRU) of resources on the Moon may provide a means of reducing the cost and risk of lunar exploration and beyond.
 
 Resource mapping and sample-return missions have enhanced the understanding of the potential for lunar ISRU. An assessment in 2019 concluded that knowledge was not yet sufficient to justify the commitment of large financial resources to implement an ISRU-based campaign. The determination of resource availability will drive the selection of sites for human settlement.
+
+### 🔎 Overview
+
+Lunar materials could facilitate continued exploration of the space, facilitate scientific and economic activity in the vicinity of both Earth and Moon (so-called cislunar space), or they could be imported to the Earth's surface where they would contribute directly to the global economy, this contains products such as rare metals and low-gravity processing materials, while the other serves as a fuel resupply station to support resource extraction in deep space.
+
+Regolith (lunar soil) is the easiest product to obtain; it can provide radiation and micrometeoroid protection as well as construction and paving material by melting. Oxygen from lunar regolith oxides can be a source for metabolic oxygen and rocket propellant oxidizer. Water ice can provide water for radiation shielding, life-support, oxygen and rocket propellant feedstock.
+
+### 🔎 Resources
+
+Solar power, oxygen, and metals are abundant resources on the Moon. Elements known to be present on the lunar surface include, among others, hydrogen (H), oxygen (O), silicon (Si), iron (Fe), magnesium (Mg), calcium (Ca), aluminium (Al), manganese (Mn) and titanium (Ti). Among the more abundant are oxygen, iron and silicon. The atomic oxygen content in the regolith is estimated at 45% by weight.
+
+Studies from Apollo 17's Lunar Atmospheric Composition Experiment (LACE) show that the lunar exosphere contains trace amounts of hydrogen (H2), helium (He), argon (Ar), and possibly ammonia (NH3), carbon dioxide (CO2), and methane (CH4).
+
+Daylight on the Moon lasts approximately two weeks, followed by approximately two weeks of night, while both lunar poles are illuminated almost constantly.
 
 **Maddenin ana başlıkları:** Overview · Resources · Mining
 
@@ -149,4 +175,5 @@ OSIRIS-REx 8 Eylül 2016'da fırlatıldı, 22 Eylül 2017'de Dünya'nın yanınd
 - [Araştırma ve Bitirme — Asteroit Madenciliği, Yerinde Kaynak Kullanımı (ISRU) ve Yörüngesel Yakıt Depoları](04_Arastirma_ve_Bitirme/arastirma_asteroit_madenciligi_ve_in_situ_kaynak_kullanimi.md)
 - [Lisansüstü ve Akademik Kariyer — Uzay Madenciliği ve Lojistiği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Uzay Madenciliği ve Lojistiği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

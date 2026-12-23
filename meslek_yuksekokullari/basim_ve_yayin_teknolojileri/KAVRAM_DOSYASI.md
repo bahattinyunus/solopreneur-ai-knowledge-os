@@ -2,7 +2,7 @@
 
 # 🧩 Basım ve Yayın Teknolojileri — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,18 @@ Matbaacılık ya da basımcılık, metin ve görüntülerin genellikle kâğıt 
 
 Kore’de, 1377'de Goryeo Hanedanlığı döneminde basılmış ve hareketli metal tipiyle basılmış dünyanın en eski mevcut kitabı Jikji (Korece telaffuz: [tɕiktɕ͈i])’dir. Jikji "Büyük Budist Rahiplerin Zen Öğretileri Antolojisi" olarak çevrilebilecek bir Kore Budist belgesinin kısaltılmış başlığıdır. Jikji, Johannes Gutenberg'in bastığı ilk kitap "42 Satırlı Kutsal Kitap ya da diğer ismiyle Mazarin Kutsal Kitabı"ndan 78 yıl önce, Heungdeok Tapınağı'nda yayımlamıştır.
 
+### 🔎 Tarihi
+
+Çinliler, MÖ 13. yüzyıldan beri belgeleri damgalamak için mühürler kullanıyorlardı. Çin mühürlerinin erken tipi Shang Hanedanlığı'nın sonlarında (MÖ 1600 - 1100) ortaya çıktığından beri, mühürlerin belirli unsurları ve mühürlü çerçeve tamamen gelişmiştir ve mühürlerin evrimi ve kullanımı hiç durmamıştır. Bu nedenle Çin'de matbaanın erken dönem keşfi sürpriz olmamıştır. Matbaanın ilk kez kullanılması Uzak Doğu’da başlamıştır. İlk matbaa, ağaç oyma tekniği kullanarak, MS 593'te Çin'de kurulmuş, ilk basılı gazete de MS 700'de Pekin'de çıkmıştır. Dokuzuncu yüzyılda, Çin'de ilk basılı kitap, şu an İngiliz Kütüphanesi’de bulunan 11 Mayıs 868 tarihli Diamond Sutra’dır.
+
+8. yüzyılda Japonya’da baskı yapıldığı, İmparatoriçe Shotoko'nun Budizm’in kutsal metinlerini Sanskrit dilinde Çin alfabesiyle bastırdığı bilinmektedir.
+
+### 🔎 Teknikler
+
+Formaları birleştirmek için kitabın sırtına tutkal sürülerek formaları dikilmeden bağlanan cilt şekli dört kenardan kesilerek ve sırtlarından plastik tutkalla formalar birbirine yapıştırılır. Tülbent ya da tel kullanarak cildin sırt yüzeyi daha dayanıklı hale getirilebilir. Türkiye'de Amerikan Cilt türü olarak tanımlanan kitaplar gündelik hayatta sürekli kullanmadığımız karton kapakla ciltlenmiş olan kitaplardır. Makinede harmanı çekilerek, özel tırtıllı bıçaklarla formaların sırt kısmı tıraşlanır. Kapağın takılıp preslenmesi için sırt kısmına tutkal sürülür. Daha hızlı üretmek ve daha ucuz olması için kullanılır, ancak kuşe kağıtların ciltlenmesi için uygun değildir.
+
+Baskı işlemi yapılırken, boya parçalarından ya da kağıdın tozundan oluşan ve bu yüzden imaj bozukluğuna sebep olan küçük noktadır.
+
 **Maddenin ana başlıkları:** Tarihi · Baskı türleri · Teknikler · Modern matbaacılıkta iş akışı
 
 **Komşu kavramlar:**
@@ -74,6 +86,18 @@ Ofset ismi Türkçeye İngilizcedeki "OFF-SET" kelimesinden geçmiştir. Sıras�
 Her türlü belli gramaja kadar kâğıt nevi materyal üzerine baskı sonucu alması mümkündür.
 
 Ofset sistemi aslında taş baskı sistemine benzer, ancak kalıp üzerindeki yükseklik farklarından yararlanmaz. Kalıp yüzeyi düzdür. (Yüzey üzerinde çok küçük bir emülsiyon tabakası kalınlığı farkı vardır ancak bu kalınlık görüntü oluşturmada etkin değildir) Kalıp yüzeyinde emülsiyon olan yani basılacak alanlar ve emülsiyon olamayan basılmayacak alanlar vardır. İş olan yani basılacak alanlar emilsüyon tabakasıyla kaplıdır. İş olmayan alanlarda ise emülsiyon tabakası yoktur.
+
+### 🔎 Uygulanması
+
+İmaj kalıp üzerine fotogrofik yöntemlerle aktarılır. Baskı yapılacak ve yapılmayacak alanlar arasındaki fark kimyasal yolla elde edilir ve klişe yüzeyinde yükseklik farkı meydana getirilmez. Tabaka ofset baskı makinelerinin her bir ünitesinde kalıp silindiri, blanket, basınç silindiri, mürekkep ve su tatbik sistemleri bulunur.
+
+Ofset ismi Türkçeye İngilizcedeki "OFF-SET" kelimesinden geçmiştir. Sırasıyla mürekkebin dolaylı yolla kauçuk vasıtasıyla kağıda geçmesi demektir.
+
+Her türlü belli gramaja kadar kâğıt nevi materyal üzerine baskı sonucu alması mümkündür.
+
+Ofset sistemi aslında taş baskı sistemine benzer, ancak kalıp üzerindeki yükseklik farklarından yararlanmaz. Kalıp yüzeyi düzdür.
+
+Günümüzde artık kalıp aşamasında ara eleman olan film ve aydınger kalkmış ve dolaysız olan bilgisayardan kalıba pozlandırma Computer to plate (CTP) tekniği kullanılmaktadır.
 
 **Maddenin ana başlıkları:** Uygulanması
 
@@ -119,6 +143,18 @@ The spread of both movable-type systems was, to some degree, limited to primaril
 
 Around 1450, German goldsmith Johannes Gutenberg invented the metal movable-type printing press, along with innovations in casting the type based on a matrix and hand mould. The small number of alphabetic characters needed for European languages was an important factor.
 
+### 🔎 Overview
+
+The world's first movable type printing technology for paper books was made of porcelain materials and was invented around 1040 AD in China during the Northern Song dynasty by the inventor Bi Sheng (990–1051). The earliest printed paper money with movable metal type to print the identifying code of the money was made in 1161 during the Song dynasty. In 1193, a book in the Song dynasty documented how to use the copper movable type. The oldest extant book printed with movable metal type, Jikji, was printed in Korea in 1377 during the Goryeo dynasty.
+
+The spread of both movable-type systems was, to some degree, limited to primarily East Asia. The creation of the printing press in Europe may have been influenced by various sporadic reports of movable type technology brought back to Europe by returning business people and missionaries to China, or it may have been an independent invention.
+
+### 🔎 Precursors to movable type
+
+The technique of imprinting multiple copies of symbols or glyphs with a master type punch made of hard metal first developed around 3000 BC in ancient Sumer. These metal punch types can be seen as precursors of the letter punches adapted in later millennia to printing with movable metal type. Cylinder seals were used in Mesopotamia to create an impression on a surface by rolling the seal on wet clay.
+
+Seals and stamps may have been precursors to movable type. The uneven spacing of the impressions on brick stamps found in the Mesopotamian cities of Uruk and Larsa, dating from the 2nd millennium BC, has been conjectured by some archaeologists as evidence that the stamps were made using movable type. The enigmatic Minoan Phaistos Disc of c.
+
 **Maddenin ana başlıkları:** Overview · Precursors to movable type · History · Type-founding · Typesetting · Metal type combined with other methods
 
 **Komşu kavramlar:**
@@ -158,4 +194,5 @@ Around 1450, German goldsmith Johannes Gutenberg invented the metal movable-type
 - [Lisansüstü ve Akademik Kariyer — Basım ve Yayın Teknolojileri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Basım ve Yayın Teknolojileri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

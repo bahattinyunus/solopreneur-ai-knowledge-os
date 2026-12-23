@@ -2,7 +2,7 @@
 
 # 🧩 Siber Savunma ve Elektronik Harp — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -40,6 +40,16 @@ flowchart LR
 
 Elektronik savaş veya elektronik harp, askerî terminolojiye radyo dalgalarının kullanımı ve bir ordunun taktik teknolojik üstünlüğünün savaşın sonucunda belirleyici rol oynamaya başlaması ile girmiş bir harp terimidir. Genel olarak, çeşitli tekniklerin kullanımı ile elektromanyetik tayfın düşman güçlerince kullanımını tamamen engellerken bir taraftan dost güçlerce kullanımını askerî amaçlara en uygun şekilde, azami yararı sağlayacak hale getirmeyi hedefler. Elektronik savaş kendi içinde üç ana bölümde incelenebilir; elektronik destek, elektronik saldırı ve elektronik savunma. 2020’li yıllarda elektronik harp, insansız hava araçları, uydu tabanlı seyrüsefer sistemleri, radar ağları ve taktik veri bağlarının yaygınlaşmasıyla modern çatışmalarda daha görünür hale gelmiştir. Modern çatışmalarda haberleşme ve seyrüsefer sinyallerinin karıştırılması, radarların aldatılması ve insansız sistemlerin bağlantılarının kesilmesi, fiziksel imha kadar belirleyici sonuçlar doğurabilmektedir. Özellikle Rusya-Ukrayna Savaşı, GNSS karıştırma ve İHA bağlantılarının bastırılması gibi elektronik harp uygulamalarının cephe hattındaki etkisini görünür hale getirmiştir.
 
+### 🔎 Elektronik destek
+
+Elektronik destek, elektromanyetik tayfın pasif olarak kullanımı ile savaş bölgesindeki dost ve düşman ünitelerinin konumları, hareket yönleri, hızları, ateş güçleri, kendi aralarındaki haberleşmenin içeriği gibi taktik açıdan önemli, zaman-kritik istihbarat verilerinin, düşmanın yaydığı sinyallerin yakalanıp analiz edilmesi yolu ile edinilerek güvenli kanallardan ilgili komuta kontrol veya harp birimlerine aktarılmasından oluşur. Bu istihbarat karargâh veya siyasal düzeyinde makrostratejik kararların alınmasında rol olabileceği gibi, savaş alanında anlık taktik seçimlerde, saldırının yönü ve gücünün belirlenmesi, savunma kademelerinin organizasyonu ve derinliğinin kararlaştırılması gibi ünite düzeyinde de kullanılabilir.
+
+Elektronik destek genellikle pasif olarak icra edildiği ve herhangi bir elektromanyetik iz yaratılmadığı için bu aktiviteler düşman güçleri tarafından da fark edilemez.
+
+### 🔎 Elektronik saldırı
+
+Elektronik saldırı, askerî güç ve teknolojik altyapı kullanılarak düşman güçlerinin radyo dalgaları ve radar frekans bandı başta olmak üzere, elektromanyetik tayfı kullanmalarının engellenmesi, bu suretle seyrüsefer, hedef tespit, takip, telekomünikasyon ve istihbarat paylaşım yeteneklerinin azaltılması, komuta zincirini oluşturan halkaların birbiri ile elektronik haberleşmesinin engellenmesidir. Elektronik saldırı aktif veya pasif olarak icra edilebilir.
+
 **Maddenin ana başlıkları:** Elektronik destek · Elektronik saldırı · Elektronik savunma
 
 **Komşu kavramlar:**
@@ -69,6 +79,22 @@ Alman mühendis Christian Hülsmeyer elektromanyetik dalgalar ile gemilerin yeri
 Patent belgesinde bir yansıma sayesinde, gelmekte olan bir gemiyi tespit eden bir buharlı geminin resmi yer almaktadır. Ren nehrinde yapılan bir denemeyle cihazın kullanılabilirliği kanıtlandı. Daha sonra savaşın doğurduğu ihtiyaçlar ve zorlamalar sonunda geliştirilmiştir.
 
 Radar, elektromanyetik enerji darbelerini yandaki şekilde görüldüğü gibi sesin yansımasına benzer bir şekilde kullanır. Radyo dalgaları ile taşınan enerji nesneye ulaşır ve tekrar nesneden yansıyarak geri döner. Enerjinin buradan küçük bir kısmı yansır ve radara geri gelir. Dönen bu bölüme aynen ses terminolojisinde olduğu gibi "yankı" adı verilir. Radar seti yankıyı yansıtan nesnenin yön ve mesafesini tespit etmek için kullanır.
+
+### 🔎 Tarihçe
+
+Alman mühendis Christian Hülsmeyer elektromanyetik dalgalar ile gemilerin yerini belirlemekte kullanılabilen icadını tescil ettirmek için 1904 yılında Almanya ve İngiltere'de patent başvurusunda bulundu.
+
+30 Nisan 1904 tarihinde Kraliyet Patent Dairesi, Christian Hülsmeyer tarafından geliştirilen, "uzaktaki metal nesnelerin yerini bir gözlemciye bildiren" cihazı 165 546 Nolu belge ile tescil etti.
+
+Patent belgesinde bir yansıma sayesinde, gelmekte olan bir gemiyi tespit eden bir buharlı geminin resmi yer almaktadır. Ren nehrinde yapılan bir denemeyle cihazın kullanılabilirliği kanıtlandı. Daha sonra savaşın doğurduğu ihtiyaçlar ve zorlamalar sonunda geliştirilmiştir.
+
+### 🔎 Çalışma prensibi
+
+Radar, elektromanyetik enerji darbelerini yandaki şekilde görüldüğü gibi sesin yansımasına benzer bir şekilde kullanır. Radyo dalgaları ile taşınan enerji nesneye ulaşır ve tekrar nesneden yansıyarak geri döner. Enerjinin buradan küçük bir kısmı yansır ve radara geri gelir. Dönen bu bölüme aynen ses terminolojisinde olduğu gibi "yankı" adı verilir. Radar seti yankıyı yansıtan nesnenin yön ve mesafesini tespit etmek için kullanır.
+
+c ışık hızı ve t yansıma zamanı olmak üzere bir cismin radara olan menzili (R) şu formül ile bulunur:
+
+Bir alıcı verici düzeninden oluşan radar, bir cismin varlığını tayin etme, bulunduğu yön ve uzaklığı ölçme işlevlerini yerine getirir. Radar cihazları temel olarak bir sinyal üreteci, bir verici, bir alıcı ve bir veya daha çok antenden oluşur.
 
 **Maddenin ana başlıkları:** Tarihçe · Çalışma prensibi · Havacılıkta kullanımı
 
@@ -101,6 +127,26 @@ Amerika Birleşik Devletleri'nin siber güvenlikle ilgilenen kurumları şunlard
 
 İngiltere Kasım 2011'de The UK Cyber Security Strategy:Protecting and promoting the UK in a digital world 25 Ekim 2013 tarihinde Wayback Machine sitesinde arşivlendi. isimli siber güvenlik belgesini ortaya koymuştur. Bu kapsamda siber güvenlik için 2009-2013 yılları arasında 650 milyon Sterlin bütçe ayrılmıştır.
 
+### 🔎 Ülkelerin kabiliyetleri
+
+Siber güvenlik ile ilgili kurumlar şunlardır: Türkiye Cumhuriyeti Ulaştırma ve Altyapı Bakanlığı, Bilgi Teknolojileri ve İletişim Kurumu, Siber Güvenlik Kurulu, TÜBİTAK, TSK Siber Savunma Merkezi Başkanlığı.
+
+Millî Güvenlik Kurulunun 27 Ekim 2010 tarihli bildirisinde "Siber tehdidin global düzeyde ulaştığı boyut ve bu tehdidin ulusal güvenliğe etkileri kapsamlı surette ele alınmıştır. Bu bağlamda, siber tehdidin engellenebilmesi açısından millî düzeyde yürütülen çalışmalar değerlendirilmiştir." denmiştir. 29 Eylül 2011 tarihinde "Siber Güvenlik Çalıştayı" düzenlenmiştir. 25-26 Ocak 2012 tarihlerinde "Siber Güvenlik Hukuku Çalıştayı" düzenlenmiştir.
+
+Amerika Birleşik Devletleri'nin siber güvenlikle ilgilenen kurumları şunlardır: USCYBERCOM, National Security Agency, Department of Homeland Security, Federal Bureau of Investigation.
+
+### 🔎 Siber savaşta olabilecekler
+
+Nükleer tesislerde, petrol ve doğalgaz hatlarında sorun çıkabilir.
+
+Hava kontrol sisteminin kaybedilmesi sonucu uçaklar havada çarpışabilir. Uydu sistemlerinin ele geçirilmesi uyduların düşmesine ya da yörüngeden çıkmasına sebep olur.
+
+Elektronik bankacılık durursa bankalardan ve ATM'lerden para çekilemez.
+
+Metro, tren hatları ve trafik ışıklarının arızalanması büyük kazalara yol açabilir.
+
+Elektrik dağıtım şebekesine yapılan olası bir saldırı durumunda elektrikle çalışan hiçbir alet kullanılamaz.
+
 **Maddenin ana başlıkları:** Saldırı türleri · Ülkelerin kabiliyetleri · Siber savaşta olabilecekler
 
 **Komşu kavramlar:**
@@ -123,6 +169,18 @@ Radar jamming and deception is a form of electronic countermeasures (ECMs) that 
 There are two general classes of radar jamming, mechanical and electronic. Mechanical jamming entails reflecting enemy radio signals in various ways to provide false or misleading target signals to the radar operator. Electronic jamming works by transmitting additional radio signals towards enemy receivers, making it difficult to detect real target signals, or take advantage of known behaviors of automated systems like radar lock-on to confuse the system.
 
 Various Electronic counter-countermeasures (ECCMs) can sometimes help radar operators maintain target detection despite jamming.
+
+### 🔎 Mechanical jamming
+
+Mechanical jamming is caused by devices that reflect or re-reflect radar energy back to the radar to produce false target returns on the operator's scope. Mechanical jamming devices include chaff, corner reflectors, and decoys.
+
+Chaff is made of different length metallic strips, which reflect different frequencies, to create a large area of false returns in which a real contact would be difficult to detect. Modern chaff is usually aluminum-coated glass fibers of various lengths. Their extremely low weight and small size allow them to form a dense, long-lasting cloud of interference. This cloud is only effective in the range cell that it occupies. The slow movement of the chaff (compared to a flying target) makes it easily discriminated, based on the lacking Doppler shift. Ships, on the other hand, can benefit greatly from a slow-moving chaff cloud.
+
+### 🔎 Electronic jamming
+
+Electronic jamming is a form of electronic warfare where jammers radiate interfering signals toward an enemy's radar, blocking the receiver with highly concentrated energy signals. The two main technique styles are noise techniques and repeater techniques. The three types of noise jamming are spot, sweep, and barrage.
+
+Spot jamming or spot noise occurs when a jammer focuses all of its power on a single frequency. This overwhelms the reflection of the original radar signal off the targets, the "skin return" or "skin reflection", making it impossible to pick out the target on the radar display. This technique is only useful against radars that broadcast on a single frequency, and can be countered by changing the frequency or other operational parameters like the pulse repetition frequency (PRF) so the jammer is no longer broadcasting on the same frequency or at the right times.
 
 **Maddenin ana başlıkları:** Mechanical jamming · Electronic jamming · Inadvertent jamming · Countermeasures · Stealth · Interference · Jamming police radar · Jamming in nature
 
@@ -164,4 +222,5 @@ Various Electronic counter-countermeasures (ECCMs) can sometimes help radar oper
 - [Lisansüstü ve Akademik Kariyer — Lisansüstü Savunma Literatürü, Bilişsel EW ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Savunma Standartları, Askeri Akreditasyonlar ve Endüstriyel Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

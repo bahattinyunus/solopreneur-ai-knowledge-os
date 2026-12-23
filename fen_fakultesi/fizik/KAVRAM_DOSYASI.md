@@ -2,7 +2,7 @@
 
 # 🧩 Fizik — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,22 @@ Fizik; maddeyi, maddenin uzayzaman içinde hareketini, enerji ve kuvvetleri ince
 
 Fizik, tüm bilimsel sahalar üzerinde etkilidir. Matematik, felsefe gibi soyut sahalara yeni sistemler sunar. Teknolojilerin kökeni tümüyle fizik bilimine yaslanır. Teknolojiler tarafından kullanılır ki fizik biliminin doğa bilimi olmaktan çıktığı iddia edilir hale gelmiştir. Örneğin, elektromanyetik, nükleer fizik ve malzeme bilimi günümüzde tıbbın ve hekimlik anlayışının, savaşların ve ticaretin, yönetim anlayışlarının tümünün uygulamasında kökten değişikliklere yol açmıştır. Ancak, bu etkilerin bilim olarak fiziğin değil insan kaynaklı etkilerin sonucu olarak bu yöne evrildiği hatırlanmalıdır.
 
+### 🔎 Tarihi
+
+"Fizik" kelimesi, Latincede "doğa[nın] araştırılması" anlamına gelen physica kelimesinden türemiştir. Bu kelime ise, Yunancada "köken" anlamına gelen "φύσις" ("fusis") kelimesinden türetilen ve "doğa bilgisi" anlamına gelen "φυσική" (fusiki) kelimesi kökenlidir.
+
+Antik çağlardan bu yana insanlar doğanın nasıl davrandığını anlamaya çalıştılar. En büyük gizemlerden biri Güneş ve Ay gibi gök cisimlerinin hareketiydi. Çoğunluğunun yanlışlığı kanıtlanan teoriler ortaya atıldı.
+
+Her olayın doğanın içinde bir nedeni olduğunu savunan filozof Tales (yaklaşık MÖ 624-546) doğal olayları açıklamak için kullanılan doğaüstü, mitolojik ve dinsel açıklamaları reddeden ilk kişi oldu. İlk fiziksel teoriler felsefi terminolojiyle anlatılıyordu ve bu yüzden sistematik deneysel test uygulamak mümkün değildi. Batlamyus ve Aristoteles'in birçok çalışması gündelik gözlemlerle de örtüşüyor değildir.
+
+### 🔎 Fizikte Temel Kollar
+
+Fizikte gelişim süreci boyunca farklı kollar gelişmiştir. Temeli Newton Kanunları'na dayanan fizik koluna Klasik Fizik veya Klasik Mekanik denir. 20.yy ile birlikte iki ana kol daha eklenmiştir. Görecilik Mekaniği ve Kuantum Mekaniği.
+
+Klasik Mekanik belirli hızların altında ve belirli boyutların üstündeki madde ve hareketini açıklar. Görecelilik Mekaniği, ışık hızında ve çok büyük mesafelerde gerçekleşen hareketleri inceler. Kuantum Mekaniği ise çok çok küçük parçacıkların etkileşimini inceler.
+
+Bu temel üç fizik kolunun birbiriyle örtüşen birçok yanı bulunmasına karşın, birbirleriyle çelişen bulguları da vardır. Bu yüzden, bu üç fizik kolunu kapsayan ve çelişmeyen başka bir kuram arayışı, fizikçiler arasında halen devam etmektedir.
+
 **Maddenin ana başlıkları:** Tarihi · Fizikte Temel Kollar · Araştırma yöntemleri · Felsefi Yönleri · Temel Kuramlar · Araştırma Alanları · Temel fizik · Uygulamaları ve etkileri
 
 **Komşu kavramlar:**
@@ -63,6 +79,20 @@ Fizik, tüm bilimsel sahalar üzerinde etkilidir. Matematik, felsefe gibi soyut 
 Modern fizikte Young deneyi olarak da bilinen çift-yarık deneyi, ışığın dalga özelliği sergilediğini gösterir. Fotoelektrik etkisi ışığın dalga özelliğinin yanı sıra parçacık özelliği de sergilediğini gösterir. Deneyin basit versiyonunda lazer ışını gibi bağdaşık (eş fazlı) bir ışık kaynağı, iki paralel yarık açılmış ince bir levhayı aydınlatır ve yarıktan geçen ışık levhanın arkasındaki bir ekranda gözlemlenir. Işığın dalga doğası ışık dalgalarının iki yarıktan da geçerek girişim yapmasını ve ekranda aydınlık ile karanlık bantlar oluşturmasını sağlar ki bu sonuç ışık tamamen parçacıklı yapıda olsa beklenemez. Fakat, parçacıklardan veya fotonlardan oluşuyormuş gibi, ekranda her zaman ışığın soğurulduğu görülür.
 
 Bu durum dalga-parçacık ikiliği olarak bilinen prensibi ortaya koyar.
+
+### 🔎 Genel bakış
+
+Eğer ışık tamamen sıradan parçacıklardan oluşsaydı ve bu parçacıklar bir yarıktan geçirilip ekrana çarptırılsaydı, yarığın büyüklüğüne ve şekline bağlı bir desen görürdük. Hâlbuki tek yarık deneyi gerçekleştirildiğinde, ekrandaki desen bir dağılma desenidir, ortada dar bir merkezi bant ve ona paralel olarak dizilmiş daha karanlık bantlar olarak görünür.
+
+Benzer şekilde, ışık sadece parçacıklardan oluşsaydı ve iki paralel yarıktan geçirilseydi, ekrandaki desen basitçe iki adet tek yarığın oluşturduğu desenlerin toplamı olurdu. Fakat gerçekte, desen daha geniş ve daha detaylı hale gelir, bir dizi aydınlık ve karanlık bant içerir.
+
+Thomas Young bu olguyu ilk defa ispatladığında, ışığın dalgalardan oluştuğuna işaret ediyordu ki aydınlık bölgelerin dağılımı dalga cephelerinin girişimiyle açıklanabilir. Young deneyi, Isaac Newton tarafından öne sürülen ve 17. ve 18.
+
+### 🔎 Young'ın düzeneği
+
+Thomas Young tek ışık kaynağı olarak iğne deliğinden geçen güneş ışığını kullanmıştır. İğne deliğinden yayılan ışık, üzerinde birbirine yakın iki iğne deliği bulunan ve deliklerin ilk kaynağa uzaklıkları eşit olacak şekilde yerleştirilen saydam olmayan bir engele düşürülür. Birinci iğne deliğinden herhangi bir anda çıkan ışık diğer iki iğne deliğinden aynı anda geçeceği için iki iğne deliğinden çıkan ışık o anda aynı fazda olur ve ekranda girişim çizgilerinin yeri değişmez; girişim saçakları gözlemlenir.
+
+Şekil A, girişimi meydana getiren dalgaların çizgi halindeki kaynağa ve yarıklara üstten bakılmış halini gösterir. İmgede düğüm çizgileri açıkça seçilmektedir. Bunlar dalga hareketinin ve bu nedenle ışığın bulunmadığı alanlardır; perdeyle ara kesitleri siyah olarak çizilmiştir. Perdede bir parlak bir karanlık olarak sıralanan renklerde girişim çizgileri görülmektedir.
 
 **Maddenin ana başlıkları:** Genel bakış · Young'ın düzeneği · Deneyin çeşitlemeleri · Matematiksel analiz · Detaylar · Deneyin yorumlanması
 
@@ -112,6 +142,18 @@ Genel göreliliğin zamanın akışı, uzayın geometrisi, serbest düşme yapan
 
 Einstein'ın teorisinin astrofiziğe kayda değer etkileri olmuştur; örneğin, büyük bir yıldızın ömrünün sonuna yaklaştığı bir zamanda içine çökerek karadelik oluşturduğuna işaret eder.
 
+### 🔎 Tarihi
+
+1905'te özel görelilik teorisini açıkladıktan hemen sonra, Einstein bu göreli çerçeveye kütleçekimini nasıl dahil edeceğine dair fikir yürütmeye başladı. 1907 yılında serbest düşen bir gözlemciyi ele alan basit bir düşünce deneyinden yola çıkarak, kütleçekimin göreli teorisi üzerine sekiz yıl sürecek bir araştırmaya başladı. Birçok denemenin ardından, bugün Einstein alan denklemleri olarak bilinen çalışmasını sonlandırarak, Kasım 1915'te Prusya Bilimler Akademisi'nde sundu. Bu denklemler Einstein'ın kuramının çekirdeğini oluşturur ve herhangi bir maddenin uzay ve zamanı nasıl etkilediğini belirler.
+
+Einstein alan denklemleri doğrusal olmayan ve çözümü oldukça zor olan diferansiyel denklemlerdir. Einstein, başlangıçta kuramını öngörüye dayanarak biçimlendirmişti.
+
+### 🔎 Klasik mekanikten genel göreliliğe
+
+Genel göreliliği iyi anlamanın yolu klasik mekanik ile benzerliklerini ve farklılıklarını gözden geçirmektir. Öncelikle klasik mekaniğin ve Newton'un kütleçekim yasasının geometrik bir şekilde tanımlanabileceği bilinmelidir. Bu tanım özel göreliliğin yasaları ile birleştirilerek, genel göreliliğin yasaları becerikli bir fizikçi tarafından türetilebilir.
+
+Klasik mekaniğin özünde, bir cismin hareketinin serbest (ya da ivmeli) hareketinin ve bu serbest hareketten sapmaların bileşimi yatar. Bu sapmalar cisme etkiyen dış kuvvetlerin varlığından kaynaklanır ve kuvvetin tanımı Newton'un ikinci yasası ile verilmiştir. İkinci yasa bir cisme etkiyen net kuvvetin cismin eylemsiz kütlesi ve ivmesinin çarpımı kadar olacağını söyler.
+
 **Maddenin ana başlıkları:** Tarihi · Klasik mekanikten genel göreliliğe · Tanım ve temel uygulamalar · Einstein’in teorisinin sonuçları · Işık sapması ve kütleçekimsel zaman gecikmesi · Yörüngesel etkiler ve göreliliğin yönü · Apsislerin devinimi · Yörüngesel gecikme
 
 **Komşu kavramlar:**
@@ -152,4 +194,5 @@ Einstein'ın teorisinin astrofiziğe kayda değer etkileri olmuştur; örneğin,
 - [Lisansüstü ve Akademik Kariyer — Lisansüstü Fizik Literatürü ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Fizikte Endüstriyel Standartlar, Metroloji ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

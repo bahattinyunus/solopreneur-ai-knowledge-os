@@ -2,7 +2,7 @@
 
 # 🧩 Doğu Kültürleri ve Bölge Araştırmaları — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -48,6 +48,16 @@ Milattan yüzyıllar önce Mısırlılar, daha sonra da Romalılar Çinlilerden 
 
 Doğudan batıya doğru gelişen bu ticari harekette daha önceki çağlardan beri kullanılmakta olan bir yol şebekesinden yararlanılmıştır.
 
+### 🔎 Ortaya çıkışı ve tarihi
+
+Orta Asya bölgeleri ile her zaman bağlantılar var olmuştur. Örneğin; Çin ile Avrupa arasında en eski zamanlardan beri, en az Tunç Devri'nden beri bağlantılar vardı. İlk zamanlarda maden elde etme ve işleme konusunda bilgi alışverişine ve ticari malların değişimine dayanmış olan bu bağlantılar, diplomatik ilişkilerin kurulmasını ve iki kültürün birbirini tanımasını da sağlamıştır. Ancak, arabulucular yolu ile gerçekleştirilmiş olan bu bağlantılar bir süreklilik göstermemiş, uzun süreli kopukluklar yaşanmış, ticaret ve bilgi alışverişinin uzun bir süre gerçekleşmediği dönemler de olmuştur.
+
+Çin'in batıya doğru genişlemesi, İpek Yolu'nun doğu sınırının tamamen açılmasında önemli bir etken olmuştur. İmparator Vudi (MÖ 142–87) döneminde Han İmparatorluğu sınırlarını neredeyse iki katı kadar genişletmiştir.
+
+### 🔎 Ticaret
+
+İpek, Batı için İpek Yolu üzerinde taşınan en sıra dışı, alışılmadık maddedir ve bu madde yola da adını vermiştir. Ancak, yol üzerinde başka mallar da taşınıp takas edildiğinden, bu kavram ticaret gerçekliğinden uzaktır. Çin'e doğru yol alan kervanlar altın, değerli taş ve cam da taşımışlardır. Ters istikamette de özellikle kürk, seramik, yeşim taşı, tunç, vernik ve demir taşınmıştır. Yol üzerinde malların çoğu değiştirilmiş ve asıl varış noktasına yetişmeden birden çok el değiştirmiştir. İpeğin yanı sıra baharat da Yeni Çağ'a kadar Güneydoğu Asya'dan taşınan önemli mallar arasında yer almıştır. Baharat sadece baharat ve tatlandırıcı olarak değil, aynı zamanda ilaç, anestezi, afrodizyak, parfüm olarak ve tılsımlı içecekler için de kullanılmıştır.
+
 **Maddenin ana başlıkları:** Ortaya çıkışı ve tarihi · Ticaret · İpek Yolu'nun günümüzdeki önemi · Batlamyus'un listesi
 
 **Komşu kavramlar:**
@@ -67,6 +77,16 @@ Doğudan batıya doğru gelişen bu ticari harekette daha önceki çağlardan be
 ![Oryantalizm](../../assets/lessons/orientalism.webp)
 
 Oryantalizm veya Şarkiyatçılık, Yakın Doğu ve Uzak Doğu toplumlarının, kültürlerinin, dillerinin ve halklarının incelendiği Batı kökenli araştırma alanlarının tümüne verilen isimdir. Sanat tarihi, edebiyatı ve kültürel çalışmalarda, Oryantalizm, Doğu dünyasındaki yönlerin taklitleri veya tasvirleridir. Bu tasvirler genellikle Batılı yazarlar, tasarımcılar ve sanatçılar tarafından yapılır. Özellikle, daha spesifik olarak "Orta Doğu"yu tasvir eden Oryantalist tablolar, 19. yüzyıl akademik sanatının popülerlerinden biriydi ve aynı şekilde Batı edebiyatı Doğu temalarına da benzer ilgi göstermiştir. Edward Said'in Oryantalizm adlı kitabının 1978'de yayımlanmasından itibaren, çok sayıda akademik söylem "Oryantalizm" terimini, Batı'nın Orta Doğu, Asya ve Kuzey Afrika toplumlarına yönelik genel tavrına atıfta bulunmak için kullanmaya başlamıştır. Said'in analizinde Batı, bu toplumları statik ve gelişmemiş olarak özümsemekte, böylece emperyal gücün hizmetinde incelenebilecek, tasvir edilebilecek ve çoğaltılabilecek bir Doğu kültürü görüşü üretmektedir. Bu görüşü ile Said, Batı toplumunun gelişmiş, rasyonel, esnek ve üstün olduğu fikrini ifade etmektedir.
+
+### 🔎 Arka tarihsel süreç
+
+Terim, İngilizce doğuya atıfta bulunarak "orientalism" olarak ifade edilmektedir. Orient (Doğu) kelimesi ise İngilizceye, Orta Fransızca'dan geçmiştir. Kökeni ise güneşin doğuşunu ifade eden Latince "oriens" sözcüğüne dayanmaktadır. Ayrıca Almancada "Doğu" kelimesini ifade etmek için 'Orient', 'Osten' ve 'Morgen' sözcükleri kullanılmıştır. Almanca'ya Latinceden geçmiş olan 'Morgen' ve 'Morgenland' sözcükleri 20. yüzyıla dek 'Orient' kelimesinin anlamdaşı olarak kullanılmıştır. Bu kelimenin Almancaya kazandırılmasında Martin Luther'in İncil tercümesi büyük oranda etkilidir. Luther, İncil tercümesinde sürekli olarak Doğu için "Güneşin Doğuşu" (Sonnen auffgang) veya kısaltılmış haliyle "doğuş" (auffgang) kelimelerini kullanmıştır.
+
+### 🔎 Avrupa mimarisinde ve tasarımında
+
+Rönesans süslemesinin Moresk tarzı, 15. yüzyılın sonlarında başlayan ve neredeyse günümüze kadar ciltçilik gibi bazı çalışma türlerinde kullanılacak olan İslami arabesklerin Avrupa'ya uyarlanmasıdır. Hint alt kıtasından getirilen motiflerin erken mimari kullanımında Hint-Saracenik mimarisi olarak bilinir. Bunun en eski örneklerinden biri Londra Guildhall binasıdır (1788-1789). Bu tip mimari tarzlar, William Hodges, William Daniell ve Thomas Daniell tarafından yaklaşık 1795'ten Hindistan tarzlarının yayınlanmasıyla batıda ivme kazandı.
+
+Bunun haricinde, 15. yüzyılın sonlarında başlayan Turquerie, en az 18. yüzyıla kadar etkisini devam ettirdi ve hem dekoratif sanatlarda "Türk" stillerinin kullanılmasını, zaman zaman Türk kostümünün benimsenmesini ve Osmanlı'yı tasvir eden sanata olan ilgiyi içeriyordu.
 
 **Maddenin ana başlıkları:** Arka tarihsel süreç · Avrupa mimarisinde ve tasarımında · Oryantalist sanat · Edebiyat ve müzik · Din · Batı'nın Doğu bakışı ve Doğu'nun Batı bakışı · Kitaplar
 
@@ -89,6 +109,18 @@ Oryantalizm veya Şarkiyatçılık, Yakın Doğu ve Uzak Doğu toplumlarının, 
 Semerkant, Özbekistan'ın 12 ilinden biri olan Semerkant ilinin yönetim merkezi olan şehir. Zerefşan Nehri vadisinde, başkent Taşkent'in 275 km güneybatısında yer alır. Nüfus açısından Özbekistan'ın en büyük ikinci şehri, tarihi ve sosyo-kültürel açıdan en önemli şehridir. 2500 sene öncesine dayanan tarihiyle dünyanın en eski şehirleri arasında yer alan Semerkant, İpek Yolu'nun önemli bir kavşağında yer almasından dolayı tarih boyunca siyasi, ekonomik ve kültürel açıdan önemli bir yerleşim yeri oldu.
 
 M.Ö 6. yüzyılda Persler tarafından kurularak Soğdiana bölgesinin merkezi haline gelen şehir, antik dönem boyunca Soğd kültürünün merkezi konumundaydı. M.Ö 329'da Büyük İskender tarafından ele geçirilen şehir, Helenistik dönemde gelişmeye devam etti. 711'de Müslüman Araplar tarafından fethedildikten sonra İslam medeniyetinin önemli şehirlerinden biri haline geldi. İslam coğrafyacılarının yanı sıra doğulu ve batılı seyyahlar tarafından da övülerek kaynaklarda İslâm’ın kubbesi ve dünya cennetlerinin en önde geleni şeklinde tanımlandı. Şehir, özellikle kâğıdı ile meşhur olup İslam toprakları üzerindeki en kaliteli kâğıt burada üretiliyordu. 1220'de Cengiz Han tarafından ele geçirilerek tahrip edilene kadar İranî ve Türkî hanedanlar tarafından yönetildi. Timur'un başkenti olduğu dönem, Semerkant'ın altın çağı olarak kabul edilir. Semerkant, 15. yüzyılda Timur ile onun oğulları ve torunlarının yaptırdığı eserlerle İslâm mimarisinin en güzel örneklerini barındıran bir şehir haline geldi. Semerkant'a muazzam görünümünü veren tarihi yapıların bulunduğu Registan meydanı bugünkü şeklini 17. yüzyılda Buhara Hanlığı döneminde aldı.
+
+### 🔎 Etimoloji
+
+Semerkant isminin ilk olarak ne zaman kullanılmaya başlandığı hakkında kesin bir bilgi bulunmamaktadır. İlk olarak M.S 1. yüzyılda Antik Yunan ve Roma kaynaklarında Marakanda adıyla geçen şehrin isminin, İslamiyet'ten önce bölgenin yerel dili olan Soğdca'da "taş", "kaya" anlamındaki asmara ve aynı coğrafyada yer alan Taşkent ve Pencikent gibi birçok şehir isminin sonunda yer alan "şehir" veya "yerleşim birimi" anlamındaki Soğdca kant/kent kelimesinin birleşmesinden meydana geldiği kabul edilmektedir. M.S 7. yüzyılda yazılmış Soğdca belgelerde Sm'rkndç şekilde geçen şehrin ismi Çin vekayinamelerinde ise Sa-mo-kien, Sie-mi-sz-kan" ve "Sa-ma-rh-kan" olarak geçmektedir.
+
+Tarihi kaynaklarda Türkler'in şehre, zenginliğinden dolayı Semizkend dedikleri belirtilir. Kaşgarlı Mahmud 11. yüzyılın sonunda kaleme aldığı Dîvânu Lugâti't-Türk adlı eserinde Semerkant için;
+
+### 🔎 Tarihçe
+
+Rivayetler, dünyanın en eski şehirlerinden biri olan Semerkant'ın kuruluşunu mitolojik olarak Firdevsî'nin Şehnâme adlı eserinin baş kahramanlarından Feridun'a dayandırmaktadır. Avesta ve Şehnâme'ye göre İslam öncesi İran hanedanlarının ilki olan Pişdâdîler'e mensup yarı mitolojik bir karakter olan Feridun, hakimiyeti altındaki toprakları üç oğlu arasında taksim etmiştir. Selm'e Hindistan'ı, Îrec'e İran'ı, Tûr'a da Turan'ı vermiştir. Turan ile İran arasına Siriderya nehrini sınır olarak koymuş, sonra da oğlu Tûr için Semerkant'ı inşa ettirmiştir. Şehnâme'nin, en önemli karakterlerinden olan ve Tur'un soyundan gelen efsanevi Turan hükümdarı Efrâsiyâb, Semerkant'ı imar edip oraya yerleşmiştir.
+
+Antik Semerkant'ın harabelerinin bulunduğu Efrâsiyâb tepesindeki ilk kazı çalışmaları 19. yüzyılın sonunda Rus arkeolog Nikolay Veselovsky tarafından gerçekleştirildi.
 
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · Coğrafya · İklim · Ulaşım · Eğitim · Ekonomi · Nüfus yapısı ve dil
 
@@ -113,6 +145,16 @@ M.Ö 6. yüzyılda Persler tarafından kurularak Soğdiana bölgesinin merkezi h
 Savunmaya destek olması için Çin Seddi; gözetleme kuleleri, asker kışlaları, garnizon istasyonları, duman veya ateş yoluyla sağlanan sinyalizasyon imkânları ile donatılmış ve aynı zamanda bir ulaşım koridoru işlevi görmüştür. Çin Seddi'nin diğer amaçları arasında sınır kontrolleri (göç hareketlerinin denetimi ve İpek Yolu üzerinden taşınan mallardan gümrük vergisi alınması) ve ticaretin düzenlenmesi yer almıştır.
 
 Çin Seddi'ni oluşturan tahkimatlar bütünü; doğuda Liaodong'dan batıda Lop Gölü'ne, kuzeyde günümüz Çin-Rusya sınırından güneyde Tao Nehri'ne kadar uzanır. Moğol bozkırının sınırını kabaca belirleyen bu yay, toplamda 21.196,18 km'lik (13.170,70 mil) bir mesafeyi kapsar. UNESCO Dünya Mirası Listesi'nde yer alan yapı, 2007 yılında Dünyanın Yeni 7 Harikası'ndan biri seçilmiştir. Günümüzde Çin Seddi'nin savunma sistemi, tarihteki en etkileyici mimari başarılardan biri olarak kabul edilmektedir.
+
+### 🔎 Yapılış amacı
+
+Çin'in Savaşan Beylikler Dönemi'nde (MÖ 403-MÖ 221), Çin Seddi'nin temeli yirmiden fazla ayrı ayrı krallık tarafından atılmıştı. Chu, Qi, Yan, Wei, Han, Zhao ve Qin krallıkları; birbirlerinden korunmak için sınırlarında ilk setleri inşa ettiler. Qin, Zhao, Yan krallıkları ise XiongNu, DongHu, LinHu ve Hiung-nuların saldırılarını durdurmak ve ülkenin kuzey sınırlarını koruma amacıyla da inşa ettiler. Çin'in ilk imparatoru Qin Shi Huang, burayı boydan boya aşılmaz bir savunma duvarıyla kapatmaya karar verdi.
+
+Bu devasa inşaata girişmekteki amacı konusunda tarihçiler farklı görüşler öne sürmüşlerdir. Bunlardan bazıları:
+
+Ülkenin sınırlarını başta Hiung-nu (Büyük Hun İmparatorluğu) olmak üzere kuzeyden Çin'e karşı "Moğol" ve "Türk" boylarının saldırısına karşı savunmak.
+
+Uzun savaşlar sonunda yıktığı beyliklerin esir düşen yöneticilerini sürgün ve ağır işe sürerek cezalandırmak.
 
 **Maddenin ana başlıkları:** Yapılış amacı
 
@@ -153,4 +195,5 @@ Savunmaya destek olması için Çin Seddi; gözetleme kuleleri, asker kışlalar
 - [Lisansüstü ve Akademik Kariyer — Doğu Kültürleri ve Bölge Araştırmaları: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Doğu Kültürleri ve Bölge Araştırmaları: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

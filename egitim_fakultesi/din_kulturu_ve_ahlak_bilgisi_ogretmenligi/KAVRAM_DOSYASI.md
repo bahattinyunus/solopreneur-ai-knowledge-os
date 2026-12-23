@@ -2,7 +2,7 @@
 
 # 🧩 Din Kültürü ve Ahlak Bilgisi Öğretmenliği — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -38,6 +38,18 @@ Kur'an (Arapça: القرآن) veya Müslümanlarca kullanılan adıyla Kur'an-�
 
 Kur'an'ın, Müslümanlar tarafından Tanrı'nın gerçek ve nihai sözü olduğuna inanılır. İnanca göre Muhammed, okuma ve yazmayı bilmediği için bu metni yazmamış, Muhammed'in birkaç arkadaşı vahiy kâtipleri olarak görev yapmıştı. Geleneksel İslam tarihçiliği Muhammed'in 632'deki ölümünden kısa bir süre sonra, Kur'an'ın Ebû Bekir'in hilâfeti döneminde (632–634), bazı kısımlarını yazan veya ezberleyen sahabeler tarafından derlendiğini anlatıyor. Ömer'in teşvikiyle Halife Ebû Bekir, Kur'an'ı mushaf hâline getirme kararı alır ve bu görevi, Muhammed'in Kur'an'ı Cebrâil'e son okuyuşunda hazır bulunan, vahiy kâtibi ve hâfız olan Zeyd b. Sâbit'e verir. Zeyd, titiz bir çalışma ile Kur'an'ı mushaf hâline getirmiş ve Halife Ebû Bekir'e teslim etmiştir. Osman ise kendi halifeliği döneminde (644–656), günümüzde genelde Kur'an'ın bilinen ilk örneği olarak kabul edilen bir versiyonunu oluşturur.
 
+### 🔎 Etimoloji
+
+Kur'an sözcüğü Arapçada okudu anlamındaki karâ'e (قرأ) sözcüğünün üç harfli mastarıdır. Kelime anlamı bakımından "okunan şey" veya "okumak" anlamına gelir. Kerîm sözcüğü ise "soylu, asil" ve "eli açık, cömert" anlamlarına gelir ve İslam'da Allah'ın 99 isminden biridir.Anlayabilesiniz diye biz onu Arapça bir Kur'an olarak indirdik. (Yusuf Suresi: 2)
+
+Kur'an okuduğun zaman, kovulmuş şeytandan Allah'a sığın. (Nahl Suresi: 98)
+
+Kur'an okunduğu zaman onu dinleyin ve sessiz durun ki rahmete nâil olasınız. (A'râf Suresi: 204)Kur'an'da belli yerlerde geçen "el-Kitab" (Bakara: 1–2), "el-Furkân" (Furkan: 1), "ez-Zikr" (Hicr: 9), "en-Nûr" (Nisâ: 174) gibi kelimelerin de Kur'an'ı ifade ettiği düşünülmektedir. Dînî anlatımlarda "Furkân-ı Hâkim, Mushâf-ı Şerif, Kelâmullah, Kitâbullah" gibi isimlerle de anılmaktadır.
+
+### 🔎 Tarihçe
+
+Geleneksel İslami anlatımlara göre, daha sonraları Kur'an'ı oluşturmak üzere derlenen vahiyler Muhammed'e 610 yılında, Ramazan ayının Kadir Gecesi'nde, Mekke yakınlarındaki Nur Dağı'nda bulunan Hira Mağarası'nda, inzivada iken inmeye başlar ve bu dönem 13 yılı Mekke, 10 yılı da Medine döneminde olmak üzere 23 yıl sürer. Buna göre Mekke'de gelen vahiyler "Mekkî", Medine'de gelen vahiyler ise "Medenî" olarak isimlendirilir. Mekke ve Medine dönemine atfedilen ayetler birbirinden oldukça farklı bir stil arz eder; Alman yazar Theodor Nöldeke, Kur'an'daki sureleri sınıflandırırken Mekkî surelerden Medenî surelere geçişte, kitabın üslubunun kısa ve şiirsel anlatımlardan daha uzun ifadeler içeren "nesir" diline evrilmesini esas almıştır. Bunun bir örneği Muhammed'e inen ilk vahiy olduğu rivayet edilen ve şiir dilinde yazılmış 96. Kur'an suresi olan Alak Suresi'nin ilk beş âyetidir.
+
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · İçeriği ve yorumlanması · Bilimlerle ilgisi · İslam toplumundaki yeri · Metin ve düzenlemeler · Edebî eser olarak özellikleri · En eski Kur'an'lar
 
 **Komşu kavramlar:**
@@ -61,6 +73,20 @@ Etik veya ahlak felsefesi, doğru davranışlarda bulunmak, iyi bir insan olmak 
 Her ne kadar birbirlerinin yerine kullanılsalar da ahlak ve etik farklı kavramlar olarak değerlendirilebilir. Etik daha çok felsefenin bir alanı olarak, doğru bir biçimde yaşamaya dair yapılan araştırmaları ve bu alanda geliştirilmiş fikirleri kapsarken; Ahlak toplumsal kabuller, gelenekler, varsayımlar, kurallar ve yasalar üzerine kuruludur. Elbette bu kavramlara dair tartışmalar birbirlerine yönelik iddiaları da kapsamaktadır.
 
 Etik farklı disiplinlerdeki pek çok konuyu ve tartışmayı da kapsar. Antropoloji, ekonomi, politika, sosyoloji, hukuk, kriminoloji, psikoloji, biyoloji, ekoloji gibi daha pek çok alanda var olan etik problemler bu alanların kendi etik prensiplerini oluşturmalarına temel teşkil etmektedir. Etik evrensel değerleri konu edindiği için insanların bütün pratikleri hakkında yargılar üretebilir. İyilik, kötülük, doğruluk, adalet, suçluluk, masumiyet, değer, erdem, vicdan, gibi kavramları temel alan etik farklı alt dallara ayrılmaktadır.
+
+### 🔎 Tarihsel gelişimi ve farklı ahlak anlayışları
+
+Her ne kadar etik anlayışının tam olarak ne zaman başladığı bilinmese de Dünya'nın farklı yerlerinde birçok farklı toplulukta çok eski çağlardan beri ahlaki anlayışının var olduğu bilinmektedir. Dinler târihi, felsefe tarihiyle antropolojik ve arkeolojik bulgular bunu kanıtlar nitelikte ilgiye dayalıydı. Sokrates'in etik düşüncesi bilgiye dayalı etik düşüncelerinin ilk örneklerindendir.
+
+Platon, etik sorunlarını devlet ve toplum kavramlarıyla birlikte ele almıştır; bireysel etikten ziyade toplumsal etik üzerine yoğunlaşmıştır. Platon'un etik anlayışı da çoğu Yunan filozofu gibi soylulara, köle olmayan özgür yurttaşlara yöneliktir. Ona göre toplumun çoğunu oluşturan kitle ahlâklı olma, erdem edinme gibi yeteneklerden yoksundu. Bu nedenle bu toplumsal etikte sınıflar arasında bir ahlâksal bağ olduğu söylenemez.
+
+### 🔎 Uygulamalı etik
+
+Uygulamalı etiğin bir şekli, normatif etik teorilerinin belirli (spesifik) tartışmalı meselelere uygulanmasıdır. Bu durumlarda, etikçi savunulabilir bir teorik yapı benimser ve sonra teoriyi uygulayarak normatif tavsiyeler türetir.
+
+Fakat, çoğu kişiler ve durumlar, özellikle de geleneksel dindarlar ve hukukçular, bu yaklaşımı ya kabul edilmiş dînî doktrine karşı bulur ya da var olan yasa ve mahkeme kararlarına uymadığı için uygulanamaz ve pratikten yoksun bulurlar. Bunun dışında uygulamalı etikte kullanılan farklı yöntem ve yaklaşımlar da vardır. Bu yöntem ve yaklaşımlara safsatalar (veya safsatacılık) örnek olarak verilebilir.
+
+Her ne kadar uygulamaları etikte incelenen soruların çoğu kamu politikasını içerse ve doğrudan kamusallaşmış uygulama ve olaylara dâir olsa da, uygulamalı etik başlığı altında farklı sorular da incelenebilir.
 
 **Maddenin ana başlıkları:** Tarihsel gelişimi ve farklı ahlak anlayışları · Uygulamalı etik · Dinî etik · Erdemler etiği · Felsefe açısından etik · Etik felsefesinde temel teoriler
 
@@ -89,6 +115,14 @@ Alevîlik'te ise ibadethane (mescit) olarak cemevi kullanılmaktadır.
 "Cami" Türkçeye Arapçadan geçen bir sözcüktür. Cem, "Toplanma, bir araya gelme" kökünden gelen cami, "Toplayan, bir araya getiren" demektir. Sözcük önceleri "cuma namazı mescidi" anlamında kullanılıyordu. Sözcüğün eş anlamlısı Toplak sözcüğüdür. Cami sözcüğü, tamlamalarda cami kelimesi "i" halindeyken camii veya camisi şeklinde kullanılır. Eğer başındaki kelime sıfatsa cami (Kurşunlu Cami, Eski Cami), başındaki kelime isimse camii veya camisi (Süleymaniye Camii, Hisar Camii, Kocatepe Camii) şeklinde kullanılır. Talat Tekin'in belirttiği üzere, cami kullanımı Arapçadaki ayn harfinin sessiz olması sebebiyle Türkçe ekle kullanım şeklidir; camisi kullanımı ise yanlış kullanım olmakla birlikte galat-ı meşhur haline gelmiştir. Tartışmanın sebebi Dil Devrimi sonrası ayn harfini ayrıca belirtecek harfin bulunmaması ve yazı dilinde farkının gösterilememesidir.
 
 Osmanlıda sultanlar adına yaptırılan büyük camilere selatin camileri denir. Ayrıca herhangi bir alanda ibadet etmeye yarayan, boş ve imarsız mekanlara namazgâh denir.
+
+### 🔎 Etimoloji
+
+"Cami" Türkçeye Arapçadan geçen bir sözcüktür. Cem, "Toplanma, bir araya gelme" kökünden gelen cami, "Toplayan, bir araya getiren" demektir. Sözcük önceleri "cuma namazı mescidi" anlamında kullanılıyordu. Sözcüğün eş anlamlısı Toplak sözcüğüdür. Cami sözcüğü, tamlamalarda cami kelimesi "i" halindeyken camii veya camisi şeklinde kullanılır. Eğer başındaki kelime sıfatsa cami (Kurşunlu Cami, Eski Cami), başındaki kelime isimse camii veya camisi (Süleymaniye Camii, Hisar Camii, Kocatepe Camii) şeklinde kullanılır. Talat Tekin'in belirttiği üzere, cami kullanımı Arapçadaki ayn harfinin sessiz olması sebebiyle Türkçe ekle kullanım şeklidir; camisi kullanımı ise yanlış kullanım olmakla birlikte galat-ı meşhur haline gelmiştir. Tartışmanın sebebi Dil Devrimi sonrası ayn harfini ayrıca belirtecek harfin bulunmaması ve yazı dilinde farkının gösterilememesidir.
+
+### 🔎 Tarih
+
+İslam'ın ilk döneminde Allah'a ibadet için Muhammed'in Medine'deki evini hatırlatan basit binalar dikilirdi. O dönemlerde camiler olmadığından Allah'a ibadet ve namaz kılınması açık arazide kenarları hatla çekilmiş yerlerde yapılırdı. Muhammed peygamber Medine'ye hicreti sırasında Medine yakınlarında Kuba denilen yerde birkaç gün kalmıştır. Peygamber Kuba'da olduğu zaman için bir cami yaptırmıştır ki, bu günümüze kadar Mescid-i Kubâ olarak bilinir. Hicretin ilk zamanlarında Müslümanların kıblesi Kudüs idi. Sonraları ayet olarak kıblenin Kâbe olduğu beyan oldu. Bu nedenle Kur'an'ın ikinci suresinde bildirilir. Kıblenin değiştirilmesi hakkında ayetin Peygamber'e nazil olduğu cami hazırda Medine yakınında bulunan İki kıbleli camidir.
 
 **Maddenin ana başlıkları:** Etimoloji · Tarih · İlk camiler · Cami terimleri · Cami özellikleri · Cami mühendisliği · Türkiye'de camiler · Resimler
 
@@ -127,4 +161,5 @@ Osmanlıda sultanlar adına yaptırılan büyük camilere selatin camileri denir
 - [Lisansüstü ve Akademik Kariyer — Din Kültürü ve Ahlak Bilgisi Öğretmenliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Din Kültürü ve Ahlak Bilgisi Öğretmenliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

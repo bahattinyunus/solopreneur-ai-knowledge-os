@@ -2,7 +2,7 @@
 
 # 🧩 Elektronik ve Haberleşme Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -63,6 +63,18 @@ Antenler, radyo dalgalarını belirli bir yöne ("yüksek kazançlı anten") vey
 
 Tarihte antenler ilk kez 1888 yılında Alman fizikçi Heinrich Hertz tarafından üretilmiş ve Hertz'in deneyleri James Clerk Maxwell'in öngördüğü elektromanyetik dalgaların varlığını kanıtlamıştır. 1895 yılı itibari ile Guglielmo Marconi uzun mesafeli radyotelgraf haberleşme için anten tasarımlarına başlamış ve bu çalışması kendisine Nobel Ödülü kazandırmıştır.
 
+### 🔎 Antenlerin özellikleri
+
+Elektromanyetik teoriye göre elektromanyetik dalgaların yayılımı için yüklerin ivme kazanması gerekmektedir. İletim hatlarında yayınım hatta eşlenmiş dalganın bir kesitten sızması ile gerçekleşebilir. Karşılıklılık ilkesine göre bir anten, alıcı ve verici olarak aynı özelliklere sahiptir ve iki biçimde de kullanılabilir. Birçok anten tipi rezonans prensibine göre tasarlanır ("rezonant anten"); buna örnek olarak yarı dalga dipol anteni örnek verilebilir. Bu antenlerde rezonans sonucu iletkende bir duran dalga oluşur ve kısa bir frekans aralığında ışıma gerçekleşir.
+
+Antene maksimum gücün gitmesi ve yansımanın önlenmesi için için anten sisteminin empedansının iletici veya alıcının empedansının karmaşık eşleniği olması gerekir; bunu sağlamak için empedans eşleme veya balun kullanılabilir. Smith abağı empedans eşlemede sıklıkla kullanılır.
+
+### 🔎 Anten tipleri
+
+İzotropik anten: İzotropik anten, tüm yönlere eşit güçte ışıma yapan varsayımsal bir anten tipidir. İzotropik anten modeli matematiksel hesaplamalarda ve anten performansının (kazanç) incelenmesinde referans olarak kullanılır; bir antenin tam anlamda izotropik ışıma yapması fiziksel olarak mümkün değildir.
+
+Dipol anten: Dipol anten, en basit ve yaygın anten tiplerindendir. En yaygın konfigürasyonu iki tane eş metal iletkenden oluşur; bu iletkenler ortadaki bir besleme noktası ile sisteme bağlanır. Yarı-dalga dipol anteni yaygın bir tasarımdır; bu tasarımda antenin yaklaşık boyu ışıma rezonans dalga boyunun yarısı kadardır. Basit dipol antenlerin ışıma deseni ideal elektrik dipollere (Hertz dipolü) yakınsar.
+
 **Maddenin ana başlıkları:** Antenlerin özellikleri · Anten tipleri
 
 **Komşu kavramlar:**
@@ -86,6 +98,24 @@ Fiberoptik ya da optik fiber, kendi boyunca içinden ışığın yönlendirebild
 Işık, iç yansımalar aracılığıyla Optik fiberin merkezinde tutulmaktadır. Bu sayede fiber bir dalga kılavuzu gibi hareket etmektedir. Çoklu yayınma hatlarını ya da çapraz modları destekleyen fiberlere çok modlu fiberler (İngilizce, multimode fibers- MMF) denilir. Sadece tek bir modu destekleyen fiberlere ise tek modlu fiberler (İngilizce, singlemode fibers - SMF) denilmektedir. Çok modlu fiberler genellikle geniş çaplı bir merkeze sahiptir ve daha çok gücün iletilmesinin gerekli olduğu kısa mesafeli iletişim hatlarında kullanılırlar. Tek modlu fiberler ise 200 metrenin üzerindeki iletişim hatlarında kullanılmaktadırlar.
 
 Fiberoptik kabloları birbirine eklemek elektrik tellerini ya da kablolarını eklemekten çok daha karmaşık bir işlemdir. Fiberlerin birleştirilecek uçları dikkatlice ayrılmalı ve mekanik olarak ya da elektrik arkı ile eritilerek birleştirilmelidir. Ayrıca daha sonra ayrılabilecek şekilde tasarlanmış özel konnektörler de mevcuttur.
+
+### 🔎 Tarihi
+
+Işığın haberleşmede kullanılması çok eskiye dayanmaktadır. İlk çağlarda itibaren kullanılmaya başlanmıştır. Kızılderililerin dumanla haberleşmesi bir optik haberleşme yöntemidir.
+
+İlk adı ışık kablo olarak 1842'de kullanılmıştır. Bunun nedeni ışığın yansımalar yaparak bir kablo içerisinden akmasıdır.Bu popüler tanım
+
+1884 yılında Colladonun hazırladığı bir makalede geçmektedir.18.yy sonlarına gelindiğinde Avrupa'da, semafor denilen işaret kollarından yararlanılan, optik telgraf sistemleri kullanılmaya başlanmıştır.
+
+Modern anlamıyla ışığın iletiminden yararlanarak haberleşme sağlama çalışmaları eskiye dayanmaktadır. Graham Bell, gün ışığını taşıyıcı sinyal olarak kullanıp telefon sinyallerini yaklaşık 200 metrelik bir uzklığa göndermeyi başardı. Ancak bu buluş teknolojik yetersizlik ve hava koşullarının olumsuz etkisinden dolayı yaygınlaşamadı.
+
+### 🔎 Plastik fiberler
+
+Fiberler günlük hayatta plastikten de üretilebilir. Plastik kaplamalı fiberler ve silika özlü fiberler buna örnek olabilir. Fiber özü basitçe katı bir kaplama sağlamak için yüksek sıcaklıkta ısıtarak polimer banyosu içinden çekilir. Çok düşük enerjinin taşındığı, büyük öz yarıçaplı basamak indisli fiber üretimini bu işlem kolaylıkla ayarlar. Fazla maliyeti olmayan uygulamalarda bu tarz fiberler orta mesafe, orta bant genişliği iletişim sistemlerinde kullanılabilir. Fiberler plastikten de yapılabilir. Plastikten yapılan bu fiberler çok yüksek kayıplardan etkilenmektedir. Bunun sebebi büyükçe bir Rayleigh katkısıdır.
+
+Camdan daha esnek bir yapıya sahip olan plastikler bu özelliklerinden dolayı daha büyük yarıçaplı plastik fiber üretimine katkı sağlamaktadır.
+
+Telekomünikasyon alanında kullanılan fiberoptik kablolar veri taşıma altyapılarında kullanılan bir veri kablosu çeşididir.
 
 **Maddenin ana başlıkları:** Tarihi · Plastik fiberler · Elektrik güç transferi · Preform · Türleri
 
@@ -120,6 +150,24 @@ Türksat 1A (1994)(Yörüngesine oturamadan uyduyu taşıyan Ariane 4 Roketinin 
 Ömrünü Tamamlamış Türksat Haberleşme Uyduları
 
 Türksat 1B (1994) (Türksat 1A nın Talihsiz kazası sırasında tasarlanan 2.uydu)
+
+### 🔎 Tarihçe
+
+Üzerinde radyo vericisi olan Sputnik 1 uydusu 1957 yılında SSCB tarafından fırlatılmıştır. Sputnik 1 uydusu uzaya gönderilen ilk uydu olmuştur. Üzerinde manyetik band kaydedici cihaz olan ve sesin iletilmesini sağlayan Project SCORE uydusu, ABD tarafından 1958 yılında uzaya gönderilmiştir.
+
+Yersabit yörüngede konuşlu uydular yerden bakan gözlemciye göre sabit pozisyonda bulunurlar. Yersabit yörüngede bulunan uydular dünya çevresinde dünya ile eşzamanlı olarak hareket ederler.
+
+Bu sayede uyduya yöneltilmiş uydu yer terminali antenleri herhangi bir tarama mekanizmasına ihtiyaç duymaksızın uydular ile verimli ve ucuz bir şekilde haberleşebilir. ve her kullanıcı bundan faydalanabilir.
+
+### 🔎 Türkiye Tarafından Fırlatılan Haberleşme Uyduları
+
+Türksat 1A (1994)(Yörüngesine oturamadan uyduyu taşıyan Ariane 4 Roketinin beklenmeyen arızası nedeniyle Atlantik Okyanusu'nun güneydoğusuna düştü)
+
+Ömrünü Tamamlamış Türksat Haberleşme Uyduları
+
+Türksat 1B (1994) (Türksat 1A nın Talihsiz kazası sırasında tasarlanan 2.uydu)
+
+Türksat 4A uydusu 14-15 Şubat 2014'te Türksat ve Mitsubishi Electric ortaklığıyla üretilerek uzaya gönderilmiştir. Baykonur Uzay Üssünden Proton M roketiyle gönderilen ve 50E boylamında test aşaması başlayan uydu, test aşamasının ardından Türksat uydularının asıl yörüngesi olan 42E'ye yerleştirilmiştir. TÜRKSAT-4A uydusu ile uydu filosunda C Bant ilk defa kullanılmakta ve bu frekans bandında Afrika kapsaması bulunmaktadır. Bu sayede Türksat uyduları Türkiye, Avrupa, Orta Doğu, Kuzey Afrika, Orta Asya ve Çin'den sonra Afrika kıtasının da tamamını kapsamaktadır.
 
 **Maddenin ana başlıkları:** Tarihçe · Türkiye Tarafından Fırlatılan Haberleşme Uyduları · Türkiye Tarafından Fırlatılan Haberleşme Uyduları-Kaynakça
 
@@ -156,4 +204,5 @@ Türksat 1B (1994) (Türksat 1A nın Talihsiz kazası sırasında tasarlanan 2.u
 - [Lisansüstü ve Akademik Kariyer — Elektronik ve Haberleşme Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Elektronik ve Haberleşme Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Ağız ve Diş Sağlığı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -47,6 +47,20 @@ Sometimes white or straight teeth are associated with oral hygiene. However, a h
 
 The importance of the role of the oral microbiome in dental health has been increasingly recognized. Data from human oral microbiology research shows that a commensal microflora can switch to an opportunistic pathogenic flora through complex changes in their environment. These changes are driven by the host rather than the bacteria.
 
+### 🔎 Tooth cleaning and decay
+
+Tooth decay is the most common global disease. Over 80% of cavities occur inside fissures in teeth where brushing cannot reach food left trapped after eating and saliva and fluoride have no access to neutralize acid and remineralize demineralized teeth, unlike easy-to-clean parts of the tooth, where fewer cavities occur.
+
+Teeth cleaning is the removal of dental plaque and tartar from teeth to prevent cavities, gingivitis, gum disease, and tooth decay. Severe gum disease causes at least one-third of adult tooth loss.
+
+Since before recorded history, a variety of oral hygiene measures have been used for teeth cleaning. This has been verified by various excavations done throughout the world, in which chew sticks, tree twigs, bird feathers, animal bones and porcupine quills have been found. In historic times, different forms of tooth cleaning tools have been used.
+
+### 🔎 Sources of problems
+
+Dental plaque, also known as dental biofilm, is a sticky, yellow film consisting of a wide range of bacteria that attaches to the tooth surfaces and can be visible around the gum line. It starts to reappear after the tooth surface has been cleaned, which is why regular brushing is encouraged. A high-sugar diet encourages the formation of plaque. Sugar (fermentable carbohydrates), is converted into acid by the plaque. The acid then causes the breakdown of the adjacent tooth, eventually leading to tooth decay.
+
+If plaque is left on a subgingival (under the gum) surface undisturbed, not only is there an increased risk of tooth decay, but it will also go on to irritate the gums and make them appear red and swollen. Some bleeding may be noticed during tooth brushing or flossing. These are the signs of inflammation that indicate poor gum health (gingivitis).
+
 **Maddenin ana başlıkları:** Tooth cleaning and decay · Sources of problems · Preventive care · Food and drink · Other · Mouthwash · Appliances care · Education
 
 **Komşu kavramlar:**
@@ -73,6 +87,26 @@ Dental hygienists have a specific scope of clinical procedures they provide to t
 
 Dental hygienists work in a range of dental settings, from independent, private, or specialist practices to the public sector.
 
+### 🔎 Job description and duties
+
+In the dental office, the dentist and the dental hygienist work together to meet the oral health needs of patients. Since each country has its own specific regulations regarding their responsibilities, the range of services performed by hygienists varies. Some of the services provided by dental hygienists may include:
+
+patient screening procedures; such as assessment of oral health conditions, review of the health history, oral cancer screening, head and neck inspection, dental charting and taking blood pressure and pulse
+
+taking and developing dental radiographs (x-rays)
+
+removing calculus and plaque (hard and soft deposits) from all surfaces of the teeth
+
+applying preventive materials to the teeth (e.g., sealants and fluorides)
+
+teaching patients appropriate oral hygiene strategies to maintain oral health
+
+### 🔎 Occupational hazards
+
+Dental hygiene is a profession that has been associated with musculoskeletal disorders, which involve pain in the shoulders, arms, wrists, hands, back, and neck. Repeated strain on the tendons, muscles, nerves and joints during clinical tasks can lead to various disorders such as tendonitis, tennis elbow, and carpal tunnel syndrome. Carpal tunnel syndrome is located in the hands and wrists and causes numbing, tingling, and pain. It is one of the most common musculoskeletal disorders among dental hygienists.
+
+The posture of a hygienist, alongside repetitive motions, can lead to the development of musculoskeletal disorders as precise movements with instruments and static postures can induce physical strain on the body. A commonly affected area is the neck, as hygienists may tilt their heads more than 20 degrees. Dental hygienists have tasks that are very repetitive.
+
 **Maddenin ana başlıkları:** Job description and duties · Occupational hazards · Timeline of dental hygienists · Training · Direct access to care with a dental hygienist · Notable dental hygienists
 
 **Komşu kavramlar:**
@@ -97,6 +131,12 @@ Tarih öncesi dönemlerden itibaren ağız temizliği için çeşitli önlemler 
 
 Bugünün diş fırçasını andıran ilk diş fırçası, 1498 yılında Çin'de yapıldı. Sibirya ve Çin'in soğuk iklimlerinde yaşayan domuzların boyunlarının arkalarından koparılmış kıllar, bambu ya da kemikten saplara bağlanırdı. Doğu'dan gelen tacirler, bu fırçaları Avrupalılara takdim etti ancak onlar domuz kıllarını çok sert buldu. O dönem dişlerini fırçalayan Avrupalılar (ki bu pek yaygın değildi) daha yumuşak, at kılı fırçaları tercih etmekteydi. Ancak o dönemde çoğu insan yemekten sonra (Romalıların yaptığı gibi) dişlerini sert bir kuş tüyüyle temizler, pirinç ya da gümüş kürdanlar kullanırlardı. Bu durum, 1938'de ilk naylon kıllı diş fırçası bulunana kadar sürdü.
 
+### 🔎 Tarihçe
+
+Tarih öncesi dönemlerden itibaren ağız temizliği için çeşitli önlemler alınmaktadır. Ağız temizliğinde dal, kuş tüyü, hayvan kemikleri, kirpi dikenleri vb. araçlar kullanılmıştır. Tarihte bilinen ilk diş fırçası Eski Mısır'da MÖ 3000 yılında kalem boyunda ağaç dalları kullanılması ile yapılmıştır. Roma'da diş fırçaları doğal maddelerden yapılan kürdanlardan oluşmaktaydı. İslam dünyasında Salvadora persica (misvak) ağacının dalları ile diş fırçaları yapılmıştır. Misvak kullanımı, kullanımını salık veren Muhammed'in dönemine kadar gitmektedir. Sodyum bikarbonat ve tebeşir de diş temizlemede tarihte yaygın olarak kullanılmıştır.
+
+Bugünün diş fırçasını andıran ilk diş fırçası, 1498 yılında Çin'de yapıldı. Sibirya ve Çin'in soğuk iklimlerinde yaşayan domuzların boyunlarının arkalarından koparılmış kıllar, bambu ya da kemikten saplara bağlanırdı.
+
 **Maddenin ana başlıkları:** Tarihçe · Diş arası fırçalar
 
 **Komşu kavramlar:**
@@ -120,6 +160,24 @@ Dental plaque is also known as microbial plaque, oral biofilm, dental biofilm, d
 Progression and build-up of dental plaque can give rise to tooth decay, and periodontal problems. Hence it is important to disrupt the mass of bacteria and remove it. Tooth decay is the localized destruction of the tissues of the tooth by acid produced from the bacterial degradation of fermentable sugar. Common periodontal problems include gingivitis and periodontitis. Plaque control and removal can be achieved with correct daily or twice-daily tooth brushing and use of interdental aids such as dental floss and interdental brushes.
 
 Oral hygiene is important as dental biofilms may become acidic causing demineralization of the teeth (also known as dental caries) or harden into dental calculus (also known as tartar). Calculus cannot be removed through tooth brushing or with interdental aids, but only through professional cleaning.
+
+### 🔎 Plaque formation
+
+Dental plaque is a biofilm that attaches to tooth surfaces, restorations, and prosthetic appliances (including dentures and bridges) if it is left untreated. Understanding the formation, composition, and characteristics of plaque helps with controlling the build up. An acquired pellicle is a layer of saliva that is composed of mainly glycoproteins and forms shortly after cleaning of the teeth or exposure of new teeth. Bacteria then attach to the pellicle layer, form micro-colonies, and mature on the tooth. This will then result in oral diseases.
+
+Dental pellicle forms on the tooth (normally on tooth), and provides bacteria surface to attach.
+
+Within hours, bacteria loosely binds to the pellicle.
+
+Bacteria spreads throughout the mouth and begins to multiply.
+
+Microcolonies are formed. Streptococci secrete protective layer (slime layer).
+
+### 🔎 Components of plaque
+
+Different types of bacteria are normally present in the mouth. These bacteria, as well as leukocytes, neutrophils, macrophages, and lymphocytes, are part of the normal oral cavity and contribute to the individual's health. Approximately 80–90% of the weight of plaque is water. While 70% of the dry weight is bacteria, the remaining 30% consists of polysaccharides and glycoproteins.
+
+The bulk of the microorganisms that form the biofilm are Streptococcus mutans and other anaerobes. However, the precise composition varies by location in the mouth. Examples of such anaerobes include fusobacterium and actinobacteria. S. mutans and other anaerobes are the initial colonizers of the tooth surface, and play a major role in the establishment of the early biofilm community.
 
 **Maddenin ana başlıkları:** Plaque formation · Components of plaque · Dental plaque as a biofilm · Environment · Consequences of plaque build-up · Detection of plaque build-up · Treatments · Dental plaque in dogs and cats
 
@@ -161,4 +219,5 @@ Oral hygiene is important as dental biofilms may become acidic causing demineral
 - [Lisansüstü ve Akademik Kariyer — Ağız ve Diş Sağlığı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Ağız ve Diş Sağlığı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

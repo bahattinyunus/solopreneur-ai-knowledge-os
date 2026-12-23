@@ -2,7 +2,7 @@
 
 # 🧩 Polis Meslek Yüksekokulu Dersleri — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,14 @@ Polis, halkın emniyetini sağlamak, ülkenin ve milletin bölünmez bütünlü�
 
 Tüm ülkelerde polis kuvvetlerine veya polise benzer yetkiler ile donatılmış başka güvenlik birimlerine rastlanır. Birimine bağlı olarak polisler üniformalı veya sivil kıyafetli olabilir. Görevin türüne göre tabanca gibi hafif silahları veya ağır askeri silahları kullanma yetkisine sahip olabilir.
 
+### 🔎 Köken bilimi
+
+Türkçeye Fransızcadan geçen polis kavramının kökeni Latince politia (vatandaşlık, hükûmet) ve daha öncesinde de Yunanca polis (şehir) sözcüklerine dayanır. Günümüzdeki anlamıyla 19. yüzyılda kullanılmaya başlanmıştır. Yunanca polis sözcüğü başlangıçta site ve şehirleri, şehirdeki devlet ve hükûmet faaliyetlerini ve yönetimini ifade etmekteydi. Bu anlamda polis deyimi, sitenin tüm kamu hizmetlerinin karşılığı olarak kullanılmaktaydı. Türkçede polis anlamında sakçı ve kınçal sözcükleri bulunmaktadır. Argoda polis anlamında aynasız, dev, karabacak, keş, kopçacı, vs. sözcükler bulunmaktadır.
+
+### 🔎 Tarihçe
+
+Tarih boyunca pek çok medeniyette günümüzdeki polis teşkilatına benzer oluşumlar görülür. Roma İmparatorluğu döneminde İrenark olarak isimlendirilen, törelerin uygulanmasını gözeten, toplumsal disiplini ve haydutların takibatını yapan görevliler bulunmaktaydı. Ancak Polis tabiri modern devlet anlayışının ortaya çıkmasıyla kullanılmaya başlanmıştır. Modern anlamda polis teşkilatının ilk örnekleri 1800'lü yıllara doğru ortaya çıkan Londra deniz polisi, Glasgow, İskoçya ve Paris Polis Teşkilatları sayılabilir. 1829 yılında kurulan Londra Metropolitan Polis Teşkilatı, suçla mücadele yanında, önleyici polislik anlayışının ortaya konulduğu ilk polis örgütüdür.
+
 **Maddenin ana başlıkları:** Köken bilimi · Tarihçe · Yetkileri · Dünyada polis · Polis türleri
 
 **Komşu kavramlar:**
@@ -63,6 +71,18 @@ Tüm ülkelerde polis kuvvetlerine veya polise benzer yetkiler ile donatılmış
 Parmak izi, parmakların son eklemi ve uç kısmındaki kıvrımların oluşturduğu iz. Parmak izi, insan bedeninin doğal durumu kullanılarak bulunmuş ve bugün kişi belirlenmesinde çok kullanılan bir yöntemdir.
 
 İnsanın dış derisinde bulunan her kıvrımda ter gözenekleri vardır. Bunların hepsi iç deriye kadar uzanır. Her gözenek orada çiviye benzeyen ve papila denen iki sıralı çıkıntılarla iç deriye sanki çivi atmış gibidir. Bu nedenle dış deri hasara uğrasa, büsbütün dökülse bile, bu papilalar yine de parmak izinin belirlenmesi için yeterlidir. Yeni çıkan derilerdeki izler de eskisinin aynısı olurlar. Ancak iç deride bulunan papilalar büsbütün kaybolursa, o zaman parmak izini belirlemek olanaksızdır; çünkü bu durumda parmak içi kıvrımları yok olmaktadır.
+
+### 🔎 Parmak izinin tarihçesi
+
+Parmak izi sisteminin bulunuşu çok eski tarihlere dayanır, fakat bu izden istifade etmek oldukça yenidir. Eski literatürde parmak izi konusunda bazı kayıtlar varsa da bu kayıtlarda parmak izinin kullanılması hususunda herhangi bir bilgiye rastlanmamaktadır. İlk önce, Nehemiah Grew (1684), Marcello Malpighi (1686) ve J. E. Purkinje (1823) gibi anatomistler insanların parmaklarındaki kıvrımların bazı özellikleri bulunduğuna dikkat çekmekle beraber, bu izlerden faydalanma metotlarını belirtmemişlerdir.
+
+Modern manada parmak izi tespiti ve faydalanma konusunda ilk adım 1880'de atılmıştır. Bu tarihte İngiliz bilgini olan Henry Faulds ve Wiliam James Herschel adlı iki İngiliz, Nature adlı bir ilmi mecmuada parmak izi hakkında makale yazmışlardır. Bu bilginler önceleri pişmiş çömleklerdeki parmak izleriyle ve matbaa mürekkebiyle parmak izi alma metoduyla uğraştılar.
+
+### 🔎 Parmak izinin alınması
+
+Herhangi bir madde veya eşya üzerinde yer etmiş olan parmak izinin örneğini almak, uzmanlık gerektiren bir iştir. Parmak izi ter, yağlı maddeler veya parmaktaki başka maddeler yardımı ile eşya üzerine çıkmış olduğundan bunların gözle görülmeleri oldukça güçtür. Bu izleri görünür hale getirmek için pudra ve muhtelif kimyevi maddeler kullanılır. Bir yerde bulunan iz bu şekilde tespit edildikten sonra bunun fotoğrafı çekilir veya pudralanmış izler saydam bir banda alınır. Elde edilen parmak izleri parçalar halinde olsa bile işe yaramaktadır. Hatta 5–6 mm²lik bir iz parçası dahi parmak izinin tespiti için yeterli olmaktadır.
+
+Parmak izi yanında avuç izleri ve hatta ayak ve ayak parmağı izleri de tespit edebilmektedir. Parmak izi yanında bunlardan da faydalanılmaktadır.
 
 **Maddenin ana başlıkları:** Parmak izinin tarihçesi · Parmak izinin alınması · Parmak izinden faydalanma · DNA parmak izi
 
@@ -87,6 +107,10 @@ Adli bilimler veya kriminalistik, maddi gerçeğin ortaya çıkarılmasıyla su�
 Kriminalistik adı, "suç" (Fransızca: la crime) sözcüğünden türetilmiştir ve her ne kadar kriminoloji ile karıştırılsa da bu iki saha, amaç ve nitelik bakımından birbirinden ayrılır. Ne var ki adli bilimler, kriminolojiyi geniş kapsamlı olarak ele alan bazı kaynaklarca "uygulamalı kriminoloji" alanına da dahil edilir. Adli bilimler kendi başına bir bilim dalı değil, adli amaçlar doğrultusunda pek çok farklı disiplinin bir araya geldiği bir çatı yapıdır. Bunlar tıp, fizik, kimya, biyoloji, jeoloji gibi fen bilimleri ya da psikoloji, dilbilim gibi sosyal bilim alanlarından olabilirler.
 
 Adli bilimler; suçlunun ortaya çıkarılması kadar, masumların hatalı biçimde suçlanmasını veya cezalandırılmasını önlemeye de yarar. Suç ve uyuşmazlık konuları, adli bilimler çerçevesinde bir "olay" olarak ele alınır ve yalnızca gerçeğin ne olduğu araştırılır. Bu gerçeğin hukuki yorum ve değerlendirmesi ise yargı faaliyeti çerçevesinde soruşturma ve kovuşturma makamlarının görev ve yetkisidir. Bu çerçevede çalışmalar yürüterek gerçeğin ortaya çıkarılmasına çalışan kimselere ise "bilirkişi" veya "uzman" denilir.
+
+### 🔎 Tarihçe
+
+Adli bilimler, hukuk ile çeşitli başka bilim dallarının ilişkisinden doğar ve ilk olarak Milattan Önce 3000 civarında, Antik Mısır'da adli tıp ile ortaya çıkmıştır. Bugün adli bilimlerle ilgili olarak akla gelen ilk kavramın adli tıp olması da bu çok eski ve yaygın ilişki olarak ifade edilir. Yeni yöntem, yaklaşım ve bilim dallarının adli bilimler çatısı altında kullanılması; geçen 5000 yıllık süreçte adli bilim uzmanlarının karşı karşıya kaldıkları olayların karmaşıklığının sonucudur. Ne var ki bu ilerleme, doğrudan ve sadece adli bilimler yapısıyla ilgili değildir. Bu çerçevede başvurulan, yöntemlerinden faydalanılan alanlardaki her bir gelişme, adli bağlamlarda da etkili olmaktadır.
 
 **Maddenin ana başlıkları:** Tarihçe
 
@@ -144,4 +168,5 @@ Polis arabası, polisler tarafından resmî görevlerini yerine getirmek amacıy
 - [Lisansüstü ve Akademik Kariyer — Polis Meslek Yüksekokulu Dersleri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Polis Meslek Yüksekokulu Dersleri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

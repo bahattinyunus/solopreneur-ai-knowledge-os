@@ -2,7 +2,7 @@
 
 # 🧩 Google Cloud Professional — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,26 @@ There is no official data on how many servers are in Google data centers, but Ga
 
 Originally designed in the early 2000s around clusters of commodity personal computers to serve Google Search, the facilities have since evolved into hyperscale campuses powering Google Cloud Platform (GCP), YouTube, and artificial intelligence (AI) workloads. Modern sites integrate custom-designed Tensor Processing Unit (TPU) accelerators, Arm-based CPUs, and optical circuit switching fabrics, operating at a fleet-wide average power usage effectiveness (PUE) of 1.09 as of 2025.
 
+### 🔎 Locations
+
+Google's infrastructure comprises both company-owned hyperscale data center campuses (which support consumer products such as Search, YouTube, and Gemini) and Google Cloud Platform (GCP) regions (which include both Google-owned campuses and leased colocation facilities).
+
+### 🔎 Hardware
+
+The original hardware (circa 1998) that was used by Google when it was located at Stanford University included:
+
+Sun Microsystems Ultra II with dual 200 MHz processors, and 256 MB of RAM. This was the main machine for the original Backrub system.
+
+2 × 300 MHz dual Pentium II servers donated by Intel, they included 512 MB of RAM and 10 × 9 GB hard drives between the two. It was on these that the main search ran.
+
+F50 IBM RS/6000 donated by IBM, included 4 processors, 512 MB of memory and 8 × 9 GB hard disk drives.
+
+Two additional boxes included 3 × 9 GB hard drives and 6 x 4 GB hard disk drives respectively (the original storage for Backrub). These were attached to the Sun Ultra II.
+
+SSD disk expansion box with another 8 × 9 GB hard disk drives donated by IBM.
+
+Homemade disk box which contained 10 × 9 GB SCSI hard disk drives.
+
 **Maddenin ana başlıkları:** Locations · Hardware · Software · Search infrastructure · Security · Environmental impact
 
 **Komşu kavramlar:**
@@ -63,6 +83,22 @@ Originally designed in the early 2000s around clusters of commodity personal com
 Kubernetes (/ˌk(j)uːbərˈnɛtɪs, -ˈneɪtɪs, -ˈneɪtiːz, -ˈnɛtiːz/, genellikle K8s olarak yazılır) yazılım dağıtımını, ölçeklendirmeyi ve yönetimini otomatikleştirmek için açık kaynaklı bir yerleştirme düzenleme sistemidir. Google başlangıçta Kubernetes'i tasarladı, ancak artık Cloud Native Computing Foundation projeyi sürdürmektedir.
 
 Kubernetes, Docker, Containerd ve CRI-O ile çalışmaktadır. Başlangıçta, bir "Dockershim" aracılığıyla yalnızca Docker runtime ile arabirim oluşturdu; ancak, Kasım 2020'den Nisan 2022'ye kadar Kubernetes, kapsayıcıyla Containerd aracılığıyla doğrudan arabirim oluşturma veya Docker'ı Container Runtime Interface (CRI) ile uyumlu bir çalışma zamanı ile değiştirme lehine "shim" kullanımdan kaldırdı. Mayıs 2022'de v1.24'ün yayınlanmasıyla birlikte "Dockershim" tamamen kaldırıldı.
+
+### 🔎 Tarih
+
+Kubernetes (κυβερνήτης, Yunanca "dümenci", "pilot" veya "vali" ve sibernetiğin etimolojik köküdür) Google tarafından 2014 yılının ortalarında duyuruldu. Proje Joe Beda, Brendan Burns ve Craig McLuckie tarafından oluşturuldu ve kısa süre sonra Brian Grant ve Tim Hockin de dahil olmak üzere diğer Google mühendisleri katıldı.
+
+Kubernetes'in tasarımı ve geliştirilmesi, Google'ın Borg küme yöneticisinden etkilenmiştir. En çok katkıda bulunanların çoğu daha önce Borg üzerinde çalışmıştı; Kubernetes'i Star Trek eski Borg karakteri Seven of Nine 'den sonra " Project 7 " olarak adlandırdılar ve logosuna yedi kollu bir tekerlek verdiler. C++ ile yazılmış Borg'dan farklı olarak Kubernetes kaynak kodu Go dilindedir.
+
+### 🔎 Kavramlar
+
+Kubernetes, açık kaynaklı bir konteyner orkestrasyon sistemi olarak tanımlanır. Bu sistem, birden fazla konteyner uygulamasını koordine etmek, dağıtmak ve yönetmek için kullanılır. Kubernetes'in temel amacı, uygulamaların yüksek kullanılabilirlik ve ölçeklenebilirlik sağlamak için dağıtım, ölçeklendirme ve yönetim işlemlerini otomatikleştirmektir.
+
+Kubernetes'in ana kavramları arasında aşağıdakiler bulunur:
+
+Konteyner: Yazılım uygulamalarını bir arada tutmak için kullanılan hafif ve taşınabilir bir sanallaştırma yöntemidir. Her bir konteyner, kendi izolasyon ortamında çalışır.
+
+Pod: Bir veya daha fazla konteynerin bir araya gelerek oluşturduğu en küçük uygulama birimidir. Bir pod, aynı fiziksel veya sanal makinede çalışan konteynerlerin bir araya getirilmesiyle oluşur.
 
 **Maddenin ana başlıkları:** Tarih · Kavramlar · Dağıtımlar · Sürüm çizelgesi
 
@@ -93,6 +129,16 @@ Herhangi bir sanal makine tarafından sağlanmış kaynağı kullanmakta olan bi
 Aşağıdaki sanal makine yazılımları, bilgisayar donanımlarını sanal hâle getirerek konuk işletim sisteminin ana işletim sistemi içinde çalışmasına imkân verir.
 
 Aşağıdaki sanal makine yazılımları android işletim sistemi için tasarlanmıştır.
+
+### 🔎 Tanımı
+
+İlk sanal makine Gerald J. Popek ve Robert P. Goldberg tarafından tanımlanmıştır. Sanal makineler iki grup altında toplanılabilir.
+
+(System virtual machine) bazen (hardware virtual machines) olarak bilinir. İşletim sistemi uygulamalarına destek veren sanal makinelerdir.
+
+(Process virtual machine) tek bir yazılım çalıştırmak için dizayn edilmiş sanal makinelerdir.
+
+Herhangi bir sanal makine tarafından sağlanmış kaynağı kullanmakta olan bir yazılım içinde bulunduğu sanal ortamı kırıp dışına çıkamaz ve bunu sanal makinelerin en önemli karakteristik özelliklerinden biri olarak kabul edebiliriz.
 
 **Maddenin ana başlıkları:** Tanımı · Sanal makine yazılımları listesi
 
@@ -131,4 +177,5 @@ Aşağıdaki sanal makine yazılımları android işletim sistemi için tasarlan
 - [Lisansüstü ve Akademik Kariyer — Google Cloud Professional: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Google Cloud Professional: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

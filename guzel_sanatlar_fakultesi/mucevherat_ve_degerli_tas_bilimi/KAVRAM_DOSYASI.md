@@ -2,7 +2,7 @@
 
 # 🧩 Mücevherat ve Değerli Taş Bilimi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -79,6 +79,14 @@ Süs boncuklarını delmek için kullanılan elmasların süreci MÖ 2. binyıla
 
 Elmas madenciliğinin modern çağı, 1860'larda Kimberley, Güney Afrika'daki ilk büyük ölçekli elmas madeninin açılmasıyla başladı. Oradaki ilk elmas 1866'da Orange River kıyısında bulundu ve Eureka Diamond olarak tanındı.
 
+### 🔎 Tarihçe
+
+Süs boncuklarını delmek için kullanılan elmasların süreci MÖ 2. binyıla kadar uzanır. Yemen'de çalışan arkeologlar, MÖ 1200'den MS 1. yüzyıla kadar, MÖ 1000'den 600'e kadar çift elmaslı sondaj yaparken, Hajar ar Rayhani bölgesinde elmas delme kanıtlarına sahip boncuklar kazdılar. Çift elmas matkap tekniği, MÖ 600'den (MÖ 7. yy) önce Batı Hindistan'da mevcuttu. Ayrıca Güney Tayland'dan M.Ö. 400'lere giden çift elmaslı delme tekniğine dair kanıtlar da vardır. 1700'lerde Brezilya'da elmas keşfedilmeden önce, elmasların çıkarıldığı tek yer Hindistan'dı. Hindistan'daki elmaslara yapılan ilk atıflar Sanskritçe metinlerden gelir. Kautilya'nın Arthashastrası Hindistan'daki elmas ticaretinden bahseder. MÖ 4. yy'a tarihlenen Budist eserler, pırlantayı tanınmış ve değerli bir taş olarak tanımlar, ancak elmas kesiminin detaylarından bahsetmez. 3.
+
+### 🔎 Özellikleri
+
+Günümüzde elmasların en bilinen kullanımı, antik çağ kadar uzanan süsleme için kullanılan değerli taşlardır. Beyaz ışığın spektral renklere dağılımı değerli taşların birincil gemolojik özelliğidir. Yirminci yüzyılda, gemologlar elmasları ve diğer değerli taşları bir mücevher olarak değerleri için en önemli olan özelliklere dayalı olarak derecelendirmek için yöntemler geliştirdiler. Gayrı resmi olarak "dört C" olarak (İngilizce: carat, cut, color, and clarity) bilinen dört özellik, artık elmasların temel tanımlayıcıları olarak yaygın olarak kullanılmaktadır: karat, kesim, renk ve berraklık. Bu sistem Amerika Gemoloji Enstitüsü (GIA - Gemological Institute of America) tarafından 1953 yılında elmas özelliklerini değerlendirmek için uluslararası kabul görmüş bir standart olarak geliştirilmiştir.
+
 **Maddenin ana başlıkları:** Tarihçe · Özellikleri · Bölümleri · Biçimleri · Bulunuşu · Üretimi · Değer biçimi · Sertifikaları
 
 **Komşu kavramlar:**
@@ -100,6 +108,18 @@ Zümrüt (Be3Al2SiO6), beril mineralinin bir türü. Yeşil renkli, saydam değe
 Işığı kırma ve saçılıma uğratma gücü çok yüksek olmayan zümrüt, yakın değerdeki diğer değerli taşlara oranla fazla parıldamaz. Britanya Kraliyet Mücevherleri de dahil, en kaliteli zümrütler Kolombiya'dan ihraç edilmektedir. Burada zümrütler damarlar içinde kalsit ve pirit ile beraber oluşmuştur. Saf zümrütler çok nadirdir, zümrüt kristalleri genellikle başka mineraller (kapanımlar) ve küçük lekeler içerir. Bunun sonucunda sentetik zümrüt üretimine istek artmıştır. Bu sentetik zümrütlerin özgül ağırlıkları ve refraktiv indeksleri doğal zümrütlere göre biraz daha düşüktür.
 
 Ural zümrütü diye tanınan taş aslında zümrüt değil, grenadır. Brezilya zümrütü ise aslında yeşil turmalin, Cape zümrütü ise prehnittir. Ayrıca akşam zümrütü olarak da anılan taş peridottur ve zümrüt değildir.
+
+### 🔎 Değerini belirleyen özellikler
+
+Zümrütler, tüm renkli değerli taşlar gibi, "dört C" olarak bilinen dört ana parametreye göre değerlendirilir: renk, berraklık, kesim ve karat ağırlığı. Genellikle renkli değerli taşların sınıflandırılmasında renk tartışmasız en önemli kriterdir. Ancak zümrütlerin sınıflandırılmasında berraklık ikincil kabul edilir.
+
+Değerli taş biliminde, renk üç bileşene ayrılır: ton, doygunluk ve ton. Zümrütler, sarı-yeşilden mavi-yeşile kadar çeşitli tonlarda olabilir, ancak ana ton mutlaka yeşil olmalıdır. Sarı ve mavi, zümrütlerde bulunan tipik ikincil tonlardır. Orta ila koyu tonlu değerli taşlar zümrüt olarak kabul edilir; bunun yerine açık tonlu değerli taşlar yeşim beryl türü olarak bilinir.
+
+Zümrütler genellikle yüzeyinde çok sayıda içerik ve çatlaklara sahiptir. Pırlanta gibi, berraklık değerlendirmesinde büyütme standardı (yani 10 kat büyütme) kullanılırken, zümrütler gözle değerlendirilir.
+
+### 🔎 Kültürel ve tarihi önemi
+
+Mısır'daki zümrüt madenlerinin geçmişi MÖ 1650 yılına kadar uzanır. Zümrüt yüzyıllardır mücevher olarak kullanılmaktadır. Zümrüt geleneksel olarak Mayıs ayının doğum taşı olarak kabul edilmiştir. Ayrıca bazı kültürlerde zümrüt 55. evlilik yıl dönümü için geleneksel bir hediyedir.
 
 **Maddenin ana başlıkları:** Değerini belirleyen özellikler · Kültürel ve tarihi önemi · Zümrüt madenleri
 
@@ -128,6 +148,16 @@ Dünyanın her yerinde bulunan renkli değerli taş endüstrisi (yani elmas dı�
 Değerli taş uzmanına değerli taş bilimci, değerli taş yapımcısına taş ustası veya değerli taş kesicisi denir; elmas kesicisine diamantaire denir.
 
 Doğada bir kristalin oluşması milyonlarca yıl sürebilmektedir. Bunların küçük bir kısmı insanlar tarafından farklı yollarla bulunarak işlenir. İşlenmesinin ardından değerini, kalitesi, büyüklüğü ve ayarı belirler. Bu birkaç farklı etkene göre şekillenir.
+
+### 🔎 Özellikler ve sınıflandırma
+
+Batı'da kökeni Antik Yunanlara kadar uzanan geleneksel sınıflandırma, değerli ve yarı değerli ayrımıyla başlar; diğer kültürlerde de benzer ayrımlar yapılmaktadır. Modern kullanımda değerli taşlar zümrüt, yakut, safir ve elmastır; diğer tüm değerli taşlar yarı değerlidir. Bu ayrım, ilgili taşların antik çağlardaki nadirliğinin yanı sıra kalitelerini de yansıtır: Hepsi yarı yarı saydamdır, en saf hallerinde güzel renkleri vardır (renksiz elmas hariç) ve 8 ile 10 arası Mohs ölçeği sertlik numarasıyla çok serttir. Diğer taşlar renklerine, yarı saydamlıklarına ve sertliklerine göre sınıflandırılır. Geleneksel ayrım mutlaka modern değerleri yansıtmaz; örneğin garnetler nispeten ucuzken, tsavorite adı verilen yeşil garnet, orta kalitedeki bir zümrütten çok daha değerli olabilir.
+
+### 🔎 Değer
+
+Değerli taşların evrensel olarak kabul görmüş bir derecelendirme sistemi yoktur. Elmaslar, Amerika Gemoloji Enstitüsü (GIA) tarafından 1950'lerin başında geliştirilen bir sistem kullanılarak derecelendirilir. Tarihsel olarak, tüm değerli taşlar çıplak gözle derecelendirilirdi. GIA sistemi büyük bir yeniliği içeriyordu: berraklık derecelendirme standardı olarak 10x büyütmenin tanıtılması. Diğer değerli taşlar hala çıplak gözle derecelendiriliyor (20/20 görüş varsayılarak).
+
+Elmasın derecelendirilmesinde kullanılan faktörleri tanımlamaya yardımcı olmak için İngilizce color, cut, clarity ve carat (Türkçe: renk, kesim, berraklık ve karat) kelimelerinin baş harfi C ile başlayan hatırlatıcı "dört C" tanıtılmıştır. Değişiklikle, bu kategoriler tüm değerli taşların derecelendirilmesini anlamakta faydalı olabilir.
 
 **Maddenin ana başlıkları:** Özellikler ve sınıflandırma · Değer · Kesme ve cilalama
 
@@ -168,4 +198,5 @@ Doğada bir kristalin oluşması milyonlarca yıl sürebilmektedir. Bunların k�
 - [Araştırma ve Bitirme — Mücevherat ve Değerli Taş Bilimi: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
 - [Lisansüstü ve Akademik Kariyer — Mücevherat ve Değerli Taş Bilimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Mücevherat ve Değerli Taş Bilimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

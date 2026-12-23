@@ -2,7 +2,7 @@
 
 # 🧩 Biyoinformatik — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -36,6 +36,24 @@ flowchart LR
 
 Biyobilişim veya Biyoenformatik, biyolojinin çeşitli dalları, ancak özellikle moleküler biyoloji ile bilgisayar teknolojisini ve bununla ilişkili veri işleme aygıtlarını bünyesinde barındıran disiplinlerarası bir bilim alanıdır. Bir diğer tanımla, karmaşık biyolojik verilerin derlenmesi ve analiz edilmesi bilimidir. Modern yaşam bilimlerinde üretilen büyük ölçekli verilerin artmasıyla birlikte biyoenformatik, genomik, proteomik, transkriptomik ve sistem biyolojisi araştırmalarının temel bileşeni hâline gelmiştir. Biyoenformatik dünya genelinde bağımsız bir lisans, yüksek lisans ve doktora programı olarak okutulmaktadır. Türkiye'de biyoenformatik lisans düzeyinde verilen eğitim kapsamında, Kadir Has Üniversitesinde program 2013'te açılmış ve 2025'e kadar mezun vermeyi sürdürmüştür. Ayrıca birçok üniversitede de biyoenformatik yüksek lisans programları bulunmakta olup, moleküler biyoloji, genetik ve bilgisayar bilimi temelli dersleri içermektedir.
 
+### 🔎 Tarihçe
+
+1960'larda başlayan bilgisayar uygulamalarının biyolojide kullanılması girişimi, her iki alandaki teknolojik gelişime paralel olarak hızla ilerlemiş ve böylelikle ortaya çıkan Biyobilişim dalı bugün en popüler akademik ve endüstriyel sektörlerin başına geçmiştir. Biyoenformatik kavramı 1970'lerin sonunda moleküler dizilerin bilgisayarlarla karşılaştırılmaya başlanmasıyla doğmuştur. Paulien Hogeweg ve Ben Hesper, terimi ilk kez 1970'lerde biyolojik sistemlerin enformasyon süreçlerini tanımlamak için kullanmıştır. 1980'lerde DNA dizileme teknolojilerinin gelişmesi, 1990'larda ise İnsan Genomu Projesi'nin başlaması biyoenformatiğe olan ihtiyacı hızla artırmıştır. Bilgisayarların moleküler biyolojide kullanımı üç boyutlu moleküler yapıların grafik temsili, moleküler dizilimler ve üç boyutlu moleküler yapı veritabanları oluşturulması ile başlamıştır.
+
+### 🔎 Amaçlar
+
+Biyoenformatiğin temel amaçları şunlardır:
+
+Biyolojik verilerin standartlaştırılması ve depolanması
+
+Genom, protein, RNA ve metabolik ağlar gibi sistemlerin analiz edilmesi
+
+Moleküler diziler arasındaki ilişkilerin belirlenmesi
+
+Gen ve protein fonksiyonlarının tahmin edilmesi
+
+Büyük ölçekli omics verilerinin yorumlanması
+
 **Maddenin ana başlıkları:** Tarihçe · Amaçlar · Uygulama alanları · Kullanılan araçlar ve veritabanları · Çalışma alanları
 
 **Komşu kavramlar:**
@@ -57,6 +75,22 @@ DNA dizilemesi, bir DNA molekülündeki nükleotit bazlarının (adenin, guanin,
 DNA dizilerinin bilinmesi temel biyoloji, biyoteknoloji, adli bilim, viroloji ve tıbbi tanı koyma gibi pek çok sahada vazgeçilmez hâle gelmiştir. DNA dizilemesi biyolojik araştırma ve keşifleri çok hızlandırmıştır. Sağlıklı ve mutasyona uğramış DNA dizilerinin karşılaştırılması, hasta tedavisine rehberlik edebilir, çeşitli kanserler dahil olmak üzere farklı hastalıkları teşhis edebilir, antikor repertuarını karakterize etmek için kullanılabilir. Modern DNA dizileme teknolojilerin mümkün kıldığı hızlı DNA dizileme sayesinde İnsan Genom Projesi'nde insan genomunun dizilenebilmiştir. Benzer projelerle pek çok hayvan, bitki ve mikrop genomunun tam dizisi üretilebilmiştir.
 
 İlk DNA dizileri 1970'lerin başlarında üniversite araştırmacıları tarafından iki-boyutlu kromatografiye dayanan zahmetli yöntemlerle elde edilmiştir. DNA dizileyici, DNA dizileme sürecini otomatikleştirmek için kullanılan bilimsel bir araçtır. Bu aracı kullanılarak, floresan-tabanlı dizileme yöntemlerinin geliştirilmesinin ardından, DNA dizilemesi daha kolay ve çok daha hızlı hale gelmiştir.
+
+### 🔎 Uygulamalar
+
+Moleküler biyolojide dizileme, genomu ve kodladığı proteinleri incelemek için kullanılır. Araştırmacıların dizilemeyi kullanarak elde ettikleri bilgiler, genlerdeki ve kodlamayan DNA'daki değişiklikleri tanımlamalarına ve potansiyel ilaç hedeflerini belirlemelerine olanak tanır.
+
+Belirli bir ortamda bulunan organizmaları bilmek ekoloji, epidemiyoloji ve mikrobiyoloji araştırmaları için gereklidir. Bu nedenle metagenomik alanı, örneğin bir su kütlesi, atık su veya diğer kaynaklardan sürüntü numunelerinde bulunan organizmaların tanımlanmasını içerir.
+
+1984'te Alec Jeffreys, ailelerdeki genetik hastalıkları incelerken, DNA'nın tekrarlayan modellerinin ve değişken sayıda ardışık tekrarların (VNTR'ler) her insanda mevcut olduğunu fark etti.
+
+Çoğu virüs, ışık mikroskobuyla görülemeyecek kadar küçüktür, bu nedenle dizeleme, virüsü tanımlamak ve incelemek için virolojinin anlaşılmasına yardımcı olur.
+
+### 🔎 Tarih
+
+1869 yılında, deoksiribonükleik asit (DNA) Friedrich Miescher tarafından keşfedildi ve izole edilmiştir. Yaşamın genetik planını DNA'nın değil proteinlerin tuttuğu düşünülmüştür. Buna bağlı olarak daha sonra saflaştırılmış DNA'nın bir bakteri türünü diğerine dönüştürebileceğini, Oswald Avery, Colin MacLeod ve Maclyn McCarty'nin deneyleri sonucunda bu düşünceler değişmişti. İlk kez DNA'nın hücrelerin özelliklerini dönüştürebildiği gösterilmiştir.
+
+1953 yılında James Watson ve Francis Crick, Rosalind Franklin tarafından incelenen kristalize X-ışını yapılarına dayanan çift sarmallı DNA modelini önerdiler. Modele göre DNA, birbirinin etrafına dolanmış, zıt yönlerde uzanan ve hidrojen bağları ile birbirine bağlanmış iki nükleotit zincirinden oluşur. Adenin (A), sitozin (C), guanin (G) ve timin (T) olmak üzere her iplikçik dört tamamlayıcı nükleotitten oluşur.
 
 **Maddenin ana başlıkları:** Uygulamalar · Tarih · Maxam - Gilbert dizilemesi · Zincir sonlandırma yöntemleri · Amplifikasyon ve klonal seleksiyon · Yüksek hacimli dizileme · Gelecek yöntemler · DNA dizilemesinde önemli aşamalar
 
@@ -112,4 +146,5 @@ Bir filogenetik ağaç veya evrim ağacı, farklı biyolojik türler veya ortak 
 - [Lisansüstü ve Akademik Kariyer — Biyoinformatik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Biyoinformatik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

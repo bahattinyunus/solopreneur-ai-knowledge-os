@@ -2,7 +2,7 @@
 
 # 🧩 Akustik Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -45,6 +45,14 @@ diğer bir yere geçmesini önlemekle azaltılabilir. Gürültü gelen bir odan�
 
 Yansımış bir sesi işitirseniz buna yankı (akis) adı verilir. Geniş bir odayı uygun bir şekilde döşemekle yankılar giderilebilir. Bir sesten sonra saniyenin 1/20 si kadar bir süre içinde kulağınıza ulaşan bir yankı hiçbir problem yaratmaz. Zaman aralığı uzadığı takdirde, yankı sinirlendirici olabilir. Rahatsız edici diğer bir seste çoklu yankıdır. Reverberasyon adı verilen bu ses, yansımış birçok seslerin birleşip, yavaş yavaş sönümlenmesidir. Bir müzik salonunda bunlar bir saniyeden fazla sürmemelidir. Uzun perdelerin asılması, döşeme ve koltukların, duvarların yumuşak malzemelerden yapılması yankıları ve reverberasyonları azaltır.
 
+### 🔎 Çalışmalar
+
+Akustik ile uğraşan bilim insanları ve mühendisler, sesi ve insan işitmesini incelerler. Farklı nesnelerin sesle ne şekilde etkilendiklerini de araştırırlar.
+
+Mühendisler, uygun seste iletişim sistemleri ve binaları tasarımda bulunurlar. Zararlı yüksek seslerden insanları koruma yollarını bulurlar. Tüm çalışmalar insanların duymak istemedikleri zararsız seslere yöneliktir. Gürültüyü kontrol etmenin bir yolu, gürültü kaynağını daha sessiz hale getirmektir. Gürültü ile çalışan bir serinletici yanında hiç bulundunuz mu? Düşük hızda dönen büyük bir pervane, yüksek hızda dönen küçük bir pervaneden daha az gürültü çıkarır. Gürültü, bir yerden
+
+diğer bir yere geçmesini önlemekle azaltılabilir. Gürültü gelen bir odanın kapısını hiç kapattığınız oldu mu? Böyle yapmakla, perdeler ve akustik gereçler sesi soğururlar (yutarlar).
+
 **Maddenin ana başlıkları:** Çalışmalar
 
 **Komşu kavramlar:**
@@ -66,6 +74,18 @@ An anechoic chamber (an-echoic meaning "non-reflective" or "without echoes") is 
 Anechoic chambers, a term coined by American acoustics expert Leo Beranek, were initially exclusively used to refer to acoustic anechoic chambers. Recently, the term has been extended to radio frequency (RF) anechoic chambers, which eliminate reflection and external noise caused by electromagnetic waves.
 
 Anechoic chambers range from small compartments the size of household microwave ovens to ones as large as aircraft hangars. The size of the chamber depends on the size of the objects and frequency ranges being tested.
+
+### 🔎 Acoustic anechoic chambers
+
+The requirement for what was subsequently called an anechoic chamber originated to allow testing of loudspeakers that generated such intense sound levels that they could not be tested outdoors in inhabited areas.
+
+Anechoic chambers are commonly used in acoustics to conduct experiments in nominally "free field" conditions, free field meaning that there are no reflected signals. All sound energy will be traveling away from the source with almost none reflected back. Common anechoic chamber experiments include measuring the transfer function of a loudspeaker or the directivity of noise radiation from industrial machinery. In general, the interior of an anechoic chamber can be very quiet, with typical noise levels in the 10–20 dBA range. In 2005, the best anechoic chamber measured at −9.4 dBA.
+
+### 🔎 Radio-frequency anechoic chambers
+
+The internal appearance of the radio frequency (RF) anechoic chamber is sometimes similar to that of an acoustic anechoic chamber; however, the interior surfaces of the RF anechoic chamber are covered with radiation absorbent material (RAM) instead of acoustically absorbent material. Uses for RF anechoic chambers include testing antennas and radars, and they are typically used to house the antennas for performing measurements of antenna radiation patterns and electromagnetic interference.
+
+Performance expectations (gain, efficiency, pattern characteristics, etc.) constitute primary challenges in designing stand alone or embedded antennas. Designs are becoming ever more complex with a single device incorporating multiple technologies such as cellular, WiFi, Bluetooth, LTE, MIMO, RFID and GPS.
 
 **Maddenin ana başlıkları:** Acoustic anechoic chambers · Radio-frequency anechoic chambers
 
@@ -92,6 +112,18 @@ Ses bir enerji türüdür. Ses titreşimle oluşur, titreşimi enerjiye dönüş
 Sesin yayılması için maddesel ortama ihtiyaç vardır. Yani boşlukta ses yayılmaz. Ses dalgalar hâlinde yayılır. Ses kaynağından çıkan ses, maddenin taneciklerini titreştirir. Bu nedenle ses yayılır. Ses dalgasının her bir tam devrinde bir sıkışma ve bir seyrekleşme serisi vardır. Ses, tanecikler hâlinde yayılır; tanecikler ne kadar sık ise, ses o kadar hızlıdır. Sesin yayılma hızı sırasıyla katıdan sıvıya, sıvıdan gaza azalır. Hız (V) = uzaklık (D) / süre (T) biçiminde gösterilen genel hız formülü aslında teorik bir değer niteliği taşımamaktadır. Çünkü bu formülde göz önüne alınmayan dış faktörler, ses dalgalarının hızı üzerinde bir dizi etki yaratır. Örneğin rüzgâr sesi uzaklara taşır, gece ve gündüzün sıcaklık farkları ses dalgalarını etkiler. Ses dalgaları katılarda yaklaşık olarak 5000 m/s hızla yayılır. Suda 1453 m/s hızla yol alır. Havada 340 m/s yol alır. Ses kaynakları ikiye ayrılır: doğal ses kaynakları ve yapay ses kaynakları.
 
 Ses veren her madde bir ses kaynağıdır. Sesler, kaynaktan aldığı enerjiyle titreşerek yayılırlar. Titreşen cisimler esnek olup sesi oluşturur. Esnek olan cisimler ses dalgaları meydana getirebilir ve ses dalgalarını iletebilir.
+
+### 🔎 Yayılma
+
+Sesin yayılması için maddesel ortama ihtiyaç vardır. Yani boşlukta ses yayılmaz. Ses dalgalar hâlinde yayılır. Ses kaynağından çıkan ses, maddenin taneciklerini titreştirir. Bu nedenle ses yayılır. Ses dalgasının her bir tam devrinde bir sıkışma ve bir seyrekleşme serisi vardır. Ses, tanecikler hâlinde yayılır; tanecikler ne kadar sık ise, ses o kadar hızlıdır. Sesin yayılma hızı sırasıyla katıdan sıvıya, sıvıdan gaza azalır. Hız (V) = uzaklık (D) / süre (T) biçiminde gösterilen genel hız formülü aslında teorik bir değer niteliği taşımamaktadır. Çünkü bu formülde göz önüne alınmayan dış faktörler, ses dalgalarının hızı üzerinde bir dizi etki yaratır. Örneğin rüzgâr sesi uzaklara taşır, gece ve gündüzün sıcaklık farkları ses dalgalarını etkiler. Ses dalgaları katılarda yaklaşık olarak 5000 m/s hızla yayılır. Suda 1453 m/s hızla yol alır. Havada 340 m/s yol alır.
+
+### 🔎 Ses kaynakları
+
+Ses veren her madde bir ses kaynağıdır. Sesler, kaynaktan aldığı enerjiyle titreşerek yayılırlar. Titreşen cisimler esnek olup sesi oluşturur. Esnek olan cisimler ses dalgaları meydana getirebilir ve ses dalgalarını iletebilir. Ses mekanik bir dalga olduğundan yayılması için bir ortama ihtiyaç duyar. Ses dalgaları ortamlarda sıkışma ve genleşme şeklinde, boyuna ilerleyen dalgalardır. Ses dalgalarının basıncı olup girişim ve vuruş oluştururlar.
+
+Yağmur, rüzgâr, akarsular, gök gürültüsü, canlı sesleri ve doğa sesleri gibi kendiliğinden ses çıkaran ses kaynaklarıdır.
+
+Makine ve enstrüman gibi üretilmiş araç veya gereçler yapay ses kaynaklarıdır.
 
 **Maddenin ana başlıkları:** Yayılma · Ses kaynakları · Frekans (f) · Şiddet · Ses grupları · Sesin yayılımı · Sesin yapısal yönü · Sesin tınısı
 
@@ -150,4 +182,5 @@ Bu liste, jeopolitik bölgelere, kıtalara ve ülkelere göre düzenlenmiştir.
 - [Lisansüstü ve Akademik Kariyer — Akustik Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Akustik Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

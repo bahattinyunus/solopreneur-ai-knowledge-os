@@ -2,7 +2,7 @@
 
 # 🧩 Kağıt Bilimi ve Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -79,6 +79,22 @@ In papermaking, a dilute suspension consisting mostly of separate cellulose fibr
 
 Before the invention and current widespread adoption of automated machinery, all paper was made by hand, formed or laid one sheet at a time by specialized laborers. Even today those who make paper by hand use tools and technologies quite similar to those existing hundreds of years ago, as originally developed in China and other regions of Asia, or those further modified in Europe. Handmade paper is still appreciated for its distinctive uniqueness and the skilled craft involved in making each sheet, in contrast with the higher degree of uniformity and perfection at lower prices achieved among industrial products.
 
+### 🔎 History
+
+The word "paper" is etymologically derived from papyrus, Ancient Greek for the Cyperus papyrus plant. Papyrus is a thick, paper-like material produced from the pith of the Cyperus papyrus plant which was used in ancient Egypt and other Mediterranean societies for writing long before paper was used in China. Papyrus is prepared by cutting off thin ribbon-like strips of the pith (interior) of the Cyperus papyrus plant and then laying out the strips side-by-side to make a sheet. A second layer is then placed on top, with the strips running perpendicular to the first. The two layers are then pounded together using a mallet to make a sheet. The result is very strong, but has an uneven surface, especially at the edges of the strips. When used in scrolls, repeated rolling and unrolling causes the strips to come apart again, typically along vertical lines.
+
+### 🔎 Manual
+
+Papermaking, regardless of the scale on which it is done, involves making a dilute suspension of fibres in water, called "furnish", and forcing this suspension to drain through a screen, to produce a mat of interwoven fibres. Water is removed from this mat of fibres using a press.
+
+The method of manual papermaking changed very little over time, despite advances in technologies. The process of manufacturing handmade paper can be generalized into five steps:
+
+Separating the useful fibre from the rest of raw materials. (e.g. cellulose from wood, cotton, etc.)
+
+Adjusting the colour, mechanical, chemical, biological, and other properties of the paper by adding special chemical premixes
+
+Pressing and drying to get the actual paper
+
 **Maddenin ana başlıkları:** History · Manual · Industrial · Notable papermakers · Notes and references
 
 **Komşu kavramlar:**
@@ -134,4 +150,5 @@ Fourdrinier makinesinin ve sonsuz bir bant kullanan diğer kâğıt makinesi tü
 - [Lisansüstü ve Akademik Kariyer — Kağıt Bilimi ve Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Kağıt Bilimi ve Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

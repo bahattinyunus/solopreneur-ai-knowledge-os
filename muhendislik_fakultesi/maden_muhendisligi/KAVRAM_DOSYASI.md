@@ -2,7 +2,7 @@
 
 # 🧩 Maden Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -48,6 +48,18 @@ Cevher hazırlama, temel olarak, ekonomik olarak kıymetli mineralleri cevherden
 
 Madenlerin çıkarılması genel olarak açık ocak madenciliği ve Madencilik diye ikiye ayrılmıştır. Bunun yanında cevher zenginleştirme işlemi de maden mühendislerinin öncelikli çalıştığı alanlar arasındadır. Bu alanlar dışında maden mühendisleri, kaya ve zemin mekaniği araştırmalarında ve su sondaj, temel sondaj, zemin iyileştirme dallarında da çalışmaktadır. Yeni gelişmekte olan derin deniz madenciliği ve uzay madenciliği gibi konular da ileride maden mühendislerinin çalışma alanları olacaklardır. Son yıllarda ise disiplinler arası konulardan olan beton endüstrisi (agrega, çimento), kil endüstrisi (tuğla, kiremit, seramik) ve cam endüstrisi gibi sektörlerde maden mühendisleri kalite ve üretim sahalarında çalışmaktadırlar.
 
+### 🔎 Dalları
+
+Açık ocak madenciliği; yer altında bulunduğu saptanmış ya da mostra vermiş cevherin ekonomik olarak, üzerindeki örtü tabakasının kaldırılarak kazanılması işlemini anlatan madencilik yöntemidir.
+
+Madencilik; yer altında bulunduğu saptanmış ya da mostra vermiş cevherin ekonomik olarak, yer altından çeşitli yöntemlerle çıkarılmasını işlemini anlatan madencilik yöntemidir.
+
+Cevher hazırlama, temel olarak, ekonomik olarak kıymetli mineralleri cevherden ayırma işlemidir. Cevher hazırlama genel olarak dört aşamadan oluşur. Bu aşamalar, boyut küçültme, sınıflandırma, zenginleştirme ve susuzlandırmadır. Bunun yanında cevher zenginleştirme için çeşitli hidrometalurjik ve pirometalurjik yöntemlerden de yararlanılmaktadır.
+
+### 🔎 Çalışma alanları
+
+Madenlerin çıkarılması genel olarak açık ocak madenciliği ve Madencilik diye ikiye ayrılmıştır. Bunun yanında cevher zenginleştirme işlemi de maden mühendislerinin öncelikli çalıştığı alanlar arasındadır. Bu alanlar dışında maden mühendisleri, kaya ve zemin mekaniği araştırmalarında ve su sondaj, temel sondaj, zemin iyileştirme dallarında da çalışmaktadır. Yeni gelişmekte olan derin deniz madenciliği ve uzay madenciliği gibi konular da ileride maden mühendislerinin çalışma alanları olacaklardır. Son yıllarda ise disiplinler arası konulardan olan beton endüstrisi (agrega, çimento), kil endüstrisi (tuğla, kiremit, seramik) ve cam endüstrisi gibi sektörlerde maden mühendisleri kalite ve üretim sahalarında çalışmaktadırlar. Maden mühendisleri kazı ve hafriyat bilgilerinden dolayı ise yoğun bir şekilde metro, baraj, otoyol yapımı aşamalarında da çalışmaktadırlar.
+
 **Maddenin ana başlıkları:** Dalları · Çalışma alanları
 
 **Komşu kavramlar:**
@@ -74,6 +86,16 @@ This form of mining can have a significant negative impact on the environment.
 Miners typically drill a series of test holes to locate an underground ore body. From the extracted samples, they can determine the extent of the ore. This helps them determine the likely location of the veins or benches of ore and its commercial value. Open-pit mines that produce building materials and dimension stone are commonly referred to as quarries.
 
 Open-cast mines are dug on benches, which describe vertical levels of the hole. The interval of the benches depends on the deposit being mined, the mineral being mined, and the size of the machinery that is being used. Generally, large mine benches are 12 to 15 metres thick. In contrast, many quarries do not use benches, as they are usually shallow. Mining can be conducted on more than one bench at a time, and access to different benches is done with a system of ramps. The width of each bench is determined by the size of the equipment being used, generally 20–40 metres wide. Downward ramps are created to allow mining on a new level to begin. This new level will become progressively wider to form the new pit bottom. As mining progresses, more benches are created at the bottom of the pit as the pit becomes deeper to extract more ore from the bottom of the pit.
+
+### 🔎 Extraction
+
+Miners typically drill a series of test holes to locate an underground ore body. From the extracted samples, they can determine the extent of the ore. This helps them determine the likely location of the veins or benches of ore and its commercial value. Open-pit mines that produce building materials and dimension stone are commonly referred to as quarries.
+
+Open-cast mines are dug on benches, which describe vertical levels of the hole. The interval of the benches depends on the deposit being mined, the mineral being mined, and the size of the machinery that is being used. Generally, large mine benches are 12 to 15 metres thick. In contrast, many quarries do not use benches, as they are usually shallow. Mining can be conducted on more than one bench at a time, and access to different benches is done with a system of ramps.
+
+### 🔎 After closure
+
+Open-pit mines are typically worked until either the mineral resource is exhausted, or an increasing ratio of overburden to ore makes further mining uneconomic. After open-pit mines are closed, they are sometimes converted to landfills for disposal of solid waste. Some form of water control is usually required to keep the mine pit from becoming a lake. Several former open-pit mines have been deliberately converted into artificial lakes, forming areas such as the Lusatian Lake District, the Central German Lake District or the Upper Palatinate Lake District. A particular concern in the formation of these lakes is acid mine drainage.
 
 **Maddenin ana başlıkları:** Extraction · After closure · Impacts · Hydrology in mining · Untopping · Rehabilitation · Typical open cut grades
 
@@ -105,6 +127,22 @@ Adits are horizontal excavations into the side of a hill or mountain. Adits are 
 
 Declines are often started from the side of the high wall of an open cut mine when the ore body is of a payable grade sufficient to support an underground mining operation, but the strip ratio has become too great to support open cast extraction methods.
 
+### 🔎 Mine access
+
+Accessing underground ore can be achieved via a decline (ramp), inclined vertical shaft or adit.
+
+Declines can be a spiral tunnel which circles either the flank of the deposit or circles around the deposit. The decline begins with a box cut, which is the portal to the surface. Depending on the amount of overburden and quality of bedrock, a galvanized steel culvert may be required for safety purposes. They may also be started into the wall of an open cut mine.
+
+Shafts are vertical excavations sunk adjacent to an ore body. Shafts are sunk for ore bodies where haulage to surface via truck is not economical. Shaft haulage is more economical than truck haulage at depth, and a mine may have both a decline and a ramp.
+
+Adits are horizontal excavations into the side of a hill or mountain. Adits are used for horizontal or near-horizontal ore bodies where there is no need for a ramp or shaft.
+
+### 🔎 Development mining vs. production mining
+
+There are two principal phases of underground mining: development mining and production mining.
+
+Development mining is composed of excavation almost entirely in (non-valuable) waste rock in order to gain access to the orebody. There are six steps in development mining: remove previously blasted material (muck out round), scaling (removing any unstable slabs of rock hanging from the roof and sidewalls to protect workers and equipment from damage), installing support or/and reinforcement using shotcrete or other supports, drill face rock, load explosives, and blast explosives. To start the mining, the first step is to make the path to go down. The path is defined as 'Decline' as describe above. Before the start of a decline, all pre-planning of the power facility, drilling arrangement, de-watering, ventilation and, muck withdrawal facilities are required.
+
 **Maddenin ana başlıkları:** Mine access · Development mining vs. production mining · Ventilation · Ground support · Stope and retreat vs. stope and fill · Methods · Ore removal · Deepest mines
 
 **Komşu kavramlar:**
@@ -128,6 +166,16 @@ Döner kepçeli ekskavatörler madencilikte ve inşaatlarda kullanılan ağır a
 Ekskavatörün kendisi, büyük bir disk üzerinde dönebilen bir gövdeden oluşmaktadır. Gövdeye yerleştrilmiş kol üzerinde bir tambur, tamburun üzerinde ise kepçeler yer almaktadır. Tambur döndükçe, kepçeler yumuşak olan veya daha önceden belli yöntemlerle (Ör. Patlatma) gevşetilmiş malzemeyi kopartırlar. Sökülen malzeme, tambur üzerinde dönen kepçelerden, konveyör bant üzerine dökülür. Bu bant malzemeyi tüm gövde boyunca taşır. Konveyör bant ile, ekskavatörün son ucuna taşınan malzeme, bu noktadan itibaren başka bantlar vasıtasıyla nakledilebilir.
 
 Orta ölçekli olanlar hidrolik yürüyüş takımlarıyla hareket ederken, daha büyük boyutlardakiler çelik paletlerle hareket ederler. En önemli hususlardan birisi; kazı yapan kolun 20o'den fazla eğimle çalıştırılamayacağıdır. 20o'den fazla eğim kullanılırsa, malzeme banttan dökülerek nakliye problerine sebep olur.
+
+Özellikle büyük boyutlardaki döner kepçeli ekskavatörler 200 m. uzunluğunda ve 100 m. yükseliğinde üretilmektedirler. Bu dev makinaların üretimi yaklaşık 100 milyon dolara mal olmaktadır. Montaj süreleri ortalama 5 yıldır ve makineyi 5 kişilik bir operatör grubu kontrol eder. Ağırlıkları 13.000 tondan fazladır. Teorik kapasiteleri ise 12.000 m³/s'dir.
+
+### 🔎 Çalışma şekli
+
+Ekskavatörün kendisi, büyük bir disk üzerinde dönebilen bir gövdeden oluşmaktadır. Gövdeye yerleştrilmiş kol üzerinde bir tambur, tamburun üzerinde ise kepçeler yer almaktadır. Tambur döndükçe, kepçeler yumuşak olan veya daha önceden belli yöntemlerle (Ör. Patlatma) gevşetilmiş malzemeyi kopartırlar. Sökülen malzeme, tambur üzerinde dönen kepçelerden, konveyör bant üzerine dökülür. Bu bant malzemeyi tüm gövde boyunca taşır. Konveyör bant ile, ekskavatörün son ucuna taşınan malzeme, bu noktadan itibaren başka bantlar vasıtasıyla nakledilebilir.
+
+Orta ölçekli olanlar hidrolik yürüyüş takımlarıyla hareket ederken, daha büyük boyutlardakiler çelik paletlerle hareket ederler. En önemli hususlardan birisi; kazı yapan kolun 20o'den fazla eğimle çalıştırılamayacağıdır. 20o'den fazla eğim kullanılırsa, malzeme banttan dökülerek nakliye problerine sebep olur.
+
+### 🔎 Boyut
 
 Özellikle büyük boyutlardaki döner kepçeli ekskavatörler 200 m. uzunluğunda ve 100 m. yükseliğinde üretilmektedirler. Bu dev makinaların üretimi yaklaşık 100 milyon dolara mal olmaktadır. Montaj süreleri ortalama 5 yıldır ve makineyi 5 kişilik bir operatör grubu kontrol eder. Ağırlıkları 13.000 tondan fazladır. Teorik kapasiteleri ise 12.000 m³/s'dir.
 
@@ -169,4 +217,5 @@ Orta ölçekli olanlar hidrolik yürüyüş takımlarıyla hareket ederken, daha
 - [Lisansüstü ve Akademik Kariyer — Maden Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Maden Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

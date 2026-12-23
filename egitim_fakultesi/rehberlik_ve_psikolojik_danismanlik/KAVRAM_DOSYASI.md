@@ -2,7 +2,7 @@
 
 # 🧩 Rehberlik ve Psikolojik Danışmanlık — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -47,6 +47,20 @@ The four main school counseling program interventions include school counseling 
 
 School counselor interventions include individual and group counseling for some students. For example, if a student's behavior is interfering with his or her achievement, the school counselor may observe that student in a class, provide consultation to teachers and other stakeholders to develop (with the student) a plan to address the behavioral issue(s), and then collaborate to implement and evaluate the plan. They also provide consultation services to family members such as college access/affordability/admission, career development, parenting skills, study skills, child and adolescent development, mental health issues, and help with school-home transitions.
 
+### 🔎 Purpose
+
+Professional school counselors ideally implement a school counseling program that promotes and enhances student achievement.
+
+The four main school counseling program interventions include school counseling curriculum classroom lessons and annual academic, career/college access/affordability/admission, and social-emotional planning for every student; and group and individual counseling for some students.
+
+School counselor interventions include individual and group counseling for some students. For example, if a student's behavior is interfering with his or her achievement, the school counselor may observe that student in a class, provide consultation to teachers and other stakeholders to develop (with the student) a plan to address the behavioral issue(s), and then collaborate to implement and evaluate the plan.
+
+### 🔎 Types of school counselors
+
+Elementary school counselors provide academic, career, college access, and personal and social competencies and planning to all students, and individual and group counseling for some students and their families to meet the developmental needs of young children K–6. Transitions from pre-school to elementary school and from elementary school to middle school are an important focus for elementary school counselors. Increased emphasis is placed on accountability for helping close achievement and opportunity gaps at the elementary level as more school counseling programs move to evidence-based work with data and specific results.
+
+School counseling programs that deliver specific competencies to all students help to close achievement and opportunity gaps.
+
 **Maddenin ana başlıkları:** Purpose · Types of school counselors · Global overview of school counselling · Practice by country · School counseling associations · Education, certification, training and accreditation · Notable school counselors
 
 **Komşu kavramlar:**
@@ -65,6 +79,22 @@ School counselor interventions include individual and group counseling for some 
 Maslow teorisi veya Maslow'un ihtiyaçlar hiyerarşisi, Amerikalı psikolog Abraham Maslow tarafından 1943 yılında yayınlanmış bir çalışmada ortaya atılmış ve sonrasında geliştirilmiş bir insan psikolojisi teorisidir.
 
 Maslow teorisi, insanların belirli kategorilerdeki ihtiyaçlarını karşılamalarıyla, kendi içlerinde bir hiyerarşi oluşturan daha 'üst ihtiyaçlar'ı tatmin etme arayışına girdiklerini ve bireyin kişilik gelişiminin, o an için baskın olan ihtiyaç kategorisinin niteliği tarafından belirlendiğini söz konusu etmektedir. Maslow'un kişilik kategorileri kendi aralarında bir dizilim oluştururlar ve her ihtiyaç kategorisine bir kişilik gelişme düzeyi karşılık gelir. Birey, bir kategorideki ihtiyaçları tam olarak gideremeden bir üst düzeydeki ihtiyaç kategorisine, dolayısıyla kişilik gelişme düzeyine geçemez.
+
+### 🔎 Kategoriler
+
+Maslow, gereksinimleri şu şekilde kategorize etmektedir.
+
+Fizyolojik gereksinimler (nefes alma, besin, yemek, su, cinsellik, uyku, sağlıklı metabolizma, boşaltım)
+
+Güvenlik gereksinimi (beden, iş, kaynak, ahlak, aile, sağlık ve mülkiyet güvenliği)
+
+Ait olma, sevgi, sevecenlik gereksinimi (arkadaşlık, aile, cinsel mahremiyet)
+
+Saygınlık gereksinimi (özsaygı, özgüven, başarı, başkalarına saygı duymak, başkaları tarafından saygı duyulmak)
+
+Kendini gerçekleştirme gereksinimi (erdemli, yaratıcı, içten, problem çözücü, önyargısız ve hakikatleri kabul eder olmak)
+
+Maslow'a göre birey için o an baskın olan gereksinimler hangi kategoriye ait gereksinimler ise, diğer deyişle günlük etkinlikleri ağırlıklı olarak hangi gereksinimleri doyurmaya yöneliyorsa, kişilik gelişmişlik düzeyi de onun istencinden ya da seçiminden bağımsız olarak bu gereksinim kategorisine karşılık gelen düzeyde bulunacaktır.
 
 **Maddenin ana başlıkları:** Kategoriler
 
@@ -87,6 +117,20 @@ Psikoterapi, psiko (Yunanca: ψυχή, romanize: psukhē) ve terapi (Yunanca: Θ
 Psikoterapi, daha olgun ve uygun bir ruhsal denge sağlamak amacı doğrultusunda zihinsel ve duygusal bozukluk gösteren hastalarla düşünce ve duygu alışverişi kurularak yürütülen bir tedavi bilim ve sanatıdır. Türkiye'de Psikiyatristler ve Klinik Psikologlar psikoterapi yaparlar. Genel bir başlık altında söylemek gerekirse, duygusal çatışmaları çözümleyen, bu çatışmalardan doğan kaygı ve gerginlikleri, çökkünlükleri azaltan, ruhsal uyum düzeyini artıran, kişilerarası ilişkileri daha olgunlaştıran tüm teknik ve yöntemlere psikoterapi denebilir.
 
 Psikoterapi sürecinde terapist ile danışan arasında kurulan ilişki temel alınarak danışanın yaşadığı sorunlar üzerinde çalışılır. Sadece psikolojik rahatsızlık yaşayan kişiler değil, hayatının herhangi bir alanında tıkanıklık yaşadığını hisseden ve yaşamını daha anlamlı bir şekilde sürdürmek isteyen herkes psikoterapi sürecine girebilir. Psikoterapi, terapistin danışan adına neyin doğru olduğuna karar vermesi ya da nasıl değişeceğini söylemesi değildir.
+
+### 🔎 Tedavi ve süreç hakkında
+
+Psikoterapi, daha olgun ve uygun bir ruhsal denge sağlamak amacı doğrultusunda zihinsel ve duygusal bozukluk gösteren hastalarla düşünce ve duygu alışverişi kurularak yürütülen bir tedavi bilim ve sanatıdır. Türkiye'de Psikiyatristler ve Klinik Psikologlar psikoterapi yaparlar. Genel bir başlık altında söylemek gerekirse, duygusal çatışmaları çözümleyen, bu çatışmalardan doğan kaygı ve gerginlikleri, çökkünlükleri azaltan, ruhsal uyum düzeyini artıran, kişilerarası ilişkileri daha olgunlaştıran tüm teknik ve yöntemlere psikoterapi denebilir.
+
+Psikoterapi sürecinde terapist ile danışan arasında kurulan ilişki temel alınarak danışanın yaşadığı sorunlar üzerinde çalışılır. Sadece psikolojik rahatsızlık yaşayan kişiler değil, hayatının herhangi bir alanında tıkanıklık yaşadığını hisseden ve yaşamını daha anlamlı bir şekilde sürdürmek isteyen herkes psikoterapi sürecine girebilir.
+
+### 🔎 Psikoterapi türleri
+
+Tüm psikoterapi tekniklerinin hangi hastaya ne zaman uygulanacağını ve bütünü izah etmeye yönelik bu terapi yöntemi farklı teknikleri entegre etmeyi sağlar. Esneklik sağlayan bu model evrensel uygulamalar için de uygundur ve pratiktir.
+
+Psikodinamik psikoterapiler, yapıtaşı olarak Freud'un klasik Dürtü Kuramı ve sonrasında da, Ego Psikolojisi, Nesne İlişkileri Kuramı, Kendilik Psikolojisi, Masterson Yaklaşımı gibi diğer psikodinamik yaklaşımlarla devam etmiştir. Bu yaklaşımlar; psikopatolojilerin temelinde kişinin 0-6 yaş arasındaki dönemde yaşadıklarının olduğunu savunur ve serbest çağrışım ve rüyaların yorumlanması başta olmak üzere bunları irdeler ve temelde hepsi bilinçdışı kavramına uygulamalarının teorik temelinde yer verir.
+
+0-6 yaş döneminde odaklandıkları alt dönem yaklaşımlara ve temel aldıkları psikodinamik kuramına göre değişmektedir.
 
 **Maddenin ana başlıkları:** Kelime anlamı · Tedavi ve süreç hakkında · Psikoterapi türleri · Psikoterapi için önerilen farklı tanımlar
 
@@ -113,6 +157,18 @@ Career counseling or career counselling is a professional process that supports 
 Career counseling is closely related to, but not identical with, career guidance, vocational guidance, career coaching, employment counseling, and career education. The boundaries between these terms vary across countries, languages, institutions, and professional traditions. In general usage, career guidance is often used as a broad umbrella term for information, education, assessment, advice, and systems-level support, whereas career counseling more often refers to a counselling-based intervention conducted individually or in small groups. In practice, the terms are frequently combined as career guidance and counselling to reflect the overlap between the activities.
 
 Historically, career counseling developed from early forms of vocational guidance that emphasised matching people to occupations. Contemporary career counseling includes these decision-making and assessment traditions, but also incorporates developmental, contextual, constructivist, social constructionist, social justice, and narrative approaches.
+
+### 🔎 Terminology and scope
+
+There is considerable variation in the terminology used internationally to describe professional support for career development. In addition to the spelling difference between American English career counseling and British, Australian, and other varieties of English career counselling, related terms include career guidance, vocational guidance, guidance counselling, career coaching, career consulting, employment counselling, and career development practice.
+
+The term career counseling is commonly associated with professional counselling processes that help people understand their career concerns, explore possibilities, make decisions, manage transitions, and develop action plans. By contrast, career guidance may refer to a broader set of activities, including career education, information provision, assessment, advice, programme development, and public employment services.
+
+### 🔎 History
+
+Career counseling has roots in the vocational guidance movement of the late nineteenth and early twentieth centuries. A major early influence was Frank Parsons, whose book Choosing a Vocation was published in 1909. Parsons' approach emphasised three elements: knowledge of the person, knowledge of the world of work, and reasoning about the relationship between the two.
+
+Early vocational guidance was closely connected to social reform, education, urbanisation, and the need to help people secure suitable work. Over time, it also became influenced by the psychology of individual differences, psychometric testing, and person–environment fit models. These approaches are often described as trait-and-factor, matching, or test-and-tell approaches because they commonly used assessment to identify personal characteristics and compare them with occupational requirements.
 
 **Maddenin ana başlıkları:** Terminology and scope · History · Aims and activities · Theoretical approaches · Assessment and career information · Evidence, benefits, and challenges · Training and professional roles · Delivery settings and modes
 
@@ -151,4 +207,5 @@ Historically, career counseling developed from early forms of vocational guidanc
 - [Lisansüstü ve Akademik Kariyer — Rehberlik ve Psikolojik Danışmanlık: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Rehberlik ve Psikolojik Danışmanlık: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Beslenme ve Diyetetik — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -50,6 +50,28 @@ Metabolizma için gereken enerji, organizma açısından besindir. Dolayısıyla
 
 Canlıların beslenme biçimleri yönünden ototrof ve heterotrof olarak ayrımı, bu canlıların kullandıkları karbonun kaynağı açısından da net bir ayrımdır. Ototrof organizmalar, metabolizma için gereken karbonu atmosferdeki karbondioksitden alırlar. Heterotrof organizmalar ise gerekli karbonu, diğer canlıların biyokütlelerinden sağlarlar. Dolayısıyla ekosistemde yer alan canlılar, ekosistemdeki karbon çevrimi içinde farklı rollere sahiptirler.
 
+### 🔎 Ototrof canlılar (Üretici canlılar)
+
+Kendi besinlerini kendi sentezleyen, su (H2O), karbondioksit (CO2) ve inorganik tuzlardan organik bileşikler esas olarak glikoz oluşturan, enerjiyi bu organik bileşiklerde depolayan canlılardır. Bitkiler ve algler günes ışığını kullanarak besinlerini kendileri üretir. Bu canlılar kendi içinde:
+
+Fotosentetik ototroflar. (Fotoototroflar) Biyokimyasal olaylar için gereksinim duydukları enerjiyi güneş ışınlarından, fotosentezle sağlayan canlılardır. Örn: Yeşil ve mor bakteriler.
+
+Kemosentetik ototroflar. (Kemoototroflar) Kendileri için gerekli olan enerjiyi amonyak (NH3),hidrojen sülfür (H2S) gibi belli organik maddeleri oksitleyerek, kimyasal yoldan, kemosentezle sağlayan canlılardır. Örn: Nitrit, nitrat ve demir bakterileri.
+
+### 🔎 Heterotrof canlılar (Tüketici canlılar)
+
+Besinlerini ölü veya canlı diğer organizmaların biyokütlelerinden sağlayan canlılar heterotrof canlılardır. Tüm hayvan ve mantar türleri ile birçok bakteri türü bu gruba girmektedir. Heterotrof canlılar besin çeşidine göre üç gruba ayrılırlar:
+
+Herbivorlar: (otçullar) bitkilerle beslenen canlılar. (gevişgetiren memeliler, kemiriciler, bazı böcekler)
+
+Karnivorlar: (etçiller) hayvansal besinlerle beslenen canlılar. (tüm etçiller, kediler, birçok deniz hayvanı)
+
+Omnivorlar: Hem bitkisel hem de hayvansal besinlerle beslenen canlılar: (insan, evsıçanı, ayı, domuz)
+
+Heterotrof beslenme ayrıca üç tipe ayrılabilir:
+
+Organik besin maddelerini katı besinler halinde alan veya başka canlı organizmayı bütün veya parçalar halinde yutan ve bunları sindirerek emen canlılara holozoik canlılar, bu tarz beslenmeye de holozoik beslenme denir. bu canlılar besinlerini bulmak için sürekli hareket halindedirler.
+
 **Maddenin ana başlıkları:** Ototrof canlılar (Üretici canlılar) · Heterotrof canlılar (Tüketici canlılar) · Besin · Beslenme tıbbı · Tarihçe
 
 **Komşu kavramlar:**
@@ -74,6 +96,16 @@ Diyetisyenlik büyüme, gelişme ve yaşam boyu tüm bireylerin sağlığının 
 
 Beslenme ve diyet uzmanı; diyetisyen unvanını diploma ile aldıktan sonra besin, beslenme ve diyetetik alanında bilim uzmanlığı ve/veya doktora derecesi almış diyetisyendir.
 
+### 🔎 Dünya Sağlık Örgütü sınıflandırması
+
+Diyetisyenler gıdanın hazırlanmasını ve yemek hizmetini denetler, değiştirilmiş diyetler araştırır ve geliştirir, bireyleri ve grupları iyi beslenme alışkanlıkları konusunda eğitirler.
+
+Diyetisyenlerin hedefleri, tıbbi beslenme müdahalesi sağlamak, hastalara, gruplara ve topluluklara lezzetli, çekici ve besleyici gıdaların güvenli bir şekilde hazırlanmasını ve sunumunu sağlamak ve tavsiyelerde bulunmaktır. Diyet alımını içeren tıbbi sorunları ele almak için diyet değişikliği, diyetetiğin (sağlıkla ilgili olarak beslenme etüdü) önemli bir parçasıdır. Örneğin doktor ve diğer sağlık hizmeti sağlayıcılarıyla istişare halinde çalışan diyetisyen, normal gıda tüketemeyen hastalara özel yapay beslenme ihtiyaçları sağlayabilir. Profesyonel diyetisyenler ayrıca diyabet, obezite, onkoloji, osteoporoz, pediatri, böbrek hastalığı ve mikrobesin araştırma gibi uzmanlık hizmetleri de verebilir.
+
+### 🔎 Diyetisyenlerin çalışma alanları
+
+Klinik diyetisyenler hastanelerde, polikliniklerde, huzurevlerinde ve diğer sağlık kuruluşlarında çeşitli sağlık sorunları olan hastalara beslenme tedavisi vermek ve hastalara ve ailelerine diyet danışmanlığı yapmak için çalışırlar. Hastaların tıbbi çizelgelerini gözden geçirmek ve beslenme gereksinimlerini karşılamak için bireysel planlar geliştirmek için diğer sağlık uzmanlarıyla görüşürler. Bazı klinik diyetisyenler aynı zamanda sağlık ve beslenme konusunda ayakta tedavi programları veya halk eğitim programları oluşturacak veya sunacaktır. Klinik diyetisyenler, beslenme ve diyetler, tüple besleme (enteral beslenme olarak adlandırılır) ve total parenteral beslenme (TPN) veya periferik parenteral beslenme (PPN) gibi intravenöz beslemeler (parenteral beslenme olarak adlandırılır) alanlarında uzmanlaşmış hizmetler sağlayabilirler.
+
 **Maddenin ana başlıkları:** Dünya Sağlık Örgütü sınıflandırması · Diyetisyenlerin çalışma alanları
 
 **Komşu kavramlar:**
@@ -95,6 +127,10 @@ Beslenme ve diyet uzmanı; diyetisyen unvanını diploma ile aldıktan sonra bes
 Vitamin, bir canlının metabolizmasının düzgün çalışması için küçük miktarlarda ihtiyaç duyduğu temel bir mikro besin olan organik bir moleküldür (veya kimyasal olarak yakından ilişkili bir molekül grubudur, yani vitamerlerdir). Esansiyel besinler canlıda ya hiç sentezlenemez ya da yeterli miktarlarda sentezlenemez ve bu nedenle beslenme yoluyla alınması gerekir. C vitamini bazı türler tarafından sentezlenebilirken diğerleri tarafından sentezlenemez; ilk etapta bir vitamin değildir, ikinci sıradadır. Vitamin terimi diğer üç temel besin grubunu içermez: mineraller, esansiyel yağ asitleri ve esansiyel amino asitler. Çoğu vitamin tek bir molekül değil, vitaminler adı verilen ilgili molekül gruplarıdır. Örneğin, sekiz E vitamini vardır: dört tokoferol ve dört tokotrienol. Bazı kaynaklar kolin de dahil olmak üzere on dört vitamini listeler, ancak büyük sağlık kuruluşları on üç vitamini listeler: A vitamini (tüm trans-retinol, tüm-trans-retinil-esterler, ayrıca tüm-trans-beta-karoten ve diğer provitamin A karotenoidleri olarak), B1 vitamini (tiamin), B2 vitamini (riboflavin), B3 vitamini (niasin), B5 vitamini (pantotenik asit), B6 vitamini (piridoksin), B7 vitamini (biyotin), B9 vitamini (folik asit veya folat), B12 vitamini (kobalaminler), C vitamini (askorbik asit), D vitamini (kalsiferoller), E vitamini (tokoferoller ve tokotrienoller) ve K vitamini (filokinon ve menakinonlar).
 
 Tüm vitaminler 1913 ile 1948 arasında keşfedildi (tanımlandı). Tarihsel olarak, beslenmeden vitamin alımı eksik olduğunda, sonuçlar vitamin eksikliği hastalıklarıydı.
+
+### 🔎 Kökenbilim
+
+"Vitamin" terimi, 1912'de Polonyalı biyokimyacı Casimir Funk tarafından Lister Önleyici Tıp Enstitüsü'nde çalışırken icat edilen bileşik bir kelime olan "vitamin"den türetilmiştir. Funk, adı vital (yaşamsal) ve aminden oluşturdu, çünkü beriberi ve belki de diğer benzer diyet eksikliği hastalıklarını önleyen bu organik mikrobesin gıda faktörlerinin yaşam için gerekli olduğu, dolayısıyla "hayati" olduğu ve kimyasal aminler, dolayısıyla "amin" olduğu ortaya çıktı. Bu, tiamin için doğruydu, ancak C vitamini ve bu tür diğer mikro besinlerin amin olmadığı bulunduktan sonra, sözcük İngilizcede "vitamin" olarak kısaltıldı.
 
 **Maddenin ana başlıkları:** Kökenbilim
 
@@ -119,6 +155,20 @@ Akdeniz diyeti, Güney İspanya, Güney İtalya ve Girit'e özgü beslenme alı�
 Bu yaklaşım, işlenmemiş tahıllar, baklagiller, sebzeler ve meyvelere odaklanan bitki bazlı bir beslenmeyi vurgulamaktadır. Ayrıca orta düzeyde balık, süt ürünleri (çoğunlukla peynir ve yoğurt) ve düşük miktarda kırmızı et tüketimini de içermektedir. Diyetin önemli bir parçası olan zeytinyağı, tüm nedenlere bağlı ölüm oranını ve kronik hastalık riskini azaltan potansiyel bir sağlık faktörü olarak incelenmiştir.
 
 Akdeniz diyeti, gözlemsel çalışmalarda tüm nedenlere bağlı ölüm oranlarında azalma ile ilişkilidir. 2017 yılında yapılan bir inceleme, Akdeniz diyetinin kalp hastalığı ve erken ölüm riskini azalttığına dair kanıtlar sunmuştur. Akdeniz diyeti obez kişilerde kilo kaybına yardımcı olabilmektedir. Akdeniz diyeti, DASH diyeti ve vejetaryen diyet ile birlikte 2015-2020 Amerikalılar için Guidelines for Americans beslenme kılavuzunda önerilen üç sağlıklı diyetten biridir.
+
+### 🔎 Sağlığa etkileri
+
+2017 yılında yapılan bir inceleme, Akdeniz diyeti uygulamasının kardiyovasküler hastalıklar, genel kanser vakaları, nörodejeneratif hastalıklar, diyabet ve erken ölüm riskinde azalmaya yol açabileceğine dair kanıtlar bulmuştur. 2018 yılında yapılan bir inceleme, Akdeniz diyeti uygulamasının bulaşıcı olmayan hastalık riskinde azalma, toplam yaşam maliyetlerinde azalma ve ulusal sağlık hizmetleri maliyetlerinde azalma gibi genel sağlık durumunu iyileştirebileceğini göstermiştir. 2016 yılında yapılan bir inceleme, diğer diyetlerle benzer kilo kaybı bulmuştur. 2019 yılında yapılan bir Cochrane incelemesi, Akdeniz tarzı diyet tavsiyesinin hem mevcut kardiyovasküler hastalığı olan hem de olmayan kişilerde kardiyovasküler hastalık oluşumu ve risk faktörleri üzerindeki etkileri konusunda hala belirsizlik olduğunu ortaya koymuştur.
+
+### 🔎 Diyet bileşenleri
+
+Etnik, kültürel, ekonomik ve dini çeşitlilikler nedeniyle farklı ülkelerde ve Akdeniz havzasındaki bireysel nüfuslar arasında “Akdeniz diyetleri” farklılıklar göstermektedir. Diyetisyenler tarafından tanımlandığı şekliyle “Akdeniz diyeti” genellikle Akdeniz Havzası'ndaki diyetler için tipik olmayan aşağıdaki bileşenleri içerir:
+
+Yüksek miktarda zeytinyağı (temel yağ kaynağı olarak) ve bitki bazlı diyet: sebzeler (yeşil yapraklı sebzeler, soğan, sarımsak, domates ve biber dahil), taze meyveler (tatlı veya atıştırmalık olarak tüketilir), tahıllar (çoğunlukla tam tahıllar), kuruyemişler ve baklagiller.
+
+Orta düzeyde balık ve diğer deniz ürünleri, kümes hayvanları, yumurta, süt ürünleri (özellikle peynir ve yoğurt) alımı.
+
+Düşük miktarda kırmızı et, işlenmiş et, rafine karbonhidratlar ve tatlıların alımı.
 
 **Maddenin ana başlıkları:** Sağlığa etkileri · Diyet bileşenleri · Çevreye etkisi · Tarihçe ve araştırmalar
 
@@ -158,4 +208,5 @@ Akdeniz diyeti, gözlemsel çalışmalarda tüm nedenlere bağlı ölüm oranlar
 - [Lisansüstü ve Akademik Kariyer — Beslenme ve Diyetetik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Beslenme ve Diyetetik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

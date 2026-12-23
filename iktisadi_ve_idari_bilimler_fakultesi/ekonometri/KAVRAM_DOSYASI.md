@@ -2,7 +2,7 @@
 
 # 🧩 Ekonometri — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,22 @@ Ekonometri, iki veya daha fazla verinin, birbirleri arasındaki ilişkiyi ve bu 
 
 Etimolojik olarak "ekonomik ölçüm" anlamına gelmektedir. Matematiksel İktisat, İstatistik ve Ekonomi Teorisi'nin bir birleşiminden oluşur. Ekonomik teorinin, ampirik analizle sınanmasını mümkün kılar. Örneğin, talep eğrisinin Ekonomi Teorisinin öngördüğü gibi aşağı doğru eğimli (negatif eğimli) olup olmadığı ekonometrik yöntemlerle test edilir. Ekonomi Teorisi eğim katsayısının kesin değeri hakkında bir yorumda bulunmazken, Ekonometri ile eğim katsayısının değeri kestirilmeye çalışılır. Talep eğrisi örneğinde bir malın fiyatında meydana gelen bir birimlik artışın, talep miktarında herhangi bir azalmaya yol açıp açmadığı, azalma oluyorsa belli bir aralıkta yaklaşık olarak ne kadar bir azalmayı beraberinde getirdiği ekonometri ile ölçülür.
 
+### 🔎 Ekonometrik modeller
+
+Harcamalar ile gelir arasında doğrusal bir bağlantı olduğu kabul edilirse bu bağlantı için anakitle doğrusal model şöyle tanımlanabilir:
+
+Kişisel harcamalar = Sabit (otonom) harcama + Harcama eğilimi X Gelir + Tesadüfi bir hata değişkeni
+
+ut: Rassal (tesadüfî) bir hata değişkeni
+
+Böyle bir modelin regresyon katsayılarının klasik regresyon analizi en küçük kareler yöntemiyle kestirimi yapılabilir yani
+
+olur. Bu katsayı kestirimleri kullanılması ile her bir gelir miktarı için yaklaşık ne kadar harcama yapılacağı hakkında tahminler elde edilebilir.
+
+Bu iki değişkenli doğrusal modelin sağlıklı tahmin vermesi için bu doğrusal modelin özellikle hata teriminin istenen temel varsayımlara sahip olması gerekir. Aksi takdirde yanıltıcı sonuçlar elde edilebilir.
+
+Yt = βo + β1X1,t + β2X2,t +... + βkXk, t + ut
+
 **Maddenin ana başlıkları:** Ekonometrik modeller
 
 **Komşu kavramlar:**
@@ -66,6 +82,22 @@ Regresyon analizi, iki ya da daha çok nicel değişken arasındaki ilişkiyi ö
 
 Regresyonda, değişkenlerden biri bağımlı diğerleri bağımsız değişken olmalıdır. Buradaki mantık eşitliğin solunda yer alan değişkenin sağında yer alan değişkenlerden etkilenmesidir. Sağda yer alan değişkenlerse diğer değişkenlerden etkilenmemektedir. Burada etkilenmemek matematiksel anlamda bu değişkenleri bir doğrusal denkleme koyduğumuzda etki yapması anlamındadır. Çoklu doğrusallık, ardışık bağımlılık sorunları kastedilmemektedir.
 
+### 🔎 Regresyon analizinin tarihi
+
+Regresyon yönteminin ilk şekli en küçük kareler prensibidir ve ilk olarak Adrien Marie Legendre tarafından 1805 yılında ortaya atılmıştır. Hemen takiben 1809 yılında C.F. Gauss aynı yöntemi açıklamıştır. En küçük kareler terimi Legendre tarafından moindres carrés olarak kullanılmış, ancak Gauss aynı yöntemi 1795 yılından beri kullandığını iddia etmiştir. Legendre ve Gauss bu yöntemi astronomik gözlemlerden uydularının güneş etrafındaki yörüngelerini tespit etmek için kullanırken ortaya çıkartmışlardır. 1748 yılında Eüler'in aynı problem üzerinde uğraştığı, fakat başarı sağlayamadığı bilinmektedir. En küçük kareler kuramında sonraki gelişme Gauss'in 1821 yılında yayınladığı bir makalede ortaya çıkartılmış ve bu yayında Gauss sonradan kendi adı verilen Gauss-Markov teoreminin bir şeklini açıklamıştır.
+
+### 🔎 Temeldeki varsayımlar
+
+Doğrusal regresyon yöntemini kullanmak için temelde şu varsayımların bulunduğu kabul edilmektedir:
+
+Çıkarımsal yöntem olduğu için kullanılan iki değişkenli örneklemin ya istatistiksel rastgele örneklem olduğu ya da anakütleyi çok iyi temsil ettiği bilinmektedir.
+
+Bağımlı değişken içinde hata bulunmaktadır. Bu hatanın bir rassal değişken olduğu ve ortalama hatanın sıfır olduğudur. Sistematik hata da bulunması mümkündür ama bu hatanın incelemeye alınması regresyon analizi kapsamı dışındadır.
+
+Bağımsız değişken hatasızdır. Eğer bağımsız değişkende hata bulunduğu varsayılırsa özel bir yöntem şekli olan değişkenler-içinde-hata modeli teknikler kullanılarak model kurulmalıdır.
+
+Hatalar zaman içinde ve kendi aralarında birbirine bağımlı değildir. Buna otokorelasyon veya serisel korelasyon bulunmaması varsayımı adı verilir.
+
 **Maddenin ana başlıkları:** Regresyon analizinin tarihi · Temeldeki varsayımlar · Doğrusal regresyon · Diğer yaklaşımlar
 
 **Komşu kavramlar:**
@@ -87,6 +119,32 @@ Regresyonda, değişkenlerden biri bağımlı diğerleri bağımsız değişken 
 Zaman serisi, istatistik, sinyal işleme, ekonometri ve finansal matematikte belli bir sıklıkla toplanmış veri dizisidir ve düzenli zaman aralıklarında, ardışık zaman alanlarında tipik olarak ölçülür. Zaman serisine örnek olarak, İMKB endeksinin günlük kapanış değeri veya Türkiye'deki Kızılırmak nehrinin yıllık akış hacmi (debisi) verilebilir. Zaman serisi analizi, anlamlı istatistikleri ve verinin diğer istatistiklerini almak için birkaç yöntemi vardır. Zaman serisi tahmini önceden bilinen olayları baz alarak gelecek olayları tahmin etmenin kavramsal modelidir. Ekonometride zaman serisi tahminine bir örnek, önceki başarımlarına (performanslarına) bakarak bir hisse senedinin açılış fiyatını öngörmektir.
 
 Zaman serisi analizinin yöntemleri iki sınıfa ayrılabilir: frekans domeni (frekans uzayı) ve zaman domeni yöntemleri. Önceden tayf analizini (spektrum analizi) içerirken son zamanlarda dalgacık analizini de kapsar.
+
+### 🔎 Analiz
+
+Farklı amaçlara uygun olan zaman serisinde kullanılabilen veri analizinin birkaç türü vardır.
+
+Seri bağımlılığı incelemek için otokorelasyon analizi.
+
+Mevsimsellikle ilişkili olması gerekmeyen döngüsel davranışı incelemek için tayf analizi. Örneğin, güneş yerinin 11 yıllık döngüsel değişkenleri. Diğer yaygın kullanılan örnekler: gökyüzü ile ilgili olaylar, hava durumları, sinirsel hareket, mal fiyatları ve ekonomik hareketler.
+
+Bileşenlerdeki farklılık, yönelimi, mevsimselliği, yavaş ve hızlı değişimi, döngüsel düzensizliği ifade eder.
+
+Marjinal dağılımların temel özellikleri.
+
+### 🔎 Modeller
+
+Zaman serisi verisinin modelleri birçok biçimde olabilir ve farklı stokastik işlemleri temsil eder. Bir işlem seviyesinde model değişimleri, elverişli önemin üç genel sınıfları özbağlanımlı modeller (AR), tümleşik (I) modeller ve ortalama hareket (MA) modelleridir. Bu üç model önceki veri noktalarında lineerliğe bağlıdır.
+
+Zaman seri analizinde kullanılan formüllerden biri şudur:
+
+Bu, zaman serisini ifade eden temel formüldür. Burada X doğal sayılar dizinidir. Diğer yaygın kullanılan formül de şudur:
+
+Özbağlanımlı modelin genel ifadesi AR(p) olarak bilinen şudur:
+
+Burada εt terimi rastgelelik kaynağıdır ve beyaz gürültü olarak adlandırılır. Aşağıdaki karakteristikleri gösterdiği varsayılır:
+
+Bu varsayımlar ile işlem, ikinci dereceden fazla zamanla belirtilir ve katsayıdaki şart koşulu, ikinci derece sabiti olur.
 
 **Maddenin ana başlıkları:** Analiz · Modeller
 
@@ -149,4 +207,5 @@ Ayrıca lineer regresyon makine öğrenimi alanında çok sık kullanılan bir a
 - [Lisansüstü ve Akademik Kariyer — Ekonometri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Ekonometri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Tıbbi Dokümantasyon ve Sekreterlik — Kavram Dosyası
 
-> Bu dosya bölümün 2 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 2 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -40,6 +40,18 @@ Medical records have traditionally been compiled and maintained by health care p
 
 Because many consider the information in medical records to be sensitive private information covered by expectations of privacy, many ethical and legal issues are implicated in their maintenance, such as third-party access and appropriate storage and disposal.
 
+### 🔎 Uses
+
+The information contained in the medical record allows health care providers to determine the patient's medical history and provide informed care. The medical record serves as the central repository for planning patient care and documenting communication among patient and health care provider and professionals contributing to the patient's care. An increasing purpose of the medical record is to ensure documentation of compliance with institutional, professional or governmental regulation.
+
+The traditional medical record for inpatient care can include admission notes, on-service notes, progress notes (SOAP notes), preoperative notes, operative notes, postoperative notes, procedure notes, delivery notes, postpartum notes, and discharge notes.
+
+### 🔎 Contents
+
+A patient's individual medical record identifies the patient and contains information regarding the patient's case history at a particular provider. The health record as well as any electronically stored variant of the traditional paper files contain proper identification of the patient. Further information varies with the individual medical history of the patient.
+
+The contents are generally written with other healthcare professionals in mind. This can result in confusion and hurt feelings when patients read these notes. For example, some abbreviations, such as for shortness of breath, are similar to the abbreviations for profanities, and taking "time out" to follow a surgical safety protocol might be misunderstood as a disciplinary technique for children.
+
 **Maddenin ana başlıkları:** Uses · Contents · Media applied · Administrative issues · Ownership of patient's record · Privacy · Regional medical records
 
 **Komşu kavramlar:**
@@ -65,6 +77,14 @@ Hastanenin Osmanlı zamanındaki adı Dârüşşifâ olup, sonraki zamanlarda ha
 Modern hastaneleŕ tanı, anamnez, fizik muayene, tedavi, aşılama, cerrahi, tıbbi test, tıbbi prosedürler, sosyal hizmetler, tıbbi araştırma'lar, klinik araştırma'lar ve başka hizmetler verebilir. Ücretli sağlık hizmetleri alınabileceği gibi Sosyal Güvenlik Kurumu gibi kurumların desteği ile de ücretsiz sağlık hizmetleri alınabilir. Eskiden sadece tıbbi tedavi yöntemleri kullanılan bu kuruluşlar, son dönemde alternatif tıp tedavi yöntemlerini de ek olarak sunmaktadır. Birçok hastanelerin tipik olarak, acil sağlık sorunlarını tedavi etmek için ilk yardım, acil sağlık hizmetleri ve acil servise sahiptir.
 
 Bir bölge hastanesi, yoğun bakım için birçok yatağı ve uzun süreli bakıma ihtiyacı olan hastalar için ek yatakları ile tipik olarak bölgesindeki en büyük sağlık tesisidir. İhtisas hastaneleri arasında travma merkezi, rehabilitasyon hastanesi, çocuk hastanesi, yaşlılar için (geriatri) hastaneler, ruh ve sinir hastalıkları hastanesi, farklı tıp dalları üzerine tıp eğitimi ve tıbbi staj vermek için eğitim hastanesi, doğumevi, klinik, poliklinik, belirli hastalık kategorileri gibi özel tıbbi ihtiyaçlarla ilgilenen hastaneler bulunur.
+
+### 🔎 İlk hastaneler
+
+Hastaların bakımıyla uğraşan ilk kurumların tapınaklar olduğu anlaşılmaktadır. Epidauros'taki Asklepios Tapınağı'nda Yunanların şifa veren tanrısından yardım istemeye gelenler için yatacak yerler bulunmuyordu. MÖ 3. yüzyılda o zamanlar Buda inancı hâkim olan Hindistan'da da hastanelerin bulunduğunu gösteren bazı kanıtlar vardır. Eski Yunan'da doktorların özel muayenehanelerini veya dükkânlarını andıran, İatreia denilen ameliyat odaları vardı. İslam dünyasında bimaristan yaygın idi.
+
+### 🔎 Mimari
+
+Modern hastane binaları, tüm sistemin verimliliğini en üst düzeye çıkarırken, sağlık personelinin çabasını ve kontaminasyon olasılığını en aza indirecek şekilde tasarlanmıştır. Modern mimarlık hastanelere de sık uygulanır. Personelin hastane içinde seyahat süresi ve hastaların birimler arası ulaşımı kolaylaştırılır ve minimuma indirilir. Bina ayrıca radyoloji ve ameliyathane gibi ağır bölümleri barındıracak şekilde inşa edilmeli ve tasarımda özel kablolama, tesisat ve atık bertarafı için alan bırakılmalıdır.
 
 **Maddenin ana başlıkları:** İlk hastaneler · Mimari · Hastane türleri · Hastane ve teknoloji
 
@@ -99,4 +119,5 @@ Bir bölge hastanesi, yoğun bakım için birçok yatağı ve uzun süreli bakı
 - [Araştırma ve Bitirme — Tıbbi Dokümantasyon ve Sekreterlik: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
 - [Lisansüstü ve Akademik Kariyer — Tıbbi Dokümantasyon ve Sekreterlik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Tıbbi Dokümantasyon ve Sekreterlik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

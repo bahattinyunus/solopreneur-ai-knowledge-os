@@ -2,7 +2,7 @@
 
 # 🧩 Turizm İşletmeciliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -66,6 +66,14 @@ Turistlerin barınmaları, eğlenip dinlenmeleri için yapılan oteller, motelle
 
 Seyahat acentesi, özel bir satıcı veya kamu hizmetidir. Seyahat ve turizmle ilgili hizmetler, açık hava etkinlikleri, vize, hava yolu, oto kiralama, seyahat hattı, oteller, demiryolları, seyahat sigortası ve tur paketler sağlar. Sıradan turistlerle uğraşmaya ek olarak, çoğu seyahat acentelarının iş seyahatinde olanlar için seyahat düzenlemeleri yapmaya ayrılmış ayrı bir departmanı vardır. Bazı seyahat acenteleri ise sadece ticari ve ticari seyahatlerde uzmanlaşmıştır. Yabancı seyahat şirketleri için genel satış acentesi olarak hizmet veren ve merkezlerinin bulunduğu yerler dışındaki ülkelerde ofisleri bulunmalarına izin veren seyahat acenteleri de vardır.
 
+### 🔎 Kökenleri ve tarihçesi
+
+Modern seyahat acentesi ilk olarak 18. yüzyılın ikinci yarısında, 1758 yılında Cox & Kings Ltd.'nin kuruluşu olarak kök salmıştır. 1970 yılında Cox & Kings, kurulan en eski seyahat şirketi gibi, seyahat ve turizm işine odaklandı. Son zamanlarda Thomas Cook, Midland Railway ile birlikte 19. yüzyılın son çeyreğinde bir ajanslar zinciri kurdu. Sadece kendi turlarını halka satmakla kalmayıp, diğer tur şirketlerini de temsil ediyorlardı. Diğer İngiliz öncü seyahat acenteleri Dean & Dawson, Politeknik Gezici Derneği (Lunn Poly) ve Kooperatif Toptan Satış Derneği idi. Amerika Birleşik Devletleri'ndeki en eski seyahat acentesi Brownell Travel idi. Acente 4 Temmuz 1887'de, Walter T. Brownell rehberliğinde New York'tan SS Devonia'da yelken açtığı Avrupa gezisinde on gezgine liderlik etti.
+
+### 🔎 Operasyonlar
+
+Bir seyahat acentesinin ana işlevi, bir tedarikçi adına seyahat ürünleri ve hizmetleri satan bir arac olarak hareket etmektir. Sonuç olarak, diğer perakende işletmelerin aksine, düğün, balayı veya grup etkinliği gibi grup seyahat etkinliği için işlemler yaparlar. Seyahat gemisinde önceden rezervasyon yaptırmış otel odaları veya kabinleri olmadığı sürece, ellerinde stok bulundurmazlar. Bir müşteri tarafından talep edilmedikçe, bir paket tatil veya bilet tedarikçiden satın alınmaz. Tatil veya bilet acenteye indirimli olarak verilir. Bu nedenle kar, müşterinin ödediği ilan edilen fiyat ile acenteye verildiği indirimli fiyat arasındaki farktır. Bu komisyon olarak bilinir. Birçok ülkede, bilet satan tüm bireylerin veya şirketlerin seyahat acentesi olarak lisans almaları gerekir.
+
 **Maddenin ana başlıkları:** Kökenleri ve tarihçesi · Operasyonlar · Ajans geliri · Ajans türleri · Konsolidatör · Online seyahat acenteleri · Kariyer
 
 **Komşu kavramlar:**
@@ -93,6 +101,18 @@ Persçe "İyi Atlar Ülkesi" anlamına geldiği söylense de Fotoğraf Sanatçı
 İnsan yerleşimi Paleolitik döneme kadar uzanmaktadır. Hititler'in yaşadığı topraklar daha sonraki dönemlerde Hristiyanlığın en önemli merkezlerinden biri olmuştur. Kayalara oyulan evler ve kiliseler, bölgeyi Roma İmparatorluğu'nun baskısından kaçan Hristiyanlar için devasa bir sığınak haline getirmiştir.
 
 Coğrafyacı Strabo, Roma İmparatoru Agustus döneminde yazılan ''Geographika'' (Coğrafya-Anadolu XII. XIII, XIV) adlı kitabında Kapadokya'nın sınırlarından da bahseder.
+
+### 🔎 Etimoloji
+
+Kapadokya adı en eski M.Ö. 6. yüzyılda Pers kaynaklarında görülür. Katpatuka olarak geçen bu ismin kaynağı belirsizdir. Bazı uzmanlar Luvi dilinde "Alçak Ülke" anlamına geldiğini öne sürmüşlerdir. Ama daha sonraki araştırmalar "aşağı, aşağıda" anlamına gelen "katta" zarfının Hititçe olduğunu, Luvi karşılığının ise "zanta" olduğunu göstermektedir.
+
+Persçe "İyi Atlar Ülkesi" anlamına geldiği söylense de Fotoğraf Sanatçısı Ozan Sağdıç, 12 Eylül döneminde generallerin Kapadokya ismini Yunanca olduğu için yasaklayacaklarını öğrenince bu deyimi uydurduğunu açıklamıştır. Ayrıca Pers dilinde "iyi atlar ülkesi" anlamına gelen kelime "Huv-aspa" diye geçer.
+
+### 🔎 Tarihçe
+
+İnsan yerleşimi Paleolitik döneme kadar uzanmaktadır. Hititler'in yaşadığı topraklar daha sonraki dönemlerde Hristiyanlığın en önemli merkezlerinden biri olmuştur. Kayalara oyulan evler ve kiliseler, bölgeyi Roma İmparatorluğu'nun baskısından kaçan Hristiyanlar için devasa bir sığınak haline getirmiştir.
+
+Coğrafyacı Strabo, Roma İmparatoru Agustus döneminde yazılan ''Geographika'' (Coğrafya-Anadolu XII. XIII, XIV) adlı kitabında Kapadokya'nın sınırlarından da bahseder. Bu tarife göre Kapadokya, güneyde Toros Dağları, batıda Aksaray, doğuda Malatya ve kuzeyde Karadeniz' e kadar uzanmaktaydı. Günümüzde ise, Kapadokya olarak adlandırılan bölge, coğrafi oluşumlarının 250 km²'lik bir alanda yoğunlaşmış, başta Nevşehir olmak üzere Kırşehir, Niğde, Aksaray ve Kayseri illerine yayılmış bir bölgedir.
 
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · Jeolojik oluşumu · Turizm · Kilise · Resim galerisi
 
@@ -162,4 +182,5 @@ Ekoturizm, genellikle küçük gruplar halinde, ailelerin işlettiği küçük t
 - [Lisansüstü ve Akademik Kariyer — Turizm İşletmeciliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Turizm İşletmeciliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

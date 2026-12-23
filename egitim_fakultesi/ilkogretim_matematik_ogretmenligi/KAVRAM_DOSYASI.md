@@ -2,7 +2,7 @@
 
 # 🧩 İlköğretim Matematik Öğretmenliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,28 @@ Matematiğin yapısında tanımlı veya tanımsız elemanlar ve önermeler vard�
 
 Matematiğin soyutluluğu, elemanları, önermeleri öğretimin başından beri sezdirilerek matematik davranışları geliştirilebilir.
 
+### 🔎 İlköğretim matematik konuları
+
+Her sayı bir rakam olmayabilir; fakat her rakam bir sayıdır.
+
+Hem rasyonel hem de irrasyonel olan bir sayı yoktur.
+
+Çarpımları sabit olan iki doğal sayı; birbirine en uzak seçildiğinde toplamları en büyük değerini alır, birbirine en yakın seçildiğinde toplamları en küçük değerini alır.
+
+Toplamları sabit olan iki doğal sayı birbirine en uzak seçildiğinde çarpımları en küçük değerini alırken birbirine en yakın seçildiğinde çarpımları en büyük değerini alır.
+
+İki tek sayının toplamı ve farkı çift sayı, çarpımı tek sayıdır.
+
+İki çift sayının toplamı farkı ve çarpımı çift sayıdır.
+
+Tek sayı ile çift sayının toplamı ve farkı tek sayı, çarpımı çift sayıdır.
+
+Çift sayıların tüm pozitif tam kuvvetleri yine bir çift sayıdır.
+
+Tek sayıların tüm pozitif tam kuvvetleri yine bir tek sayıdır.
+
+Pozitif sayıların bütün kuvvetleri pozitiftir.
+
 **Maddenin ana başlıkları:** İlköğretim matematik konuları · Ortaöğretim matematik konuları
 
 **Komşu kavramlar:**
@@ -69,6 +91,18 @@ MÖ 2400 yıllarında Çin'de geliştirilen abaküs, denizaşırı ticaret yapan
 
 Her boncuk ya da metal topçuğun değeri, büyüklüğüne değil konumuna bağlıdır; belirli bir çizgi üstündeki taşın ya da belirli bir tel üstündeki incinin (boncuğun, topçuğun, vb.) değeri 1, iki tanesi birlikte olunca 2 olur. Bundan bir sonraki tel 10, üçüncü sıradaki tel 100 olarak değerlendirilir. Böylece ikisi 1 değerinde ve biri 10 değerinde üç dizi taş 12'yi, 100 değerindeki bir dördüncü topçuk eklenince de 112'yi gösterir.
 
+### 🔎 Tarihi
+
+MÖ 2400 yıllarında Çin'de geliştirilen abaküs, denizaşırı ticaret yapan tüccarlar sayesinde Girit ve Miken bölgelerinden Avrupa ve Amerika'ya yayılmıştır. Abaküs, hareketli parçalara sahip olduğu bilinen ilk hesap makinesidir. Arap sayılarının ve sıfır kavramının abaküs yardımıyla geliştirilmesi tarih öncelerine gitmekle beraber, halen dünyanın değişik bölgelerinde günlük ticarette ve özellikle okul öncesi çağdaki çocukların matematiksel zekasını geliştirmek amacıyla kullanılmaktadır.
+
+Çağdaş hesap makinelerinin ve bilgisayarların atası sayılan hesap aygıtı olan Abaküs'te amaç 4 ana matematiksel işlem olan toplama, çıkarma, çarpma ve bölme yapmaktır. Babilliler'in buluşu olan abaküs, yüzyıllar boyunca ticarette büyük önem taşımıştır. Abaküsün temeli Girit ve Miken'e dayanmakta ve ilk abaküs örneklerinin hemen hepsinde Girit ve Miken süsleme sanatından örnekler de bulunmaktadır.
+
+### 🔎 Düzen değiştirici etkenler
+
+Abaküsün, daha önce kullanılan yalın 2 el ve beşer parmağın yerini aldığı, onun da başparmak ucunun diğer 4 parmağın 12 eklemine dokunarak onikili sayı sistemindeki işlemlerin yerini aldığı düşünülebilir. Abaküsün bu devralmaya olanak veren üstünlükleri, işlemlerin daha büyük sayılarla da yapılabilmesi, el gerektiren bir işlem için ara verildiğinde son sayıyı unutmaması, daha hızlı ve daha kolay anlaşılır olması idi.
+
+Hint-arap rakamlarıyla yazılı yapılan aritmetik işlemlerinin abaküsün yerini almalarına olanak veren üstünlükleri ise şöyle idi: abaküs işlemlerinin sadece sonucu romen rakamlarıyla kaydedildiğinden hesap aşamaları sonradan kontrol edilemiyordu. Bu yüzden bir tüccar hem kâtip hem hesaplayıcı çalıştırmak zorundaydı. Hint-arap rakamları ise sadece kâtip gerektiriyordu ve hesap aşamaları da kaydedilip sonradan incelenip kontrol edilebiliyordu.
+
 **Maddenin ana başlıkları:** Tarihi · Düzen değiştirici etkenler · Etimoloji
 
 **Komşu kavramlar:**
@@ -91,6 +125,22 @@ Geometri, arazi ölçümü sözcüklerinden türetilmiştir. Herodot (M.Ö. 450)
 Bir kümenin üzerine konan ve kümenin ögelerini birbirleriyle ilişkilendiren bir uygun yapı, geometri yapılmasını olanaklı kılar. Bir düzlemin üzerine doğal olarak konacak ve sezgisel uzaklık duygusunu gözetecek "lise geometrisi"nin adı Öklid geometrisidir. Bu geometrinin tarihsel olarak ilginç ve önemli bir özelliği paralellik aksiyomudur. Bu aksiyomu sağlamayan ama geri kalan tüm aksiyomları sağlayan geometrilere Öklid dışı geometriler denir. Bunlara örnek olarak Hiperbolik geometri ya da küresel geometri verilebilir. Ayrıca ölçeksiz bir cetvel, üçgen ve pergelden başka bir şey kullanmadan çalışılan ölçü dışı geometri de vardır.
 
 Günümüzde kullanılan doğru, yay, ışın, açı ortay, kenarortay gibi birçok temel geometri teriminin Türkçesi Mustafa Kemal Atatürk'ün Geometri adlı eserinde yazılan eserde önerdiği terimlerden yararlanılarak kullanılmaya başlanmıştır.
+
+### 🔎 Tarihçe
+
+İlk geometrilerin tümü, kendi doğası nedeniyle sezgiseldir. Bunlar daha çok ilk insanların çevresinde görünen doğal şekillerdir. Bu geometriler daha çok görsel tür­dedir. İkinci olarak şekillerin ölçülmesi aşaması gelir. Dörtgenlerin ve üçgenlerin ölçül­mesi ilk kez Mısır'da Ahmes'in (MÖ 1550) papirüsünde görülür.
+
+Bu papirüs MÖ 1580 tarihinden önce yazılmıştır, b tabanlı ve h yükseklikli ikizkenar üçgenin alanının bh/2 olduğu verilmiştir.
+
+Yine aynı papirüste d çaplı bir dairenin alanının (d-d/9)2yazımına eş değer olduğu yazılmıştır. Bu yazımlara göre pi sayısı yaklaşık olarak 3,1605 dolay­larındadır. Bu formül geometrik şekilden yaklaşık olarak elde edilmiştir.
+
+### 🔎 Kullanım alanları
+
+Geometri günlük yaşamın hemen her alanında gereklidir. Geometride uzunluk, alan, hacim, yüzey, açı gibi kavramlar bazı nicelikleri belirlemede kullanılır.
+
+Geometrinin en çok iç içe olduğu dallar; cebir ve trigonometri, mimarlık, mühendislikler (Yol, köprü, yapı, makine, gemi ve uçak yapımı; maden, su ve elektrik işleri gibi bayındırlık ve zanaatla ilgili teknik çalışmalar vb.), endüstriyel alanlar, simülasyonlar, bilgisayar programları ve grafikleri, sibernetik, tasarım, sanat vb.dir. Geometrinin kullanılmadığı meslek ya da alan yok gibidir desek yerinde olur.
+
+Sanat eserlerinin geometrik olması onlara estetik değerler kazandırmıştır. Ünlü ressam Leonardo da Vinci'nin resimde vücut oranları üzerine yaptığı çalışmalar, çizdiği eskizler bulunmaktadır. Bu orana Altın Oran denmektedir.
 
 **Maddenin ana başlıkları:** Tarihçe · Kullanım alanları
 
@@ -125,6 +175,28 @@ Bir kesir bir rasyonel sayının bir tam sayı (pay)'nın sıfır olmayan başka
 Bayağı bir kesir payın mutlak değeri paydanınkinden küçük olduğu durumda basit kesir olarak adlandırılır bu durum birim kesrin mutlak değeri 1 den küçük ise geçerlidir.
 
 Payı paydasına eşit veya payı paydasından büyük olan kesirler bileşik kesir olarak adlandırılır. Mesela 103.
+
+### 🔎 Bayağı kesirler
+
+İlk kesirler tam sayıların çarpmaya göre tersleriydi: iki parçanın biri, üç parçanın biri, dört parçanın biri şeklinde devam eden tarihi simgeler. Matematik ilerledikçe kesirlerin daha ileri bir türü olan bayağı kesirler ortaya çıktı.
+
+Bu kesir türü bir pay ve paydadan oluşmaktadır: 1/2, 7/8 gibi. Pay birbirine eşit parça sayısını, payda ise bu parçalardan kaç tanesinin bütünü oluşturduğunu belirtir. Örneğin payın 3 paydanın ise 4 olduğu 3/4 kesrinde 3 rakamı kaç eşit parça olduğunu 4 ise bu parçalardan bütüne oluşturmak için kaç tane gerektiğini söyler.
+
+Genellikle bir bölü çizgisi pay ve paydayı birbirinden ayırır. Çizgi 3/4 örneğindeki gibi yamuk ise eğik çizgi olarak adlandırılır. Eğer çizgi yatay ise kesir çizgisi olarak adlandırılır: 34
+
+Bilgisayar görüntü ve tipografisinde bayağı kesirler tek bir karakter olarak gösterilir: ½
+
+### 🔎 Kesir Türleri
+
+Bir kesir bir rasyonel sayının bir tam sayı (pay)'nın sıfır olmayan başka bir tam sayıya (payda) bölünmesi şeklinde yazılan sayılardır 16.
+
+Bayağı bir kesir payın mutlak değeri paydanınkinden küçük olduğu durumda basit kesir olarak adlandırılır bu durum birim kesrin mutlak değeri 1 den küçük ise geçerlidir.
+
+Payı paydasına eşit veya payı paydasından büyük olan kesirler bileşik kesir olarak adlandırılır. Mesela 103.
+
+Tam sayılı bir kesir Bir tam sayı ile bir basit kesrin toplanması ile oluşur. Bu toplama herhangi bir toplama operatörü (+) olmadan gerçekleştirilir, Örneğin 2 tam ve 3 çeyrek keki belirtmek için, sayının kesirsel parçası ile tam sayı parçası yan yana yazılır: 2+34=234.
+
+Bu yazış şekli matematiksel düşünülerek iki sayıyı araya bir çarpma operatörü koymadan yapılmasıyla karıştırılmamalı.abc=a⋅bc.
 
 **Maddenin ana başlıkları:** Bayağı kesirler · Kesir Türleri · Ondalık sayılar · Kesirlerle işlemler · Yüzdeler
 
@@ -162,4 +234,5 @@ Payı paydasına eşit veya payı paydasından büyük olan kesirler bileşik ke
 - [Lisansüstü ve Akademik Kariyer — İlköğretim Matematik Öğretmenliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — İlköğretim Matematik Öğretmenliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

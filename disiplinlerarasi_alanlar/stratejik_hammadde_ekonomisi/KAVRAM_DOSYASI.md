@@ -2,7 +2,7 @@
 
 # 🧩 Stratejik Hammadde Ekonomisi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -48,6 +48,16 @@ Genellikle nadir toprak elementleri hafif nadir toprak elementleri ve ağır nad
 
 Nadir toprak elementleri nabit halde bulunmazlar. Prometyum hariç tamamı bileşik halinde bulunmaktadır. Prometyuma da yerkürede az rastlanmakta ve ekonomik bir önemi bulunmamaktadır.
 
+### 🔎 Elementler
+
+Genellikle nadir toprak elementleri hafif nadir toprak elementleri ve ağır nadir toprak elementleri olarak kategorize edilmiştir. Lantan, seryum, praseodim, neodimyum, prometyum ve samaryum hafif nadir toprak elementleri olarak kabul edilirken itriyum, evropiyum, gadolinyum, terbiyum, disprosyum, holmiyum, erbium, tulyum, iterbiyum ve lutesyumu ağır nadir toprak elementleri olarak kabul edilmiştir. Nadir toprak elementleri kararlı bileşiklerinde +3 değerliklidir. Seryum, terbiyum ve praseodim +4; samaryum, evropiyum, tulyum ve iterbiyum +2 değerlik de alabilir.
+
+### 🔎 Mineralleri
+
+Nadir toprak elementleri nabit halde bulunmazlar. Prometyum hariç tamamı bileşik halinde bulunmaktadır. Prometyuma da yerkürede az rastlanmakta ve ekonomik bir önemi bulunmamaktadır.
+
+Nadir toprak elementleri yerkürede düşük konsantrasyonlarda geniş bir alana yayılmış durumdadırlar. 160'tan fazla mineralde bulunmaktadır. Ekonomik işlenebilir mineral sayısı ise oldukça azdır. Dünya genelinde üretiminin %95'i bastnazit, monazit ve ksenotim olmak üzere üç mineralden sağlanmaktadır.
+
 **Maddenin ana başlıkları:** Tarihçe · Mineralojisi · Elementler · Mineralleri · Rezerv ve üretim · Kullanım alanları
 
 **Komşu kavramlar:**
@@ -64,6 +74,20 @@ Nadir toprak elementleri nabit halde bulunmazlar. Prometyum hariç tamamı bile�
 ![Lityum](../../assets/lessons/lithium.webp)
 
 Lityum, sembolü Li atom numarası 3 olan kimyasal elementtir. Periyodik tabloda 1. grupta alkali metal olarak bulunur ve yoğunluğu en düşük olan metaldir. Lityum, yüksek reaktifliğinden dolayı doğada saf hâlde bulunmaz. Yumuşak ve gümüşümsü beyaz metaldir. Havada bulunan oksijenle reaksiyona giren lityum, lityum oksit (Li2O) oluşturur. Bu oksitlenme reaksiyonunu engellemek için yağ içinde saklanır. Hava ve su tarafından hızlı bir şekilde oksitlenip kararır ve lekelenir. Lityum metali doldurulabilir pillerde (örnek olarak cep telefonu ve kamera pili) ve ağırlığa yüksek direniş göstermesi sebebiyle alaşım olarak hava taşıtlarında kullanılır. Li+ iyonunun nörolojik etkilerinden dolayı, lityumlu bileşikler farmakolojik olarak özellikle bipolar duygudurum bozukluğunun tedavisinde duygudurum düzenleyici olarak kullanılır.
+
+### 🔎 Genel özellikleri
+
+Birinci grup elementi olmasına rağmen, lityum aynı zamanda 2. grubun toprak alkali metal özelliklerini de gösterir. Bütün alkali metaller gibi bir tane değerlik elektronu bulunur ve bu elektronu hemen kaybederek pozitif iyon haline geçer. Bu sebeplerden dolayı lityum su ile çok kısa sürede reaksiyona girer ve doğada doğal halinde bulunmaz. Ancak kendisiyle benzer kimyasal özellikler taşıyan sodyum elementi lityuma göre daha aktiftir ve daha çok insanların midelerinde yer alır
+
+Lityum bıçakla kesilebilir ancak sodyumdan biraz daha sert olduğu için onu kesmek veya bölmek çok daha zordur. Reaksiyona girmemiş Lityum gümüşi bir renge sahiptir, ancak kısa sürede rengi kararır. Düşük yoğunluğu sayesinde hidrokarbonlar üzerinde batmadan durabilir.
+
+Alev üzerine konulduğunda lityumda göz alıcı bir kırmızı renk gözlenir, ancak yanmaya başladığında parlak beyaz bir alev gözlemlenir.
+
+### 🔎 Tarihçe
+
+Petalit (LiAlSi4O10) 1800 yılında Brezilyalı kimyager ve devlet adamı José Bonifácio de Andrada e Silva tarafından İsveç'teki Utö adasındaki bir madende keşfedildi. Ancak 1817 yılına kadar Johan August Arfwedson, o zamanlar kimyager Jöns Jakob Berzelius'un laboratuvarında çalışırken, Petalit cevherini analizinde yeni bir elementin varlığını tespit etti.
+
+Karbonat ve hidroksit daha az suda çözünür ve daha az alkali olmasına rağmen bu element, sodyum ve potasyum'a benzer bileşikler oluşturdu. Bitki küllerinde keşfedilen potasyum ve kısmen hayvan kanındaki bolluğuyla bilinen sodyumun aksine keşfini katı bir mineralde yansıtmak için Berzelius, alkali malzemeye Yunanca λιθoς ("taş" anlamına gelen lithos olarak çevrilmiştir) kelimesinden "lithion/lithina" adını verdi.
 
 **Maddenin ana başlıkları:** Genel özellikleri · Tarihçe · Üretim · Uygulamalar
 
@@ -95,6 +119,28 @@ Demokratik Kongo Cumhuriyeti (DKC) ve Zambiya'daki Bakır Kuşağı, küresel ko
 
 Kobalt öncelikle Lityum iyon pil'lerde ve manyetik, aşınmaya dayanıklı ve yüksek mukavemetli alaşım'ların üretiminde kullanılır.
 
+### 🔎 Özellikler
+
+Kobalt, özgül ağırlığı 8,9 olan ferromanyetik bir metaldir. Curie sıcaklığı 1.115 °C (2.039 °F) ve manyetik momenti atom başına 1,6–1,7 Bohr magneto'ndur. Kobalt, demir'in üçte ikisi kadar göreceli geçirgenliğe sahiptir.
+
+Metalik kobalt iki kristalografik yapı halinde oluşur: Altıgen sıkı paket (hcp) ve Yüzey merkezli kübik fcc. Hcp ve fcc yapıları arasındaki ideal geçiş sıcaklığı 450 °C (842 °F) ancak pratikte aralarındaki enerji farkı o kadar azdır ki ikisinin rastgele büyümesi yaygındır.
+
+Kobalt, pasifleştirici bir oksit filmi ile oksitlenmesinden korunan zayıf indirgeyici bir metaldir. Halojen'lerin ve kükürt'ün saldırısına uğrar. Oksijen'de ısıtma, 900 °C'de (1.650 °F) oksijeni kaybederek monoksit CoO'yu veren Co3O4'ü üretir. Metal, F3'ü vermek üzere 520 K'de flor (F2) ile reaksiyona girer; klor (Cl2), brom (Br2) ve iyot (I2) ile eşdeğer ikili halojenür'ler üretir.
+
+### 🔎 Bileşikler
+
+Kobaltın yaygın yükseltgenme basamakları +2 ve +3'ü içerir ancak oksidasyon durumları −3 ila +5 arasında değişen bileşikler de bilinir. Basit bileşikler için yaygın bir oksidasyon durumu +2'dir (kobalt(II)). Bu tuzlar suda pembe renkli metal su kompleksi [Co(H2O)6]2+ oluşturur.
+
+Klorür ilavesi yoğun mavi [CoCl4]2- verir. Boraks boncuklarında alev testi, kobalt hem oksitleyici hem de indirgeyici alevlerde koyu mavi renk gösterir.
+
+Kobaltın birkaç oksit'i bilinmektedir. Yeşil kobalt (II) oksit (CoO) kaya tuzu yapılıdır.
+
+Su ve oksijenle kolayca kahverengi kobalt(III) hidroksite (Co(OH)3) oksitlenir.
+
+600–700 °C sıcaklıklarda CoO, spinel yapıya sahip mavi kobalt(II, III) okside (Co3O4) oksitlenir.
+
+Siyah kobalt(III) oksit (Co2O3) de bilinmektedir.
+
 **Maddenin ana başlıkları:** Özellikler · Bileşikler · Uygulamalar · Tarihçe · Üretim
 
 **Komşu kavramlar:**
@@ -118,6 +164,14 @@ Kobalt öncelikle Lityum iyon pil'lerde ve manyetik, aşınmaya dayanıklı ve y
 Critical raw materials (CRM), also referred to as critical materials or critical minerals, are raw materials designated by governments as critical for their economies. As definitions vary from country to country there is no detailed consensus of what a critical mineral is. Recurrent in various definitions is that critical minerals are important for national economies and national security and that they have vulnerable supply chains. To a lesser extent some definitions mention the role of critical minerals in science, new technologies and energy transition.
 
 Critical raw materials usually include technology-critical elements, rare-earth elements, and/or strategic materials. Demand has risen and prices have dropped for some critical minerals, due to the demand driven by the expansion of renewable energy technologies.
+
+### 🔎 History and background
+
+Analyzing the historical development of country approaches to critical materials, David Peck discusses the interplay between those that emphasize economic growth ("tech will fix it") and those that argue that finite resources will be exhausted ("limits to growth"). These two approaches are a feature of debate around critical materials and both are important, while countries also act in self-interest as well as responding to geopolitical tensions.
+
+### 🔎 Terminology
+
+"Critical minerals" or "critical raw materials", often referred to as "CRMs", are raw materials designated by governments as critical for their economies. There is no single list of such materials, as the list varies from country to country, as does the definition of "critical", which varies with time and is context-specific. A general definition is:…non-fuel materials that are considered essential to the modern economy – especially energy, defence, and technology – but whose supply is at risk due to their limited availability or geopolitical factors like where they're located or processed.For advanced industrial economies the commonly used terms "critical minerals" or "critical raw materials" refer to materials required for their strategic industries where there is a risk of interruption to supply.
 
 **Maddenin ana başlıkları:** History and background · Terminology · National and regional actions · Geopolitical risk · International agreements
 
@@ -159,4 +213,5 @@ Critical raw materials usually include technology-critical elements, rare-earth 
 - [Lisansüstü ve Akademik Kariyer — Stratejik Hammadde Ekonomisi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Stratejik Hammadde Ekonomisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

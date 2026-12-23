@@ -2,7 +2,7 @@
 
 # 🧩 DELF / DALF Fransızca — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,22 @@ Fransızca; İspanyolca, Portekizce, İtalyanca, Katalanca ve Rumence gibi Roma 
 Fransızca tarih içerisinde Roma Galyalılarının Kelt dillerinden ve Roma sonrası Frenk göçmenlerinin Cermen dillerinden etkilenmiştir.
 
 Fransızca 29 ülkede resmî dildir. La Francophonie denilen Frankofon Fransızca konuşan uluslar topluluğudur. Birleşmiş Milletler'in bütün alt kurumlarında ve uluslararası kuruluşların çoğunda resmî dildir.
+
+### 🔎 Dağılım
+
+Fransız Anayasası'na göre Fransızca 1992'den beri Fransa'nın resmî dilidir. (Aslında 1539'dan beri önceki birtakım yasal metinlerde de Fransızca resmî dildir)
+
+Resmî hükûmet yayınlarında, eğitim sisteminde, yasal sözleşmelerde, reklamlarda yabancı sözcüklerin Fransızcaya çevrilmesi zorunludur.
+
+Fransızcaya ek olarak Fransa'da pek çok yerel dil de konuşulur. Fransa, Avrupa Yerel Diller Sözleşmesi'ne imza atmış olmasına karşın, 1958 anayasasına karşı olduğu gerekçesiyle bunu onaylamamıştır.
+
+Fransızca, İsviçre'nin dört resmî dilinden biri olup (diğerleri Almanca, İtalyanca, Romanşça) İsviçre nüfusunun %20'sinin anadilidir. Romanş dili İtalyancaya yakın bir dildir ve İsviçre halkının %6'sınca kullanılır.
+
+### 🔎 Sınıflama
+
+Fransızca bir Hint-Avrupa dilidir. Aşağıdaki aile ağacında gösterilen diğer kardeş dilleri gibi Fransızca, Latince soyundandır. Daha belirgin olarak Roma İmparatorluğu'nda yaşayanların çoğu tarafından konuşulan Kaba Latince soyundan ve teknik terimlerinden dışında Klasik Latince ile pek benzerliği yoktur. Örneğin Klasik Latincede "at" anlamına gelen "equus"'un Kaba Latince karşılığı "caballus" idi ve bu Fransızca "cheval" kelimesine yol vermiştir. Diğer örnekler:
+
+Söz dağarcığının yanı sıra grameri de daha çok Kaba Latinceninkine benzerdir. Klasik Latincede bir kelimenin çekim ekini değiştirerek herhangi bir durumu belirtmek için kelimeler çekilir; örneğin: "kızda" = "puellae", "kıza" = "puellam" olmuştur. Bunun aksine Kaba Latincede zaman geçince bu çekim işlemi kaybolmuş ve çağdaş Fransızcada olduğu gibi sadece ilgeçler (ör. "ad", "in") kullanılmaya başlamıştır.
 
 **Maddenin ana başlıkları:** Dağılım · Sınıflama · Dilbilgisi · Diğer dillerle karşılaştırma · Metin örneği
 
@@ -86,6 +102,14 @@ Sorbonne Üniversitesi (Fransızca: Sorbonne Université), Paris'de bulunan bir 
 
 Sorbonne Üniversitesi; Fransa, Avrupa ve Fransızca konuşulan ülkelerden öğrenci ve araştırmacılar tarafından en çok rağbet gören üniversitelerden biridir. En önemlisi, 1891 yılında Polonya'dan gelerek Sorbonne Fen Fakültesi'ne katılan Marie Skłodowska-Curie, aynı zamanda Sorbonne'da profesör olan ilk kadındır. Marie Curie ve kocası Pierre Curie, Sorbonne Üniversitesinin günümüz Fen ve Mühendislik Fakültesinin kurucuları olarak kabul edilmektedir. 2021 yılı itibarıyla, mezunları ve profesörleri 33 Nobel Ödülü, altı Fields Madalyası ve bir Turing Ödülü kazanmıştır. ARWU ve THE üniversite sıralamalarına göre Sorbonne Üniversitesinin üç ana Fransız rakibi PSL University, Saclay University ve Université Paris Cité'dir.
 
+### 🔎 Tarihçe
+
+IX. Louis'in (Saint Louis) papazı Robert de Sorbon, fakir "okul çocukları"nın doktorluk mesleğine ulaşmada yaşadıkları zorlukları gözlemlemişti. Şubat 1257'de, ortaklaşa yaşayan ve maddi varlıkları için endişe duymadan tamamen çalışma ve öğretimle meşgul olacak bir takım laik din adamı için resmî olarak bir ev (domus) kurdurmuştur. Bu eve Sorbonne Koleji adı verilmiştir.
+
+Kuruluşun eski sloganı olan "Sorbonne Üniversitesi, 1257'den beri geleceği yaratıyor" cümlesi bu tarihe atıfta bulunmaktadır. Sorbonne Üniversitesi, 1793 yılında eski Paris Üniversitesinin diğer tüm üniversiteleriyle birlikte kapatılmıştır.
+
+Sorbonne Koleji, Sorbonne Üniversitesi ile Panthéon-Sorbonne Üniversitesinin paylaştığı şu anki Sorbonne binasının bulunduğu yerdeydi.
+
 **Maddenin ana başlıkları:** Tarihçe
 
 **Komşu kavramlar:**
@@ -122,4 +146,5 @@ Sorbonne Üniversitesi; Fransa, Avrupa ve Fransızca konuşulan ülkelerden öğ
 - [Lisansüstü ve Akademik Kariyer — DELF / DALF Fransızca: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — DELF / DALF Fransızca: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Akupunktur ve Moxibustion — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -38,6 +38,14 @@ flowchart LR
 ![Akupunktur](../../assets/lessons/acupuncture.webp)
 
 Akupunktur, Geleneksel Çin Tıbbı (GÇT)'na göre vücudu saran Enerji Kanalları üzerinde yer alan özel gözelerin yine GÇT kuramları doğrultusunda iğne, moksa veya masaj yöntemleriyle uyarılarak ilgili organlardaki rahatsızlıkların giderilmesi için kullanılan bir yöntemdir. 1970lerden sonra batı toplumlarında da sıklıkla görülmeye başlayan akupunktur tedavi yöntemi üzerine görüşler farklılıklar göstermektedir. Kimi uzmanlar, modern bilim kriterleriyle örtüşmediği ve etkili bir tedavi yöntemi olmadığı için akupunktur hakkında sözdebilim eleştirisi yaparlarken kimi uzmanlar da farklı kültür ve anlayışların yaklaşımlarının modern bilim yaklaşımlarından farklı olması o yöntemi bilim dışı tutmaya yeterli olmayacağını, modern tıbbın da birbiriyle çelişen bulgular sergileyebildiğini anımsatmaktadırlar Akupunktur, tüm modern dünyada tamamlayıcı tıp adı altında kendine yer edinmiş ve destek bulmuştur.
+
+### 🔎 Tarihçe
+
+Çin Tarihinde akupunkturun ilkel uygulamalarının, yazılı dönemlerden de çok eskilere dayandığı öne sürülmektedir. İğnelerin kullanımından çok önce bian denilen keskin kenarlı taşların kullanılmakta olduğu Han Hanedanlığı döneminde (M.Ö.206-M.S.220) kaleme alınmış olan Shuo Wen Jie Za adlı kitapta ifade edilmektedir. Zamanla bian taşlarının yerine kemik veya bambudan yapılan iğneler kullanılmaya başlanmıştır. Shang Hanedanlığı (M.Ö. 16.yüzyıldan 11.yüzyıla kadar) döneminde bronz döküm tekniği geliştirildiğinde bronz iğne kullanım imkânı ortaya çıkmış ve metal iğnelerin kullanımı önem kazanmıştır. Akupunkturun uygulanışı hakkındaki en geniş ilk bilgi Çin'de Savaşan Eyaletler Döneminde (M.Ö. 475-221) yazılan Huangdi Nei Jing (Dahiliyenin Klasiği-Huangdi) adlı tıbbi kitapta verilmektedir. Eserde hem dönemde uygulanan teknikler hem de kadim dönemden aktarılan bilgiler yer almaktadır.
+
+### 🔎 Bilgi dayanağı
+
+Akupunktur Çin Tıbbı'nın kollarından biridir. Dolayısıyla Çin Tıbbının dayandığı bilgi birikimlerinin tamamı akupunktur için de geçerlidir. Çin Tıbbı'nın maddi dayanağı Dao Evren Anlayışıdır. Kısaca; bu anlayışta evrenin başlangıcı karanlıktır, bilmenin imkansız olduğu adsız bir şeydir. Ancak bu karanlık hareket ve değişimin kaynağıdır aynı zamanda. Hareket, Yin ve Yang karşıt kutup ilkesiyle birlikte oluşur. Evrendeki tüm değişim dönüşümler insanın da evrimini tetikleyen süreçlerdir. İnsan ve sağlığı bu değişimlerden bağımsız değildir. Temel olarak vücudun cisimsel kısmı tüm hücre ve altyapıları dahil ağırlıkla Yin özelliklidir. Tüm bu cisimsel yapının enerjisi, işlevi ise Yang özellikler taşır. Bu Yin yang ayrımı katı ve mutlak bir ayrım değildir. Derinlemesine irdelenmelidir. Tümüyle görecelidir. Bedende yin ve yang uyum içindeyse, insan da içinde bulunduğu koşullarla uyumu yakalar.
 
 **Maddenin ana başlıkları:** Tarihçe · Bilgi dayanağı · Etkileri · Bağlantılar · Savunmalar · Eleştiriler
 
@@ -77,6 +85,14 @@ The meridian system (simplified Chinese: 经络; traditional Chinese: 經絡; pi
 
 Scientists have found no evidence that supports their existence. One historian of medicine in China says that the term is "completely unsuitable and misguided, but nonetheless it has become a standard translation". Major proponents of their existence have not come to any consensus as to how they might work or be tested in a scientific context.
 
+### 🔎 History
+
+The concept of meridians are first attested in two works recovered from the Mawangdui and Zhangjiashan tombs of the Han-era Changsha Kingdom, the Cauterization Canon of the Eleven Foot and Arm Channels (足臂十一脈灸經, Zúbì Shíyī Mài Jiǔjīng) and the Cauterization Canon of the Eleven Yin and Yang Channels (陰陽十一脈灸經, Yīnyáng Shíyī Mài Jiǔjīng). In the texts, the meridians are referenced as mài (脈) rather than jīngmài.
+
+### 🔎 Main concepts
+
+The meridian network is typically divided into two categories, the jingmai (經脈) or meridian channels and the luomai (絡脈) or associated vessels (sometimes called "collaterals"). The jingmai contain the 12 tendinomuscular meridians, the 12 divergent meridians, the 12 principal meridians, the eight extraordinary vessels as well as the Huato channel, a set of bilateral points on the lower back whose discovery is attributed to the ancient physician Hua Tuo. The collaterals contain 15 major arteries that connect the 12 principal meridians in various ways, in addition to the interaction with their associated internal Zung Fu (臟腑) organs and other related internal structures. The collateral system also incorporates a branching expanse of capillary-like vessels which spread throughout the body, namely in the 12 cutaneous regions as well as emanating from each point on the principal meridians.
+
 **Maddenin ana başlıkları:** History · Main concepts · Scientific view of meridian theory
 
 **Komşu kavramlar:**
@@ -99,6 +115,14 @@ Kupa tedavisi, bardak çekme ya da kupa çekme, ısıtılmış kapların uygulan
 Kupa uygulayıcıları, ateş, kronik bel ağrısı, iştahsızlık, hazımsızlık, yüksek tansiyon, akne, atopik dermatit, sedef hastalığı, kansızlık, felç rehabilitasyonu, burun tıkanıklığı, kısırlık ve adet dönemi krampları gibi çok çeşitli tıbbi durumlar için kupa tedavisini kullanmaya çalışırlar.
 
 Uygulayıcıların, kupa tedavisinin faydalı olduğunu iddia ettiği sayısız rahatsızlığa rağmen, herhangi bir sağlık yararına sahip olduğuna dair yeterli kanıt yoktur ve özellikle hacamat ve ateşli kupa tedavisinden kaynaklanan bazı zarar riskleri vardır. Ciltte morarma ve renk değişikliği, kupa tedavisinin yan etkileri arasındadır ve bazen çocuk istismarı ile karıştırılmaktadır. Ender durumlarda, çocuklarda bu izlerin varlığı, çocuklarına kupa tedavisi yaptıran ebeveynlere karşı yasal işlem yapılmasına yol açmıştır.
+
+### 🔎 Yöntemler
+
+Hacamat (Arapça: حجامة Hijamah, anlamı: "emme"), küçük bir cilt kesiğinden bölgesel emme ile kan alınmasıdır.
+
+İlk bildirilen kullanımlar, İslam peygamberi Muhammed'in eylemlerini anlatan veya bunlara atfedilen sözler olan hadislerde bulunur. Buhari, Muslim ve Ahmed bin Hanbel hadisleri, hacamatın Muhammed tarafından önerildiğini destekler. Sonuç olarak, hacamat İslam dünyasının birçok yerinde uygulanan yaygın bir çare olarak kaldı.
+
+Finlandiya'da hacamat en az 15. yüzyıldan beri geleneksel olarak saunalarda yapılmaktadır. Kupa bardakları, havayı emerek kısmi bir vakum oluşturmak için içinde bir valf mekanizması bulunan sığır boynuzlarından yapılmıştır. Hacamat Finlandiya'da halen dinlenme ve/veya sağlık rejimlerinin bir parçası olarak uygulanmaktadır.
 
 **Maddenin ana başlıkları:** Yöntemler
 
@@ -139,4 +163,5 @@ Uygulayıcıların, kupa tedavisinin faydalı olduğunu iddia ettiği sayısız 
 - [Lisansüstü ve Akademik Kariyer — Akupunktur ve Moxibustion: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Akupunktur ve Moxibustion: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

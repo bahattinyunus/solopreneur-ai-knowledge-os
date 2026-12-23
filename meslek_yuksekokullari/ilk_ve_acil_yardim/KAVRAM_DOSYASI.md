@@ -2,7 +2,7 @@
 
 # 🧩 İlk ve Acil Yardım — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -48,6 +48,18 @@ Komuta kontrol merkezi ile irtibata geçip hasta veya yaralının durumuna göre
 
 Paramedikler, doktorlar dışında, her ülkede farklı olmak üzere çeşitli narkotik ve sedatif ilaçları kullanmak yetkisine sahip tek onaylı kişilerdir. Dünyada kullanılan iki tür acil tıp modeli vardır. Bunlar Anglo-Amerikan ve Franko-German modelidir. Anglo-Amerikan modelinde, paramedikler karar verenlerdir. Franko-German modelinde ambulans bakımı doktorlar tarafından yürütülmektedir. Almanya gibi bazı ülkelerde paramedikler sahada doktorları desteklemek ve yardımcı olmak için çalışmaktadırlar.
 
+### 🔎 Görev, Yetki ve Sorumluluklar
+
+Paramedikler, olay yerine ambulans ile gelen ilk kişilerdir.
+
+Paramediklerin görevi, hasta veya yaralının durumunu değerlendirmek,
+
+Hasta veya yaralının durumuna göre olay yerinde uygun tedaviye başlamak (oksijen tedavisi, pansuman, entübasyon, CPR, intravenöz, intreosseoz uygulamalar vb.),
+
+Komuta kontrol merkezi ile irtibata geçip hasta veya yaralının durumuna göre uygun hastaneleri değerlendirdikten sonra yine seyir hâlinde tedaviye devam ederek hastayı, hastanenin acil servis ekibine yapılan uygulamalar ile teslim etmek.
+
+Paramedikler, doktorlar dışında, her ülkede farklı olmak üzere çeşitli narkotik ve sedatif ilaçları kullanmak yetkisine sahip tek onaylı kişilerdir. Dünyada kullanılan iki tür acil tıp modeli vardır. Bunlar Anglo-Amerikan ve Franko-German modelidir. Anglo-Amerikan modelinde, paramedikler karar verenlerdir.
+
 **Maddenin ana başlıkları:** Görev, Yetki ve Sorumluluklar
 
 **Komşu kavramlar:**
@@ -76,6 +88,20 @@ Temel Yaşam Desteği (BLS, Basic Life Support),
 
 Yöntemde, kurtarıcı veya kurtarıcılar, elleriyle hastanın kalbi, ağızlarıyla da akciğeri görevini görürler. Yöntem A, B, C ve D baş harfleri ile kısaltılmış bir algoritma ile uygulanır.
 
+### 🔎 Yöntem
+
+Bir kardiyopulmoner resüsitasyon işlemi bir dizi eylemdir:
+
+Hasta tehlikesiz bir alanda olmalı veya orada yer değiştirmelidir. Ciddi bir omurilik yaralanmanız varsa (arka veya boyunda), onun vücudu sadece gerektiğinde hareket ettirilecek, dikkatlice ve başını aynı pozisyonda tutarak. Son olarak, hasta döşenecek yeterince katı bir yüzeyde (örneğin: yerdeki kıyafetler).
+
+Hastanın hava yolunun açılması gerekir. Bunun için baş, geriye yatırılıp çene yukarı kaldırılır (baş-çene pozisyonu, bu pozisyon bebekler için değildir).
+
+Öncelikle "Nasılsınız?" diye sorularak kişinin bilincinin açık olup olmadığı kontrol edilir.
+
+Kişi iyi değilse yardım için 112 aranır. Ayrıca, birisi yakınlarda bir defibrilatör aramak zorundadır.
+
+Daha sonra karotid arterinden (şah damarı) veya kasıktan (femoral arterden) nabız aranır ve en fazla 10 saniye kontrol edilir.
+
 **Maddenin ana başlıkları:** Yöntem
 
 **Komşu kavramlar:**
@@ -99,6 +125,22 @@ An automated external defibrillator (AED) is a portable electronic device that a
 With simple audio and visual commands, AEDs are designed to be simple to use for the layperson, and the use of AEDs is taught in many first aid, certified first responder, and basic life support (BLS) level cardiopulmonary resuscitation (CPR) classes.
 
 The portable version of the defibrillator was invented in the mid-1960s by Frank Pantridge in Belfast, Northern Ireland and the first automatic, public-use defibrillator was produced by the Cardiac Resuscitation Company in the late 1970s. The unit was launched under the name Heart-Aid.
+
+### 🔎 Indications
+
+An automated external defibrillator is used in cases of life-threatening cardiac arrhythmias which lead to sudden cardiac arrest, which is not the same as a heart attack. The rhythms that the device will treat are usually limited to:
+
+Pulseless Ventricular tachycardia (shortened to VT or V-Tach)
+
+Ventricular fibrillation (shortened to VF or V-Fib)
+
+In each of these two types of shockable cardiac arrhythmia, the heart is electrically active, but in a dysfunctional pattern that does not allow it to pump and circulate blood. In ventricular tachycardia, the heart beats too fast to effectively pump blood. Ultimately, ventricular tachycardia leads to ventricular fibrillation. In ventricular fibrillation, the electrical activity of the heart becomes chaotic, preventing the ventricle from effectively pumping blood. The fibrillation in the heart decreases over time, and will eventually reach asystole.
+
+### 🔎 Implementation
+
+Automated external defibrillators are generally either kept where health professionals and first responders can use them (health facilities and ambulances) as well as public access units which can be found in public places including corporate and government offices, shopping centres, restaurants, hotels, public transport, and any other location where people may congregate.
+
+In order to make them highly visible, public access AEDs are often brightly coloured and are mounted in protective cases near the entrance of a building. When these protective cases are opened or the defibrillator is removed, some will sound a buzzer to alert nearby staff to their removal, though this does not necessarily summon emergency services; trained AED operators should know to phone for an ambulance when sending for or using an AED.
 
 **Maddenin ana başlıkları:** Indications · Implementation · Usage · History
 
@@ -137,4 +179,5 @@ The portable version of the defibrillator was invented in the mid-1960s by Frank
 - [Lisansüstü ve Akademik Kariyer — İlk ve Acil Yardım: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — İlk ve Acil Yardım: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

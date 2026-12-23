@@ -2,7 +2,7 @@
 
 # 🧩 Staj ve Profesyonel İş Hayatı Giriş — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,28 @@ Staj, öğrencilerin eğitim-öğretim dönemlerinde edindikleri teorik bilgiler
 
 Okulda edinilen bilgiler genellikle teoriden öteye geçmez. Öğrenciler belli bir konu üzerinde yazılmış kaynakları okur, çalışırlar ama edindikleri bu bilgiyi nasıl uygulayacaklarını bilemezler. Her ne kadar bazı bölümler laboratuvar çalışmaları sunsa ve öğrencilerine pratik yapma imkânı verse de, sınıf geçmek için edinilen bilgiler uygulanmadıklarından dolayı bir süre sonra unutulmaya mahkûmdurlar. Üniversitede okurken yapılan staj ise öğrencilere bilgiler hala tazeyken pratik yapma ve bu bilgileri uygulamaya geçirme imkânını sunar.
 
+### 🔎 Türkiye'de staj uygulamaları
+
+Türkiye'de staj uygulamaları 3308 sayılı Mesleki Eğitim Kanunu ile düzenlenmektedir. Kanuna göre, on ve daha fazla personel çalıştıran işletmeler, çalıştırdıkları personel sayısının yüzde beşinden az olmamak üzere mesleki ve teknik eğitim okul ve kurumu öğrencilerine staj yaptırmakla yükümlüdür. Staj süreleri ve koşulları üniversitelerin akademik takviminde belirlenen eğitim ve öğretim dönemlerine göre düzenlenmektedir.
+
+### 🔎 Stajın faydaları
+
+Staj, öğrencilere birçok açıdan fayda sağlamaktadır:
+
+Teorik bilgilerin pratiğe dökülmesi ve uygulamalı deneyim kazanılması
+
+Mesleki beceri ve yeterliliklerin geliştirilmesi
+
+İş dünyasını tanıma ve çalışma hayatına uyum sağlama
+
+Kariyer planlaması konusunda öngörü kazanma
+
+Sosyal çevre ve profesyonel ağ genişletme
+
+Başarıya olan inancın ve özgüvenin artması
+
+Zaman yönetimi, takım çalışması, problem çözme gibi somut becerilerin edinilmesi
+
 **Maddenin ana başlıkları:** Türkiye'de staj uygulamaları · Stajın faydaları
 
 **Komşu kavramlar:**
@@ -65,6 +87,18 @@ Okulda edinilen bilgiler genellikle teoriden öteye geçmez. Öğrenciler belli 
 Öz geçmiş (Latince: curriculum vitæ (CV)), beceriler, deneyimler, eğitim durumu, iş tecrübesi vb. ile ilgili konularda hazırlanan kişiye ait özet anlamını taşır.
 
 Genelde İş görüşmesine girmek için adaylar tarafından yazılır ve bazen ön mektupla (ön yazı) işverene sunulur. Öz geçmiş (CV); kişinin eğitim durumunu, mesleki deneyimlerini, becerilerini, yeteneklerini yansıtan ve kişisel bilgilerini ortaya koyan bir belgedir. Kişinin profesyonel kartviziti niteliğindedir. Aday ile işveren arasındaki ilk iletişim şekli olması nedeniyle, sunumu ve içeriği işe alım süreçlerinde belirleyici rol oynar. Öz geçmişte içerik net, açık ve kısa olmalıdır.
+
+### 🔎 Öz Geçmiş Türleri
+
+Kronolojik öz geçmiş: İş ve eğitim durumunun en sondan başlayarak ters tarih sırasına göre yazıldığı türdür. En çok kullanılan öz geçmiş formatıdır.
+
+İşlevsel öz geçmiş: Önemli olan, yapılanların gruplara ayrılmasıdır. Her grup istenirse tarih sırasına konulabilir. Çok fazla deneyimi olmayan veya istihdam geçmişinde boşluklar bulunan adaylar için, işe alma yöneticisinin dikkatini becerilere yönlendirdiği için tercih edilebilir.
+
+Karma (Hibrit) öz geçmiş: Hem kronolojik hem de işlevsel öz geçmişin özelliklerini birleştirir. Bu formatta, adayın önce temel becerilerine ve başarılarına odaklanılır, ardından kronolojik iş geçmişi sıralanır. Hem deneyim hem de yeteneklerini vurgulamak isteyen adaylar için dengeli bir seçenektir.
+
+### 🔎 Dijital Dönüşüm ve ATS
+
+Günümüzde büyük şirketler, gelen binlerce başvuruyu elemek için Aday Takip Sistemleri (ATS) kullanmaktadır. Bu yazılımlar, öz geçmişleri tarayarak belirli anahtar kelimeleri arar. Bu nedenle modern öz geçmiş hazırlanırken sade tasarımlar kullanılması, karmaşık grafiklerden kaçınılması ve mesleki terminolojinin doğru kullanılması önem kazanmıştır.
 
 **Maddenin ana başlıkları:** Tarihçe · Öz Geçmiş Türleri · Dijital Dönüşüm ve ATS
 
@@ -88,6 +122,14 @@ Genelde İş görüşmesine girmek için adaylar tarafından yazılır ve bazen 
 
 Mülâkatlar yapısal açıdan üç gruba ayrılır:
 
+### 🔎 Serbest mülâkat
+
+Bu tür görüşmelerde görüşmecinin adaya soracağı sorular sınırlandırılmamıştır. Görülmeci ihtiyaca göre uygun gördüğü soruları yöneltir.. Bu tür mülâkatların adayların eşit değerlendirilmemesi veya sınırlı şekilde (bazı konulara odaklanarak) değerlendirilmesi gibi dezavantajları vardır. Adayın görüşmeciyi bazı açılardan olumlu yönde etkilemesi ve bu durumun tüm görüşmeye yansımasına "hâle etkisi" denir. "İzlenim yönetimi" kavramından haberdar olan bir aday, görüşmeciye iltifatlar ederek veya kendisinin olumlu özelliklerine odaklanılmasını sağlayarak "hâle etkisi" yaratabilir.
+
+### 🔎 Durumsal mülâkat
+
+Durumsal mülâkatlarda adayın belirli şartlarda ne tür davranışlar sergileyeceği tespit edilmeye çalışılır ve sadece bu duruma uygun sorular sorulur. Örneğin bir senaryo belirlenir ve adayın bu senaryoda izlediği yola bakılarak bu göreve uygun olup olmadığı tespit edilmeye çalışılır.
+
 **Maddenin ana başlıkları:** Serbest mülâkat · Yapılandırılmış mülâkat · Durumsal mülâkat · Dipnot
 
 **Komşu kavramlar:**
@@ -108,6 +150,16 @@ Mülâkatlar yapısal açıdan üç gruba ayrılır:
 Ofis veya büro, bir işletmeyi veya bir hizmeti yönetmek üzere organizasyonel faaliyetlerin yapıldığı iş yeri alanıdır. Bir kuruluşun çalışanları, kuruluşun amaçlarını ve hedeflerini desteklemek ve gerçekleştirmek için idari işler yapar. Ofiste genel idarecilik, departman ve şubeler, lobi, konferans odası, mutfak dolabı, kantin bulunmaktadır. Bu alan birkaç metrekare olabileceği gibi yüzbinlerce metrekare de olabilir. Modern anlamda ofis, genellikle beyaz yakalı işçilerin işlevlerini yerine getirdikleri yerdir. Ofis binaları amaca uygun olduğu sürece her yerde inşa edilebilir. Bir ofis odası küçük işletmelerde küçük veya büyük şirketlerde büyük boyutta olabilir.
 
 İşlemlerine göre ön ofis, arka ofis, mobil ofis, orta ofis, köşe ofis, açık ofis, sanal ofis gibi ofis türleri bulunuyor. Ofis odalarında yönetici, memur, müşavir, yönetici asistanı, kişisel asistan, resepsiyon memuru, süpervizör, operatör, sekreter, menajer, danışman, muhasebeci gibi elemanlar, ayrıca temizlikçi, teknisyen, aşçı gibi yardımcılar da çalışır.
+
+### 🔎 Sınıflandırma
+
+Bina Sahipleri ve Yöneticileri Kuruluşu (İngilizce: Building Owners and Managers Association veya kısaca BOMA) ofis alanlarını üç kategoriye ayırır.
+
+A Sınıfı: BOMA'ya göre A sınıfı ofis binaları en prestijli yapılar olup, bölgedeki ortalama kira bedelinin çok üzerinde değere sahiptirler. Bu sınıftaki ofislere ulaşım kolaydır ve mekanlarda yüksek kalitede mimari ve iç mimari malzemeler ve son teknoloji kullanılır.
+
+B Sınıfı: BOMA'ya göre bu sınıftaki ofisler ortalama ofis kira bedeline kiralanıyor olup, hitap ettiği grup da oldukça geniştir. Bu ofisler yeterli fonksiyonlara sahip olup; mimari ve iç mimari malzemeleri bulunduğu bölge için iyidir.
+
+C Sınıfı: BOMA'ya göre bu sınıftaki ofisler kullanıcıların ihtiyaçlarını bölgedeki ortalama kira bedelinin altında veren yerlerdir.
 
 **Maddenin ana başlıkları:** Sınıflandırma
 
@@ -149,4 +201,5 @@ Ofis veya büro, bir işletmeyi veya bir hizmeti yönetmek üzere organizasyonel
 - [Lisansüstü ve Akademik Kariyer — Staj ve Profesyonel İş Hayatı Giriş: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Staj ve Profesyonel İş Hayatı Giriş: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

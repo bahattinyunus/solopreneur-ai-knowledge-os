@@ -2,7 +2,7 @@
 
 # 🧩 Otomotiv Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -54,6 +54,24 @@ Servis Mühendisi, Araçların nasıl servis olacağını ve serviste servisin t
 
 Örnek olarak Toyota'da, üretim mühendisliği tasarım ve geliştirme mühendisliğinden daha prestijli kabul edilir. Bu BMW ve Audi gibi Alman firmalarında tam tersidir. Buna daha çok şirket işleyişine göre karar verilir.
 
+### 🔎 Alanları
+
+Otomotiv Mühendisleri arabaların ve kamyonların neredeyse bütün tasarım süreci boyunca çalışmada bulunurlar, küçük parçalardan üretimine kadar tüm işlem ile ilgilenir ve çalışırlar.
+
+Genel olarak, otomotiv mühendisleri üç ana dala ayrılmıştır: ürün mühendisliği, ar-ge mühendisliği ve üretim mühendisliği.
+
+Ürün Mühendisi (Tasarım Mühendisi olarak da kullanılır), parça ve sistemleri tasarlar (örnek fren mühendisi ve pil mühendisi). Bu mühendisler belirli parçaları tek tek tasarlar ve test ederler, bütün yeterlilikleri sağlayıp sağlamadıklarına bakarlar (Ör: Amortisör), gerektiği gibi çalışıyor mu, malzeme gerekli şartlara dayanıklı mı?. Eğer tasarım testi geçerse ar-ge'de yerini alır.
+
+### 🔎 Diğer Otomotiv Mühendisliği Dalları
+
+Başka tür otomotiv mühendisleri de bulunmaktadır:
+
+Aerodinamik mühendisleri tasarım bölümüne tasarım aşamasında rehberlik eder böylece yapılan tasarım etkileyici olduğu kadar aerodinamik bir yapıda gerçekleştirilir.
+
+Gövde mühendisleri tasarım bölümüne tasarımın gövde ve parçalarının ne şekilde olursa daha rahat üretilebileceği konusunda rehberlik eder.
+
+Servis Mühendisleri servis bölümünde tamir aşamasında servis görevlilerine "Foreman, Teknisyen vb." rehberlik eder böylece yapılan tamirin doğru yapıldığını kontrol eder ve onaylar.
+
 **Maddenin ana başlıkları:** Alanları · Diğer Otomotiv Mühendisliği Dalları
 
 **Komşu kavramlar:**
@@ -77,6 +95,24 @@ Otomobil, yolcu veya yük taşımak üzere tasarlanmış, motorlu ve tekerlekli 
 Genel olarak otomobiller içten yanmalı motorlarla ve dört lastiğin dönmesiyle çalışır. Ancak 2001 yılı itibarıyla, hibrit motorlu otomobiller satılmaya başlamıştır. Elektrikle çalışan hibrit motorlar için şu an Amerika Birleşik Devletleri de başta olmak üzere, birçok ülke vergilerini minimuma indirmiş ve ücretsiz elektrik dolum istasyonlarını otoparklara ve benzincilere yerleştirmiştir.
 
 3 teker üzerinde hareket edebilen arabalar da üretildi, ancak ortaya çıkan denge ve dayanıklılık sorununa bağlı olarak kullanışlı olamadığı için yaygınlık kazanamadı.
+
+### 🔎 Kelimenin kökeni
+
+Otomobil sözcüğü Türkçeye, Fransızca automobile sözcüğünden geçmiştir. Fransızca sözcük ilk kez 1865 dolayında elektrikli motorlar için kullanılmış, 1894 dolayında Daimler-Benz ve Peugeot'nun imal ettiği benzin motorlu araçlara uygulanmıştır.
+
+Fransızca kelime, Grekçe "kendi" anlamındaki αὐτός (autós) ve Latince "hareket eden" manasındaki mobilis sözcüklerinin birleştirilmesiyle oluşturulan ve başka bir hayvan ya da araç tarafından itilmek ya da çekilmek yerine kendi kendine hareket eden araç anlamına gelir. Yunanca zamire Latince sıfat eklenerek yeni sözcük üretilmesi zamanında eleştiriye tabi tutulmuştur. Türkçede ilk olarak Ahmet Rasim tarafından Şehir Mektupları yapıtında 1898'de kullanılmıştır.
+
+### 🔎 Otomobillerin teknolojik gelişim kronolojisi
+
+1670'ler: Sözcük anlamına uygun olarak kendi kendine hareket eden ilk araç büyük olasılıkla 1679-1681 yılları arasında Pekin'de Cizvit misyoner Ferdinand Verbiest tarafından Çin imparatoru için bir oyuncak olarak yapılan küçük buharlı araçtır.
+
+1680: Çalışabilen ancak kullanışlı olmayan ilk içten yanmalı motor 1680 yılında Hollandalı Christiaan Huygens'in yaptığı barutun yanması ile çalışan pistonlu makine oldu. Kapalı bir silindir içinde patlayan barut kayabilen bir pistona etki ederek pistonun hareket etmesini sağlamaktaydı.
+
+1698: İngiliz Thomas Savery ilk buharlı makineyi yaptı
+
+1769: İngiliz James Watt uzun süreli çalışan buharlı makineyi yaptı
+
+1769: Kendi kendine hareket eden ilk araç Fardier Fransız mühendis ve topçu yüzbaşı Nicolas Joseph Cugnot (1725-1804) tarafından yapıldı.
 
 **Maddenin ana başlıkları:** Kelimenin kökeni · Otomobillerin teknolojik gelişim kronolojisi · Binek taşıtlarında karoseri yapı çeşitleri · Otomobil tekniği · Otomobillerin gelişmesine katkıda bulunan kişiler · Tüm zamanların dünyada en çok satan otomobilleri · Otomobil markaları · Otomobil hakkında yayınlar
 
@@ -120,6 +156,28 @@ Elektrikli araç tarihi ilk olarak 19. yüzyılın sonlarından başladı. İçt
 
 Kabulü artırmak için devlet teşvikleri ilk kez 2000'lerin sonlarında, Amerika Birleşik Devletleri ve Avrupa Birliği de dahil olmak üzere tanıtıldı ve 2010'larda büyüyen bir araç pazarına yol açtı. COVID-19 salgınından sonra yapısal teşviklerin elektrikli araç pazarını büyük ölçüde artırması bekleniyor. COVID-19 salgını sırasında sokağa çıkma yasakları, benzinli veya dizel araçlardaki sera gazı sayısını azalttı.
 
+### 🔎 Elektrik kaynakları
+
+Elektrik üretmenin, değişen maliyetler, verimlilik ve ekolojik arzu edilen birçok yolu vardır.
+
+Elektrikli lokomotifler, tramvaylar, troleybüsler ve tramvay kamyonu arasında yaygın olan üretim tesislerine doğrudan bağlantı (Katener, üçüncü ray, kanal akımı koleksiyonu)
+
+Çevrimiçi elektrikli araç, elektromanyetik indüksiyon yoluyla yol yüzeyinin altına gömülü elektrik prizlerinden güç toplar
+
+Çevrimiçi elektrikli araç, elektromanyetik indüksiyon yoluyla yol yüzeyinin altına gömülü elektrik prizlerinden güç toplar
+
+Yerleşik bir dizel motor kullanılarak üretilir: dizel-elektrikli lokomotif ve dizel-elektrik çoklu birim (DEMU)
+
+Bir yakıt hücresi kullanılarak gemide üretilir: yakıt hücreli araç
+
+Gemide nükleer enerji kullanılarak üretilir: nükleer denizaltılar ve uçak gemileri
+
+Güneş enerjisi gibi yenilenebilir kaynaklar: güneş aracı
+
+### 🔎 Batarya ve Enerji
+
+Elektrikli araçları şarj etme yöntemleri seviye 1, seviye 2 ve seviye 3 olmak üzere üç seviyeye ayrılır. 1.Evlerde veya iş yerlerinde park halinde bulunan araçları sarj etmek için kullanılabilecek bir yöntem. 5-12 saat arasında değişebilir. 2.kamu alanlarında orta düzeyde şarj için kullanılabilecek yöntem. 1-4 saat arasında sarj olabilir. 3.seviye kısa sürede hızlı şarj etmek için kullanılabilir yöntem. 15 - 30 dakika arasında şarj olur.
+
 **Maddenin ana başlıkları:** Elektrik kaynakları · Batarya ve Enerji · Teknoloji · Çevrecilik ve Eleştiriler · Uygulamalar · İlgili ulaşım araçları · Şarj türleri ve standartları · Konu
 
 **Komşu kavramlar:**
@@ -159,4 +217,5 @@ Kabulü artırmak için devlet teşvikleri ilk kez 2000'lerin sonlarında, Ameri
 - [Lisansüstü ve Akademik Kariyer — Otomotiv Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Otomotiv Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

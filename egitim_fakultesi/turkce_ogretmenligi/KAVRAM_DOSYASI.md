@@ -2,7 +2,7 @@
 
 # 🧩 Türkçe Öğretmenliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,18 @@ Türkçe, diğer pek çok Türk dili ile de paylaştığı sondan eklemeli olmas
 
 Türkçe, 1928'de Atatürk önderliğinde gerçekleştirilmiş Harf Devrimi'nden beri Latin alfabesini temel alan Türk alfabesi ile yazılır. Standart Türkçedeki yazım kuralları, Türk Dil Kurumu tarafından denetlenir. İstanbul Türkçesi olarak da adlandırılan İstanbul ağzı; Türkçenin standart formudur ve Türkçe yazı dili, bu ağzı temel alır. Bununla birlikte Güneydoğu Avrupa ve Orta Doğu'da çeşitli Türkçe şiveleri bulunur ve bu şiveler İstanbul Türkçesi ile çeşitli ses ve dilbilgisi farklılıklarına sahiptir.
 
+### 🔎 Sınıflandırma
+
+Türkçe, dil ailesi sınıflandırmasında Doğu Avrupa, Orta Asya ve Sibirya'da konuşulan 30 kadar yaşayan dili kapsayan Türk dilleri ailesine mensuptur ve bu dil ailesinin Şaz Türkçesi koluna bağlı Oğuz dil grubunda yer alır. Oğuz grubu içinde ise Rumeli Türkçesi ve Gagavuzca ile birlikte grubun Batı kolunu oluşturur.
+
+Türk dillerini konuşanların yaklaşık %43 kadar bir kesimi, Türkiye Türkçesini konuşmaktadır. Türkçe dışında Azerice, Başkurtça, Çuvaşça, Kazan Tatarcası, Kazakça, Kırgızca, Nogayca, Özbekçe, Türkmence ve Yakutça Türk dilleri ailesinin en çok konuşulan diğer üyeleridir. Azerice, Gagavuzca, Kaşkayca ve Türkmence gibi diğer Oğuz dilleri ile Türkçenin yüksek oranda karşılıklı anlaşılabilirlik gösterdiği bulunmuştur.
+
+### 🔎 Coğrafi dağılım
+
+Türkçe, Güneydoğu Avrupa ve Orta Doğu'da yer alan çeşitli ülke ve bölgelerde ana dil veya ikinci dil olarak konuşulur. Dil, Anadolu'nun büyük çoğunluğunda, Doğu Trakya'da ve Kıbrıs Adası'nın kuzeyinde çoğunluk tarafından ana dil olarak konuşulmaktadır. Eski Osmanlı İmparatorluğu coğrafyasının kapsadığı Kuzey Suriye ve Irak, bazı Ege Adaları ve Balkanların güneyi ve doğusunda yaşayan Türk azınlıklar da Türkçeyi ana dilleri olarak kullanır.
+
+2006 yılında yürütülen bir araştırmaya göre Türkçe, Türkiye'de yaşayan nüfusun %84'ünün ana dilidir. Geriye kalan nüfus ise, çoğunluğu Kürtçe olacak şekilde Türkiye'deki azınlık dillerinden birini ana dilleri olarak benimsemiştir ve Türkçeyi ikinci dilleri olarak kullanırlar.
+
 **Maddenin ana başlıkları:** Sınıflandırma · Coğrafi dağılım · Kurumsal yapı ve kullanım · Tarihçe · Yazı sistemleri · Türkçe ağızları · Dil bilgisi · Sesbilim (fonoloji)
 
 **Komşu kavramlar:**
@@ -69,6 +81,22 @@ Türk alfabesi, Latin harfleri temel alınarak, 1 Kasım 1928 tarihli ve 1353 sa
 Bilinen en eski Türk alfabesi, eski Türk alfabesi olarak da bilinen Orhun alfabesidir ve tarihi 7. yüzyıla kadar uzanmaktadır. Türk dilleri tarih boyunca Uygur, Kiril, Arap, Yunan, Latin ve diğer bazı Asya yazı sistemleri de dahil olmak üzere pek çok alfabe kullanmışlardır.
 
 Türkçe, 1000 yılı aşkın bir süre Arap alfabesinin Türkçe formu kullanılarak yazılmıştır. Arapça ve Farsça kelimeler içeren Osmanlı Türkçesi için en uygun alfabedir. Ancak, kelime dağarcığının Türkçe kısmı için uygun değildi. Arapça ünsüzler bakımından zengin, ünlüler bakımından ise zayıfken, Türkçe tam tersidir. Dolayısıyla Arap alfabesi, Türk sesbirimlerini temsil etmekte yetersiz kalmıştır. 19. yüzyılda telgraf ve matbaanın tanıtılması ile Arap alfabesi kullanılan Osmanlı Türkçesinde çeşitli zorluklar ortaya çıkardı. Ayrıca, Osmanlı döneminde okuryazarlığın zayıf kalmasının nedeni Arap alfabesinin zor ve yetersiz olmasından kaynaklanmaktadır şeklinde eleştiriler bulunmaktadır.
+
+### 🔎 Tarihi
+
+Türk alfabesi, Latin harfleri temel alınarak, 1 Kasım 1928 tarihli ve 1353 sayılı yasayla tespit ve kabul edildi. Bu kanuna göre, Türk alfabesinde 29 harf bulunur. 8 ünlü, 21 ünsüz harf vardır. Alfabeyi oluşturan büyük ve küçük harfler, sırasıyla aşağıdaki biçimde yazılır. Ayrıca ünlü “a, u, ı” harflerinin üzerinde yabancı kökenli sözlerde, ince okunuşu ve (bazı durumlarda) uzunluğu göstermek için im (^) kullanılmaktadır. “E” ve “O” harflerinde bu im kullanılmaz. (Bakınız: Düzeltme işareti kısmı)
+
+Bilinen en eski Türk alfabesi, eski Türk alfabesi olarak da bilinen Orhun alfabesidir ve tarihi 7. yüzyıla kadar uzanmaktadır. Türk dilleri tarih boyunca Uygur, Kiril, Arap, Yunan, Latin ve diğer bazı Asya yazı sistemleri de dahil olmak üzere pek çok alfabe kullanmışlardır.
+
+### 🔎 Alfabe
+
+Türk alfabesinde 29 adet harf bulunmaktadır. Bunlardan sekizi ünlü, (A, E, I, İ, O, Ö, U, Ü), geri kalanı ise ünsüzdür.
+
+Kanun'da önce "i" sonra "ı" belirtilmişse de yaygın ve yerleşmiş olan sıraya göre önce "ı" sonra "i" gelmektedir.
+
+Vurgu, genellikle son hecededir: gelmek (ɡæɫˈmec) gibi. Bu, emirlerde ilk hecede olup ve özel isimlerde farklı olabilir.
+
+Türk Kodlama Sistemi, ilgili kurum ve kuruluşlarla bilim adamlarının görüşleri alınarak TDK İmla Kılavuzu Çalışma Grubu tarafından 8 Ocak 2004 günü belirlenmiş ve TSE tarafından Nisan 2005/TS 13148 numaralı belge ile ölçünlü (standart) hâle getirilmiştir.
 
 **Maddenin ana başlıkları:** Tarihi · Alfabe · Düzeltme işareti (^) · Harflerin kullanım sıklığı · Harflerin sınıflandırılması · Latin kaynaklı diğer alfabelerle farklar · Yazılımlarda yerelleştirme
 
@@ -97,6 +125,20 @@ Bir bireyin hem alfabetik hem de alfabetik olmayan yazıları okuma yeteneğinin
 
 Eğlenceli ve ilginç olduğu için çocuklar ve yetişkinler bir boş zaman etkinliği olarak okurlar. ABD'de yetişkinlerin yaklaşık yarısı her yıl bir veya daha fazla kitabı zevk için okuyor. Yaklaşık %5'i ise yılda 50'den fazla kitap okuyor. Amerikalılar eğer onlarda bu özellikler varsa daha fazla okuyorlar: daha fazla eğitime sahip olma, akıcı ve kolay okuma, kadın olma, şehirlerde yaşama ve daha yüksek sosyoekonomik statüye sahip olma.
 
+### 🔎 Genel bakış
+
+Okuma genellikle sessizce yapılan bireysel bir aktivitedir ancak bazen bir kişi diğer dinleyiciler için yüksek sesle okur ya da daha iyi anlamak için kişi, kendi kullanımı için yüksek sesle okuma eylemini gerçekleştirir. Orta Çağ'ın sonlarında ayrılmış metnin (kelimeler arasındaki boşluklar) yeniden ortaya çıkmasından önce, sessizce okuma yeteneğinin oldukça dikkate değer olduğu düşünülüyordu.
+
+Bir bireyin hem alfabetik hem de alfabetik olmayan yazıları okuma yeteneğinin oluşmasını sağlayan başlıca dil becerileri şunlardır: fonolojik farkındalık, hızlı otomatikleştirilmiş adlandırma ve sözel IQ.
+
+Eğlenceli ve ilginç olduğu için çocuklar ve yetişkinler bir boş zaman etkinliği olarak okurlar. ABD'de yetişkinlerin yaklaşık yarısı her yıl bir veya daha fazla kitabı zevk için okuyor. Yaklaşık %5'i ise yılda 50'den fazla kitap okuyor.
+
+### 🔎 Okumayı öğrenme
+
+Okumayı öğrenmek veya okuma becerilerinin edinilmesi, basılı kelimelerin ardındaki anlamı anlamak için gerekli becerilerin kazanılması ve uygulanmasıdır. Yetenekli bir okuyucu için okuma eylemi basit, zahmetsiz ve otomatiktir. Ancak okumayı öğrenme süreci karmaşıktır ve çok erken yaşlardan itibaren geliştirilen bilişsel, dilsel ve sosyal becerilere dayanır. Dört temel dil becerisinden (dinleme, konuşma, okuma ve yazma) biri olan okuma, yazılı dile hakim olmak için hayati öneme sahiptir.
+
+Birleşik Devletler'de ve başka yerlerde, üçüncü sınıfın sonunda okuma yeterliliği olmayan öğrencilerin akademik kariyerlerinin geri kalanında engellerle karşılaşabileceğine yaygın olarak inanılmaktadır. Örneğin dördüncü sınıfta karşılaşacakları materyalin yarısını okuyamayacakları tahmin edilmektedir.
+
 **Maddenin ana başlıkları:** Genel bakış · Okumayı öğrenme
 
 **Komşu kavramlar:**
@@ -124,6 +166,18 @@ Türkiye'de cumhuriyetin ilanından sonra, ülkenin ulusal dili kabul edilen Tü
 1 Kasım 1928'e Latinceye dayalı yeni alfabe kabul edildikten sonra üye sayısı 17'ye çıkarılan kurul, Milli Eğitim Bakanlığına bağlandı; Türkçe dil bilgisi kurallarını saptama, bir okul sözlüğü ve bir yazım kılavuzu hazırlama, Fransızca Larousse'ın saf Türkçe olarak çevrilmesi amacıyla çalışmalar yürüttü. İmla Lügati'nin 12 Aralık 1928'de yayımladıktan sonra 1929'da Türk Söz Kitabı adlı sözlük çalışmasına başladı.
 
 Sözlük çalışmalarının sürmesi için, herhangi bir bakanlığa ya da resmî kuruma bağlı olmayan, siyasal baskı altında kalmayacak yeni bir örgüt kurma gereksinimi ortaya çıktı.
+
+### 🔎 Tarihçe
+
+Türkiye'de cumhuriyetin ilanından sonra, ülkenin ulusal dili kabul edilen Türkçeyi geliştirip bir bilim ve kültür dili içeriğine kavuşturabilmek için Milli Eğitim Bakanlığına bağlı Dil Heyeti adlı özel bir kurul oluşturulması öngörülmüş; ancak söz konusu kurul uzun bir süre oluşturulamamıştı. 23 Mayıs 1928'de Dil Heyeti ya da Alfabe Encümeni diye anılan dokuz üyeli özel bir kurul oluşturuldu. Kurul, Cumhurbaşkanı Mustafa Kemal Paşa'nın da katıldığı çalışmalarını Dolmabahçe Sarayı'nda Elifba (abece) ve Gramer (dil bilgisi) diye iki kolda sürdürdü.
+
+1 Kasım 1928'e Latinceye dayalı yeni alfabe kabul edildikten sonra üye sayısı 17'ye çıkarılan kurul, Milli Eğitim Bakanlığına bağlandı; Türkçe dil bilgisi kurallarını saptama, bir okul sözlüğü ve bir yazım kılavuzu hazırlama, Fransızca Larousse'ın saf Türkçe olarak çevrilmesi amacıyla çalışmalar yürüttü.
+
+### 🔎 Tartışmalı kelimeler ve tanımlar
+
+Kurum, yayımladığı sözlüklerde verdiği tanımlar, önerdiği yeni kelimeler veya yazım şekilleri ile gündeme gelmekte ve önerileri kamuoyunda tartışılmaktadır. Örneğin "kendi fotoğrafını çekmek anlamındaki" "selfie" kelimesinin karşılığı olarak "özçekim", "astronot" yerine "gökmen" kelimesini kullanmayı; Suriye İç Savaşı sırasında bazı basın kuruluşlarında Suriye Cumhurbaşkanı Beşşar Esad'ın adının Beşşar Esed şeklinde yazılmasıyla başlayan tartışmada Beşşar Esed adının tercih edilmesini önermesi Türk basınında gündeme gelmiştir.
+
+TDK'nin internette yayımladığı Türkçe sözlükteki kelimelerin anlamlarının zaman zaman ülke gündeminin etkisiyle değiştirildiği iddiaları ortaya atılmakta ve bu iddialar nedeniyle kurum eleştirilere hedef olmaktadır.
 
 **Maddenin ana başlıkları:** Tarihçe · Tartışmalı kelimeler ve tanımlar · Türk Dil Kurumu Ödülleri · Yapısı · Süreli yayınlar · Kurucular · Başkanlar · Genel Sekreterler
 
@@ -164,4 +218,5 @@ Sözlük çalışmalarının sürmesi için, herhangi bir bakanlığa ya da resm
 - [Araştırma ve Bitirme — Türkçe Öğretmenliği: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
 - [Lisansüstü ve Akademik Kariyer — Türkçe Öğretmenliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Türkçe Öğretmenliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Fidan Yetiştiriciliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -82,6 +82,18 @@ Meyve çeşitleri, genel olarak, tohumla üretildiklerinde çeşit niteliklerini
 
 Bağ-bahçe tarımında kullanılan birçok aşılama biçimi vardır. Bunlardan en çok kullanılanları, göz ve kalem aşılarıdır.
 
+### 🔎 Tarihi
+
+Bitki aşılarının tarihi oldukça eskilere dayanır. MÖ 1000'li yılların Çin kaynaklarında ağaç aşılamanın bilindiğine ve sanatsal amaçlar için kullanıldığına dair bilgiler vardır. Aristo'un yazılarında Antik Yunanistan'da aşılama konusunda önemli bir bilgi birikimi olduğundan bahsedilir.
+
+### 🔎 Göz aşıları
+
+Göz aşıları, meyve ağaçlarının çoğaltılmasında kalem aşılarına oranla daha çok uygulanmaktadır. Göz aşıları, küçük fidanlarda kullanılmaktadır. Yapıldıkları zamana göre biri sürgün (yaprak aşısı), diğeri de durgun aşı olmak üzere ikiye ayrılır:
+
+Sürgün göz aşısında, göz anaca takıldığı yıl uyanır ve aynı yıl sürgün verir. Aşıya, yerine göre, Mayıs sonu veya Haziranın ilk haftalarında başlanır ve Temmuza kadar devam edilir. Aşı sürgünlerinin, kışın şiddetli soğuklardan zarar görmeleri tehlikesi vardır. Onun için, sürgün göz aşısı, kışları ılık geçen yerlerde yapılır.
+
+Durgun göz aşılarında; anaç üzerine takılan göz, aynı yıl tutar, fakat kışa girildiğinden uyanmayıp, ertesi ilkbaharda sürer. Daha çok, kışları soğuk geçen yerlerde uygulanır. Durgun göz aşısı, yaz sonlarında (Ağustos-Eylül) yapılır.
+
 **Maddenin ana başlıkları:** Tarihi · Göz aşıları · Kalem aşıları
 
 **Komşu kavramlar:**
@@ -136,4 +148,5 @@ Ağaç dikimi, genellikle arborikültür, odun üretimi, toprak ıslahı veya pe
 - [Lisansüstü ve Akademik Kariyer — Fidan Yetiştiriciliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Fidan Yetiştiriciliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

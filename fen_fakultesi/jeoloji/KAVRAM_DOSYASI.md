@@ -2,7 +2,7 @@
 
 # 🧩 Jeoloji — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -50,6 +50,20 @@ Jeoloji sözcük olarak ilk kez Jean-André Deluc tarafından 1778 yılında kul
 
 Türkçede kullanılan sözcük, Türkçeye Fransızca géologie sözcüğünden gelmiştir. Fransızca sözcük ise Latince geologiadan türemiştir.
 
+### 🔎 Tarihçe
+
+Çin'de bilgin Shen Kuo (1031-1095) okyanustan yüzlerce mil uzaktaki bir dağdaki jeolojik tabakada (stratum) gözlemlediği hayvan kabukları fosillerinden yola çıkarak karaların oluşumuna dair bir hipotez formüle etmiştir. Çıkardığı sonuç karaların dağların erozyonu ve silt tortularıyla oluştuğu idi.
+
+Aristo'nun öğrencisi Theophrastus'un (372 - 287 BC) Peri lithon ("Taşlar üstüne") isimli eseri binlerce yıl boyunca alanında otorite olmuştur. Bu eserdeki fosil yorumlamaları Bilim Devrimi'nin sonrasına kadar etkin kalmıştır. Eser Latince ve diğer Avrupa dillerine, örneğin Fransızcaya çevrilmiştir.
+
+Bir hekim olan Georg Bauer (1494-1555) genelde sır olarak saklanan ve nesilden nesile usta çırak ilişkisi ise öğretilen metal işleme teknikleri konusunda yazılmış ilk kitap olan De Re Metallica'yı yazmıştır.
+
+### 🔎 Jeolojik zaman
+
+Jeolojik zaman cetveli, Dünya'nın tarihini kapsamaktadır. Başlangıcı en erken gayriresmî olarak Güneş sistemindeki ilk maddelerinin (4,567 myö) ve Dünya'nın oluşum tarihi (4,54 myö) olarak kabul edilen Hadean üst zamanı olarak kabul edilir. Son kısmı ise günümüzdür (Holosen devri).
+
+Aşağıdaki beş zaman çizelgesi, jeolojik dönemleri ölçeklerine göre göstermektedir. İlk çizelge, Dünya'nın oluşumundan günümüze kadar olan tüm dönemleri göstermektedir fakat bu durum günümüze en yakın dönemi göstermek için az yer kalmasına sebep olmaktadır. İkinci çizelge, ilk çizelgedeki en son dönemi genişletilmiş bir şekilde göstermektedir. Benzer şekilde, ikinci çizelgedeki en son dönem, üçüncü çizelgede genişletilmiş; üçüncüdeki son dönem dördüncü çizelgede ve dördüncüdeki son dönem de en altta bulunan beşinci çizelgede genişletilmiştir.
+
 **Maddenin ana başlıkları:** Tarihçe · Jeolojik zaman · Jeoloji toplulukları
 
 **Komşu kavramlar:**
@@ -88,6 +102,26 @@ dayanan bir kuraldır. Sedimanter kayaç tabakaları fosilleşmiş flora ve faun
 
 Canlılar aynı zaman periyodunda dünya çapında yer aldıklarından, bunların varlığı veya yokluğu içinde bulundukları kayaçların göreli olarak yaşlandırılmasında kullanılabilir.
 
+### 🔎 Tarihsel Gelişimi
+
+Nicholas Steno, De Solido adlı kitabında bu üç prensibe yer vererek konuyu başlatmıştır.
+
+Süperpozisyon: Üst tabakalar alt tabakalardan sonra oluşmuştur.
+
+Orijinal Yataylık: Tabakalar depolandığında yatay pozisyondadır.
+
+Yanal Devamlılık: Her tabaka bir engel onu durdurana kadar yatay olarak genişler.
+
+William Smith, stratigrafiyi ilk 1790'lı yıllarda ve 19. yüzyıl başlarında pratik amaçlı kullanmıştır. Tabaka Smith adıyla anılan Smith, İngiltere'nin ilk jeolojik haritasını çizmiştir. Aynı tabakaların değişik yerlerde olduğunu fosiller ile anlaşılabileceğini göstermiştir. Örnekleri alarak, tabaka pozisyonlarını haritalayıp, tabakaların dikey genişlemelerini not alarak, kesit ve tablolarını çıkarmıştır.
+
+Smith incelediği tabakalardan büyük bir miktar fosil koleksiyonu oluşturmuştur. En önemli buluşu,
+
+### 🔎 Litostratigrafi
+
+Litostratigrafi, kayaçların fiziksel çeşitleri ve yer yer değişimlerini ele alır. Kayaçlardaki değişim, çevredeki çökellere etki eder.
+
+Stratigrafinin temel kavramlarından biri de Süperpozisyon kanununda derlenip bozulmamış stratigrafik sırada en yaşlı tabakanın bu dizinin tabanında oluştuğunu söyler.
+
 **Maddenin ana başlıkları:** Tarihsel Gelişimi · Litostratigrafi · Biostratigrafi · Kronostratigrafi · Manyetostratigrafi · İklim Stratigrafisi
 
 **Komşu kavramlar:**
@@ -114,6 +148,16 @@ Tektonik, yapısal jeoloji ile yakından ilgili fakat ondan farklı bir jeoloji 
 
 Gezegenin en sert dış kabuğu olan Dünya'nın litosferi (kabuk ve üst manto), nasıl tanımlandıklarına bağlı olarak yedi veya sekiz ana levhaya ve birçok küçük plakaya bölünmüştür. Plakaların buluştuğu yerde, onların göreli hareketi plaka sınırı tipini belirler: yakınsak, ıraksak veya transform. Depremler, volkanik aktivite, dağ oluşumu ve okyanus çukur oluşumları bu levha sınırlarında veya faylar boyunca meydana gelir. Plakaların göreli hareketi genellikle yılda sıfır ila 10 cm arasında değişir.
 
+### 🔎 Temel ilkeler
+
+Dünyanın dış katmanları litosfer ve astenosfer olarak ikiye ayrılır. Bu bölünüş mekanik özellikler ve ısı transferindeki farklara dayanır. Litosfer daha soğuk ve sertken, astenosfer daha sıcaktır ve daha kolay akar. Isı transferi açısından litosfer ısıyı iletim ile kaybederken, astenosfer ayrıca ısıyı konveksiyon ile aktarır ve hemen hemen adyabatik sıcaklık gradyanlıdır. Bu bölünüş aynı katmanların manto (litosferin hem astenosferi hem de manto kısmını içerir) ve kabuğa "kimyasal" alt bölümü ile karıştırılmamalıdır. Belirli bir manto parçası veya astenosfer sıcaklığına ve basıncına bağlı olarak farklı zamanlarda litosferin parçası olabilir.
+
+Plaka tektoniğinin temel ilkesi, litosferin sıvı benzeri (visko-elastik katı) astenosfer üzerinde hareket eden ayrı ve farklı tektonik plakalar olarak var olmasıdır.
+
+### 🔎 Kıta Kayması Teorisi
+
+Kıtaların birbirlerine ve okyanus havzalarına göre girmiş olduğu büyük ölçekli yatay hareketlere denir. Günümüzdeki kıtaların, büyük taşküre (litosfer) levhalarının sürüklenerek yer değiştirmesi sonucunda ortaya çıktığına ilişkin ilk düşünceler daha 18. yüzyılın sonlarında ortaya atıldı. Güney Amerika'nın doğusundaki çıkıntının Afrika'nın batı kıyılarındaki girintiye tam oturduğuna dikkati çeken Alman doğa bilimci Alexander von Humboldt, 1800 yılında Atlas Okyanusunun iki yakasının çok önceleri bitişik olduğu tezini geliştirdi. Bundan 50 yıl kadar sonra Fransız bilim insanı Antonio Snider, Kuzey Amerika ve Avrupa'daki kömür yataklarında belirlenen benzer bitki fosillerinin Humboldt'un bu varsayımını doğruladığını, aksi halde bu benzerliği açıklamanın başka yolu olmadığını ileri sürdü.1908'de Amerikalı Frank B.
+
 **Maddenin ana başlıkları:** Temel ilkeler · Kıta Kayması Teorisi · Tetis Okyanusu · Resim galerisi
 
 **Komşu kavramlar:**
@@ -135,6 +179,18 @@ Gezegenin en sert dış kabuğu olan Dünya'nın litosferi (kabuk ve üst manto)
 Yanardağ ya da volkanik dağ, magmanın (Dünya'nın iç tabakalarında bulunan, yüksek basınç ve yüksek sıcaklıkla erimiş kayalar) yeryüzünden dışarı püskürerek çıktığı coğrafi yer şekilleridir. Güneş Sistemi'nde bulunan kayalık gezegen ve uydularda (bazıları çok aktif olan) birçok yanardağ olmasına rağmen, bu olgu, en azından Dünya'da, genellikle tektonik plaka sınırlarında görülür. Ne var ki, sıcak nokta yanardağlarında önemli istisnalar vardır. Yanardağların araştırıldığı bilim dalına volkanoloji (yanardağ bilimi) denir.
 
 Öte yandan magma düşük oranlarda (%52'den az) silikat içerirse lava "mafik" adı verilir ve püskürürken çok akışkan hâle gelir. Uzun mesafelerce akabilir. Mafik lav akışının iyi bir örneği, İzlanda'nın neredeyse coğrafî merkezindeki bir püskürme yarığının aşağı yukarı 8.000 yıl önce oluşturduğu Büyük Thjórsárhraun akıntısıdır. Bu lav akıntısı, 130 km ötedeki denize varıncaya kadar akmaya devam etmiş ve 800 km²'lik bir alanı kaplamıştır. Felsik ve mafik terimleri yerine bazen daha eski olan "asidik" ve "bazik" terimlerinin kullanıldığı görülür; ancak bu terimler artık daha az kullanılır olmuşlardır.
+
+### 🔎 Etimoloji
+
+Volkan kelimesi Türkçeye Fransızcadan geçmiş olup Türkçedeki ilk kullanımı 1862'ye tarihlenmiştir. Fransızcaya ise İtalyanca dilinden aktarılmıştır ve köken olarak İtalya'da yer alan Vulcano volkanik adası ile ilişkilidir. Adanın ismi ise Roma mitolojisindeki demircilik, ateş ve yanardağ tanrısı Vulcanus'dan türemiştir. Yanardağ kelimesi ise Türkçe kaynaklarda ilk olarak 1876 yılında kullanılmıştır. 19. yy sonlarında aynı kökten ortaya çıkmış bürkân (بركان) kelimesi ise modern Arap dillerinde yaygındır ve Osmanlıcaya yeni Mısır Arapçasından alınmıştır. Osmanlıcada yanardağlar için kûh-i ateşfeşân kullanımı da yer almıştır.
+
+### 🔎 Yanardağ türleri
+
+Kalkan yanardağlar: Şekli kalkana benzeyen dağlar oluşturacak şekilde zamanla biriken yüksek miktarda lav çıkartan yanardağlar çoklukla Havai ve İzlanda'da görülürler. Lav akışları genellikle çok kızgın ve çok akışkan olup uzun akıntılara neden olurlar. Yeryüzündeki en büyük lav kalkanı, 120 km çapındaki ve deniz tabanından zirvesine 9.000 m yüksekliğindeki Mauna Loa'dır. Mars'taki Olympus Mons, bir kalkan yanardağıdır ve Güneş Sistemi'nde şimdiye kadar keşfedilmiş olan en yüksek dağdır.
+
+Lav kalkanının daha küçük olanlarına "lav kubbesi" (İngilizce: tholoid), "lav konisi" ve "lav kümbeti" adı verilir.
+
+Volkanik koniler, yanardağın ağzında biriken ufak kaya parçacıkları fırlatan püskürmelerden dolayı oluşur. Bu püskürmeler, 30–300 m yüksekliğinde, koni şeklinde tepeler oluşturur ve nispeten kısa ömürlü olurlar.
 
 **Maddenin ana başlıkları:** Etimoloji · Yanardağ türleri · Teoride yanardağlar
 
@@ -176,4 +232,5 @@ Yanardağ ya da volkanik dağ, magmanın (Dünya'nın iç tabakalarında bulunan
 - [Lisansüstü ve Akademik Kariyer — Jeoloji: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Jeoloji: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

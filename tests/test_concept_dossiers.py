@@ -9,7 +9,7 @@ SCRIPTS_DIR = os.path.join(ROOT_DIR, "scripts")
 if SCRIPTS_DIR not in sys.path:
     sys.path.insert(0, SCRIPTS_DIR)
 
-from fetch_concept_dossiers import clean_paragraphs, clean_related, clean_sections, page_ref
+from fetch_concept_dossiers import clean_paragraphs, clean_related, clean_sections, deep_sections, page_ref
 from weave_concept_dossiers import (
     PAGE, SUMMARY, concept_map, dept_page, first_sentence, glossary_page, label, prose, questions, sort_key,
     summary_block, weave_readme,
@@ -45,6 +45,14 @@ class TestHarvest(unittest.TestCase):
         sections = [{"toclevel": 1, "line": "<i>Tarihçe</i>"}, {"toclevel": 2, "line": "Alt"}, {"toclevel": 1, "line": "Kaynakça"}]
         self.assertEqual(clean_sections(sections), ["Tarihçe"])
 
+    def test_deep_sections_take_main_sections_and_skip_references(self):
+        long = "Bu bölüm kavramın nasıl ortaya çıktığını ayrıntılı biçimde anlatır ve örnekler verir. " * 4
+        body = f"Giriş.\n== Tarihçe ==\n{long}\n=== Alt başlık ===\n{long}\n{{\\displaystyle x}}\n== Kaynakça ==\n{long}\n== Kısa ==\nAz.\n== Uygulamalar ==\n{long}\n== Eleştiri ==\n{long}"
+        out = deep_sections(body)
+        self.assertEqual([name for name, _ in out], ["Tarihçe", "Uygulamalar"])
+        self.assertLessEqual(sum(map(len, out[0][1])), 900)
+        self.assertNotIn("displaystyle", " ".join(out[0][1]))
+
     def test_related_keep_lead_terms_and_known_concepts(self):
         links = [{"ns": 0, "exists": True, "title": t} for t in ("Fizik", "Fizikçiler listesi", "Kuantum mekaniği", "Anatomi", "Enerji")]
         links.append({"ns": 10, "exists": True, "title": "Şablon:Fizik"})
@@ -74,6 +82,9 @@ class TestWeaving(unittest.TestCase):
         self.assertIn("![Kuantum dolanıklık](../../assets/lessons/quantum_entanglement.webp)", page)
         self.assertIn("Fiyatı 5\\$ değildir.", page)
         self.assertIn("**Maddenin ana başlıkları:** Tarihçe · Uygulamalar", page)
+        self.assertNotIn("### 🔎", page)
+        deep = dept_page(DEPT, [{**CONCEPT, "body": [["Tarihçe", ["Einstein 1935'te 5$ dedi."]]]}], {}, "2026-12-23", False)
+        self.assertIn("### 🔎 Tarihçe\n\nEinstein 1935'te 5\\$ dedi.\n", page.replace(page, deep))
         self.assertIn("CC BY-SA 4.0", page)
         self.assertIn("- [Bell eşitsizliği](https://tr.wikipedia.org/wiki/Bell_e%C5%9Fitsizli%C4%9Fi)\n", page)
         defined = dept_page(DEPT, [CONCEPT], {}, "2026-12-23", False, {"tr": {"Bell eşitsizliği": "Yerel gizli değişkenleri sınar."}})

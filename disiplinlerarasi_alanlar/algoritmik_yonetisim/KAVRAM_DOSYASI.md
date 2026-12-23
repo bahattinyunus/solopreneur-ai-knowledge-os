@@ -2,7 +2,7 @@
 
 # 🧩 Algoritmik Yönetişim — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -39,6 +39,30 @@ flowchart LR
 Algoritma, belli bir problemi çözmek veya belirli bir amaca ulaşmak için tasarlanan yol. Matematikte ve bilgisayar biliminde bir işi yapmak için tanımlanan, bir başlangıç durumundan başladığında, açıkça belirlenmiş bir son durumunda sonlanan, sonlu işlemler kümesidir. Genellikle bilgisayar programlamada kullanılır ve tüm programlama dillerinin temeli algoritmaya dayanır. Aynı zamanda algoritma tek bir problemi çözecek davranışın, temel işleri yapan komutların veya deyimlerin adım adım ortaya konulmasıdır ve bu adımların sıralamasına dikkat edilmelidir. Bir problem çözülürken algoritmik ve sezgisel (herustic) olmak üzere iki yaklaşım vardır. Algoritmik yaklaşımda da çözüm için olası yöntemlerden en uygun olan seçilir ve yapılması gerekenler adım adım ortaya konulur. Algoritmayı belirtmek için; metinsel olarak düz ifade ve akış diyagramı olmak üzere 2 yöntem kullanılır. Algoritmalar bir programlama dili vasıtasıyla bilgisayarlar tarafından işletilebilirler.
 
 İlk algoritma, el-Hârizmî tarafından "Hisab el-cebir ve el-mukabala" kitabında sunulmuştur. Algoritma sözcüğü de el-Hârizmî'nin isminin Avrupalılarca telaffuzundan doğmuştur.
+
+### 🔎 Tarihi
+
+Algoritma sözcüğü, Özbekistan'ın Harezm bölgesindeki Hive kentinde doğmuş olan Ebu Abdullah Muhammed İbn Musa el Harezmi'den gelir. Bu alim 9. yüzyılda cebir alanındaki algoritmik çalışmalarını kitaba dökerek matematiğe çok büyük bir katkı sağlamıştır. "Hisab el-cebir ve el-mukabala (حساب الجبر و المقابلة)" kitabı dünyanın ilk cebir kitabı ve aynı zamanda ilk algoritma koleksiyonunu oluşturur. Latince çevirisi Avrupa'da çok ilgi görür. Alimin ismini telaffuz edemeyen Avrupalılar "algorizm" sözcüğünü "Arap sayıları kullanarak aritmetik problemler çözme kuralları" manasında kullanırlar. Bu sözcük daha sonra "algoritma"ya dönüşür ve genel kapsamda kullanılır.
+
+### 🔎 Uygulama
+
+Çoğu algoritmalar bilgisayar olarak uygulanmak üzere tasarlanmıştır. Bununla birlikte, başka yöntemlerle de uygulanmaktadır, biyolojik sinir ağı (örneğin insan beyninin hesap yapması veya bir böceğin yemek araması), elektrik devresi veya mekanik cihazlar gibi.
+
+Bilgisayar algoritmasına örnek verelim. Kullanıcının girdiği dört sayının ortalamasını görüntüleyen algoritmayı yazalım:
+
+A1 --> Sayaç=0 (Sayaç'ın ilk sayısı 0 olarak başlar.)
+
+A2 --> Sayı=?: T=T+Sayı (Sayıyı giriniz. T'ye sayıyı ekle ve T'yi göster.)
+
+A3 --> Sayaç=Sayaç+1 (Sayaç'a 1 ekle ve sayacı göster.)
+
+A4 --> Sayaç&lt;4 ise A2'ye git. (Eğer sayaç 4'ten küçükse Adım 2'ye git.)
+
+A5 --> O=T/4 (Ortalama için T değerini 4'e böl)
+
+A6 --> O'yu göster. (Ortalamayı göster.)
+
+İkinci dereceden ax² + bx + c = 0 biçiminde bir denklemin tüm köklerini bulmak için algoritma yazalım:
 
 **Maddenin ana başlıkları:** Tarihi · Uygulama · Hukuki Konular · 1950'den Sonraki Tarihi · Algoritmalara eleştirel yaklaşımlar · Önemli algoritma türleri
 
@@ -82,6 +106,10 @@ Akış şeması algoritmaları ve işlemleri birbirine oklarla bağlı değişik
 
 Süreç akışını belgelemek için oluşturulan ilk metot olan "akış süreç şeması" Frank Gilbreth tarafından ASME (Amerikalı Mekanik Mühendisleri Topluluğu) üyelerine 1921'de sunulmuştur. Gilbreth'in araçları endüstri mühendisliği uygulaması yerini edinmiştir. 1930'ların başlarında, endüstri mühendisi olana Allan H. Mogensen New York'ta iş dünyasında kullanılmak üzere bazı endüstriyel uygulamaların eğitimini vermeye başladı.
 
+### 🔎 Tarihi
+
+Süreç akışını belgelemek için oluşturulan ilk metot olan "akış süreç şeması" Frank Gilbreth tarafından ASME (Amerikalı Mekanik Mühendisleri Topluluğu) üyelerine 1921'de sunulmuştur. Gilbreth'in araçları endüstri mühendisliği uygulaması yerini edinmiştir. 1930'ların başlarında, endüstri mühendisi olana Allan H. Mogensen New York'ta iş dünyasında kullanılmak üzere bazı endüstriyel uygulamaların eğitimini vermeye başladı.
+
 **Maddenin ana başlıkları:** Tarihi
 
 **Komşu kavramlar:**
@@ -101,6 +129,22 @@ E-Devlet (Elektronik devlet), kamu yönetiminde bilgi ve iletişim teknolojileri
 E-Devlet kavramının idari boyutu kamu kurum ve kuruluşları ve yerel yönetim birimlerin kamusal nitelikteki bilgi ve hizmetleri bilgi ve iletişim teknolojilerini kullanarak vatandaşlara ve kamu yönetiminin diğer paydaşlarına sunmasını içerir. Kavramın siyasi boyutu ise bilgi ve iletişim teknolojilerinin kamu yönetiminde katılımı ve şeffaflığı, yönetimin denetimini ve hesap verirliğini artıracak yönde kullanılmasını ifade eder.
 
 E-Devlet, bilgi ve iletişim teknolojileri aracılığıyla ayakta duracak olan yeni bir devlet anlayışının ifadesi olarak değerlendirilir ve devletin gerek yapısal gerek zihinsel dönüşümünü gerekli kılan bir model olarak kabul görmüştür.
+
+### 🔎 Kavramın yazımı
+
+E-Devlet kavramı birçok kaynakta cümle içinde kasıtlı olarak ilk "e" harfi küçük, "d" harfi ise büyük olarak "e-Devlet" şekinde yazılmaktadır. E harfinin küçük yazılması, e'nin simgelediği elektronik sözcüğü ile ifade edilen teknolojilerin sadece bir araç
+
+olduğunu anlatır. Büyük harfle yazılan "D" harfi ise asıl amacı, yani devlet idaresinin gerek örgüt gerek zihniyet anlamında dönüşümünü simgeler.
+
+### 🔎 Kavramın ana kategorileri
+
+Devletten devlete, iki kamu kurumu arasında bilgi ve iletişim teknolojileri yolu ile hareket eden bilgi ve hizmetleri ifade eder. Örneğin iki kamu kurumunun ortak veritabanı kullanması.
+
+Devletten vatandaşa; kamu kurumunun tek bir vatandaşa veya bir grup vatandaşa kamusal bilgi ve hizmetleri bilgi ve iletişim teknolojilerini kullanarak sunmasıdır. Örneğin, kamu kurumunun sağladığı mobil platform üzerinden vatadaşın vergisini ödeyebilmesi.
+
+Devletten özel sektöre/iş dünyasına kamu kurumunun özel sektör birimlerine bilgi ve iletişim teknolojilerini kullanarak bilgi ve hizmet sunmasıdır. Örneğin ihale ilanlarının kamu kurumunun web sitesi üzerinde sunulması.
+
+Vatandaştan vatandaşa; kamusal bilginin vatandaşlar arası değiş tokuşu sürecinde bilgi ve iletişim teknolojilerinin kullanılmasıdır.
 
 **Maddenin ana başlıkları:** Kavramın yazımı · Kavramın ana kategorileri · İyimser ve kötümser yaklaşımlar
 
@@ -137,4 +181,5 @@ E-Devlet, bilgi ve iletişim teknolojileri aracılığıyla ayakta duracak olan 
 - [Lisansüstü ve Akademik Kariyer — Algoritmik Yönetişim: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Algoritmik Yönetişim: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

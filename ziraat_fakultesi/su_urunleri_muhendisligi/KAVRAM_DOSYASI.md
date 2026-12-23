@@ -2,7 +2,7 @@
 
 # 🧩 Su Ürünleri Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -36,6 +36,16 @@ flowchart LR
 
 Kültür balıkçılığı (Akuakültür, su ürünleri yetiştiriciliği, akvakültür), okyanus ve deniz sularında gıda veya diğer amaçlar için balıklar, kabuklular, yumuşakçalar, algler, su bitkileri gibi sucul organizmalarının yetiştirilmesi, okyanusların kapalı bölümlerinde, deniz suyunun doldurulduğu tanklar ve göletlerde yapılan özel yetiştiriciliktir. Tuzlu su havuzlarında balık ve karides gibi kabuklu su ürünleri, istiridye, deniz yosunu yetiştirme işi de kültür balıkçılığının bir türüdür. Akuakültür, çok eski, 4.000 ila 5.000 yıldır yapılmaktadır. Ancak, büyük bir endüstri ve insanlık için bir gıda kaynağı olarak yalnızca elli ila altmış yıldır yapılmaktadır. Su ürünlerinin yetiştiriciliği yüzlerce türden oluşan bir endüstri olmasına rağmen, üretimin büyük çoğunluğu sadece birkaç tür tarafından domine edilmektedir.
 
+### 🔎 Kültür balıkçılığı tarihi
+
+Çin'de MÖ 2000 yıllarında tabiattan elde edilen balıkların beslenerek yetiştirilmesi ile kültür balıkçılığı başlamış oldu. Akuakültür, yaklaşık 4.000 yıllık bir geleneğe sahiptir. Çin'de başlamış olup, muhtemelen bir imparatorun sürekli bir balık arzı nedeniyle ortaya çıkmıştır. Balıkların göletlerde tutulmasına yönelik tekniklerin, Çin'de balıkçıların fazla avlarını nehirlerde veya nehir yataklarının bir tarafını baraj yaparak oluşturulan küçük su birikintilerinde geçici olarak canlı tutmalarıyla başladığı tahmin edilmektedir. Bir diğer olasılık ise, eski balık yakalama uygulamalarından geliştiği ve bu uygulamaların balık yakalama-tutma, ardından balık yakalama-tutma-büyütme ve nihayetinde tam yetiştiricilik uygulamalarına dönüşmesiyle sürekli olarak iyileştiğidir.
+
+Yunanistan'da ise MÖ 600 yıllarında istiridye yetiştiriciliği yapılmıştır.
+
+### 🔎 Yöntemler
+
+Dünyada üç farklı çevrede (tatlı su, acı su ve deniz) pek çok türde su ürünleri yetiştiriciliği uygulamaları yapılmaktadır. Yetiştiricilik sistemleri, stok yoğunluğu, girdilerin seviyesi ve yönetim derecesine bağlı olarak ekstansiften yoğuna kadar değişir.
+
 **Maddenin ana başlıkları:** Kültür balıkçılığı tarihi · Yöntemler · Kültür balıkçılığında kullanılan yapılar · Dünyada kültür balıkçılığı · Türkiye'de kültür balıkçılığı · Sorunlar
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr_bal%C4%B1k%C3%A7%C4%B1l%C4%B1%C4%9F%C4%B1) · CC BY-SA 4.0 — Görsel: Food and Agriculture Organization of the United Nations (FAO), via… · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aquaculture_farmed_fish_production,_World,_2023_(cropped).svg)*
@@ -56,6 +66,14 @@ Dünya genelinde yapılan balık yetiştiriciliği üretimini büyük kısmı i�
 
 2018 yılı verilerine göre dünyadaki su ürünleri üretimin 179 milyon ton civarında olduğu düşünülmektedir. Bahse konu üretimin 156 milyon ton kadarı insanların gıda ihtiyacı için kullanılmıştır.
 
+### 🔎 Tarihçesi
+
+Dünyada balık yetiştiriciliğinin ilk defa M.Ö. 2000 yılında Çin'de başladığı düşünülmektedir. Türkiye'de ise ilk balık yetiştirme tesisi 1960'lı yılların sonunda Bilecik (Bozöyük)'te kurulan alabalık işletmesi, Papila Alabalık Üretim Tesisi'dir. 2020 yılında dünyada iç ve dış sularda toplam 54 milyon 279 bin ton balık üretimi yapılmıştır.
+
+### 🔎 Rakamlarla dünyada su ürünleri yetiştiriciliği
+
+Dünya genelinde yapılan balık yetiştiriciliği üretimini büyük kısmı iç sularda gerçekleştirilmektedir. Dünyanın en çok balık yetiştiren ve ihraç eden ülkesi yıllık 14,1 milyar USD ihracat hacmi ile Çin Halk Cumhuriyeti'dir. Dünyadaki en önemli balık yetiştiricisi ülkelerden biri olarak gösterilen Çin; toplam su ürünleri üretimin % 36'lık kısmını ve kültür balıkçılığı üretiminin % 71'lik kısmını tek başına sağlamaktadır. 2017 yılı itibarı ile su ürünlerinin toplam üretim değerinin neredeyse % 40 kadarı kültür balıkçılığı yöntemi ile yapılan yetiştiricilikten elde edilmektedir. Dünyada su ürünleri alanında yapılan üretimin % 61' Pasifik ülkelerinden, % 28.3'ü Atlantik ülkelerinden, % 6'lık kısmı Hint Okyanusu ülkelerinden ve % 2.5'luk bölümü ise Karadeniz ve Akdeniz'den elde edilmektedir
+
 **Maddenin ana başlıkları:** Tarihçesi · Rakamlarla dünyada su ürünleri yetiştiriciliği · Dünyada yetiştirilen balık türleri · Türkiye'de su ürünleri yetiştiriciliği · Kullanım alanları
 
 **Komşu kavramlar:**
@@ -74,6 +92,18 @@ Dünya genelinde yapılan balık yetiştiriciliği üretimini büyük kısmı i�
 
 Balıkçılık, insanlar tarafıdan yerleşik hayata geçilmeden önce bile yapılan, insanlık tarihi kadar eski bir faaliyettir. Tabii balıkçılık zamanla büyük bir gelişim göstermiştir. Önceden hayatta kalabilmek için yemek amacıyla yapılan balıkçılık artık günümüzde ekonomik kazanç veya hobi amacıyla yapılabilmaktedir ayrıca balıkçılık geliştikçe farklı dallara ayrılmıştır. Bunların başında tatlı su balıkçılığı ve deniz balıkçılığı gelmektedir. Ticari balıkçılık ve balık yetiştiriciliği (akuakültür) de yapılmaktadır. Balıkçılık ticari amaçla da yapılmaya başladıkça balık dışında başka deniz canlıları da balıkçılık adı altında yetiştirilmeye ve avlanmaya başlamıştır. Bu diğer deniz canlılarının başında ahtapot, karides, balina, yengeç, ıstakoz ve midye gelmektedir. Önceden yalnızca deniz, nehir, dere gibi yerlerde doğal olarak bulunan balıklar yetiştirilirken artık balıkları insanlar kendi yetiştirmektedir. İnsanlar önceden basit aletlerle balık yakalarken artık günümüzde gelişmiş teknolojilerin de yardımıyla balıkçılık yapabilmektedir.Günümüz için aşırı avlanma, küresel ısınma, su kirliliği gibi sepebler balıkçılığı zorlamaktadır.
 
+### 🔎 Tarihçe
+
+İnsanlar en eski çağlardan bu yana balık avlamışlardır. 5 bin yıl öncesinden kalma, kemikten yapılmış ve bugün kullanılan örneklerine benzeyen iğneler bulunmuştur.
+
+Çinliler, MÖ 3000 yıllarında tuzlu su doldurulmuş havuzlarda kefal üretmekteydi. Eski Romalılar da havuz ve akvaryumlarda sazan ile tatlı su kefali yetiştirmekteydi. Bu yöntemlerle balık yetiştirme Orta Çağ'ın sonlarına kadar sürdürülmüştür ama bu tarihlerde terk edilmiştir. Ancak 19. yüzyılda, Fransız hükûmetinin balık üretimini başlatmasıyla yeniden gündeme gelmiştir.
+
+Günümüzde dünyanın birçok ülkesinde sofrada tüketilmek üzere büyük çapta balık üretimi yapılmaktadır. Havuzlarda en çok sazan, alabalık ve som balığı üretilmektedir. Havuzlarda ayrıca soyu azalan balık türleri de yetiştirilmektedir. Tatlı su balıklarının üretiminde iki ayrı yöntem uygulanmaktadır.
+
+### 🔎 Hayvan refahı
+
+Her sene 1 trilyondan fazla balık insanların tüketimi için öldürülmektedir. Darbeli ve elektrikli sersemletme gibi bazı nispeten daha insancıl kesim yöntemleri geliştirilmiş olsa da çoğu kez balık hasadı için açık havada boğma, karbondioksit ile sersemletme veya buzlu soğutma gibi balık refahı için ideal olmayabilen yöntemler tercih edilmeye devam etmektedir.
+
 **Maddenin ana başlıkları:** Tarihçe · Hayvan refahı · Çeşitleri · Ticari balıkçılık yöntemleri · Balıkların değerlendirilmesi · Dünyada ve Türkiye'de ticari balıkçılık
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bal%C4%B1k%C3%A7%C4%B1l%C4%B1k) · CC BY-SA 4.0 — Görsel: U.S. Fish and Wildlife Service · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Becharof_Wilderness_Salmon.jpg)*
@@ -89,6 +119,16 @@ Somon, Salmonidae familyasının Salmo ve Oncorhynchus cinslerinden gelen, örih
 Tipik olarak göçmen balık olan somonlar, tatlı su kaynaklarının sığ çakıl yataklarında yumurtadan çıkarlar ve gençlik yıllarını nehirlerde, göllerde ve tatlı su sulak alanlarında geçirirler, yetişkin olarak okyanusa göç ederler ve deniz balıkları gibi yaşarlar, daha sonra üremek için tatlı suda doğdukları yere geri dönerler. Bununla birlikte, bazı türlerin popülasyonları yaşamları boyunca tatlı sularla sınırlıdır. Halk arasında somonlar, yumurtlamak için tam olarak yumurtadan çıktıkları akarsuya geri dönerler ve izleme çalışmaları bunun çoğunlukla doğru olduğunu göstermektedir. Geri dönen somon balıklarının bir kısmı yolunu şaşırıp farklı tatlı su sistemlerinde yumurtlayabilir; yolunu şaşırma yüzdesi somon türüne göre değişmektedir. Hedef bulma davranışının, koku hafızasına bağlı olduğu bilinmektedir.
 
 Somon balığı, önemli bir besin balığıdır ve dünyanın birçok yerinde yoğun bir şekilde yetiştirilmektedir; Norveç dünyanın en büyük çiftlik somonu üreticisidir ve onu Şili takip etmektedir.
+
+### 🔎 Türler
+
+"Somon" terimi, Latince "salmo"dan gelir, bu da "sıçramak" anlamına gelen "salire"den gelmiş olabilir. Ticari açıdan önemli dokuz somon türü iki cinste bulunur. Salmo cinsi, Kuzey Atlantik'te bulunan Atlantik somonu'nun yanı sıra yaygın olarak alabalık olarak adlandırılan birçok türü içerir. Oncorhynchus cinsi, yalnızca Kuzey Pasifik'te doğal olarak bulunan sekiz tür içerir. Grup olarak bunlar Pasifik somonu olarak bilinir. Chinook somonu Yeni Zelanda ve Patagonya'da tanıtıldı. Coho, tatlı su kızıl somon ve Atlantik somonu Patagonya'da da belirlenmiştir.
+
+† Hem "Salmo" hem de "Oncorhynchus" cinsi ayrıca alabalık olarak adlandırılan bir dizi tür içerir. "Salmo" içinde, ek küçük taksonlar yani Adriyatik somonu (Salmo obtusirostris) ve Karadeniz somonu (Salmo labrax) İngilizcede somon olarak adlandırılmıştır.
+
+### 🔎 Yiyecek olarak
+
+Somon popüler bir besindir. Yağlı balık olarak sınıflandırılan, somon balığı, yüksek protein, yüksek omega-3 yağ asid'leri ve yüksek D vitamini içeriği nedeniyle sağlıklı olarak kabul edilir. Somon ayrıca türe bağlı olarak 23–214 mg/100 g aralığında kolesterol kaynağıdır. Sciencedergisine göre çiftlik somonu yüksek düzeyde dioksinler içerebilir. PCB (poliklorlu bifenil) seviyeleri, çiftlik somonunda yabani somondan sekiz kat daha yüksek olabilir, ancak yine de tehlikeli kabul edilen seviyelerin oldukça altında olabilir. Yine de, the Journal of the American Medical Association'da (Amerikan Tabipler Birliği dergisi) yayınlanan 2006 tarihli bir araştırmaya göre, çiftlikte yetiştirilmiş somonu bile yemenin faydaları, kirleticilerin neden olduğu risklerden daha ağır basar. Çiftlik somonu, yabani somonla karşılaştırılabilir yüksek bir omega 3 yağ asidi içeriğine sahiptir.
 
 **Maddenin ana başlıkları:** Türler · Yiyecek olarak · Tarih · Üretim
 
@@ -128,4 +168,5 @@ Somon balığı, önemli bir besin balığıdır ve dünyanın birçok yerinde y
 - [Lisansüstü ve Akademik Kariyer — Su Ürünleri Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Su Ürünleri Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

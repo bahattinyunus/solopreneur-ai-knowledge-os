@@ -2,7 +2,7 @@
 
 # 🧩 Bilgisayar Destekli Tasarım ve Animasyon — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -41,6 +41,16 @@ flowchart LR
 Bilgisayar destekli grafik-tasarım (İngilizce: Computer-aided design, CAD), bir tasarımın oluşturulmasına, değiştirilmesine, analizine veya optimizasyonuna yardımcı olmak için kullanılan bir yazılım programı. CAD yazılımı, tasarımcının üretkenliğini ve tasarım kalitesini artırmak, dokümantasyon yoluyla iletişimi geliştirmek ve üretim için bir veritabanı oluşturmak için kullanılır. Üç boyutlu ve iki boyutlu tasarımlar için farklı programlar kullanılabilir. Siemens PLM NX, SOLIDWORKS, Autodesk Maya, AutoCAD, CATIA bu programlardan bazılarıdır.
 
 Tasarımcılar uzun bir süre bilgisayarları, hesaplamaları için kullandılar. İlk gelişmeler, uçak ve otomotiv sanayisinde 3 boyutlu yüzey inşaat ve NC programlama alanında 1960 yılların sonunda yapılmıştır ve bu uzun bir süre halka yayınlanmadı. Robert Issac Newton tarafından Pawtucket, Rhode Island'da eğriler üzerinde yapılmış bazı matematiksel tanımlar 1940'lı yılların başlarında geliştirilmiştir.
+
+CAD yazılımı mühendislere ve mimarlara bütünleşik bir sistemde grafiksel kullanıcı arabirimi (GUI) bilgisayarla projeleri tasarlama, inceleme ve yönetme imkânı sağlar. Çoğu uygulamalar sınır temsili (B-Rep) ile ve NURBS geometrisi katı modellemeyi destekler ve çeşitli biçimlerde aynısının basılmasını sağlar. geometrik modelleme çekirdeği CAD uygulamalarına, katı modelleme ve yüzey modelleme özelliklerini sağlayan yazılım bileşenidir.
+
+Pazar istatistiklerine göre Autodesk, Dassault Systems, Siemens PLM Software ve PTC ticari yazılımları günümüzde CAD endüstrisinde baskındır. Kullanım istatistiklerine göre gruplannmış başlıca CAD uygulamaları listesi aşağıdadır.
+
+### 🔎 Geçmiş
+
+Tasarımcılar uzun bir süre bilgisayarları, hesaplamaları için kullandılar. İlk gelişmeler, uçak ve otomotiv sanayisinde 3 boyutlu yüzey inşaat ve NC programlama alanında 1960 yılların sonunda yapılmıştır ve bu uzun bir süre halka yayınlanmadı. Robert Issac Newton tarafından Pawtucket, Rhode Island'da eğriler üzerinde yapılmış bazı matematiksel tanımlar 1940'lı yılların başlarında geliştirilmiştir.
+
+### 🔎 Yazılım
 
 CAD yazılımı mühendislere ve mimarlara bütünleşik bir sistemde grafiksel kullanıcı arabirimi (GUI) bilgisayarla projeleri tasarlama, inceleme ve yönetme imkânı sağlar. Çoğu uygulamalar sınır temsili (B-Rep) ile ve NURBS geometrisi katı modellemeyi destekler ve çeşitli biçimlerde aynısının basılmasını sağlar. geometrik modelleme çekirdeği CAD uygulamalarına, katı modelleme ve yüzey modelleme özelliklerini sağlayan yazılım bileşenidir.
 
@@ -112,6 +122,14 @@ Yazılımın haklarını elinde tutan NaN, 2002 yılında batar. Yazılımın ha
 
 Özgürleştirildikten sonra, sahip olduğu Python API'si ve içinde gömülü çalışan oyun motoru ile Blender, birçok yazılım geliştiricisinin ilgisini çeker ve geliştirilmesi oldukça hızlanır. Blender günümüzde Blender Vakfı'nın bağışçıları ve sponsorları tarafından finanse edilmekte ve Blender Enstitüsü'nde iki yarı zamanlı, iki tam zamanlı çalışan topluluklar tarafından geliştirilmektedir. Blender, bilinen ve yaygın olarak kullanılan 3 boyutlu modelleme/tasarım yazılımlarından biridir.
 
+### 🔎 Tarih
+
+Blender tasarısı, 1998'de Hollanda'da kurulan Neo Geo adlı canlandırma stüdyosunun, kendi kadrosuyla yazılım geliştirerek kendi üretim araçlarına sahip olmayı hedeflemesiyle başlamıştır. Blender, bu dönemde özel mülk ve ücretli bir yazılımdır.
+
+Yazılımın haklarını elinde tutan NaN, 2002 yılında batar. Yazılımın haklarını elinde tutan NaN, Blender'ın haklarını belli bir tutar karşılığında aça bileceğini açıklayınca, o yıl kurulan Blender Vakfı, o güne dek yazılmış olan kodların kamuya açılması için bir bağış kampanyası başlatır. Özgür yazılım dünyasında ses getiren kampanyada toplanan 100.000 avro karşılığında Blender'ın tüm kodlarını GNU Genel Kamu Lisansı ile özgürleştirerek kamuya açar.
+
+Özgürleştirildikten sonra, sahip olduğu Python API'si ve içinde gömülü çalışan oyun motoru ile Blender, birçok yazılım geliştiricisinin ilgisini çeker ve geliştirilmesi oldukça hızlanır.
+
 **Maddenin ana başlıkları:** Tarih
 
 **Komşu kavramlar:**
@@ -150,4 +168,5 @@ Yazılımın haklarını elinde tutan NaN, 2002 yılında batar. Yazılımın ha
 - [Lisansüstü ve Akademik Kariyer — Bilgisayar Destekli Tasarım ve Animasyon: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Bilgisayar Destekli Tasarım ve Animasyon: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

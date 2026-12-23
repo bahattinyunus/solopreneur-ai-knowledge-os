@@ -2,7 +2,7 @@
 
 # 🧩 Gemi Makineleri İşletme Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -38,6 +38,18 @@ On a ship, the engine room (ER) is the compartment where the machinery for marin
 
 The engine room is usually located near the bottom, at the rear or aft end of the vessel, and comprises few compartments. This design maximizes the cargo carrying capacity of the vessel and situates the prime mover close to the propeller, minimizing equipment cost and problems posed from long shaft lines. On some ships, the engine room may be situated mid-ship, such as on vessels built from 1900 to the 1960s, or forward and even high, such as on diesel-electric vessels.
 
+### 🔎 Equipment
+
+The engine room of a motor vessel typically contains several engines for different purposes. Main, or propulsion, engines are used to turn the ship's propeller and move the ship through the water. They typically burn diesel oil or heavy fuel oil, and may be able to switch between the two. There are many propulsion arrangements for motor vessels, some including multiple engines, propellers, and gearboxes.
+
+Smaller, but still large engines drive electrical generators that provide power for the ship's electrical systems. Large ships typically have three or more synchronized generators to ensure smooth operation. The combined output of a ship's generators is well above the actual power requirement to accommodate maintenance or the loss of one generator.
+
+### 🔎 Engine Control Room
+
+Modern merchant vessels have a special space inside the Engine Room called Engine Control Room (ECR). This is the place where all machinery could be remotely observed and controlled. There are situated also most of or at least main electricity breakers. ECR is connected with the Bridge through compulsory engine-room telegraph which provides visual indication of the orders and responses. Other means of communication are phone and emergency phone lines as well as LAN cables or fiber-optic cables depending on distance.
+
+Human presence is not required to be round the clock in the ER due to high level of automation and computerization. Unattended machinery spaces are common practice nowadays.
+
 **Maddenin ana başlıkları:** Equipment · Engine Control Room · Safety · History
 
 **Komşu kavramlar:**
@@ -70,6 +82,22 @@ Geminin elektriğini üreten sitemdir. Bağımsız makineler olabildiği gibi, g
 
 Kazan, gemide ihtiyaç duyulan ısıyı sağlamak üzere buhar üreten sistemdir. Üretilen buhar ısıtma amacı ile ısı değiştiricilerde, tank ısıtma devrelerinde, sıcak su ve klima sistemlerinde kullanılır. Yardımcı kazan olarak adlandırılır. Eğer kazan buhar türbinli bir gemide türbine buhar sağlıyorsa ana kazan olarak adlandırılır.
 
+### 🔎 Ana Makine
+
+Ana makine, geminin ilerlemesini sağlayan gücü üreten makinelerdir. Bu amaç dışındaki tüm sistemler yardımcı olarak tanımlanır.
+
+Geçmişte bir çarkı günümüzde ise pervane veya jetleri tahrik ederek itme sağlayan bu sistemler gemi tipine ve büyüklüğüne göre buhar makinesi, buhar türbini, içten yanmalı motor veya gaz türbini olabilmektedir.
+
+### 🔎 Yardımcı Makineler
+
+Ana makinenin işletilmesine yardımcı olan ve geminin ilerlemesi dışındaki işlevleri yerine getiren tüm sistemler yardımcı makineler veya sistemler olarak sınıflandırılır.
+
+Geminin elektriğini üreten sitemdir. Bağımsız makineler olabildiği gibi, geminin pervane şaftına iletilen gücü kullanan şaft jeneratörleri de sıklıkla kullanılmaktadır. Genellikle dizel motor ve alternatörden oluşan bir sistemdir.
+
+Kazan, gemide ihtiyaç duyulan ısıyı sağlamak üzere buhar üreten sistemdir. Üretilen buhar ısıtma amacı ile ısı değiştiricilerde, tank ısıtma devrelerinde, sıcak su ve klima sistemlerinde kullanılır. Yardımcı kazan olarak adlandırılır. Eğer kazan buhar türbinli bir gemide türbine buhar sağlıyorsa ana kazan olarak adlandırılır.
+
+Kompozit tipte olan kazanlar gemi seyir halindeyken ana makine egzoz gazlarını kullanarak buhar üretir. Seyir dışında ise yakıtın yakılması ile elde edilen ısı kullanılır.
+
 **Maddenin ana başlıkları:** Ana Makine · Yardımcı Makineler · Güverte Yardımcı Makineleri · Seyir ve Manevra Yardımcı Sistemleri
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Gemi_makineleri) · CC BY-SA 4.0 — Görsel: Nimbus227 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RR_Marine_Spey_RRHT_Derby.jpg)*
@@ -83,6 +111,14 @@ Kazan, gemide ihtiyaç duyulan ısıyı sağlamak üzere buhar üreten sistemdir
 Dizel motor, içten yanmalı bir motor tipidir. Daha özel bir tanımla, dizel motor oksijen içeren bir gazın (genellikle bu atmosferik havadır) sıkıştırılarak yüksek basınç ve sıcaklığa ulaşması ve silindir içine püskürtülen yakıtın bu sayede alev alması ve patlaması prensibi ile çalışan bir motordur. Bu yüzden benzinli motorlardan farklı olarak ateşleme için bujiye ve yakıt oksijen karışımını oluşturmak için karbüratöre ihtiyaç yoktur.
 
 1892'de Alman mühendis Rudolf Diesel tarafından bulunmuş ve daha sonra 23 Şubat 1893'te patenti alınmış bu süreç diesel çevrimi olarak bilinir. Motorun mucidi, geniş kömür yataklarına sahip olan Almanya'nın petrole bağımlılığını azaltmak için kömürle çalışan bir motor yapmayı hedeflemiştir. Ancak kömür tozunun yanmasından dolayı ortaya çıkan kül büyük sorunlar doğurmuş, daha sonraları ise motorda farklı yakıtların kullanılması tasarlanmıştır. Nitekim Rudolf Diesel, motorun sunumunu 1900'deki Dünya Fuarı'nda, yakıt olarak yer fıstığı yağı (Biodizel) kullanarak yapmıştır.
+
+### 🔎 Çalışma prensipleri
+
+Gaz sıkıştırıldığında, sıcaklığı yükselir; dizel motorda yakıt gazın bu özelliğinden dolayı kendiliğinden ateşlenir. Hava, dizel motorun silindiri içine çekilir ve bir piston tarafından, kıvılcım ateşlemeli (benzinli) motorlardakinden çok daha yüksek (25 katı bulabilir) bir oranda sıkıştırılır. Hava sıcaklığı 500-700 °C'a ulaşır. Piston hareketinin en tepe noktasında, dizel yakıt yüksek basınçla atomizer memeden geçerek yanma odasının içine püskürtülür, burada sıcak ve yüksek basınçlı hava ile karışır. Bu karışım hızla tutuşur ve yanar. Hızlı sıcaklık artışı ile yanma odası içindeki gaz genleşir, artan basınç, pistonu aşağı doğru hareket ettirir. Biyel (piston) kolu vasıtasıyla oluşan bu itme krank miline iletilip, krank milinden de dönme momenti elde edilir.
+
+### 🔎 Enjeksiyon tipleri
+
+Dizel motorlarda yakıt enjeksiyonu, direkt ve endirekt olarak iki tiptir. Endirekt enjeksiyonda yakıt, dizel motorda yanma odası dışında, ön oda olarak adlandırılan yere verilir. Yanma başladığında yanma odasının içine yayılır. Bu tipte motordaki aşırı gürültü ve titreşim düşürülür, fakat ısı kaybı artar ve motor verimi düşük olur. Direkt enjeksiyon ise modern dizel motorlarda kullanılır. Burada motordaki yanma odasına yakıt doğrudan püskürtülür.
 
 **Maddenin ana başlıkları:** Çalışma prensipleri · Enjeksiyon tipleri · Emisyon Kontrolü
 
@@ -120,4 +156,5 @@ Dizel motor, içten yanmalı bir motor tipidir. Daha özel bir tanımla, dizel m
 - [Lisansüstü ve Akademik Kariyer — Gemi Makineleri İşletme Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Gemi Makineleri İşletme Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

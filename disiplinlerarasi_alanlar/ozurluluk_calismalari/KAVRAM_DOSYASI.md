@@ -2,7 +2,7 @@
 
 # 🧩 Özürlülük Çalışmaları — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -41,6 +41,16 @@ flowchart LR
 Engelli, yaralanma ya da fiziksel veya zihinsel bir rahatsızlık nedeniyle bazı hareketleri, duyuları veya işlevleri kısıtlanan kişidir. Engeller doğuştan gelebilir veya sonradan geçirilen hastalıklar sonucu ortaya çıkabilir. Dünya Sağlık Örgütü'nün İşlevsellik, Yetiyitimi ve Sağlığın Uluslararası Sınıflandırması'na göre engelli olma hâli için yeti yitimi terimi kullanılır. Engelliler; vücudun duyusal, işlevsel, zihinsel ve ruhsal farklılıkları öne sürülerek; toplumsal veya yönetimsel tutum ve tercihler sonucu, yaşamın birçok alanında kısıtlama ve engellerle karşılaşabilirler. Birçok toplumlarda en yaygın ayrımcılık türlerinden biridir.
 
 Engellilik farklı topluluklarda farklı anlamlara gelebilecek tartışmalı bir mefhumdur. Bu kavram Medikal Model'e göre tıp gibi alanlar tarafından düzeltilme ya da iyileştirme gerekliliği görülen fiziksel ya da zihinsel nitelikler; ve Sosyal Model'e göre engellilere karşı önyargıılı tutumları olan (ableist) toplumun dayattığı kısıtlamalar anlamına gelir. Bireyin günlük hayatını idame ettirme kabiliyetine dair fikir veren Fizyolojik Fonksiyonel Kapasite (PFC) engel ile yaşamını sürdüren bireylerin etiketlenmeye maruz kalmamalarına yönelik önemli bir ölçüm mekanizmasıdır.
+
+### 🔎 Tanımlama
+
+Türkçe'de yeti yitimini tanımlamak için sakat, çürük, özürlü ve malul gibi çok çeşitli sözcükler kullanılır. Bunların bir kısmı engelli toplumu tarafından incitici bulunsa da zaman zaman resmî yayınlarda dahi yer alır. Örneğin askere elverişli olmama durumunu belirtmekte kullanılan çürük sözcüğüne çeşitli askerî belgelerde rastlanır. Türkiye'de özürlü ve sakat sözcüklerinin resmî kullanımı bir yasa ile iptal edilmiştir.
+
+1990 yılı Engelli Amerikalılar Yasası'nın amaçları doğrultusunda, ABD Eşit İstihdam Fırsatı Komisyonu düzenlemeleri bir koşullar listesi sağlar.
+
+### 🔎 Sosyal boyut
+
+Engellilerin en büyük problemlerinden biri, sosyal çevrenin bireye yaklaşma biçimidir. Hafif engelli durumda olanlar kendi özel ihtiyaçlarını (yemek, tuvalet vs.) karşılayabilirler. Ağır engelliler ise özel veya yaşamsal ihtiyaçlarını ancak bir başkasının yardımıyla karşılayabilirler.
 
 **Maddenin ana başlıkları:** Tanımlama · Sosyal boyut · Çeşitleri · Engelli statüsü sınıflandırması
 
@@ -95,6 +105,16 @@ Evrensel tasarım, fiziksel çabanın azaltılmasına odaklanır. Kullanım sır
 
 Mekanlar ve ürünler, farklı boyutlara ve uzamsal ihtiyaçlara uyum sağlayacak şekilde tasarlanmalıdır. Bu, geniş bir kullanıcı kitlesine hitap etmeyi amaçlar.
 
+### 🔎 Evrensel Tasarım İlkeleri
+
+Evrensel tasarımın başarılı bir şekilde gerçekleştirilebilmesi için belirlenmiş bir dizi prensip bulunmaktadır. Bu prensipler, farklı kullanıcı gruplarının ihtiyaçlarını karşılamayı ve kullanımı kolaylaştırmayı amaçlar.
+
+Evrensel tasarım, farklı kullanıcı ihtiyaçlarına uyum sağlayabilme yeteneği üzerine odaklanır. Mekanlar veya ürünler, farklı gereksinimlere sahip bireyler tarafından kullanılabilmelidir.
+
+Tasarım, bilgiye erişimi artırmak ve anlamayı kolaylaştırmak için tasarlanmalıdır. Engelli bireyler veya farklı dil konuşanlar için bilgiye erişimde yaşanan zorlukları en aza indirir.
+
+Tasarımın karmaşıklığı azaltılmalı ve kullanıcılar için anlaşılır olmalıdır. Karmaşıklık, kullanıcıların mekânları veya ürünleri daha etkili bir şekilde kullanmalarını engelleyebilir.
+
 **Maddenin ana başlıkları:** Evrensel Tasarım İlkeleri
 
 **Komşu kavramlar:**
@@ -122,6 +142,14 @@ yukarıdan aşağıya, sol yanda 1'den 3'e kadar (temsilî L harfi)
 sağ ve sol yandan birinci (temsilî C harfi)
 
 Braille sistemi aslında Charles Barbier'nin Napolyon'un talebi doğrultusunda, askerlerin gece karanlığında ışık olmaksızın anlaşmalarını sağlamak için geliştirildiği sisteme dayanır. Barbier'nin sistemi çok karışık ve öğrenilmesi zordu zira askeriye tarafından da reddedilmişti. 1821 yılında Charles Barbier, Paris Millî Enstitüsünün körler bölümünü ziyaret etti ve Louis Braille ile tanıştı. Braille, Barbier'nin en büyük eksiğinin, alfabesinin sahip olduğu temsilî harflerin insanın parmağını hareket ettirmedikçe anlaşılamaması olduğunu söyledi. Bu buluşta bir sembolden diğerine hızlıca geçilemiyordu. Kendisinin değişikliği, kör alfabesinde devrim yapan 6'lı nokta sistemiydi.
+
+### 🔎 Braille alfabesi
+
+Braille yazım sistemi, karakterleri dünyada ilk kez ikili şema ile gösteren yazı sistemidir. Ana dili Fransızca olan Braille'ın Fransızcadaki aksan harflerini göstermekte kullandığı gibi, Braille yazı sisteminde, Japonca ve Türkçe gibi diğer dillerdeki sesleri göstermek için de yeni semboller oluşturulur. ÖrneğinTürkçe için Ö, Ü, Ğ, Ç, Ş seslerini göstermek için de yeni semboller oluşturulur. Bunun haricinde kullananlarına sadece 64 mümkün seçenek sunan yazım sistemi, matematik ve müzik sembolleri içinde tasarlanan işaretleri kapsayabilir. Ayrıca, öğrenenlere daha hızlı okuma teknikleri de öğretilir.
+
+### 🔎 Türk Braille alfabesi
+
+Türk Braille alfabesi, Türkiye Türkçesinin yazımında kullanılan Braille alfabesidir. Bu Braille alfabesi, uluslararası kullanımı takip etmektedir. Ünlüler içinde /ö/, /ü/ sesleri, Fransız/Alman formuna, Ünsüzlerden /ç/, /ğ/, /ş/ ise İngilizce “ch, gh, sh” formlarına yakın bir forma sahiptir. Bunların dışında, /ı/ ünlüsü, "i”nin aşağı kaydırılması ile gösterilir.
 
 **Maddenin ana başlıkları:** Braille alfabesi · Harfler ve sayılar · Diğer imler · Türk Braille alfabesi · Latin alfabesinde olmayan harfler · Latin alfabesi kullanmayan diller · Braille'den önce · Braille Günü
 
@@ -162,4 +190,5 @@ Braille sistemi aslında Charles Barbier'nin Napolyon'un talebi doğrultusunda, 
 - [Lisansüstü ve Akademik Kariyer — Özürlülük Çalışmaları: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Özürlülük Çalışmaları: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

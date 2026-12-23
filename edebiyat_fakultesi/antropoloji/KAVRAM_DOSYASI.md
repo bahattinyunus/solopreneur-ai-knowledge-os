@@ -2,7 +2,7 @@
 
 # 🧩 Antropoloji — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -38,6 +38,28 @@ Antropoloji ya da insan bilimi, geçmiş ve günümüz topluluklarında yaşayan
 
 İki anlamda holistiktir (bütünsel ve inanılır), tüm zamanlarda yaşamış olan veya yaşayan tüm insanlara ilişkindir ve insanlığın tüm boyutlarını kapsar. Prensip olarak, tüm toplulukların tüm kurumlarıyla ilgilenir. Antropoloji özellikle kültürel görelilik, bağlamın derinlemesine incelenmesi ve kültürler-arası karşılaştırmalara verdiği önem ile diğer sosyal disiplinlerden ayrılır. Antropoloji yöntem bilimsel açıdan çok zengindir ve hem nitel metotları hem de nicel metotları kullanır. Antropoloji disiplinin tarihinde etnografiler önemli bir yer tutmuş ve bir anlamda odağı oluşturmuştur. Bununla birlikte özellikle 20. yüzyıl'da etnografik çalışmaların ve etnografik ilgi odaklarının farklı antropoloji alt dallarında farklı eğilimler gösterdiği görülebilir. Örneğin tıbbî antropoloji’de 20. yüzyılın ortalarında çalışma odaklarında küçük topluluklardan, modern Batı toplumlarına doğru bir kayış olmuştur.
 
+### 🔎 Tarihi ve kurumsal bağlam
+
+Eric Wolf antropolojiyi “beşerî (insanî) bilimlerin en bilimseli ve bilimlerin en insanîsi” olarak tanımlamıştır. Çağdaş antropologlar bazı ünlü düşünürleri önderleri olarak ileri sürmüşlerdir ve disiplinin çeşitli kaynakları ortaya atılmıştır; örneğin Claude Lévi-Strauss, Montaigne ve Rousseau’nun önemli etkenlerden olduğunu iddia etmiştir. Antropoloji, Avrupalıların sistematik bir şekilde insan davranışını incelemeye teşebbüs ettikleri Aydınlanma Çağı’nın bir sonucu ve uzantısı olarak da anlaşılabilir. Hukuk, tarih, filoloji ve sosyoloji gibi gelenekler bu bilimlerin modern görüşlerini daha yakın bir şekilde yansıtan hallere doğru evrim, antropolojinin de içinde yer aldığı sosyal bilimlerin gelişimi gerçekleşmiştir.
+
+İnsanın, yeryüzünün herhangi bir yerinde yaşayabilme özgürlüğüne sahip olması onun fizik yapısını, davranışını ve kültürünü köklü bir biçimde etkilemiştir.
+
+### 🔎 Alt dalları
+
+Aşağıda liste halinde antropoloji biliminin birlikte çalıştığı, zaman zaman içinde yer aldığı alanlar ve kendi alt alanları sıralanmıştır:
+
+Kültürel antropoloji (ayrıca Sosyal antropoloji)
+
+Sembolik antropoloji (veya semboller/simgeler antropolojisi)
+
+Lengüistik antropoloji (yani dilsel antropoloji)
+
+Senkronik lengüistik (eşzamanlı dilbilim veya eşsüremli dilbilim)
+
+Diyakronik lengüistik (artsüremli dilbilim)
+
+Tropoloji\*(müzik eşliğinde olan bilim dalı)
+
 **Maddenin ana başlıkları:** Tarihi ve kurumsal bağlam · Alt dalları
 
 **Komşu kavramlar:**
@@ -63,6 +85,10 @@ Adı, bulunuşunu kutlamak için, bulunduğu akşam verilen yemekte dinlenilen B
 Bu keşifler sonucunda bu buluş dünya çapında çok büyük bir üne sahip oldu. Daha sonraları ise Lucy'nin keşfediliş hikâyesi ve iskeletinin yeniden yapılandırılması Johanson tarafından yayımlandı. 2007'nin başında ise bir araya getirilmiş fosiller ve ilgili eserler 6 yıl boyunca Amerika Birleşik Devletleri'nin ayrı bölgelerinde tur yapılarak halka açık bir şekilde sergilendi; sergiye "Lucy's Legacy: The Hidden Treasures of Ethiopia" (Lucy'nin Mirası: Etiyopya'nın Gizli Hazineleri) ismi verildi. Bazı tartışmalar sonucunda kendine mahsus, özgün kalıntıların zarar görmemesi için müzeler fosillerin dökme kopyalarını sergilemiştir. 2013 yılında ise Lucy'nin kemikleri Etiyopya Addis Ababa'da bulunan Ulusal Etiyopya Müzesi Paleoantropoloji Laboratuvarları'na geri gönderilmiştir.
 
 2015 yılının Nisan ayında Amerikan Doğa Tarihi Müzesinden doğa bilimciler Gary Sawyer ve Mike Smith, New York Üniversitesinden Scott Williams'ın yardımı ile yaptıkları bir yeniden canlandırma çalışması sırasında omur kemiklerinden birinin bu fosile ait olmadığını fark etmişlerdir. Yapılan incelemede bu kemiğin bir babuna ait olduğu belirlenmiştir.
+
+### 🔎 Keşif
+
+Fransız jeolog ve paleoantropolojist Maurice Taieb 1970'te Etiyopya'nın Hararghe bölgesinde Afar Üçgeni içerisinde Hadar Formasyonu'nun bulunduğunu keşfetmiştir. Bu bölgenin; fosiller, kalıntılar, insan kökenli eserler için çok büyük bir potansiyele sahip olduğunu fark eder. Taieb, International Afar Research Expedition (IARE) adlı kuruluşa haber verdikten sonra öne çıkan üç tane bilim insanını bölgedeki kazıları yönetmesi için bu bölgeye davet eder. Bunlar: Amerikalı bir paleoantropolog ve Cleveland Doğa Tarihi Müzesi'nde küratör olan ve şu anda Arizona Eyalet Üniversitesi'nin bir parçası olan İnsan Kökenleri Enstitüsü'nü kuran Donald Johanson; önemli İngiliz paleoantropolojist Mary Leakey ve şu anda Fransa'nın en prestijli araştırma kuruluşlarından biri olan Collége de France'de çalışan Yves Coppens'dir.
 
 **Maddenin ana başlıkları:** Keşif
 
@@ -117,4 +143,5 @@ Mağara ressamlığı, yaklaşık 40.000 yıl önce çoğunlukla tarih öncesi k
 - [Lisansüstü ve Akademik Kariyer — Antropoloji: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Antropoloji: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

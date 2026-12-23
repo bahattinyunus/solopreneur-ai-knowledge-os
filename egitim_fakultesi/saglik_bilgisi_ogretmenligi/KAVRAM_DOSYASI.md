@@ -2,7 +2,7 @@
 
 # 🧩 Sağlık Bilgisi Öğretmenliği — Kavram Dosyası
 
-> Bu dosya bölümün 1 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 1 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -34,6 +34,26 @@ El yıkama ya da el hijyeni, sabun ile birlikte su veya başka bir sıvı kullan
 
 Sadece su kullanarak yapılan sembolik el yıkama, Bahailik, Hinduizm ve Yahudiliğin tevilah ve netilat yadayim kolları gibi birçok dinde ritüellerin bir parçasıdır. Bunlara benzer lavabo uygulamaları Hristiyanlıkta, İslamda (abdest) ve Şinto dininde (Misogi) de mevcuttur.
 
+### 🔎 Halk sağlığı
+
+El yıkamanın, sağlığa faydalarından bazıları aşağıdaki gibidir:
+
+Solunum yolu enfeksiyonlarının önlenmesinde rol oynar.
+
+Bebek ölümlerini engellemek için önlem almada rol oynar.
+
+Gelişmiş el yıkama uygulamalarının beş yaşının altındaki çocuklarda boy büyümesinde küçük iyileştirmelere neden olduğu gözlenmiştir.
+
+Gelişmekte olan ülkelerde, solunum yolu hastalıkları ve ishalli hastalıklar ile ilgili çocuk ölüm oranları sabunla el yıkama gibi basit davranış değişiklikleri ile azaltılabilir. El yıkama, basit bir eylem olmasına rağmen neredeyse %50 oranında bu hastalıklardan ölüm oranını azaltabilir.
+
+Evde, okulda ve toplu yerlerde sergilenen bu otonom davranış, dünya çapında, ishal ve akut solunum yolu enfeksiyonlarını engellemenin etkili ve en ucuz tek yoludur.
+
+### 🔎 Kullanılan maddeler
+
+Su ile beraber sabun veya deterjan ile el yıkamak deriden mikropların uzaklaşmasını kolaylaştırır. Sabun ve deterjanın ana etkisi, çözünmedeki engelleri azaltarak çözünürlüğü artırmaktır. Tek başına su verimli bir deri temizleyici değildir çünkü organik toprak parçaları, yağlar ve proteinler su içinde çözülmezler. Sadece suyla temizlik ancak suyun yeteri kadar tazyikli akmasıyla sağlanabilir. Ayrıca sabun ve deterjanlar zarflı virüslerin zarf yapısını bozarak bu virüsleri etkisiz hale getirebilmektedir.
+
+Katı sabun tekrar tekrar kullanılabildiği için üzerinde bakteri ve pislikleri tutabilmektedir. Kirli sabundan kişiler arası bakteri geçişi ile ilgili az sayıdaki çalışmalarda, bakterilerin köpük ile kayıp temizlendiği için bu şekilde geçişlerinin sanılandan daha az olduğu öne sürülmüştür.
+
 **Maddenin ana başlıkları:** Halk sağlığı · Kullanılan maddeler · Teknikler · Tıbbi el yıkama · Gelişmekte olan ülkeler · Toplum ve kültür
 
 **Komşu kavramlar:**
@@ -64,4 +84,5 @@ Sadece su kullanarak yapılan sembolik el yıkama, Bahailik, Hinduizm ve Yahudil
 - [Lisansüstü ve Akademik Kariyer — Sağlık Bilgisi Öğretmenliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Sağlık Bilgisi Öğretmenliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

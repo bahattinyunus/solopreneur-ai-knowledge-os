@@ -2,7 +2,7 @@
 
 # 🧩 Hukuk — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,16 @@ Hukuk ya da tüze birey, toplum ve devletin hareketlerini, birbirleriyle olan il
 Hukuk sistemindeki genel farklılık yasama organının hukuk yaptığı Kara Avrupası Hukuk Sistemi ve hâkim kararlarının hukuku oluşturduğu Ortak Hukuk Hukuk Sistemi çevresinde oluşur. Tarihte dinî hukuk, laiklik hususunun yerleşmesinde de dâhil olmak üzere önemli bir rol oynamıştır ve hâlâ bazı dinî ülkelerde uygulanmaya devam etmektedir. Şeri Hukuk dünyada en çok kullanılan dinî hukuktur ve İran, Suudi Arabistan gibi ülkelerde ana hukuk sistemi olarak uygulanır.
 
 Hukuk; felsefe, maliye, sosyoloji ve hukuk tarihi gibi derslerde kaynak olarak kullanılır. Ayrıca eşitlik, adalet, hak ve hakkaniyet konularında önemli tartışmaların başlangıcına kaynaklık eder.
+
+### 🔎 Etimoloji
+
+Hukuk kelimesi; Arapça "hak" (حق) kökünden gelir ve kelimenin çoğuludur. Türk Dil Kurumuna göre hukuk kelimesi, "Toplumu düzenleyen ve devletin yaptırım gücünü belirleyen yasaların bütünüdür". Bunun dışında hukukun "haklar" anlamı da vardır.
+
+Hukuk dönemden döneme değiştiği için hâlâ doyurucu bir tanım yapılamamıştır. Kant "Hukukçular hâlâ hukukun tanımını aramaktadırlar." der. Günümüzde en çok kabul edilen tanımı ise: "Belirli bir zamanda belirli bir toplumdaki ilişkileri düzenleyen ve uyulması devlet zoruna (müeyyide) bağlanmış kurallar bütünüdür."
+
+### 🔎 Tarihçe
+
+Hukukun başlangıcı medeniyetin oluşumuna yakın bir şekilde ortaya çıkmıştır. MÖ 3000'lerde oluşmuş Antik Mısır hukuku, medeni kanunlar içeren ve yüksek olasılıkla 12 levhaya bölünmüş kitaplardan oluşmuştur. Ma'at baz alınarak hazırlanmış olan, kültürel özelliklerle karakterize edilmiş, eşitlik ve bölünemezlik konulu retorik söylev şeklindedir. MÖ 22. yüzyıllara gelindiğinde Sümer İmparatoru Ur-Nammu tarihteki ilk yasayı, ahlak kuralları ile ilgili beyanlardan oluşan bir yasayı hazırlatmıştır. MÖ 1760 yıllarında Kral Hammurabi, Babil kanunlarını yasalaştırıp tabletlere işlettirmiştir ve halkın görmesi için krallığın çeşitli bölgelerine stel olarak yerleştirtmiştir. Bu kanunlar Hammurabi Kanunları olarak bilinir. Bu kanunların en bozulmamış kopyası 19. yüzyılda İngiliz Asurolojist tarafından bulunmuştur ve harf çevirisi yapılarak farklı dillere çevrilmiştir.
 
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · Hukuk kuralları ve özellikleri · Hukukun dayanağı · Hukukun unsurları · Hukukun işlevleri · Hukuk sistemleri · Uluslararası hukuk
 
@@ -88,6 +98,18 @@ Babil kralı Hammurabi'nin (h. 1728-1686 BCE) çeşitli meselelerde verdiği kar
 
 Arkeolog Jean Vincent Scheil'in 1901'de Susa, Elam'da bulduğu (bugünkü Huzistan, İran) ve Fransa'ya taşıdığı Hammurabi Kanunlarının yazılı olduğu stel, Louvre Müzesi'nde sergilenmektedir. Yaklaşık iki metrelik silindirik bir taşın üstüne çivi yazısı ile yazılmış olan yasalar tam 282 maddedir, ancak bu maddelerin 33'ü (madde 66-99) şu anda okunamayacak durumdadır.
 
+### 🔎 Bazı maddeler
+
+Marduk (Babil'in Tanrısı) halkı yönetmem ve ülkeye yardım getirmem için beni gönderdiğinde, ülkenin dilinde yasa ve adaleti tesis ettim ve halkın refahını artırdım. O zaman karar verdim:
+
+Bir adam başka bir adamı cinayetle suçlayarak suç duyurusunda bulunur, ancak bunu kanıtlayamazsa, suçlayıcı idam edilecektir.
+
+Bir adam başka birini kendisine büyü yapmakla suçlamışsa ama bunu kanıtlayamamışsa, sanık kutsal nehre gidecek, kutsal nehre dalacak ve eğer kutsal nehir onu yenerse, suçlanan kişi evini mülk edinecek. Kutsal nehir masumiyetini gösterir ve o kurtulursa, onu suçlayan idam edilecektir.
+
+Eğer bir adam bir davada yalancı şahitlik eder veya verdiği şahitliği ispat etmezse, bu dava yaşamla ilgiliyse, o adam öldürülecektir.
+
+Bir adam tahıl veya parayla ilgili yalancı şahitlik yaparsa, davaya konu olan cezayı kendisi üstlenir.
+
 **Maddenin ana başlıkları:** Bazı maddeler
 
 **Komşu kavramlar:**
@@ -115,6 +137,18 @@ Historically, judicial proceedings were frequently held in public spaces. In Anc
 In medieval Europe, courts similarly operated in a variety of locations, and judicial proceedings could be designated to be conducted outdoors, near trees, rocks, crosses, and other landmarks, or within churches, castles, palaces, and civic buildings, reflecting the strength of local institutions as well as practical considerations.
 
 Irish legal tradition is inherited from English tradition and so an Irish courtroom has a similar setup to the English/Welsh model. The judge (or judges, in the Supreme Court and Special Criminal Court or some High Court cases) sits on a raised platform at the top of the court and wears a white collar (also called tabs) and a black gown; they do not wear a wig and do not use a gavel. The Irish national arms, a Celtic harp, is on the wall behind the judge, where the royal arms would be in a British court. The court registrar sits in front of the judge and administers oaths and deals with paperwork. The solicitors are at the front of the registrar, and the jury (if it is a jury trial) sits in a box to one side. The accused sits at the other side with a prison officer.
+
+### 🔎 Ancient history
+
+Historically, judicial proceedings were frequently held in public spaces. In Ancient Rome, judicial proceedings took place in a variety of settings, and buildings exclusively reserved for use as courthouses did not develop.
+
+In medieval Europe, courts similarly operated in a variety of locations, and judicial proceedings could be designated to be conducted outdoors, near trees, rocks, crosses, and other landmarks, or within churches, castles, palaces, and civic buildings, reflecting the strength of local institutions as well as practical considerations.
+
+### 🔎 By country
+
+Irish legal tradition is inherited from English tradition and so an Irish courtroom has a similar setup to the English/Welsh model. The judge (or judges, in the Supreme Court and Special Criminal Court or some High Court cases) sits on a raised platform at the top of the court and wears a white collar (also called tabs) and a black gown; they do not wear a wig and do not use a gavel. The Irish national arms, a Celtic harp, is on the wall behind the judge, where the royal arms would be in a British court. The court registrar sits in front of the judge and administers oaths and deals with paperwork. The solicitors are at the front of the registrar, and the jury (if it is a jury trial) sits in a box to one side. The accused sits at the other side with a prison officer.
+
+A courtroom is traditionally entered through heavy double doors, "to suggest that this is not an ordinary public building".
 
 **Maddenin ana başlıkları:** Ancient history · By country
 
@@ -152,4 +186,5 @@ Irish legal tradition is inherited from English tradition and so an Irish courtr
 - [Lisansüstü ve Akademik Kariyer — Lisansüstü Hukuk Literatürü, Karşılaştırmalı Hukuk ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Hukukta Mesleki Lisanslama, Uluslararası Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Sivil Havacılık Kabin Hizmetleri — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,16 @@ Birleşik Krallık'ın Imperial Airways'ı 1920 lerde erkek hostese sahipti. Ame
 
 İlerleyen yıllarda hosteslik mesleği daha da geliştirilerek, yolculara daha iyi hizmet verilmesi amaçlanmıştır.
 
+### 🔎 Tarih
+
+Yolcu gemilerinde ve yolcu trenlerinde de hava hostesleri gibi hostesler bulunmaktadır. Fakat hava hostesleri yolculuğun kısa olması gibi sebelerden dolayı yolcularla daha yakın ilişkidedirler. Ayrıca uçuş hostesliği işi diğer taşımacılık formundaki kadrolardan daha fazla olarak güvenlik konusunu düşünüp taşınmaktadır. Hava hostesleri uçağın kabin kadrosundaki görevlileri içerir ve kokpitteki pilot ve uçuş mühendisinden ayrıdırlar.
+
+Birleşik Krallık'ın Imperial Airways'ı 1920 lerde erkek hostese sahipti. Amerika Birleşik Devletleri'nde, Stout Airways 1926 yılında hostes çalıştıran ilk havayoluydu. Faaliyetlerini Ford Trimotor uçakları ile Detroit, Michigan arasında sürdürüyordu. Western Airlines (1928) ve Pan American World Airways (Pan Am) (1929) yiyecek servisi yapmak için ilk hostesi istihdam etmişlerdi.
+
+### 🔎 Üniformalar
+
+İlk hostes Üniforma'sı dayanıklı, pratik ve yolculara güven verecek şekilde dizayn edildi. United Airlines'ın ilk hostesleri yeşil bere, yeşil atkı ve yeşil ayakkabı giyiyordu. Diğer havayolları Eastern Air Lines gibi hosteslerine benzer dizaynda üniforma giydiriyordu.
+
 **Maddenin ana başlıkları:** Tarih · Üniformalar · 11 Eylül, 2001
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hostes) · CC BY-SA 4.0 — Görsel: Austrian Airlines · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Austrian_Crew_-_8961564592.jpg)*
@@ -87,6 +97,16 @@ Yolcu uçakları 20. yüzyılın başlarından bu yana genişleyen büyük bir s
 
 Kıtalar arası yolcu uçakları 20 yüzyılın başında deniz uçakları ile sürdürüldü. 1930'larda Lufthansa şirketi 12 motorlu dünyanın en büyük deniz yolcu uçağını hizmete soktu.
 
+### 🔎 Tarihçe
+
+Yolcu uçakları 20. yüzyılın başlarından bu yana genişleyen büyük bir sektör olan ticari havacılık sektöründe önemli rol oynar. İlk yolcu uçakları günümüzdeki modern yolcu uçaklarından çok farklıydı. Düzenli tarifeli ilk hava yolcu taşımacılığı 1912'de Graf Von Zeppelin'in "Delag" adlı hava gemisiyle başlamıştı. Bu hava gemisi ilk yolcu uçağı sayılabilirdi. Bu alandaki asıl etkinlikler I. Dünya Savaşı'ndan sonra başlatıldı. 1919'da Zeplinler yine düzenli seferlere başladı. Ama 1936'da hidrojen gazıyla havalanan 'Hindenburg' adlı hava gemisinin yanması hava taşımacılığında zeplinlerin yerini uçakların almasını hızlandırdı.
+
+1933-1934 arasında, aerodinamik profilli gövdesi tümüyle metalden yapılmış hızlı ve rahat "Boeing 247 D"ler "Douglas DC-2"ler ve "DC-3"ler, "Lockheed 10"lar hizmete girdi.
+
+### 🔎 Modern yolcu uçakları
+
+21 yüzyılda yolcu uçaklarında yolcu kapasitesini artırmaya yönelik geniş gövde şeklinde tasarlanmaktadır. Buna en güzel örnek "Airbus A380". "Airbus A380" 853 yolcu kapasiteli "Rolls-Royce Trent 900" gibi çok geliştirmiş motora sahip ve her türlü modern teknoloji donatılmış uçaklardır. Aynı prensibi Rus yapımı yolcu uçakları izlemektedir.
+
 **Maddenin ana başlıkları:** Tarihçe · Modern yolcu uçakları · Aktif üreticiler
 
 **Komşu kavramlar:**
@@ -108,6 +128,16 @@ Kıtalar arası yolcu uçakları 20 yüzyılın başında deniz uçakları ile s
 An evacuation slide is an inflatable slide used to evacuate an aircraft quickly. An escape slide is required on all commercial aircraft where the door sill height is such that, in the event of an evacuation, passengers would be unable to step down from the door uninjured (Federal Aviation Administration requires slides on all aircraft doors where the floor is 6 feet (1.8 m) or more above the ground).
 
 Escape slides are packed and held within the door structure inside the slide bustle, a protruding part of the inside of an aircraft door that varies with aircraft size, door size and door location. In many modern planes, to reduce evacuation time, evacuation slides deploy automatically when a door is opened in an "armed" condition. Modern planes often indicate an armed condition with an indicator light.
+
+### 🔎 Regulations
+
+Federal Aviation Administration and EASA regulations require an approved method of escape on all aircraft exits where the floor is 6 feet (1.8 m) or more above the ground). There are also design requirements for passengers to be able to evacuate within certain time limits; typically 90 seconds for large aircraft. An evacuation slide is an inflatable slide that both allows people to descend safely from the exit and has a sufficiently high use rate to meet the evacuation timings. Escape slides are the reference means of compliance with the regulation although some cargo aircraft use different methods.
+
+### 🔎 History
+
+The first aircraft evacuation slide was developed and produced by Air Cruisers, founded by James F. Boyle, inventor of the World War II life vest, the "Mae West". The patent for the inflatable escape chute assembly was submitted by Boyle in 1954 and the designs was patented in 1956 under patent number 2,765,131. Today Air Cruisers is part of Zodiac Aerospace and ultimately owned by Safran, who is the world's largest provider of evacuation slides. Prior to inflatables, some passenger aircraft utilized canvas-type slides which required the crew to undertake an extensive rigging procedure. Canvas type slides are still found on some out of production Russian aircraft.
+
+In 1965 the idea was further developed by combining the inflatable slide with an integrated raft. Previously, life rafts were carried separately in the cabin and deployed manually by the crew after a water landing.
 
 **Maddenin ana başlıkları:** Regulations · History · Types · Main door exits · Over-wing / window exits · Operation · Inadvertent deployment · Inflation systems
 
@@ -145,4 +175,5 @@ Escape slides are packed and held within the door structure inside the slide bus
 - [Araştırma ve Bitirme — Sivil Havacılık Kabin Hizmetleri: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
 - [Lisansüstü ve Akademik Kariyer — Sivil Havacılık Kabin Hizmetleri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Sivil Havacılık Kabin Hizmetleri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

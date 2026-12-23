@@ -2,7 +2,7 @@
 
 # 🧩 Endüstriyel Tasarım — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,22 @@ Türk Patent ve Marka Kurumu tarafından “Bir ürünün tümünün veya bir pa
 
 Sezgisel yaratıcılığı veya hesaplanmış bilimsel karar almayı vurgulayabilir ve çoğu zaman her ikisinin bir karışımını vurgular. Malzemeler, üretim süreçleri, iş stratejisi ve hakim sosyal, ticari veya estetik tutumlar gibi çok çeşitli faktörlerden etkilenebilir. Uygulamalı sanat olarak endüstriyel tasarım, çoğunlukla estetik ve kullanıcı odaklı hususların birleşimine odaklanır ancak aynı zamanda biçim, işlev, fiziksel ergonomi, pazarlama, marka geliştirme, sürdürülebilirlik ve satış sorunlarına da sıklıkla çözümler sunar.
 
+### 🔎 Eğitim
+
+Ürün tasarımı ve endüstriyel tasarım, kullanıcı arayüzü tasarımı, enformasyon tasarımı ve etkileşim tasarımı alanlarında örtüşür.
+
+Saf sanat kolejleri ve tasarım okullarından (ürün tasarımı), karma mühendislik ve tasarım programlarına, sergi tasarımı ve iç tasarım gibi ilgili disiplinlere,
+
+estetik tasarımı neredeyse tamamen kullanım ve ergonomi ilgilerine tabi tutan okullara, sözde işlevselci okullara kadar çeşitli endüstriyel tasarım okulları bu yönlerden birinde uzmanlaşmıştır. Endüstriyel tasarım ve mühendislik tasarımı arasındaki belirli işlevsel örtüşme alanları dışında, ilki uygulamalı sanat olarak kabul edilirken, ikincisi uygulamalı bilimdir.
+
+### 🔎 Endüstriyel tasarım örnekleri
+
+Birçok endüstriyel tasarımcı, kültür ve günlük yaşam üzerinde o kadar önemli etki yapmıştır ki, çalışmaları sosyal bilim tarihçileri tarafından belgelenir. Mimar olarak tanınan Alvar Aalto, sandalye, tabure, lamba, çay arabası ve vazo gibi pek çok sayıda ev eşyası da tasarladı.
+
+Raymond Loewy, Royal Dutch Shell kurumsal logosun, orijinal BP logosu (2000 yılına kadar kullanımda), PRR S1 buharlı lokomotif, Studebaker Starlight (sonraki mermi burnu dahil), ayrıca Schick elektrikli tıraş makineleri, Electrolux buzdolapları, kısa dalga radyolar, Le Creuset Fransız fırınları ve diğer birçok öğenin yanı sıra modern bir mobilya serisinin tasarım sorumlusu olan üretken Amerikalı bir tasarımcıydı.
+
+Kariyerinin çoğunu American Motors Corporation ile geçiren Richard Teague, aynı sac parçaları kullanan çok çeşitli farklı araçlar yapmak için değiştirilebilir gövde panelleri kullanma fikrini ortaya attı.
+
 **Maddenin ana başlıkları:** Endüstriyel tasarımın gelişimi · The Arts &amp; Crafts Hareketi: El Yapımı Sanatçılık · Art Nouveau: Yeni Sanat · De Stijl &amp; The Modern Hareketi: Tasarımda 19. yüzyıl etkileri · Bauhaus: Açıklık ve şeffaflık · Art Deco: Şık ama ucuz · 1960'lar ve pop · Postmodernizm: “Yaratıcı kargaşa”
 
 **Komşu kavramlar:**
@@ -80,6 +96,22 @@ Bauhausta öznel yaklaşım benimsenmişti. Okula gelen öğrencilerin öğretme
 
 Bauhaus Sanat ve Tasarım Okulu mimar Walter Gropius tarafından kurulmuş olan 1919 - 1933 yıllarında Almanya'da var olan bir tasarım, mimarlık ve uygulamalı sanatlar okulu.
 
+### 🔎 Tanım
+
+Bauhaus mimaride olduğu kadar endüstriyel tasarım ve şehir planlama gibi konularda yenilikler getirmiş, yeni bir mimari akım yaratarak, sanatın tüm dallarını etkilemiştir.
+
+Bauhaus'un kuruluşundaki ilk hedef kombine bir mimarlık okulu, zanaat okulu ve güzel sanatlar akademisi yaratmaktı. Savaş sonrası Gropius'a göre yeni bir mimari stil başlamalıydı. Daha fonksiyonel, ucuz ve kalıcı ürünlerin üretildiği bir stil. Böylece Gropius sanat ve zanaatı birleştirerek, fonksiyonel ve sanatsal ürünler yaratmak istiyordu.
+
+Bauhaus'a göre mimarlık, ressamlık, heykeltıraşlık ve zanaatkârlık iç içe olmalıydı. Walter Gropius; sanatçıyı, zanaatkarın yücesi olarak görürdü.
+
+Makina Bauhausçular tarafından pozitif bir eleman olarak değerlendiriliyordu. Bu sebeple endüstri ürünleri tasarımına da önem veriyorlardı.
+
+### 🔎 Sanat ve Tasarım Okulu
+
+Bauhaus Sanat ve Tasarım Okulu mimar Walter Gropius tarafından kurulmuş olan 1919 - 1933 yıllarında Almanya'da var olan bir tasarım, mimarlık ve uygulamalı sanatlar okulu. Kuruluşundan 1925'e kadar Weimar'da, 1932'ye kadar Dessau'da ve son aylarında Berlin'de eğitim hayatına devam etmiştir.
+
+Bauhaus, öğrencileri eşit derecede sanat ve teknik olarak uzman işçilik konusunda eğiterek ikisi arasındaki ayrılığı sona erdirmeye çalışmıştır. Bauhaus'un en temelinde sanatsal ve uygulamalı öğretim yatıyordu. Her öğrenci kendi seçtiği çalışma atölyesine katılıp bitirdikten sonra, mecburi hazırlık kursunu tamamlamak zorundaydı. Böylelikle temel zanaat bilgisi, tasarım parametreleri ve uygulama bir araya getirilmişti.
+
 **Maddenin ana başlıkları:** Tanım · Sanat ve Tasarım Okulu · Mimarlık · Sanat · Atölyeler
 
 **Komşu kavramlar:**
@@ -104,6 +136,20 @@ Dieter Rams, çalışmalarına 1947'de, bugün RheinMain Uygulamalı Bilimler Ü
 
 Dieter Rams, bir marangoz olan büyükbabasının varlığından fazlasıyla etkilendi. Rams bir seferinde tasarım yaklaşımını "Az, ama iyi" anlamında gelen "Weniger, aber besser" ifadesiyle açıkladı. Rams ve ekibi, ünlü SK-4 plak çalar ve 35 mm film slayt projektörlerinin yüksek kaliteli 'D' serisi (D45, D46) dahil olmak üzere Braun için birçok unutulmaz ürün tasarladı. Ayrıca 1960'larda, 606 Çok Amaçlı Raf Sistemi ve 620 Sandalye Programı da dahil olmak üzere Vitsœ için bir mobilya koleksiyonu tasarımlarıyla da bilinir.
 
+### 🔎 Yaşam ve kariyer
+
+Dieter Rams, çalışmalarına 1947'de, bugün RheinMain Uygulamalı Bilimler Üniversitesi'nin bir parçası olan, Wiesbaden Sanat Okulu'nda mimari ve iç dekorasyon alanlarında başladı. Bir yıl sonra, 1948'de, pratik deneyim kazanmak ve marangozluk stajını bitirmek için eğitimine ara verdi. 1948'de Wiesbaden Sanat Okulu'na döndü ve 1953'te mimarlık bölümünden onur derecesi ile mezun oldu, daha sonra Frankfurt merkezli mimar Otto Apel için çalışmaya başladı. 1955'te Braun'a mimar ve iç mimar olarak alındı. 1961'de, 1995 yılına kadar sürdürdüğü, Braun'un baş tasarımcılığı görevine geldi.
+
+Dieter Rams, bir marangoz olan büyükbabasının varlığından fazlasıyla etkilendi. Rams bir seferinde tasarım yaklaşımını "Az, ama iyi" anlamında gelen "Weniger, aber besser" ifadesiyle açıkladı.
+
+### 🔎 "İyi tasarım" ilkeleri
+
+Rams, 1970'lerde sürdürülebilir kalkınma ve planlı eskime'nin bir suç olması fikrini ortaya attı. Böylece, kendisine "Tasarımım iyi tasarım mı?" sorusunu sordu. Oluşturduğu cevap ünlü on ilkesinin temelini oluşturdu. Ona göre, "iyi tasarım":
+
+yenilikçidir - İlerleme olanakları hiçbir şekilde tükenmiş değildir. Teknolojik gelişme her zaman özgün tasarımlar için yeni fırsatlar oluşturmaktadır. Ancak yaratıcı tasarım her zaman gelişen teknolojiyle birlikte gelişir ve asla kendi başına bir sonuç olamaz.
+
+bir ürünü faydalı kılar - Bir ürün, kullanılmak üzere satın alınır. Sadece işlevsel değil, aynı zamanda psikolojik ve estetik kriterleri de karşılamak zorundadır. İyi tasarım, bir ürünün yararlılığına vurgu yaparken, bundan uzaklaştıracak herhangi bir şeyi görmezden gelir.
+
 **Maddenin ana başlıkları:** Yaşam ve kariyer · "İyi tasarım" ilkeleri · Ödüller ve başarılar · Miras · Eser Galerisi
 
 **Komşu kavramlar:**
@@ -127,6 +173,12 @@ Günümüzde normal sandalye genellikle dört sandalye ayağından, koltuktan ve
 Sandalye bacakları, koltuk ve sırt kısmı düşük fakat aynı zamanda yüksek kalitede olabilir. Yüksek kaliteli bir sandalye bir ömür boyu kullanılabilirken, daha düşük kalitede tamamen benzer bir görünümlü sandalyede bir yıl sonra kırık bir döşeme veya kırık bir sandalye ayağı olabilir. Ayrıca, çok keskin kenarlı sandalye ayaklarına sahip sandalyeler, üzerinde durdukları halıyı tahrip edebilir.
 
 Sonuç olarak, doğru sandalyeyi seçmek, özellikle fazla kilolu insanlar ve engelli insanlar için zor bir iştir. Sandalyelerin genellikle bebek sandalyesi ve ısmarlama ürünler dışında tüm ağırlık sınıfları için tasarlanmadığı unutulmamalıdır.
+
+### 🔎 Yapı ve fonksiyon
+
+Günümüzde normal sandalye genellikle dört sandalye ayağından, koltuktan ve koltuk sırtlığından oluşur. Ancak, önemli olan sadece onların işlevi değil aynı zamanda onların kalitesidir. Önemli olan, sandalye ayaklarının montajı, malzeme, sandalye yayları ve dayanıklılık ile ilgili döşemelerdir.
+
+Sandalye bacakları, koltuk ve sırt kısmı düşük fakat aynı zamanda yüksek kalitede olabilir. Yüksek kaliteli bir sandalye bir ömür boyu kullanılabilirken, daha düşük kalitede tamamen benzer bir görünümlü sandalyede bir yıl sonra kırık bir döşeme veya kırık bir sandalye ayağı olabilir. Ayrıca, çok keskin kenarlı sandalye ayaklarına sahip sandalyeler, üzerinde durdukları halıyı tahrip edebilir.
 
 **Maddenin ana başlıkları:** Yapı ve fonksiyon · Sandalye çeşitleri
 
@@ -165,4 +217,5 @@ Sonuç olarak, doğru sandalyeyi seçmek, özellikle fazla kilolu insanlar ve en
 - [Lisansüstü ve Akademik Kariyer — Endüstriyel Tasarım: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Endüstriyel Tasarım: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

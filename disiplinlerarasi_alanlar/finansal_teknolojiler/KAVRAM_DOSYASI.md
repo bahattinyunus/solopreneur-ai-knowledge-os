@@ -2,7 +2,7 @@
 
 # 🧩 Finansal Teknolojiler (FinTech) — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -65,6 +65,28 @@ Mobil ödeme (Mobil para, mobil para transferi ve mobil cüzdan olarak da bilini
 Mobil ödeme dünyada farklı şekillerde benimseniyor. 2008'de, mobil ödemelerin her türü için birleşik pazarın, 2013 yılına kadar dünya genelinde 600 milyar dolardan fazla idi. Yakın alan iletişimi (NFC) ve temassız kartlarla para transferlerini kullanan temassız ödemeler hariç, mal ve hizmetlere yönelik mobil ödeme pazarı 2013 yılına kadar 300 milyar doları aştı. Mobil para hizmetlerine yapılan yatırımın önümüzdeki iki yıl boyunca dünya genelinde % 22,2 oranında artması bekleniyor. Asya ve Afrika, teknolojik yeniliklerle mobil para birimi için belirgin bir büyüme gösterecek ve 2018 yılına kadar öne çıkan eğilimler olarak ortaya çıkan birlikte çalışabilirlik üzerinde yoğunlaşacak. Birçok büyük şirketler mobil yazılımlar tanıtmış, şu anda PayPal, Android Pay, Apple Pay, Apple Wallet, Google Wallet, Microsoft Pay gibi yazılımlar yaygın kullanılır.
 
 Mobil Ödemeler, Avrupa Ödemeler Konseyi (EPC) 'ya göre yeni büyüme fırsatları elde etmek için PSP'ler ve diğer piyasa katılımcıları için önemli bir araç haline geliyor.
+
+### 🔎 Modeller
+
+Mobil ödemeler için beş temel model bulunmaktadır:
+
+Taşıyıcı faturalandırma (Premium SMS veya doğrudan operatör faturalandırması)
+
+Gerçek zamanlı olarak neredeyse gerçek zamanlı olarak alıcılar arasındaki banka hesapları arasında doğrudan transferler (banka liderliğindeki model, hem banka içi hem de bankalar arası banka havaleleri ödemeleri ve mobil operatör agnostik)
+
+### 🔎 Cep cüzdanları
+
+PayPal, Amazon Pay, Apple Pay, Apple Wallet, Microsoft Cüzdan ve Google Wallet gibi çevrimiçi cüzdanları var.
+
+Kullanıcı kaydeder, telefon numaralarını girer ve sağlayıcı kendisine bir PIN ile bir SMS gönderir.
+
+Kullanıcı, alınan PIN'i girerek numarayı doğruluyor.
+
+Kullanıcı kredi kartı bilgilerini veya gerekirse başka bir ödeme yöntemini girer (hesap zaten eklenmişse gerekmez) ve ödemeyi onaylar.
+
+Kullanıcı kimlik doğrulaması yapmak için PIN'ini girer ve ödemeyi onaylar
+
+Bir PIN istemek, ödemeler için başarı oranını (dönüşüm) düşürdüğü bilinmektedir. Bu sistemler direkt olarak entegre edilebilir veya birleşik bir mobil web ödeme platformu aracılığıyla operatör ve kredi kartı ödemeleri ile birleştirilebilir.
 
 **Maddenin ana başlıkları:** Modeller · Cep cüzdanları · Kredi kartı · Taşıyıcı fatura
 
@@ -143,4 +165,5 @@ Dijital bankacılık, telefon bankacılığı ve çevrimiçi bankacılığ'ın d
 - [Lisansüstü ve Akademik Kariyer — Finansal Teknolojiler (FinTech): Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Finansal Teknolojiler (FinTech): Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

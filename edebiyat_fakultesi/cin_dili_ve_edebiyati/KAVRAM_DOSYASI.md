@@ -2,7 +2,7 @@
 
 # 🧩 Çin Dili ve Edebiyatı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -90,6 +90,14 @@ Roman Tang Hanedanlığı zamanında Budist rahibi Xuánzàng'ın Hindistan'a do
 
 Bazı bilim insanları kitabın döneminde dejenere Çin devletini hicvettiğini öne sürmüşlerdir. Eser, Çin folk dini, Çin mitolojisi ve değer sistemlerinden yoğun bir arka plana sahiptir ki Çin panteonunun Daoist ve Budist kökenli ilahları bugün hâlâ Çin folk dininin bir yansımasını sunmaktadırlar.
 
+### 🔎 Ana karakterler
+
+Tripitaka veya Xuánzàng - Tang Hanedanlığı dönemi Budist rahibi. Bazı Budist dinî metinlerini Çin'e getirmek için Hindistan'a doğru bir hac yolculuğuna çıkar.
+
+Maymun Kral (Maymunların İmparatoru) veya Sūn Wùkōng - Efsanevi kökene sahip bir maymun. Maymun klanının kralı olduktan sonra çeşitli serüvenler sonucu cennete kadar yükselir fakat burada birçok soruna yol açar. Bunun üzerine cezalandırılır. Xuánzàng hac yolculuğu sırasında ona rastlayıp da onu müridi olarak kabul edince kurtarılır.
+
+Domuz veya Zhū Bājiè ("Sekiz Yasağın Domuzu") - Eskiden bâki olan fakat yaptığı bir hata sonucu ölümsüzlüğü alınarak cezalandıran figür. Bununla birlikte bir ölümlü olarak tekrar doğuşu sırasında insan yerine, oluşan bir hata sonucu, yarı insan yarı domuz olarak doğar.
+
 **Maddenin ana başlıkları:** Ana karakterler · Kaynakça ve notlar
 
 **Komşu kavramlar:**
@@ -150,4 +158,5 @@ Bunun dışında Çin edebiyatı, başta Kore, Japonya ve Vietnam olmak üzere �
 - [Lisansüstü ve Akademik Kariyer — Çin Dili ve Edebiyatı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Çin Dili ve Edebiyatı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

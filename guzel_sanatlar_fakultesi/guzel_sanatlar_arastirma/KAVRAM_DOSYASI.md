@@ -2,7 +2,7 @@
 
 # 🧩 Güzel Sanatlar Araştırma — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,16 @@ Bu terim ilk defa Fransızcada "beaux arts" olarak 18. yüzyılda doğmuştur. G
 
 Günümüzde güzel sanatlar daha çok, klasik veya akademik sanatla bağlantılı olan geleneksel görsel sanatlar anlamına gelir. Türkiye'de geçmişte bir dönem güzel sanatlar için Arapça "fen"in çoğulu "funun-u nefise", daha sonra "sanayi-i nefise" kullanılmıştır.
 
+### 🔎 Sınıflandırma
+
+Geleneksel veya diğer bir deyişle klasik sınıflandırmaya göre güzel sanatlar, sanatı icra ederken kullanılan malzemeye göre yapılan sınıflandırmadır. Bu bağlamda üç farklı sanat grubu oluşturulabilir;
+
+Çeşitli malzemeler kullanmak suretiyle maddeye biçim verilen sanatlar kabaca görsel sanatlar başlığı altında toplanmaktadır. Şekil verilebilen (plastik niteliğe sahip) boya, kil, alçı taşı gibi malzemelerle yapılan bu sanatlara plastik sanatlar da denmektedir. Bu tarz sanatlar yoğun olarak göze hitap etmektedir.
+
+Sese ve sözlere biçim verilerek yapılan sanatlara işitsel veya fonetik sanatlar denmektedir. Bu sanatlar ağırlıkla kulağa ve işitmeye yöneliktir.
+
+Dramatik veya karma sanatlar olarak da adlandırılan ritmik sanatlar hareketlere, jest ve mimiklere yön vermek suretiyle hem göze hem de kulağa hitap eden sanatlardır.
+
 **Maddenin ana başlıkları:** Sınıflandırma
 
 **Komşu kavramlar:**
@@ -67,6 +77,12 @@ Günümüzde güzel sanatlar daha çok, klasik veya akademik sanatla bağlantıl
 Sanat müzesi veya sanat galerisi, başta görsel sanatlar olmak üzere, her türlü sanat sergisinin gerçekleştirildiği binaya veya mekâna verilen isimdir.
 
 Sanat müzeleri kamu kuruluşları olabildikleri gibi özel kuruluşlar veya vakıflar da olabilirler. Ancak bir yapının müze olabilmesi için ilk şart sabit bir koleksiyona sahip olmasıdır. Bu mekanlarda en çok sergilenen sanat eserlerinin başında resim gelmektedir. Ayrıca heykel, süsleme sanatı, mobilya, tekstil, kostüm, çizim, pastel boya, suluboya, kolaj, basılı yayınlar, sanat kitapları, fotoğraf, yerleştirme sanatı gibi sanat dallarında da eserler sanat müzelerinde ve sanat galerilerinde sıklıkla sergilenirler. Bu mekanlar bazen performans sanatı, konser gibi etkinlikler için de kullanılırlar.
+
+### 🔎 Terminoloji
+
+Sanatın sergilenmesine özel kuruma “sanat müzesi” veya “sanat galerisi” denir ve bu iki kelime birbirinin yerine kullanılabilir. Bu, bazılarına galeri (örneğin National Gallery ve Neue Nationalgalerie) ve bazılarına müze denilen (Metropolitan Museum of Art, Modern Sanat Müzesi ve Japonya'nın Ulusal Batı Sanatları Müzesi) gibi dünyadaki kurumların isimlerine yansır.
+
+'Sanat galerisi' ifadesi, satılık sanat eseri sergileyen işletmeler için de kullanılabilir, ancak bunlar sanat müzesi değildir.
 
 **Maddenin ana başlıkları:** Terminoloji
 
@@ -98,6 +114,14 @@ Artists have often had an uneasy relationship with their critics. Artists usuall
 
 There are many different variables that determine judgment of art such as aesthetics, cognition or perception. Art is a human instinct with a diverse range of form and expression. Art can stand alone with an instantaneous judgment, or be viewed with a deeper knowledge.
 
+### 🔎 Definition
+
+Art criticism has many and often numerous subjective viewpoints which are nearly as varied as there are people practising it. It is difficult to come by a more stable definition than the activity being related to the discussion and interpretation of art and its value. Depending on who is writing on the subject, "art criticism" itself may be obviated as a direct goal or it may include art history within its framework. Regardless of definitional problems, art criticism can refer to the history of the craft in its essays and art history itself may use critical methods implicitly. According to art historian R. Siva Kumar, "The borders between art history and art criticism... are no more as firmly drawn as they once used to be. It perhaps began with art historians taking interest in modern art."
+
+### 🔎 Methodology
+
+Art criticism includes a descriptive aspect, where the work of art is sufficiently translated into words so as to allow a case to be made. The evaluation of a work of art that follows the description (or is interspersed with it) depends as much on the artist's output as on the experience of the critic. There is in an activity with such a marked subjective component a variety of ways in which it can be pursued. As extremes in a possible spectrum, while some favour simply remarking on the immediate impressions caused by an artistic object, others prefer a more systematic approach calling on technical knowledge, favoured aesthetic theory and the known sociocultural context the artist is immersed in to discern their intent.
+
 **Maddenin ana başlıkları:** Definition · Methodology · History · Today
 
 **Komşu kavramlar:**
@@ -123,6 +147,20 @@ Prado Müzesi 1981'de Nedimeler üzerinde pigment analizi de dahil olmak üzere 
 Resmin sanat dünyasında bu derece etki yaratmasının en önemli sebepleri, resmin tüm kurallarının uygulanmış olması, diğer taraftan da geri plandaki aynaya yansıyan görüntü ile bir derinlik ve üç boyutlu bir yanılsama duygusu yaratmasıdır. Bu açıdan bakıldığında resmedildiği zamana göre oldukça ilerici bir bakışla tasarlanmıştır. Michel Foucault bu hususa Kelimeler ve Şeyler kitabında şöyle değinir: Ayna, aynı anda hem tabloda temsil edilen mekânı hem de onun temsil biçiminin bir parçasını kesip alan görülebilirlik içindeki yer değiştirmeyi sağlamaktadır; tablodan bakıldığında, zorunlu olarak iki kere görünmez olanı, tablonun ortasında göstermektedir. Garip bir açıklama biçimi, ama tersine çevrildiğinde, yaşlı Pachero'nun Sevilla'da çalışan öğrencisine verdiği öğüt açığa çıkmaktadır: "Görüntü çerçeveden çıkmalıdır."
 
 Silüetleri aynaya yansıyan iki kişi, dönemin İspanya Kralı IV. Felipe ve eşi Mariana'dır. Kral ve eşi portreleri yapılırken poz veriyorlar. Eserin en önemli odak noktalarından biri de bu yansımadır.
+
+### 🔎 İçeriği
+
+Prado Müzesi 1981'de Nedimeler üzerinde pigment analizi de dahil olmak üzere ayrıntılı bir teknik inceleme yaptı. İnceleme sonucunda Velazquez'ın bu resim için beyaz kurşun, azurit, vermilyon ve okra kullandığı ortaya çıkmıştır.
+
+Resmin sanat dünyasında bu derece etki yaratmasının en önemli sebepleri, resmin tüm kurallarının uygulanmış olması, diğer taraftan da geri plandaki aynaya yansıyan görüntü ile bir derinlik ve üç boyutlu bir yanılsama duygusu yaratmasıdır. Bu açıdan bakıldığında resmedildiği zamana göre oldukça ilerici bir bakışla tasarlanmıştır. Michel Foucault bu hususa Kelimeler ve Şeyler kitabında şöyle değinir: Ayna, aynı anda hem tabloda temsil edilen mekânı hem de onun temsil biçiminin bir parçasını kesip alan görülebilirlik içindeki yer değiştirmeyi sağlamaktadır; tablodan bakıldığında, zorunlu olarak iki kere görünmez olanı, tablonun ortasında göstermektedir.
+
+### 🔎 Yorumlar
+
+Fransız düşünür ve edebiyat eleştirmeni Michel Foucault 1966 tarihli Kelimeler ve Şeyler (Les mots et les choses) kitabına tablonun detaylı incelemesiyle başlar ve ilk bölümü buna ayırır:
+
+Bir ressamın oradan itibaren bizi seyrettiği bir tabloya bakıyoruz. Bir karşı karşıya duruştan, birbirine bakan gözlerden, birbirine dik açıyla bakarken kesişen bakışlardan daha fazla bir şey değil. Fakat bu ince görülebilirlik hattı, dönüşte koskoca bir karmaşık belirsizlikler, alışverişler ve sıyrılmalar şebekesini kapsamaktadır. Ressam bakışlarını bize ancak, bizim onun modelinin yerinde bulunduğumuz ölçüde yöneltmektedir. Biz seyirciler fazlalığızdır.
+
+Foucault, tablodaki olayı anlatmak için Velázquez'in seçtiği görsel anlatımı ve "dilin resimle olan bağlantısı"nı şöyle yorumluyor: Gördüklerimizi ne kadar anlatırsak anlatalım, görünen hiçbir zaman kelimelerin içine sığmaz.
 
 **Maddenin ana başlıkları:** İçeriği · Yorumlar · Etkileri
 
@@ -164,4 +202,5 @@ Silüetleri aynaya yansıyan iki kişi, dönemin İspanya Kralı IV. Felipe ve e
 - [Lisansüstü ve Akademik Kariyer — Güzel Sanatlar Araştırma: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Güzel Sanatlar Araştırma: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

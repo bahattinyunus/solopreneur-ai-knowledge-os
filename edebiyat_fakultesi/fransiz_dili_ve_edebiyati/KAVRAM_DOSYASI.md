@@ -2,7 +2,7 @@
 
 # 🧩 Fransız Dili ve Edebiyatı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -45,6 +45,18 @@ Birçok Fransız yazar, biçim, dil, tarz ve geleneğe önem vermişlerdi. Diğe
 
 Her ne kadar akılcılık Fransız edebiyatında hayatî bir rol oynadıysa da, güçlü bir deneysel nitelik de zamanla Fransız yazınında öne çıkmıştır. Örneğin 1800'lerin başındaki Romantizm hareketi gibi dönemlerde, bu deneysellik duygu dolu ve bazen de tutkulu bir sanat yaratabilmiştir. Bu aynı zamanda teorik ve biçimsel konuları işlemede de kullanılmıştı; örneğin 1900'lerin Yeni Roman´ında olduğu gibi.
 
+### 🔎 Erken Fransız Edebiyatı
+
+En erken yazınlara MÖ. 800´de rastlanır. Şiir, antik Fransız edebiyatında baskındır. Birçok şiir, eğitimsiz insanlara gezgin jongleurlerce (jonklör) söylenmek ya da oynanmak içindi. Zaman içinde, iki ana şiir tarzı ortaya çıkmıştı: lirik ve öyküsel.
+
+Lirik şiir 1100´lerden 1400´lere kadar yaygınlaştı. Trobador denen şair-müzisyenler, Provens lehçesiyle aşk şarkıları yazmaya güney Fransa´da başladı. Bu şiirlerin bazıları kuzey Fransa´ya da trovör denen şairlerce taşınmıştı. Hem trobadorlar hem de trovörler kadınları ve aşk ideallerini anlatan lirik şiirler bestelediler. Bu şiirler kasıtlı olarak tekralamalardan ibaretti. Eğlenceden çaresizliğe geçişleri büyük bir ustalıkla, duygusal koşullara yoğunlaşarak resmetmişlerdi.
+
+### 🔎 Rönesans
+
+Fransız edebiyatında Rönesans 1500´lerin başından 1600´lara kadar uzanmıştı. Fransız rönesansı İtalyan sanat ve edebiyatındaki gelişmeler ve eski Yunan ve Latin modellerinden etkilenen edebiyatın ve öğrenimin çiçek açması olarak nitelenebilir. Yazarlar ve bilgeler – Hümanistler – Rönesans´ta önemli rol oynamışlardı. Hümanistler öğrenmenin temelini dini temalardan çok dünyevi konulara çekmişlerdi.
+
+1494´ten 1525´e kadar Fransız ordusu İtalya´yi işgal altında tuttu. Bu istilalar İtalyan edebiyatı ve sanatıyla teması da beraberinde getirmişti. Bu ilişki sayesinde Fransız rönesansı hız kazandı. 1500´lerin başında Kral I. Francis ve kız kardeşi Marguerita de Navarre hümanistlerin ve tebalarındaki diğer yazarların taslaklarıydı. Marguerite kendisi de bir yazardı. Kendi hikâye koleksiyonu Heptameronu (1558) İtalyan Rönesans yazarı Giovanni Boccaccio´nun 1300´lerde yazdığı Decam
+
 **Maddenin ana başlıkları:** Erken Fransız Edebiyatı · Rönesans · Klasik Çağ · Felsefi Çağ (Aydınlanma) · Romantizm · Gerçekçilik (Realizm) · Sembolizm · 1900'ler
 
 **Komşu kavramlar:**
@@ -66,6 +78,20 @@ Her ne kadar akılcılık Fransız edebiyatında hayatî bir rol oynadıysa da, 
 Victor Marie Hugo (Fransızca telaffuz: [viktɔʁ maʁi yɡo]; 26 Şubat 1802, Besançon - 22 Mayıs 1885, Paris), Romantizm akımına bağlı Fransız şair, romancı ve oyun yazarıdır. En büyük ve ünlü Fransız yazarlardan biri kabul edilir. Hugo'nun Fransa'daki edebi ünü ilk olarak şiirlerinden sonra da romanlarından ve tiyatro oyunlarından gelir. Pek çok şiirinin içinde özellikle Les Contemplations ve La Légende des siècles büyük saygı görür. Fransa dışında en çok Sefiller ve Notre Dame'ın Kamburu romanlarıyla tanınır.
 
 Gençliğinde şiddetli bir kral yanlısı olsa da, görüşü yıllar içinde değişti ve tutkulu bir cumhuriyet destekçisi oldu. Eserleri zamanının politik ve sosyal sorunlarına ve sanatsal akımlarına değinir. Hugo'nun cenazesi 1885'te Panthéon'da gömüldü. Hugo hakkında en çok eser yazılan ilk 100 kişi listesinde yer almaktadır.
+
+### 🔎 Kişisel hayatı
+
+Victor Hugo, Joseph Léopold Sigisbert Hugo (1773-1828) ve Sophie Trébuchet (1772-1821) çiftinin üçüncü oğluydu; Abel Joseph Hugo (1798-1855) ve Eugène Hugo (1800-1837) isminde iki ağabeyi vardı. 1802'de Besançon'da doğdu. Napolyon'un bir kahraman olduğunu düşünen serbest fikirli bir cumhuriyetçiydi. Annesi 1812'de Napolyon'a karşı komplo kurduğu için idam edilen General Victor Lahorie ile sevgili olduğu düşünülen Katolik bir Kralcıydı.
+
+Hugo'nun çocukluğu ülkede siyasi karmaşıklığın olduğu bir dönemde geçti. Doğumundan iki yıl sonra Napolyon İmparator ilan edilmiş, 18 yaşındayken de Bourbon Monarşisi yeniden tahta geçirilmişti.
+
+Hugo'nun ailesinin ters dini ve politik görüşleri Fransa'da egemenlik mücadelesi veren kuvvetleri yansıtıyordu. Hugo'nun babası İspanya'da yenilene kadar orduda yüksek rütbeli bir subaydı.
+
+### 🔎 Yazarlık
+
+Hugo ilk romanını (Han d'Islande, 1823) evliliğinden bir yıl sonra yayımladı. Üç yıl sonra da ikinci romanı (Bug-Jargal, 1826) basıldı. 1829 ve 1840 arasında zamanının en iyi şairlerinden biri olarak ününü pekiştiren beş şiir kitabı (Les Orientales, 1829; Les Feuilles d'automne, 1831; Les Chants du crépuscule, 1835; Les Voix intérieures, 1837; ve Les Rayons et les ombres, 1840) yayımladı.
+
+Zamanının çoğu genç yazarı gibi Hugo da, 19. yüzyılda Romantik Akımın ünlü temsilcisi ve Fransa'da edebi alanın önde gelen şahsiyetlerinden olan François-René de Chateaubriand'dan etkilendi. Hatta Hugo gençliğinde Chateaubriand gibi olamayacaksa bir hiç olmaya karar verdi. Hugo'nun hayatı da örnek aldığı kişiyle benzerlikler gösterir.
 
 **Maddenin ana başlıkları:** Kişisel hayatı · Yazarlık · Siyasi Hayatı ve Sürgün · Ölümü · Eserleri
 
@@ -91,6 +117,16 @@ Molière, sarayın döşemelerini yapan bir mobilyacı olan Jean Poquelin ile bi
 
 Haziran 1643'te Moliere 21 yaşında iken birden babasının işini bırakmaya ve Paris'ten ayrılmaya karar verdi. Daha önce tanışmış olduğu tiyatrocu güzel aktris Madelaine Bejart ile birleşip kendisi 630 livre sermaye katarak ile Bejart'la birlikte Illustre Théâtre adlı bir tiyatro topluluğu kurdu. Böylece bağlı olduğu sosyal sınıf ilişkilerini geride bıraktı. Sahne adı olarak Fransa'nin Midi bölgesinde Vigan şehri civarında bir köy olan Molière ismini kullanmaya başladı. Bundan hemen sonra bu topluluğa Madelaine'nin erkek ve kız kardeşleri de katıldı. Moliere hem iyi aktörlük gücü hem de eğitimi dolayısıyla bu gezici tiyatro trupunun idarecisi oldu. 1645'te bu gezici tiyatro trupu, çoğu pansiyon masrafları olmak üzere, 2000 livre borçlanmıştı. Moliere bu borçlar dolayısıyla hapse atıldı ama ya babası ya da topluluk mensupları borcu ödeyerek 24 saat sonra hapisten kurtarıldı.
 
+### 🔎 Yaşamı
+
+Molière, sarayın döşemelerini yapan bir mobilyacı olan Jean Poquelin ile bir zengin burjuva ailesinin kızı olan Marie Cresse'nin oğluydu. Moliere annesini 10 yaşındayken yitirdi ve babası ile bağlantıları hiç sıkı değildi. Annesinin ölümünden sonra babası ile Paris'te o zaman yukarı burjuva sınıfından kişilerin evlerinin bulunduğu Rue Saint-Honoré'de yaşadılar. ilkokul eğitimini Paris'te yaptı ve sonra Paris'in en iyi okullarından Cizvitlerin idaresinde olan "Collège de Clermont"'da öğrenim gördü. 1641'de bu okuldan ayrıldı. Babası 1531'de bir imtiyaz satın almıştı ve Moliere babasının işini devam ettirmeye başladı ve bu arada hukukçu olmak için çalışmalara başladığı da bildirilir.
+
+### 🔎 Eserlerinin hazırlaması
+
+Molière'in bilinen ilk yapıtları, Paris dışında gezgin tiyatroculuk yapmakta iken 1655'te Lyon'da sahnelenen "L'Etourdi ou contretemps" (Türkçe olarak ilk sahnelenme adı "Savruk", 1876; Dünya Edebiyatından Tercümeler serisinde yayımlanma adı "Şaşkın yahut Beklenmedik Engeller", 1944) ve "Le Docteur amoureux (Aşık Doktor)" idi. Bu eserlerle Moliere bu dönemde gezginci tiyatroların uydukları İtalyan ve yarı tuluat şeklindeki Comedia del Arte tiyatro konu ve stilinden ayrılıp kendine has bir oyun üslubu geliştirmeye başlamıştır.
+
+Moliere, 1656'da ilk önemli komedisi sayılan ve Paris'te sahnelenen ilk oyunu olan "Les Precieuses Ridicules"ü (ilk Türkçe sahnelenme adı "Dudukuşları", 1876; yayımlama adı Gülünç Kibarlar, 1943) yazdı. Sosyetenin kibar davranışlarına özenen iki taşralı genç kızı konu alan bu oyun, Moliere'in bütün yapıtlarında öne çıkan bir temanın ilk işlenişiydi.
+
 **Maddenin ana başlıkları:** Yaşamı · Eserlerinin hazırlaması · Değerlendirme · Eserleri
 
 **Komşu kavramlar:**
@@ -108,6 +144,18 @@ Haziran 1643'te Moliere 21 yaşında iken birden babasının işini bırakmaya v
 Fransız Akademisi (Fransızca: Académie française), Fransızca ile ilgili konularda Fransa'nın asli kurumu niteliğindedir. Akademi, resmî olarak 1635 yılında Kral XIII. Louis'in başbakanı Kardinal Richelieu tarafından kurulmuştur. 1793 yılında Fransız Devrimi sırasında kapatılan kurum, 1803 yılında Napoleon Bonaparte tarafından Institut de France'ın bünyesinde yeniden kurulmuştur. Enstitünün beş akademisinden en eskisidir.
 
 Akademi, les immortels ("ölümsüzler") olarak bilinen toplam kırk üyeden oluşur. Yeni üyeler, Akademinin kendi üyeleri tarafından seçilir. Üyeler normalde yaşam boyu görevde kalırlar ancak görevlerini kötüye kullandıkları durumlarda istifa edebilir ya da görevden alınabilirler. I. Dünya Savaşı'ndaki Verdun Muharebesi'nden sonra Fransa Mareşali seçilen Philippe Pétain, 1931 yılında Akademiye seçilmiş ve II. Dünya Savaşı'nda Vichy Fransası'nı yönetmesinin ardından 1945 yılında istifa etmek zorunda kalmıştır. Kurum, dil konusunda resmi bir otorite olarak hareket etme görevine sahip olup dilin resmi bir sözlüğünü yayımlamakla görevlidir.
+
+### 🔎 Tarihçe
+
+Akademinin kökenleri, 1620'lerin sonu ve 1630'ların başında Hôtel de Rambouillet'de düzenlenen kültür toplantılarından doğan gayri resmî bir edebiyat grubuna dayanmaktadır. Grup, Valentin Conrart'ın evinde toplanmaya başladı ve gayri resmî olmaya çalıştı. Grubun o sırada dokuz üyesi vardı. Fransa'nın Başbakanı Kardinal Richelieu, kendisini grubun hamisi ilan etti ve Akademinin resmî olarak kurulmasını beklerken 1634 yılında yeni üyelerin ataması yapıldı. 22 Şubat 1635'te, Richelieu'nun ısrarıyla, Kral XIII. Louis konseyi resmen kurmak için gereken imtiyaznameyi verdi. 10 Temmuz 1637'de Parlement de Paris'te tescil edilen yazılı izinde Académie Française için "Dilimize kesin kurallar koymak, onu sanat ve bilimleri ele alabilecek hâle getirmek için mümkün olan tüm özen ve titizlikle çalışacaktır." denmiştir.
+
+### 🔎 Üyelik
+
+Fransız Akademisinde toplam kırk koltuk bulunmakta olup bunların her birine ayrı bir numara tahsis edilmiştir. Adaylar başvurularını genel olarak Akademi için değil belirli bir koltuk için yaparlar. Eğer birden fazla koltuk boşsa, bir aday her biri için ayrı ayrı başvurabilir.
+
+Üyeler, Kardinal Richelieu tarafından verilen tüzüğün resmi mühründe yazılı olan Akademinin sloganı À l'immortalité'ye ("Ölümsüzlüğe") atıfla les immortels ("Ölümsüzler") olarak anılırlar.
+
+Bir üyenin resmî üniforması, l'habit vert ya da yeşil giysi olarak bilinir. Akademinin resmî törenlerinde giyilen habit vert, ilk olarak Napolyon Bonapart'ın Institut de France'ı yeniden organize etmesi sırasında kabul edilmiştir. Her ikisi de yeşil yaprak motifleriyle zengin bir şekilde işlenmiş uzun siyah bir ceket ve siyah tüylü bicorn ile siyah pantolon ve etekten oluşur.
 
 **Maddenin ana başlıkları:** Tarihçe · Üyelik · Bölgesel dillere karşı muhalefet · Mevcut üyeleri
 
@@ -149,4 +197,5 @@ Akademi, les immortels ("ölümsüzler") olarak bilinen toplam kırk üyeden olu
 - [Lisansüstü ve Akademik Kariyer — Fransız Dili ve Edebiyatı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Fransız Dili ve Edebiyatı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

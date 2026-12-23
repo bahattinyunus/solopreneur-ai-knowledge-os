@@ -2,7 +2,7 @@
 
 # 🧩 Askeri İstihbarat Analizi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -94,6 +94,18 @@ Sinyal istihbaratı (İngilizce: Signals Intelligence, akronimiyle SIGINT), mode
 
 Bletchley Park, Milton Keynes - İngiltere'de Bletchley kasabasındadır. II. Dünya Savaşı boyunca, Birleşik Krallık şifre çözücüleri tarafından Nazi Almanyası'nın Enigma ve Lorenz şifrelerinin çözülmesi amacıyla üs olarak kullanılmıştır. Şifre çözüm operasyonları, Ultra kod adı ile savaş sonuna kadar sürmüştü. Bletchley Park aynı zamanda kod çözmek amacı ile kullanılan erken dönem bilgisayarlar için de bir doğum yeri olmuştur. Bugün kayıp olan ilk yapı da dikkate alınacak olursa Bletchley Park'ın geçmişi 1235 yılına kadar inmektedir. Daha sonra yenilenen yapı, 1883 yılında tamamlanmıştı ve birçok mimari ekolün karışımı olan Kitch bir stile sahipti.
 
+### 🔎 İstasyon X
+
+Bu gizli Üssün Kriptoloji veya Kripto Analizi tarihi açısından önemi, burada sonradan çok ünlenen birçok matematikçi ve bilim adamının çalışmasından kaynaklanmaktadır. Savaş sırasında birçok gizli projenin de geliştirildiği üste 10.000 kişiden fazla insan çalışmıştı. Üssün resimde görülen yapının haricinde çevresinde konuşlanmış çok sayıda baraka tarzında yapılmış binaları mevcuttu. Savaş sonrasında bina halka açılarak müze olarak kullanılmaya başlanmıştır.
+
+### 🔎 Orijinal kaynakça
+
+F. H. Hinsley and Alan Stripp, eds. Codebreakers: The Inside Story of Bletchley Park, Oxford University Press, 1993.
+
+Michael Smith, Station X, Channel 4 Books, 1998. ISBN 0-330-41929-3.
+
+Edward Legg, Early History of Bletchley Park 1235– 1937, Bletchley Park Trust Historic Guides series, No. 1, 1999.
+
 **Maddenin ana başlıkları:** İstasyon X · Bletchley Park'ta çalışanlar · Orijinal kaynakça
 
 **Komşu kavramlar:**
@@ -131,4 +143,5 @@ Bletchley Park, Milton Keynes - İngiltere'de Bletchley kasabasındadır. II. D�
 - [Lisansüstü ve Akademik Kariyer — Askeri İstihbarat Analizi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Askeri İstihbarat Analizi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

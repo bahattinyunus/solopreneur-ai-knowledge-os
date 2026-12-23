@@ -2,7 +2,7 @@
 
 # 🧩 Zihin Mimarisi — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -62,6 +62,10 @@ Deney hayvanlarında hipokampusun uzay hafızası ve yön bulmadaki rolüyle ilg
 
 Hipokampusta değişik nöron tipleri çok düzgün biçimde yerleştiğinden bu organ sıklıkla nörofizyoloji çalışmalarında bir model olarak kullanılmıştır. Uzun süreli potansiyasyon olarak bilinen nöroplastisite ilk olarak bu yapıda saptanmış ve incelenmiştir. Bu olgunun hafıza oluşumundaki temel sinirsel mekanizma olduğuna inanılmaktadır.
 
+### 🔎 Fonksiyon
+
+Tarihsel olarak, bir süre hipokampusun koku alma ile ilgili bir merkez olduğu düşünüldü. Buna neden olan, olfaktör bulbustan direkt sinir lifleri aldığına dair sonradan yanlışlığı gösterilen inanıştı. İlerleyen yıllarda hipokampusla ilgili yayınlarda, inhibisyon, hafıza ve uzay kavramları ön plana çıktı. Davranış inhibisyonu teorisi günümüzde gözden düşmüştür. Tedavi amacıyla hipokampusu çıkarılan bir hastada ciddi anterograd ve kısmi retrograd amnezi gelişmesi hafıza işlevini ön plana çıkarmıştır. Bu hasta ameliyat sonrasında yeni hafıza oluşturamaz hale gelmişti, ameliyattan hemen önceki döneme ait hiçbir şeyi hatırlayamıyordu, ancak yıllar öncesine ait hatıralar etkilenmemişti. Bu olgu tıp dünyasında olağanüstü bir ilgi uyandırdı ve H.M. isimli hasta tarihte en geniş ölçüde araştırılan kişi haline geldi.
+
 **Maddenin ana başlıkları:** Fonksiyon
 
 **Komşu kavramlar:**
@@ -85,6 +89,14 @@ Bilişsel bilim, zihin ve zekânın işleyişini ele alan, zeki sistemlerin dina
 Bilişin (geniş anlamda) doğasını, görevlerini ve işlevlerini inceler. Bilişsel bilimciler, sinir sisteminin bilgiyi (information) nasıl temsil ettikleri (represent), işledikleri (process) ve dönüştürdükleri (transform) üzerinde durarak zekayı ve davranışı araştırır. Bilişsel bilimcilerin ilgilendikleri zihinsel fakülteler (mental faculties) dil, algı, hafıza, dikkat, akıl yürütme ve duyguyu içerir. Bu fakülteleri anlamak için bilişsel bilimciler dilbilim, psikoloji, yapay zeka, felsefe, nörobilim ve antropoloji gibi alanlardan yararlanır. Bilişsel bilimin tipik bir analizi öğrenmeden karar vermeye ve mantığa; nöral ağlardan modüler beyin organizasyonuna kadar, pek çok organizasyon seviyesini kapsar. Bilişsel bilimin en temel mefhumlarından biri "düşünme, en iyi şekilde, zihindeki temsili yapılar (representational structures) ve onlar üzerinde gerçekleşen işlemsel (computational) süreçler açısından anlaşılabilir.”dir.
 
 Bilişsel bilim insanlarda, hayvanlarda ve makinelerdeki bilişin disiplinlerarası çalışılmasıdır. Psikoloji, bilgisayar bilimi, nörobilim, antropoloji, dilbilim ve felsefenin geleneksel disiplinlerini bir araya getirir. Bilişsel bilimin amacı, zihnin ve öğrenmenin daha iyi anlaşılmasının zeki araçlar geliştirmemize yol açacağı umuduyla zekanın temel prensiplerini anlamaktır.
+
+### 🔎 İlkeler
+
+Bilişsel bilimin temel ilkelerinden biri “zihnin/beynin tam olarak kavranması tek bir seviyenin çalışılması ile mümkün olamaz”dır. Bir telefon numarasını ezberlemek ve daha sonra onu hatırlamak bir misal olabilir. Zihinsel bir süreci anlamak için kullanılabilecek yaklaşımlardan biri doğrudan veya natüralistik gözlem ile davranışı incelemek olabilir. Örneğin, birisine bir telefon numarası sunulur ve bir süre sonra bu kişiden sunulan telefon numarasını hatırlaması istenilebilir; daha sonrasında cevabının doğruluğu ölçülebilir. Bilişsel beceriyi ölçmek için kullanılabilecek bir diğer yaklaşım ise kişinin telefon numarasını hatırlamaya çalışıyorken ateşlenen nöronlarını incelemek olabilir. Bu iki deneyden hiçbiri, kendi başlarına, bir telefon numarasını hatırlama sürecinin nasıl gerçekleştiğini tam olarak açıklayamaz.
+
+### 🔎 Kapsamı
+
+Bilişsel bilim bilişe dair geniş bir yelpazedeki konuları kapsıyor. Fakat, bilişsel bilimin, zihnin doğası ve süreçleriyle ilgili olabilecek her şeyle eşit düzeyde ilgilenmediğini ayrımsamak gerekir. Filozoflar arasında, klasik kognitivistler (classical cognitivists) sosyal ve kültürel faktörleri, duyguyu, bilinci, hayvan bilişini, karşılaştırmalı ve evrimsel psikoloji çalışmalarını nispeten önemsiz görürler. Ancak davranışçılığın yavaş yavaş popülerliğini yitirmesiyle beraber, duygulanım (affect) ve duygular (emotions) gibi içsel durumları da, farkındalık ve örtük dikkat (covert attention) gibi konular kadar çalışmak mümkün olmuştur. Örneğin, durumsal ve bedenleşmiş biliş (situated and embodied cognition) teorileri çevrenin etkilerini ve bedenin bilişteki rolünü de dikkate alır.
 
 **Maddenin ana başlıkları:** İlkeler · Kapsamı · Araştırma Metotları · Tarihi · Bazı Önemli Araştırmacılar
 
@@ -122,4 +134,5 @@ Bilişsel bilim insanlarda, hayvanlarda ve makinelerdeki bilişin disiplinlerara
 - [Lisansüstü ve Akademik Kariyer — Lisansüstü Literatür, Seminal Makaleler ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Endüstriyel Standartlar, Kurumsal Bilgi Yönetimi ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

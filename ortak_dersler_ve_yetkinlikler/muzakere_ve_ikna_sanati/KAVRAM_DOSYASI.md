@@ -2,7 +2,7 @@
 
 # 🧩 Müzakere ve İkna Sanatı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -64,6 +64,22 @@ Retorik ya da eski ismiyle Belagat, etkileyici ve ikna edici konuşma sanatıdı
 
 Retorik felsefede, edebiyatta, siyasette, hukukta, doğal dilde, bilim dışı akıl yürütmede, fikirde, güzel konuşmada ve örtülü ifadelerde kullanılabilir. Farklı disiplinlerdeki anlamları her zaman bire bir örtüşmez.
 
+### 🔎 Unsurları
+
+Retoriğin olabilmesi için üç temel öge gereklidir: Bir söylemci, bir dinleyici ve bunların düşündüklerini ve görüşlerini iletebilmelerine aracılık eden bir dil.
+
+Retorik, bir konu üstünde bireylerin farklılığı tartışmalarıdır. Retorik aracılığıyla, benzerlik, farklılık, kendimizin veya başkasının benzerliği, bunları donduran toplum, bunları yasallaştıran ve kimi zaman sarsan siyaset, bunların içlerinde dalgalandığı psikoloji ve ahlak tartışılır.
+
+Retorik, bireyler arasındaki benzerlik ve farklılıklar üstünde durur ve mesleğini somutlaştıran özel, kesin sorular aracılığıyla bu sorunu işler. Retorikle insanlara, onların durumlarına, onlarda bulunduğunu sandığımız özelliklere, onlarda bulunmasını istediğimiz ya da reddettiğimiz özelliklere hitap ederiz.
+
+### 🔎 Boyutları
+
+Retoriğin Logos, Pathos ve Ethos boyutu vardır;
+
+Ethos: Ben simgesi, karakter, yaşam ve amaç tercihidir. Ethos hatiptir, daha doğrusu hatibin erdemidir. Söylevcinin mesleği ya da sosyal kökeni ne olursa olsun ahlaken herkese örnek olması gerekir. Ethos, Latince mores (ahlak) anlamındadır. Yani güzel konuşan kişi ahlaksal yetiye sahip olmalıdır. Söylevci tartışma yaratan ve üstünde tartışılan sorulara cevap vermesi gereken kişidir. Söylevci karşı karşıya bulunduğu sorunsala göre kendisini gizler ya da gösterir; silinir ya da çarpıcı biçimde sergiler. Temkinlidir veya öyle görünür.
+
+Pathos: Söylevcinin kandırmak, razı etmek, heyecanlandırmak ya da büyülemek istediği dinleyiciyi niteler. Pathos dinleyicinin duygulanımıdır. Ethos cevaplara gönderme yapar, Pathos ise soruların kaynağıdır. Yani dinleyici çekingendir; kendi duygularının ve söylevcinin etkisinde kalır.
+
 **Maddenin ana başlıkları:** Unsurları · Boyutları · Tarihçe · Atina dönemi · Sicilya söylevi / Koraks-Teisias · Sofistler · İsokrates · Platon
 
 **Komşu kavramlar:**
@@ -94,6 +110,22 @@ There are various customs surrounding handshakes, both generally and specific to
 
 The handshake is commonly done upon meeting, greeting, parting, offering congratulations, expressing gratitude, or as a public sign of completing a business or diplomatic agreement.
 
+### 🔎 History
+
+The handshake may have originated in prehistory as a demonstration of peaceful intent, since it shows that the hand holds no weapon. Another possibility is that it originated as a symbolic gesture of mutual commitment to an oath or promise: two hands clasping each other represents the sealing of a bond. One of the earliest known depictions of a handshake is an ancient Assyrian relief of the 9th century BC depicting the Assyrian king Shalmaneser III clasping the hand of the Babylonian king Marduk-zakir-shumi I to seal an alliance.
+
+Archaeological ruins and ancient texts show that handshaking was practiced in ancient Greece (where it was called dexiosis) as early as the 5th century BC.
+
+### 🔎 Modern customs
+
+There are various customs surrounding handshakes, both generally and specific to certain cultures:
+
+The handshake is commonly done upon meeting, greeting, parting, offering congratulations, expressing gratitude, or as a public sign of completing a business or diplomatic agreement. In sports, it is also done as a sign of good sportsmanship. Its purpose is to convey trust, respect, balance, and equality. If it is done to form an agreement, the agreement is not official until the hands are parted.
+
+Unless health issues or local customs dictate otherwise, a handshake is made usually with bare hands. It depends on the situation.
+
+In Anglophone countries, handshaking is common in business situations. In casual non-business situations, men are more likely to shake hands than women.
+
 **Maddenin ana başlıkları:** History · Modern customs · Germ spreading · Chemosignaling · World records
 
 **Komşu kavramlar:**
@@ -112,6 +144,20 @@ The handshake is commonly done upon meeting, greeting, parting, offering congrat
 Marcus Tullius Cicero (Türkçe telaffuz: [ˈtʃi.tʃe.ɾo]; Latince telaffuz: [ˈmaːrkʊs ˈtʊlli.ʊs ˈkɪkɛroː]; MÖ 3 Ocak 106 - MÖ 7 Aralık 43), Romalı bir devlet adamı, avukat, bilgin, filozof, hatip, yazar ve Akademik şüpheciydi. Roma İmparatorluğu'nun kurulmasına yol açan siyasi krizler sırasında optimat ilkelerini savunmaya çalıştı. Retorik, felsefe ve siyaset üzerine kaleme aldığı eserleriyle tanınan Cicero, Roma'nın en büyük hatiplerinden ve düzyazı ustalarından biri olarak kabul edilir. "Ciceronian retorik" olarak bilinen üslubun öncüsü olan Cicero, eğitimini Roma ve Yunanistan'da aldı. Roma süvari sınıfına mensup varlıklı bir aileden geliyordu ve MÖ 63 yılında konsül olarak görev yaptı. Cicero, Latincenin hem antik hem de modern dönemdeki algısını büyük ölçüde etkiledi. Çalışmalarının önemli bir kısmı günümüze ulaştı ve hem antik hem de modern yazarlar tarafından hayranlıkla karşılandı. Helenistik felsefenin başlıca okullarının argümanlarını Latinceye uyarladı ve Latin felsefi terminolojisinin büyük bir bölümünü oluşturdu.
 
 Usta bir hatip ve başarılı bir hukukçu olmasına rağmen Cicero, en büyük başarısının siyasi kariyeri olduğuna inanıyordu. Konsüllüğü sırasında başarısız bir darbe girişimi olan Catilina Tertibi meydana geldi. Kendi anlatımına göre Cicero, ayaklanmayı beş komplocuyu yargılamadan idam ettirerek bastırdı. Ancak bu tartışmalı karar, ilerleyen yıllarda sürgüne gönderilmesine neden oldu. MÖ 1. yüzyılın ortalarında, iç savaşlar ve Jül Sezar'ın diktatörlüğüyle şekillenen kaotik dönemde Cicero, Optimates fraksiyonunu destekledi.
+
+### 🔎 Hayatı
+
+3 Ocak MÖ 106 yılında Arpinum'da doğmuştur. Çocukluğundan itibaren harika bir öğrenci olmuş, eğitime olan tutkusu ve sevgisi ile ünlenmiştir. Yoğun bir hukuk öğrenimi görmüş, daha sonraları ise edebiyat ve felsefeyle daha çok ilgilenmeye başlamıştır. Savaşı hiç sevmezdi, yine de orduya katıldı. Mahkemelere başkanlık yaptı, ünlü ve başarılı bir hukukçu oldu. Daha sonraları ise konsül oldu, daha önce ailesinden hiçbir kimse konsül olmamıştı, yani o bir homo novus idi. MÖ 60 yılında Caesar (Sezar), ilk Triumvirliği başlattı. MÖ 58 yılında Publius Clodius Pulcher'in koyduğu yasa ve aralarında gelişen sürekli muhalefet yüzünden İtalya'yı bir yıllığına terk etti. MÖ 50'li yıllarda, Cicero popülist Milo'yu Clodius'a karşı destekledi. Sonra 50'li yılların ortasında Clodius, Milo'nun gladyatörleri tarafından Via Appia'da öldürüldü.
+
+### 🔎 Çalışmaları
+
+Hiç kuşkusuz Cicero'yu bu kadar büyük ve ünlü kılan özelliği onun inanılmaz hatipliği idi. Toplam 88 konuşması kayda geçirilmiş, bunlardan sadece 58'i bugüne ulaşabilmiştir.
+
+Pro Lege Manilia veya De Imperio Cn. Pompei (MÖ 66)
+
+Commentariolum Petitionis (MÖ-, Cicero'ya atfedilse de büyük ihtimalle kardeşi Quintus Tullius Cicero tarafından yazılmıştır.)
+
+NOT: Cicero Klasik Latincede "Kikero" şeklinde, Caesar ise "Kayzar" şeklinde okunur. Latince bir ismin İngilizcede farklı, Fransızcada farklı, İspanyolcada farklı yazılıp farklı telaffuz ediliyor olması oldukça kafa karıştırıcı olacağından, insan, ülke ve şehir adlarının asıllarındaki gibi yazılması ve okunması olabilecek en uygun ve akademik yöntemdir.
 
 **Maddenin ana başlıkları:** Hayatı · Çalışmaları
 
@@ -152,4 +198,5 @@ Usta bir hatip ve başarılı bir hukukçu olmasına rağmen Cicero, en büyük 
 - [Lisansüstü ve Akademik Kariyer — Müzakere ve İkna Sanatı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Müzakere ve İkna Sanatı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

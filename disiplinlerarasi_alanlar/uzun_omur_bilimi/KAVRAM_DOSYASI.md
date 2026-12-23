@@ -2,7 +2,7 @@
 
 # 🧩 Uzun Ömür Bilimi (Longevity) — Kavram Dosyası
 
-> Bu dosya bölümün 2 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 2 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -57,6 +57,16 @@ Memeli telomerleri, canlı türüne, hücre türüne ve genetik geçmişe bağl�
 
 İnsan telomerleri, kromozomun uç bölgesinde bulunan ve çift iplikli arka arkaya tekrarlanan 3' TTAGGG hekzanükleotid dizisinden oluşurlar. Bu hekzanükleotid dizileri, kement şeklinde ilmik oluşturan (T-loop) 100–200 nükleotitlik G-zengini (G-kuyruğu) sarkan 3' tek iplikli TTAGGG dizisiyle sonlanırlar.
 
+### 🔎 Yapıları
+
+Telomerlerin kendine özgü olan T-loop düzeni, telomerin kendi üzerine kıvrılmasıyla oluşur. Tek iplikli sarkan (overhanging) Guanin zengini tek iplik (G-kuruğu) çift iplikli telomerin “içine” girer. Bu yapı da telomer ipliklerinden birinin yerine geçerek ikinci bir ilmek olan d-loop'u oluşturur. Bu t-loop ve d-loop yapıları, telomeri diğer kromozomlarla uç uca birleşmelerden ve telomerleri kromozom kırıkları olarak algılayıp telomer tamirini başlatan hücre döngüsü kontrol noktalarından korur.
+
+Özellikle Telomerik DNA'da bulunan proteinler, ikili telomer bağlanma proteinleri olan TRF1 ve TRF2'dir. TRF1, TRF2 ve ilişkili oldukları proteinler, kompleksin oluşmasından ve T-loop oluşumundan başlıca sorumlu proteinlerdir. TRF1, intratelomerik kıvrımlarda önemlidir ve telomer uzunluğunu düzenler. TRF1'in fazla üretilmesi telomerlerin kısalmasına, inhibisyonu ise telomerin uzamasına sebep olur.
+
+### 🔎 Hücre yaşlanması ve Telomerler
+
+Telomerler her hücre döngüsünde ortalama 50–150 baz çifti azalır. Bu telomer kısalması sonuçta, hücre bölünme sayısını kısıtlar. Son zamanlarda yapılan gözlemler, telomerlerin düzenlenmesinin birçok ökaryotik hücrenin hücre döngüsünde önemli bir etken olduğunu ortaya koymuştur. Telomerik birleşmeler, mitoz sırasında kırılan disentrik kromozomların oluşmasına sebep olarak kromozom köprülerinin, kırıklarının ve birleşmelerin oluşmasını sağlarlar. Sonuçta hayatta kalan hücrelerin genomlarında değişiklikler olur. Fonksiyonel olmayan kromozom uçları ve genomdaki dengesizlik ayrıca telomer uzunluğunda değişiklik olmasına sebep olur. Bu da, hücre yaşlanması kontrolünde hızlanmaya ya da gecikmeye sebep olur. Bu yüzden fonksiyonel olmayan telomerler, genetik bilginin kaybolmasına, yeniden düzenlenmesine ya da dengesinin kaybolmasına sebep olur.
+
 **Maddenin ana başlıkları:** Yapıları · Hücre yaşlanması ve Telomerler
 
 **Komşu kavramlar:**
@@ -90,4 +100,5 @@ Memeli telomerleri, canlı türüne, hücre türüne ve genetik geçmişe bağl�
 - [Lisansüstü ve Akademik Kariyer — Uzun Ömür Bilimi (Longevity): Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Uzun Ömür Bilimi (Longevity): Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

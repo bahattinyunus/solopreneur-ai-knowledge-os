@@ -2,7 +2,7 @@
 
 # 🧩 İç Mimarlık ve Çevre Tasarımı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -64,6 +64,10 @@ flowchart LR
 
 Mekân tasarımının ilk aşamalarından, etütlerden, uygulamaların bitimine kadarki (karar verme-uygulama) süreci gerçekleştiren ekip içinde yer alır. Mekâna özgü mobilyaların (donanımların) elde edilen veriler doğrultusunda boyut ve kullanım verilerini saptar, özgün biçimleri gerçekleştirir.
 
+### 🔎 Tarihçe
+
+İç mimarlık hem sektör hem de eğitim alanlarında 20. yüzyılın başında Amerika Birleşik Devletleri'nde kurumsallaşmıştır. Dünya'ya yayılan bu meslek, özünde güzel sanatlar ve ornamentasyon sanatının doğal gelişimi ve mimarlığın odaklanan özel bir alanı olarak yapılandırılmış ve uzmanlaşarak gelişmiştir.
+
 **Maddenin ana başlıkları:** Tarihçe
 
 **Komşu kavramlar:**
@@ -85,6 +89,16 @@ Mekân tasarımının ilk aşamalarından, etütlerden, uygulamaların bitimine 
 Mobilya, oturulan yerlerin süslenmesine ve türlü amaçlarla donatılmasına yarayan eşya. Mobilya denilince ilk akla gelen ahşap mobilyadır. Özellikle, masa, sandalye, koltuk, dolap, karyola, komodin, kitaplık gibi konut donatılarında, çeşitli büro donatılarında, okul sıra ve masalarında çoğunlukla ahşap malzeme kullanılmaktadır. Günümüzde mobilya yapımında çelik, alüminyum, cam ve plastik gibi diğer malzemeler kullanılmaya başlanmış ise de hâlen ahşap malzeme bu konuda üstünlüğünü sürdürmektedir.
 
 Mobilya Latince taşınabilir mallar anlamına gelen “mobilius” sözcüğünden türetilmiş olup İtalyancada “mobilia”, Fransızcada “mobilier” ve “meuble”, Almancada “möble” ve İsveççede “möbler” olarak adlandırılmaktadır. Türkçeye İtalyancadan geçtiği belirtilmiştir.
+
+İlk mobilyanın nerede ve ne zaman yapıldığı henüz kesin olarak bilinmemekle birlikte, insanların mağaralarda yaşamaya başladığı yontma taş devrinde (paleolitik çağ) taştan, kemikten ya da ağaçtan yontularak yapılmış olabileceği düşünülmektedir. Elimizdeki en eski ahşap mobilya buluntuları, MÖ 2700 ile MS 450 yılları arasına aittir. Bunun nedeni mobilyaların genelde ağaçtan yapılması ve ömrünün kısa olmasıdır. Ancak Antik Mısır' da, mumyalarla beraber piramitlere konulan ahşap mobilyalar, piramitlerin uygun ortamından dolayı günümüze kadar ulaşmıştır. Antik Mısır' ın yanı sıra; Mezopotamya, Anadolu, Yunan ve Roma medeniyetlerinden kalan mobilya örnekleri de bulunmaktadır.
+
+Dünyanın ilk taş ve toprak tan mobilyaları Çatal höyük' de bulumuştur. Çatalhöyük, 1958 yılında
+
+### 🔎 Etimoloji
+
+Mobilya Latince taşınabilir mallar anlamına gelen “mobilius” sözcüğünden türetilmiş olup İtalyancada “mobilia”, Fransızcada “mobilier” ve “meuble”, Almancada “möble” ve İsveççede “möbler” olarak adlandırılmaktadır. Türkçeye İtalyancadan geçtiği belirtilmiştir.
+
+### 🔎 Tarihi
 
 İlk mobilyanın nerede ve ne zaman yapıldığı henüz kesin olarak bilinmemekle birlikte, insanların mağaralarda yaşamaya başladığı yontma taş devrinde (paleolitik çağ) taştan, kemikten ya da ağaçtan yontularak yapılmış olabileceği düşünülmektedir. Elimizdeki en eski ahşap mobilya buluntuları, MÖ 2700 ile MS 450 yılları arasına aittir. Bunun nedeni mobilyaların genelde ağaçtan yapılması ve ömrünün kısa olmasıdır. Ancak Antik Mısır' da, mumyalarla beraber piramitlere konulan ahşap mobilyalar, piramitlerin uygun ortamından dolayı günümüze kadar ulaşmıştır. Antik Mısır' ın yanı sıra; Mezopotamya, Anadolu, Yunan ve Roma medeniyetlerinden kalan mobilya örnekleri de bulunmaktadır.
 
@@ -117,6 +131,18 @@ There are two basic types of lighting design practitioners, albeit with some ove
 The International Association of Lighting Designers (IALD) focuses on architectural lighting design. However, the IALD Education Trust includes theatrical lighting design students in its work.
 
 The Professional Lighting and Sound Association (PLASA) focuses on the event and entertainment industries, including theater. However, PLASA's LIT Lighting Design Awards competition has categories for both architectural lighting design and entertainment lighting design.
+
+### 🔎 Architectural lighting
+
+Although the effects of architectural lighting are often dynamic (e.g., due to automated dimming or color changing), the installed lighting systems are generally fixed in place. Specialties within architectural lighting include different methods and applications of indoor (e.g., daylighting, healthcare lighting) and outdoor (e.g., landscape lighting, roadway lighting) illumination. Recent research has also used physics-based simulation to evaluate pedestrian visibility, glare, and illuminance distribution in roadway and intersection lighting. Architectural lighting increasingly incorporates integrated LED solutions within everyday fixtures to enhance both functionality and aesthetics in interior environments. Common applications include illuminated mirrors and backlit surfaces, which provide uniform task lighting while contributing to ambient design.
+
+### 🔎 Set, stage, and theatrical lighting
+
+Stage lighting design covers a wide array of events including stage plays and musicals, dance, opera, concerts, sporting events, and corporate launches.
+
+In theatre, a lighting designer (or LD) works with the director, choreographer, set designer, costume designer, and sound designer to create the lighting, atmosphere, and time of day for the production in response to the text while keeping in mind issues of visibility, safety, and cost. The LD also works closely with the stage manager or show control programming, if show control systems are used in that production.
+
+An LD of a pop tour may work directly the band and production manager, and at larger scales they may work with other creative directors and designers, while at smaller scales they may also be responsible for programming and light board operation. LDs work with master electricians to implement their designs.
 
 **Maddenin ana başlıkları:** Architectural lighting · Set, stage, and theatrical lighting
 
@@ -157,4 +183,5 @@ The Professional Lighting and Sound Association (PLASA) focuses on the event and
 - [Lisansüstü ve Akademik Kariyer — İç Mimarlık ve Çevre Tasarımı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — İç Mimarlık ve Çevre Tasarımı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

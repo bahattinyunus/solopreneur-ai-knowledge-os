@@ -2,7 +2,7 @@
 
 # 🧩 Sulak Alan Bilimi ve Yönetimi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -67,6 +67,16 @@ Marshes can often be found at the edges of lakes and streams, where they form a 
 
 Marshes provide habitats for many kinds of invertebrates, fish, amphibians, waterfowl and aquatic mammals. This biological productivity means that marshes contain 0.1% of global sequestered terrestrial carbon. Moreover, they have an outsized influence on climate resilience of coastal areas and waterways, absorbing high tides and other water changes due to extreme weather. Though some marshes are expected to migrate upland, most natural marshlands will be threatened by sea level rise and associated erosion.
 
+### 🔎 Basic information
+
+Marshes provide a habitat for many species of plants, animals, and insects that have adapted to living in flooded conditions or other environments. The plants must be able to survive in wet mud with low oxygen levels. Many of these plants, therefore, have aerenchyma, channels within the stem that allow air to move from the leaves into the rooting zone. Marsh plants also tend to have rhizomes for underground storage and reproduction. Common examples include cattails, sedges, papyrus and sawgrass. Aquatic animals, from fish to salamanders, are generally able to live with a low amount of oxygen in the water. Some can obtain oxygen from the air instead, while others can live indefinitely in conditions of low oxygen. The pH in marshes tends to be neutral to alkaline, as opposed to bogs, where peat accumulates under more acid conditions.
+
+### 🔎 Values and ecosystem services
+
+Marshes provide habitats for many kinds of invertebrates, fish, amphibians, waterfowl and aquatic mammals. Marshes have extremely high levels of biological production, some of the highest in the world, and therefore are important in supporting fisheries.
+
+Marshes also improve water quality by acting as a sink to filter pollutants and sediment from the water that flows through them. Marshes partake in water purification by providing nutrient and pollution consumption. Marshes (and other wetlands) are able to absorb water during periods of heavy rainfall and slowly release it into waterways and therefore reduce the magnitude of flooding. Marshes also provide the services of tourism, recreation, education, and research.
+
 **Maddenin ana başlıkları:** Basic information · Values and ecosystem services · Types of marshes · Restoration
 
 **Komşu kavramlar:**
@@ -115,6 +125,16 @@ Dar bir anlamda mangrov Rhizophoraceae familyasındaki bitkileri, hatta bazen sa
 
 Mangallar (Mangrov ağaç toplulukları) genellikle yüksek organik içerikli ince sedimentin olduğu çöküntü topraklarda, yüksek dalga hareketlerinin olmadığı alanlarda toplanırlar.
 
+### 🔎 Ekolojisi
+
+Mangrov bir bitki, mangal bitki topluluğu ve habitat ise mangrovların geliştiği yerdir (Mazda 2005). Tropikal ve subtropikal bölgelerde tidal basinlerde (gel-git havzalarında) yüksek tuzluluğa sahip bölgelerde bulunur. Mangalların bulunduğu bölgeler haliç ve deniz kıyı şeritleridir.
+
+Mangallarda bulunan bitki türleri çeşitlidir fakat hepsi anoxia yaratığı problemler, sık sık görülen su yükselmeleri ve yüksek tuzluluk gibi problemlerin üstesinden gelebilmek için fizyolojik adaptasyonlar geçirip habitatı sömürebilecek hale gelebilirler. Mangalla ait olan 110 tür tanımlanmıştır. Yukarıda belirtilen problemleri çözmede her türün kendine özgü yetenekleri bulunması bazı kıyı kesimlerinde bitki türlerinin ayrı ayrı bölgelerde gelişmesinin başlıca nedenidir.
+
+### 🔎 Biyolojisi
+
+Mangrov habitatlarında birçok tür bulunmasına karşın (110 tür), ama asıl “gerçek mangrov” olarak nitelendirilebilen türler 16 familya içinde bulunan 54 türle temsil edilebilir, çünkü bu türler sadece mangrov bölgelerinde bulunan ve başka habitatlarda çok nadir olarak görünen türlerdir. Mangalda görülen en büyük biyolojik çeşitlilik Papua Yeni Gine, Endonezya ve Malezya'dadır.
+
 **Maddenin ana başlıkları:** Ekolojisi · Biyolojisi
 
 **Komşu kavramlar:**
@@ -153,4 +173,5 @@ Mangallar (Mangrov ağaç toplulukları) genellikle yüksek organik içerikli in
 - [Lisansüstü ve Akademik Kariyer — Sulak Alan Bilimi ve Yönetimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Sulak Alan Bilimi ve Yönetimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

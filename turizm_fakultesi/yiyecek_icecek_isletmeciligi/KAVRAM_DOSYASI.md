@@ -2,7 +2,7 @@
 
 # 🧩 Yiyecek İçecek İşletmeciliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,20 @@ Lokantalar çoğunlukla özel mülktür. Küçük işletme, aile işletmesi, ev 
 
 Restoran bir restorancı veya şube müdürü tarafından yönetilir. Restoran az veya çok personele sahip olabilir. Restoran personeli barmen, komi, şef garson, sommelier, garson, şef aşçı, mutfak şefi, mutfak bölüm şefi, aşçı, bulaşıkçı, pasta şefi, sote şef, yardımcı şef,mutfak tugayı'dır.
 
+### 🔎 Etimoloji
+
+Bazı yerlerde 1960'lara kadar lokanta yerine aşevi kelimesi kullanılıyordu.
+
+Lokanta kelimesi, Türkçeye İtalyanca locanda sözünden girmiştir.
+
+Restoran sözcüğü ise Türkçeye Fransızcadan geçmiş bir sözcük (Fransızca: Restaurant) olup; "yenilemek", "onarmak" anlamlarına gelen restaurer kökünden gelmektedir. Kökün sözcükle çok ilgili olmayışını etimolof Sevan Nişanyan şöyle açıklamaktadır: Sözcük, 1765'te Paris'te M. Boulanger lokantasında cama asılan bir reklam cümlesinden alay yollu ortaya çıkmıştır.
+
+### 🔎 Tarihçe
+
+Eski çağlarda lokantalar yerine hanlar ve tavernalar kullanılmaktaydı ve bunlar genellikle yolculuk yapmakta olanlar için kurulmuşlardı. Çin'de de benzerleri kurulmuş olmasına rağmen; günümüz restoranları, işletmelerin sipariş üzerine yemek hazırlama ve satma işine girmesiyle, 18. yüzyılda Avrupa'da ortaya çıkmıştır. Osmanlılarda halka yemek hizmeti sunan aşevleri ve imaretler bulunuyordu. Aşevleri, İmparatorluğun son döneminde ortaya çıkacak olan batı tarzı lokantaların öncüsü olarak görülebilirse de, genellikle beslenme amacıyla gidilen bu mekanlar, değişik lezzet tatmak için gidilen lokantalardan farklıydı.
+
+Restoran yönetimi yapan birisine restorancı denir. Restoranlarda yemek yapmak üzerine profesyonelce çalışan kimselere aşçı denir. Birden fazla aşçı çalıştıran restoranlarda aşçıbaşı bulunabilir. Hatta büyük restoranlarda mutfak şefi ve onun altında birden çok aşçıbaşı çalışabilir.
+
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe
 
 **Komşu kavramlar:**
@@ -67,6 +81,20 @@ Restoran bir restorancı veya şube müdürü tarafından yönetilir. Restoran a
 The food service (US English) or catering (British and Commonwealth English) industry includes the businesses, institutions, and companies which prepare meals outside the home. It includes restaurants, grocery stores, school and hospital cafeterias, catering operations, and many other formats.
 
 Suppliers to food service operators are food service distributors, who provide small wares (kitchen utensils) and foods. Some companies manufacture products in both consumer and food service versions. The consumer version usually comes in individual-sized packages with elaborate label design for retail sale. The food service version is packaged in a much larger industrial size and often lacks the colorful label designs of the consumer version.
+
+### 🔎 Statistics
+
+The food system, including food service and food retailing, supplied \$1.24 trillion worth of food in 2010 in the US. \$594 billion of this was supplied by food service facilities, defined by the USDA as any place which prepares food for immediate consumption on site, including locations that are not primarily engaged in dispensing meals such as recreational facilities and retail stores. Full-service and fast food restaurants account for 77% of all food service sales, with full-service restaurants accounting for just slightly more than fast food in 2010. The shifts in the market shares between fast food and full-service restaurants to market demand changes the offerings of both foods and services of both types of restaurants.
+
+### 🔎 Health concerns
+
+Food service foods tends to be, on average, higher in calories and lower in key nutrients than foods prepared at home. Many restaurants, including fast food, have added more salads and fruit offerings and either by choice or in response to local legislation provided nutrition labeling.
+
+Eating one meal away from home each week translates to 2 extra pounds each year or a daily increase of 134 calories and a decrease in diet quality by 2 points on the Healthy Eating Index.
+
+In addition; the likelihood of contracting a food-borne illness (such as typhoid and hepatitis B, or diseases caused by E. coli, H.
+
+In the US, the FDA is moving towards establishing uniform guidelines for fast food and restaurant labeling. Its proposed rules were published in 2011 and final regulations published on 1 December 2014 which supersede State and local menu-labeling provisions, going into effect 1 December 2015.
 
 **Maddenin ana başlıkları:** Statistics · Health concerns · Types of service · Subsectors of the food service industry · Food safety · Food waste
 
@@ -146,4 +174,5 @@ Daha küçük mutfak çeşitlerinde daha az personel bulunduğu için mutfak yö
 - [Lisansüstü ve Akademik Kariyer — Yiyecek İçecek İşletmeciliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Yiyecek İçecek İşletmeciliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

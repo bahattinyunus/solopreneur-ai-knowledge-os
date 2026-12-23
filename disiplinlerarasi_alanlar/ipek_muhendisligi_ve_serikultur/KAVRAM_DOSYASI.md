@@ -2,7 +2,7 @@
 
 # 🧩 İpek Mühendisliği ve Serikültür — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -66,6 +66,16 @@ flowchart LR
 
 Konfüçyüs metninlerine göre, ipek üretiminin keşfi yaklaşık MÖ 2700'e kadar uzanıyor, ancak arkeolojik kayıtlar ipek ekiminin Yangshao dönemi'ne (MÖ 5000-3000) kadar gittiğine işaret ediyor. 1977'de, Hebei, Nancun'da 5400-5500 yıl önce yapılmış ve ipekböceği gibi görünecek şekilde tasarlanmış bir seramik parçası keşfedilmiştir. Bu, ipekböcekçiliği hakkında elde edilen en eski kanıttır. Ayrıca, MÖ 2450-2000'e kadar uzanan İndus Uygarlığı'nın yerleşim yerlerinde bulunan arkeolojik ipek liflerinin dikkatli bir şekilde analiz edilmesiyle, ipeğin Güney Asya'nın geniş bir bölgesinde kullanıldığı keşfedilmiştir. İpek Yolu boyunca girdiği bir dizi etkileşimle, MS 1. yüzyılın yaklaşık ilk yarısında, antik Hotan'a kadar ulaşmıştır. MS 140'a gelindiğinde, ipekböcekçiliği çalışmaları Hindistan'da başlamıştı. MS 6. yüzyılda, ipekböceği yumurtalarının Bizans İmparatorluğu'na kaçırılması, çalışmaların Akdeniz'de başlamasına yol açtı ve yüzyıllar boyunca Bizans İmparatorluğu'n tekelleşmesini sağladı (Bizans ipeği ). 1147'de, İkinci Haçlı Seferi sırasında, Sicilyalı II.
 
+### 🔎 Tarihi
+
+Konfüçyüs metninlerine göre, ipek üretiminin keşfi yaklaşık MÖ 2700'e kadar uzanıyor, ancak arkeolojik kayıtlar ipek ekiminin Yangshao dönemi'ne (MÖ 5000-3000) kadar gittiğine işaret ediyor. 1977'de, Hebei, Nancun'da 5400-5500 yıl önce yapılmış ve ipekböceği gibi görünecek şekilde tasarlanmış bir seramik parçası keşfedilmiştir. Bu, ipekböcekçiliği hakkında elde edilen en eski kanıttır. Ayrıca, MÖ 2450-2000'e kadar uzanan İndus Uygarlığı'nın yerleşim yerlerinde bulunan arkeolojik ipek liflerinin dikkatli bir şekilde analiz edilmesiyle, ipeğin Güney Asya'nın geniş bir bölgesinde kullanıldığı keşfedilmiştir. İpek Yolu boyunca girdiği bir dizi etkileşimle, MS 1. yüzyılın yaklaşık ilk yarısında, antik Hotan'a kadar ulaşmıştır. MS 140'a gelindiğinde, ipekböcekçiliği çalışmaları Hindistan'da başlamıştı. MS 6.
+
+### 🔎 Üretim
+
+İpekböcekleri dut yapraklarıyla beslenirler ve dördüncü deri değişimi sonrasında yakınlarda bulunan bir dala tırmanarak ipeksi kozalarını orada örerler. İpek, her solucanın başındaki iki tükürük bezinden salgılanan fibroin proteini ve lifleri birbirine bağlayan serisin adı verilen zamktan oluşan sürekli bir filamenttir. Serisin, kozaların ipek liflerini serbest bırakan ve onları sarmaya hazırlayan sıcak suya konulmasıyla çıkarılır. Bu işlem zamk giderme olarak bilinir. Sıcak suya daldırma işlemi aynı zamanda ipekböceği pupasını da öldürmektedir.
+
+Tekli lifler, iplik oluşturmak üzere birleştirilir ve çeşitli kılavuzlardan gerilim altında çekilerek makaralara sarılır. Bu işletme "atma" adı verilir. Bu atma işleminde, büküm miktarına ve yönüne bağlı olarak çeşitli iplikler üretilebilir. İplikler, iplik oluşturmak üzere bükülebilir (kısa ştapel uzunlukları bükülür; bkz.
+
 **Maddenin ana başlıkları:** Tarihi · Üretim · Sürdürülebilir İpek · Yiyecek olarak pupa
 
 **Komşu kavramlar:**
@@ -122,6 +132,12 @@ Taksonomide 200'den fazla tür tanımlanmıştır.
 
 Vatanı Çin'dir. 15 m'ye kadar boylanır. Gövde silindirik, dik ve kalın; kabuk çatlaklı ve gri-kahve renklidir. Yaprakları saplı, iki sıra üzerine dizilmiş, tabanı yuvarlak veya kalp şeklinde, üst yüzü koyu, alt yüzü ise daha açık yeşil renklidir. Kenarları dişlidir. Çiçekler, bir evcikli olup yaprakların koltuğunda ve saplı durumlar halinde bulunur.
 
+### 🔎 Yetiştirilmesi
+
+Dutlar genellikle tohumdan, fideden veya çelikle yetiştirilir. Tohumdan yetiştirme yöntemi daha uzun sürede meyve vermesine rağmen (yaklaşık 10 yıla kadar), genetik çeşitliliği artırması açısından tercih edilir. Fide ya da çelikle yetiştirilen ağaçlar ise daha kısa sürede meyve vermekle kalmaz, aynı zamanda daha homojen ve sağlıklı bir büyüme gösterir.
+
+Dut ağaçlarının yetiştirilmesi sırasında iklim ve toprak koşulları büyük bir rol oynar. Kurak bölgeler için S-13 ve S-34 gibi kuraklığa dayanıklı çeşitler önerilir. Bu ağaçlar, yağmurla beslenen bölgelerde başarılı bir şekilde yetiştirilebilir. Plantasyonlar genellikle blok formasyonunda ve 1,8 x 1,8 metre veya 2,4 x 2,4 metre aralıklarla düzenlenir. Ağaçların ideal taç yüksekliği genellikle 1,5 ila 1,8 metre civarındadır. Monsoon mevsiminde, dut ağaçları budanarak genç sürgünler oluşturulur ve yaprak hasadı yapılır.
+
 **Maddenin ana başlıkları:** Yetiştirilmesi · Türler
 
 **Komşu kavramlar:**
@@ -161,4 +177,5 @@ Vatanı Çin'dir. 15 m'ye kadar boylanır. Gövde silindirik, dik ve kalın; kab
 - [Lisansüstü ve Akademik Kariyer — İpek Mühendisliği ve Serikültür: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — İpek Mühendisliği ve Serikültür: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Yönetim Bilişim Sistemleri — Kavram Dosyası
 
-> Bu dosya bölümün 2 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 2 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -36,6 +36,20 @@ Kurumsal kaynak planlaması anlam olarak, işletmenin tüm kaynaklarının birle
 
 KKP sistemleri iki veya daha fazla yazılımı bir araya getirerek bir yazılım paketi halinde de sunulabilir. Bu gibi sistemlere KKP yazılım paketleri denir. Teknik olarak ise KKP yazılım paketleri hem maaş bordro akışlarını hem de muhasebe işlevlerini bünyesinde barındırır.
 
+### 🔎 Genel bakış
+
+KKP sistemlerine daha yakından bakacak olursak, en önemli gerekliliğin, bir işletmenin tüm bakış açılarındaki her verinin birleştirilmesi olduğunu görürüz. KKP sistemleri bunu sağlamak için, işletmenin çeşitli iş faaliyetlerini ele alan birçok yazılım modülünü tek bir veri tabanı altında çalıştırmaktadır.
+
+Gerçekte komple bir KKP sisteminden bahsetmek çok zordur. KKP sistemlerini satın alarak, bünyelerinde uygulamak isteyen büyük işletmelerin özel ihtiyaçları vardır ve bazı özel ihtiyaçlar şu an hiçbir KKP sistemi üreticisi tarafından karşılanamamaktadır. Bu ihtiyaçları karşılamak için güçlü bir kişiselleştirme işlemi oluşturma ve değişik üreticilerden farklı modüller satın almanın yanı sıra, işletme bu modüller üzerinde tekrar mühendislik çalışması yapmalıdır.
+
+Tek bir veri tabanı, aşağıdaki alanların da dahil olduğu çeşitli yazılım modüllerini bünyesinde barındırabilir;
+
+### 🔎 KKP uygulamaları
+
+İşletmelerdeki geniş uygulama kapsamı nedeniyle, KKP sistemleri mevcut büyük yazılımlardan yararlanmaktadır. Böyle büyük ve karmaşık bir yazılım sistemini işletme bünyesinde kullanabilmek için bir analizci, programcı ve kullanıcı ordusuna ihtiyaç duyulmaktaydı. İnternet gelişene kadar, şirketler dışarıdan getirilen danışmanların, standart yamaları yüklemesi için bilgisayarları kullanmasına izin verirdi. Uzman yardımı olmadan bir KKP uygulaması, büyük şirketler ve özellikle uluslararası şirketler için çok masraflı olabilmektedir. KKP uygulamalarında uzmanlaşmış şirketler ise bu işlemleri kolaylaştırabilir ve altı ay içinde pilot testler ile sistemi tamamlayabilirler.
+
+Kurumsal kaynak planlaması sistemleri genellikle "tedarik zinciri yönetimi" ve "lojistik otomasyonu" sistemleri ile yakından ilişkilidir.
+
 **Maddenin ana başlıkları:** Genel bakış · KKP uygulamaları · Pozitif yönleri · Negatif yönleri · Pazar payları[1]
 
 **Komşu kavramlar:**
@@ -57,6 +71,14 @@ KKP sistemleri iki veya daha fazla yazılımı bir araya getirerek bir yazılım
 Veritabanları, yapılandırılmış bilgi veya verilerin depolandığı alanlardır. Bilgi artışıyla birlikte bilgisayarda bilgi depolama ve bilgiye erişim konularında yeni yöntemlere ihtiyaç duyulmuştur. Veritabanları; büyük miktardaki bilgileri depolamada geleneksel yöntem olan "dosya-işlem sistemine" alternatif olarak geliştirilmiştir. Telefonlardaki kişi rehberi günlük hayatta çok basit bir şekilde kullanılan veritabanı örneği olarak kabul edilebilir. Bunların dışında internet sitelerindeki üyelik sistemleri, akademik dergilerin ve üniversitelerin tez yönetim sistemleri de veritabanı kullanımına örnektir. Veritabanları sayesinde bilgilere ulaşılabilir ve bilgiler düzenlenebilir. Veritabanları genellikle bireysel olarak satın alınamayacak kadar yüksek meblağlara sahip olmasına karşın; ücretsiz kullanıma açılan akademik veritabanları da bulunmaktadır. Akademik veritabanları aracılığıyla bazen bibliyografik bilgi bazen de tam metinlere erişmek mümkündür. Veritabanları, veritabanı yönetim sistemleri aracılığıyla oluşturulur ve yönetilir. Bu sistemlere; Microsoft Access, MySQL, IBM DB2, Informix, Interbase, Microsoft SQL Server, PostgreSQL, Oracle ve Sybase örnek olarak verilebilir.
 
 21. yüzyılda, farklı sorgulama dilleri etkin ve verimli bir şekilde kullanılabildiği için ilişkisel olmayan veritabanları popüler hâle gelmiştir.
+
+### 🔎 Veritabanı yöneticiliği
+
+Günümüzde veritabanı sistemleri, bankacılıktan otomotiv sanayisine, sağlık bilgi sistemlerinden şirket yönetimine, telekomünikasyon sistemlerinden hava taşımacılığına, çok geniş alanlarda kullanılan bilgisayar sistemlerinin altyapısını oluşturmaktadır. Veritabanı fiziksel olarak bilgileri tutarken mantıksal bir hiyerarşiye de sahiptir. Veritabanı sistemlerinin kurulumu, konfigürasyonu, düzeni, sorgulaması, güvenliği ve denetiminin karmaşık bir hâl alması veritabanı yöneticiliği kavramının oluşmasına neden olmuştur. Bir veritabanı yöneticisi mantıksal data modelleme, fiziksel veritabanı dizaynı çıkarma, fiziksel olarak veritabanı oluşturma, Transact-SQL kullanarak sorgu yazma, Microsoft SQL Server kurulumu ve yapılandırılması, güvenlik yönetimi ve yapılandırılması, veritabanı yönetimi ve bakımı, veritabanı denetleme ve optimize etme işlerini üstlenir.
+
+### 🔎 Veri modelleme
+
+Veritabanında asıl önemli kavram, kayıt yığını ya da bilgi parçalarının tanımlanmasıdır. Bu tanıma şema adı verilir. Şema, veritabanında kullanılacak bilgi tanımlarının nasıl modelleneceğini gösterir. Bu modele veri modeli (İngilizce: data model), yapılan işleme de veri modelleme denir. En yaygın olanı ilişkisel modeldir (İngilizce: relational model). Bu modelde veriler tablolarda saklanır. Tablolarda bulunan satırlar (İngilizce: row) kayıtların kendisini, sütunlar (İngilizce: column) ise bu kayıtları oluşturan bilgi parçalarının ne türden olduklarını belirtir. Başka modeller (sistem modeli ya da ağ modeli gibi) daha belirgin ilişkiler kurarlar.
 
 **Maddenin ana başlıkları:** Veritabanı yöneticiliği · İlişkisel veritabanı sistemleri · İlişkisel olmayan veritabanı sistemleri · Veritabanı dilleri · Veri modelleme · Veritabanı yönetim sistem yazılımları
 
@@ -92,4 +114,5 @@ Veritabanları, yapılandırılmış bilgi veya verilerin depolandığı alanlar
 - [Lisansüstü ve Akademik Kariyer — Yönetim Bilişim Sistemleri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Yönetim Bilişim Sistemleri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

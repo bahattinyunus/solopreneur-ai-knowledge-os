@@ -2,7 +2,7 @@
 
 # 🧩 Patoloji Laboratuvar Teknikleri — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -89,6 +89,30 @@ Hematoksilen alkali pH'a sahip bir boya maddesi olup hücre çekirdeğini(nükle
 
 HxE boyamada hücrelerin yanı sıra intranüklear, intrasitoplazmik inklüzyon cisimcikleri, bazı sekretorik granüller, amiloid birikimleri, kalsiyum ve kurşun gibi presipitasyonlar görülebilir.
 
+### 🔎 Boya solüsyonlarının hazırlanması
+
+HxE boyamada standart olarak deparafinizasyon ve dehidrasyon için sırasıyla xylol ve dereceli alkol (absolut, %95, %80, %70), hematoksilen solüsyonu, asit alkol, eozin ve yine dereceli alkol serileri ile çıkış xylol'ü bulunur. Farklı amaçlar için değişik hematoksilen solüsyonları hazırlanabilir.
+
+Hematoksilen solüsyonları, Asit hematoksilenler ve Alüminyum hematoksilenler olarak iki sınıfa ayrılır. Rutinlerde kullanılanlar alüminyum hematoksilenler olup bunların başlıca örnekleri; Ehrlich's haematoxylin, Harris's haematoxylin ve Mayer's haematoxylindir.
+
+Hematoksilen: Haematoxylin, Natural Black 1 veya C.I. 75290 olarak da bilinir. Rutinde en çok Harris'in hematoksileni kullanıldığı için aşağıda bu Hematoksilen solüsyonunun nasıl hazırlanacağı tarif edilmiştir. Kullanılacak kimyasallar:
+
+### 🔎 Protokol
+
+1. Deparafinizasyon: Dokular, 10ar dakika sürelerle Xylol içerisinde bekletilir.
+
+2. Dehidrasyon: Deparafinize edilmiş dokular sırasıyla Absolut alkol, %95'lik alkol, %80'lik alkol ve %70'lik alkolden 10'ar dakika süreyle geçirilir.
+
+3. Hematoksilen aşaması: Dokular hematoksilene alınıp 5-6 dakika boyunca tutulur.
+
+4. İlk yıkama: Hematoksilenden çıkarılan dokular akan su altında yaklaşık olarak 5-10 dakika boyunca yıkanır.
+
+5. Asit alkol aşaması: Yıkanan dokular asit alkole daldırılıp birkaç saniye soluk mavi renk alana kadar tutulur ve ikinci yıkamaya alınır. 5-10 dakika kadar akan suda yıkanır.
+
+6. Eozin aşaması: İkinci yıkamaya tabi tutulan dokular eozine daldırılıp 3-4 dakika boyunca tutulur.
+
+7. Çıkış alkolü aşaması: Dehidrasyonda olduğu gibidir ancak alkollerin sırası terstir. Dokulardaki fazla eozini uzaklaştırmak için sırasıyla %70, %80, %95 ve absolut alkolden geçirilir.
+
 **Maddenin ana başlıkları:** Boya solüsyonlarının hazırlanması · Protokol
 
 **Komşu kavramlar:**
@@ -111,6 +135,26 @@ Hekimliğin en zor ve en fazla disipline sahip bölümlerinden biri olan patoloj
 Patoloji alanında uzman olan kişilere patolog veya patoloji uzmanı denmektedir.
 
 Amerika'da patoloji anatomik patoloji ve klinik patoloji olarak ayrılmaktadır. Bu sınıflamada anatomik patoloji ülkemizdeki ve Avrupa'daki tıbbi patolojiye karşılık gelmekte iken; klinik patoloji uygulama alanına giren konular tıbbi biyokimya, tıbbi mikrobiyoloji gibi laboratuvar bölümleri tarafından yürütülmektedir.
+
+### 🔎 Patolojinin tarihçesi
+
+Çoğu pozitif düşünce ve bilimsel eylemin başlangıcının ve evriminin belirlenmesinde yazılı kaynakların katkıları aranır. Yazılı kaynaklar Patolojinin başlangıcını eski Mısır uygarlığına götürmektedir. Bu kaynakların en önemlileri papirüs üzerine yazılmış iki adet belgedir: Edwin Smith Papirüsü (İ.Ö.17.) ve Papyrus Ebers (İ.Ö.1550ler). Arkeologların bir bölümü antik sitelerde buldukları iskeletlerde izledikleri patolojileri değerlendirme çabasına girmişler ve bu çabalar “Paleopatoloji” bilim dalının doğmasına yol açmıştır.
+
+Patoloji çok eski bir tıp dalıdır. Ancak bilimsel açıdan bakıldığında modern patolojinin 19. yüzyılda hücreyi temel alan modern patolojinin (hücre patolojisi) Rudolf Virchow (1821–1902) ile başladığı varsayılır. Virchow’un pek konuşulmayan üç ilgi alanı daha vardı; politika, antropololoji ve arkeoloji.
+
+### 🔎 Ana inceleme alanları
+
+Patolojinin başlıca hedefi hastalıkları 4 yönden incelemektir:
+
+(1) Hastalığın nedeni (etyoloji): Hastalıkların nedeninin bulunması çabasıdır. İnsanlarda saptanan hastalıkların ya da normal-dışı davranışların nedenleri her dönemde merak edilmiştir.
+
+Neolitik dönemlerden kimileri günümüze dek ulaşan inanışlara göre hastalıkların nedenleri: günahların cezalandırılması, cinler, kötü kokular, soğuk hava, kötü ruhlar, vb.
+
+Günümüz çağdaş tıp uygulamalarında hastalıkların 2 ana nedenden kaynaklandığı kabul edilir:
+
+(1) Kalıtsal (intrinsik; genetik) nedenler; (2) Edinsel faktörler (canlı etkenler, beslenme bozuklukları, kimyasallar, fiziksel etkenler….)
+
+Bir hastalığın nedeninin belirlenebilmesi, tanısını ve tedavisini önemli bir biçimde kolaylaştırır. Kimi hastalıkların etyolojisinde 2 ya da daha fazla faktörün etkili olduğu saptanabilir.
 
 **Maddenin ana başlıkları:** Patolojinin tarihçesi · Ana inceleme alanları · Kullanılan inceleme yöntemleri · Tıbbî patolojinin alt dalları[8] · Patolojik sıfatı ve kullanımı · Önerilen okumalar
 
@@ -146,4 +190,5 @@ Amerika'da patoloji anatomik patoloji ve klinik patoloji olarak ayrılmaktadır.
 - [Lisansüstü ve Akademik Kariyer — Patoloji Laboratuvar Teknikleri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Patoloji Laboratuvar Teknikleri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

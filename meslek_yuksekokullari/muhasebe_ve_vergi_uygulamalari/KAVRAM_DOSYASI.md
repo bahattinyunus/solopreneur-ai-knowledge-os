@@ -2,7 +2,7 @@
 
 # 🧩 Muhasebe ve Vergi Uygulamaları — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -66,6 +66,32 @@ Faturanın numarası (genellikle bu numaranın satıcı tarafından belirlenemem
 
 Ödemenin ne kadarının ne çeşit vergi olduğu (vergi miktarının vergiyi alan ülke para birimi ile belirtilmesi de genellikle şart koşulur.)
 
+### 🔎 Fatura yerine geçen belgeler
+
+a)Yazar kasa (Makineli Kasa) Kayıt Fişleri
+
+Yazar kasa Fişi: Kullanan işletmelerin yaptıkları satışlar için vermek zorunda oldukları fişlerdir. Faturaya göre daha hızlı düzenlendiği için tercih edilir. Üzerinde el yazısı ile imza bulunmaz (istisnalar hariç)
+
+Fatura ve Yazar kasa fişi karşılaştırması
+
+Toptancılar Fatura kullanır, Yazar kasa fişi kullanamazlar. Çünkü az sayıda ama büyük miktarlarda ürün satarlar. Hız değil, güvenilirlik önemlidir
+
+Perakendeciler Yazar kasa fişi kullanırlar. Ancak aşağıdaki durumlarda Fatura keserler:
+
+(Aynı işlem için hem fatura hem fiş istenemez ve düzenlenemez. Yalnızca biri verilir.)
+
+Müşteri tarafından istenmesi halinde, değeri kaç lira olursa olsun, malı satan veya işi yapanın fatura vermesi zorunludur. Örneğin işletmesi için ürün alanlar işletmenin muhasebe kayıtlarında gider gösterip vergiden düşebilmek için mutlaka fatura almalıdır. (İstisnalar olabilir.
+
+### 🔎 Fatura benzeri (karıştırılan) belgeler
+
+Makbuz: Bir nesne ya da bir miktar paranın teslim alındığına dair verilen imzalı belgelerdir. Kapsamı faturadan daha geniştir. Alışveriş ve ticari işlem dışında da mal veya para alınmış olabilir. Yani ticari olmayan türleri bulunabilir. Örneğin: Bağış Makbuzu, Aidat Makbuzu. Ancak ticari türleri de bulunabilir: Müstahsil Makbuzu, Serbest Meslek Makbuzu,
+
+Dekont: Özellikle bankalarda parasal hareketleri göstermek için düzenlenir.
+
+Pos Cihazı SLIP'i Pos Cihazı ile Yapılan İşlemlerde Verilen Satış Belgesi Fatura Yerine Geçmez.
+
+Ayrıca Özel muayenehane ve özel hastanelerce düzenlenen reçeteler de tıpkı fatura gibi vergilendirmeye kaynak teşkil eder.
+
 **Maddenin ana başlıkları:** Tarihçe · Fatura yerine geçen belgeler · Fatura benzeri (karıştırılan) belgeler · Türkiye'de fatura
 
 **Komşu kavramlar:**
@@ -98,6 +124,26 @@ Daha sonra üretilen bu hesap makineleri, ara sonuçları toplayan, eski sonuçl
 
 Cep hesap makinesi, dört ana işlemle beraber en az aritmetik işlevleri gerçekleştirebilen en basit ve küçük boyutlu hesap makinesidir.
 
+### 🔎 Tarihçe
+
+Erken çağlarda hesap yapmak için abaküs ve benzeri sayma tahtaları kullanılırdı. En eski sayma tahtalarının ahşabın dayanıksızlığı sebebiyle günümüze ulaşmadığı düşünülmektedir.
+
+1623 yılında Wilhelm Schickard ilk mekanik hesap makinesini Almanya'daki Heidelberg Üniversitesinde geliştirdi. Schickard'ın geliştirmiş olduğu araç çarpma ve 6 haneli toplama işlemlerini yapabiliyordu.
+
+Yaklaşık yirmi yıl kadar sonra, 1642 yılında Fransız filozof Blaise Pascal dört işlemi yapabilen bir Pascaline hesap makinesini tasarladı. Gottfried Wilhelm Leibniz 1671 yılında kare kökünü alabilen dört işlemi yapabilen mekanik bir aygıt tasarladı. Ancak bu aygıtlar, çok yaygın olarak kullanılmamıştır. Bunlardan yaklaşık bir asır kadar sonra Charles Xavier Thomas'ın bulduğu dört işlemi ve karekök alma işlemini yapabilen Aritmometre, 1970'lere kadar kullanılmış olan mekanik hesap makinelerinin atası olmuştur.
+
+### 🔎 Türleri
+
+Şeritli hesap makinesi, genelde muhasebe alanında kullanılan, denetimi sağlamak için kağıda baskı yapabilen hesap makinesine denir.
+
+Cep hesap makinesi, dört ana işlemle beraber en az aritmetik işlevleri gerçekleştirebilen en basit ve küçük boyutlu hesap makinesidir.
+
+Programlanabilir hesap makinesi, karışık hesapların kısa yol tuşları kullanarak işlemlerin hızla yapılabildiği hesap makinesine denir. (Bilimsel hesap makinesi olarak da bilinir.)
+
+Standard işlem: İşlem sırasına göre rakam ve matematik işaretlerinin makineye aktarımı (' 2 + 2 = ': sonuç 4 )
+
+RPN işlem: Önce rakamların sonra matematik işlemin makineye aktarımı (' 2 ent 2 + ': sonuç 4 )
+
 **Maddenin ana başlıkları:** Tarihçe · Türleri
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hesap_makinesi) · CC BY-SA 4.0 — Görsel: Mc681 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Casio_calculator_JS-20WK_in_201901_002.jpg)*
@@ -125,4 +171,5 @@ Cep hesap makinesi, dört ana işlemle beraber en az aritmetik işlevleri gerçe
 - [Lisansüstü ve Akademik Kariyer — Muhasebe ve Vergi Uygulamaları: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Muhasebe ve Vergi Uygulamaları: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

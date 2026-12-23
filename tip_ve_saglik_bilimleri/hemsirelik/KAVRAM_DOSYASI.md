@@ -2,7 +2,7 @@
 
 # 🧩 Hemşirelik — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -45,6 +45,16 @@ Hemşireler, yaşam kalitesini iyileştirmek ve hastanın ihtiyacı olan en doğ
 Türkiye'de doktor tarafından belirlenen tanıya uygun istenilen ilaç ve tedavi planını hastaya uygular. Birleşik Krallık ve Amerika Birleşik Devletleri'nde klinik hemşire uzmanları ve hemşire pratisyenleri gibi gelişmiş pratisyen hemşireler, bireysel eyalet düzenlemelerine bağlı olarak sağlık sorunlarını teşhis eder ve ilaçlar ve diğer tedavileri reçete eder. Hemşireler, Tıp pratisyenleri, fizyoterapistler ve diyetisyenler gibi multidisipliner bir sağlık bakım ekibinin diğer üyeleriyle iş birliği yaparak veya bağımsız olarak hasta bakımını planlar.
 
 Hemşireler, hasta bakımına yaklaşım, eğitim ve uygulama kapsamı bakımından diğer sağlık ekibi üyelerinden ayrılır. Hemşirelik, geniş uygulama alanlarına sahiptir. Hemşireler tedavi planını uygular, tedavinin gidişatını değerlendirir, hastayı fizik muayeneden geçirir, hastayı takip eder, acil durumlara müdahale eder ve hastanın tıbbi bakımını planlar. Bakım sağlama rolü, hemşireliğin tarihsel imajını şekillendirmiştir. Hemşirelere eğitim düzeyinde yapılan çeşitli düzenlemelerle bağımsız çalışmaya olanak sağlanmıştır. Savaş sonrası dönemde hemşirelik eğitimi, gelişmiş ve uzmanlaşmış bir kimliğe bürünmüş, birçok geleneksel düzenlemeler ve değişen bakım sağlayıcı rollerle bir çeşitlilik süreci geçirmiştir.
+
+### 🔎 Kelime kökeni
+
+Asıl anlamı süt kardeş olan hemşire sözcüğü Türkçeye Farsçadan geçmiştir ve sözlükte "diplomalı hasta tedavicisi" şeklinde tanımlanmaktadır. Osmanlı döneminde bu mesleği icra edenler Arapça mümerriz ve mümerrize sözcükleri ile de ifade edilmekteydi. Günümüzde erkek görevliler için yanlış bir şekilde hemşir sözcüğü de kullanılmaktadır. Hemşire sözcüğünün eş anlamlısı olarak tıp bacısı ve tıp kardeşi şeklinde sözcükler bulunmaktadır.
+
+### 🔎 Tarihsel gelişim
+
+Hemşirelik tarihçileri, antik dönemde hasta veya yaralıya sağlanan bakımın hemşirelik bakımı olup olmadığını belirleme zorluğuyla karşı karşıyadır. MÖ beşinci yüzyılda, Hipokrat Koleksiyonu, ilk hemşireler olabilecek erkek "görevliler" tarafından hastaların vasıflı bakımını ve gözlemlerini anlatır. Modern hemşireliğin kuruluşundan önce, rahibeler ve keşişler gibi dini tarikatların üyeleri genellikle hemşirelik benzeri bakım sağlıyorlardı. Örnekler diğerlerinin yanı sıra Hristiyan, İslami ve Budist geleneklerinde mevcuttur.
+
+Florence Nightingale, İngiliz sosyal reformcu, istatistikçi ve hemşire. Modern hemşireliğin kurucusudur. Kırım Savaşı sırasında eğitim alan hemşirelerin yöneticisi olarak öne çıkmış, savaşta yaralanan askerlerin tedavi ve bakımlarını yapmıştır. Hemşireliğe son derece olumlu bir itibar kazandırmış ve Viktorya kültüründe bir ikon olmuştur.
 
 **Maddenin ana başlıkları:** Kelime kökeni · Tarihsel gelişim · Tanım · Hemşirelik mesleği · Hemşirelik uzmanlık ve çalışma alanları
 
@@ -92,6 +102,18 @@ An intensive care unit was defined by the task force of the World Federation of 
 
 Patients may be referred directly from an emergency department or from a ward if they rapidly deteriorate, or immediately after surgery if the surgery is very invasive and the patient is at high risk of complications.
 
+### 🔎 History
+
+In 1854, Florence Nightingale left for the Crimean War, where triage was used to separate seriously wounded soldiers from those with non-life-threatening conditions. Nightingale provided several simple but powerful interventions: a clean environment, medical equipment, clean water, and fruits. With this work, the mortality rate decreased from 60% to 42% and then to 2.2%
+
+In response to a polio epidemic (where many patients required constant ventilation and surveillance), Bjørn Aage Ibsen established the first intensive care unit globally in Copenhagen in 1953.
+
+The first application of this idea in the United States was in 1951 by Dwight Harken. Harken's concept of intensive care has been adopted worldwide and has improved the chance of survival for patients. He opened the first intensive care unit in 1951.
+
+### 🔎 Equipment and systems
+
+Common equipment in an ICU includes mechanical ventilators to assist breathing through an endotracheal tube or a tracheostomy tube; cardiac monitors for monitoring cardiac condition; equipment for the constant monitoring of bodily functions; a web of intravenous lines, feeding tubes, nasogastric tubes, suction pumps, drains, and catheters, syringe pumps; and a wide array of drugs to treat the primary condition(s) of hospitalization. Medically induced comas, analgesics, and induced sedation are common ICU tools needed and used to reduce pain and prevent secondary infections.
+
 **Maddenin ana başlıkları:** History · Types · Equipment and systems · Quality of care · Operational logistics · Remote collaboration systems
 
 **Komşu kavramlar:**
@@ -121,6 +143,24 @@ Bağırsaklarda ve midede ortaya çıkan sesler
 Ayrıca kan basıncını ölçmek için de kullanılır.
 
 Stetoskop ile vücuttaki sesleri dinleme işine oskültasyon (auscultation) denir. Oskültasyon, tecrübe gerektiren bir teşhis yöntemidir. Stetoskop ile kulağa ulaşan sesin normal olup olmadığını anlamak, eğitim ve deneyim gerektirir. Kalpten yayılan birçok ses vardır ve bu seslerin bazısı insandan insana farklılık gösterebilir.
+
+### 🔎 Tarihçe
+
+MÖ 400 yılında Hipokrat, kalpten gelen sesleri, göğüs kafesinin içinde kaynayan sirkeye benzetmişti. 2000 yıl sonra, 17. yüzyılda William Harvey, bu sesi akan suyun çıkardığı şırıltı olarak açıkladı.
+
+1816 yılında Rene Theophile Hyancinthe Laennec, kağıdı rulo yaparak bir ucunu hastanın kalbine diğer ucunu kulağına dayayıp kalp sesini dinledi. Kısa süre sonra rulo kağıdın yerini bir tüp aldı ve bu da stetoskobun başlangıcı oldu. Yunanca bir kelime olan stetoskop; stetos (göğüs) ve skopein (bakmak) kelimelerinin birleşmesinden oluşur. Günümüzdeki haline gelmesi için çeşitli malzemelerle deneyler yapıldı. En iyi ses iletimi, 30 cm.lik tahta silindirden elde edildi. Bu alet ile kalp sesleri daha net ayrıştırılmaya başlandı.
+
+1829'da, Dr. Charles Williams, Laennec stetoskobunu iki parçaya bölerek geliştirdi ve değişik açılara bükülüp katlanabilen bir cihaz haline getirdi.
+
+### 🔎 Elektronik stetoskoplar
+
+Mekanik stetoskoplar hafif ve taşınabilir oldukları için kullanımları kolaydır ancak sadece uzman kişiler tarafından yorumlanabilecek veri sunar. Elektronik stetoskoplar ise elde edilen veriyi kullanıcıya yorumlanmış bir şekilde sunabilmektedir.
+
+Elektronik stetoskoplar fazla yaygınlaşmamıştır, gelişmekte olan bir teknolojidir ve pahalıdır. Doktorlar mekanik stetoskopları tercih etmektedir.
+
+Elektronik stetoskopların çalışma prensipleri
+
+Elektronik stetoskop, sesi öncelikle bir dönüştürücü yardımıyla elektriksel bir niceliğe dönüştürür. Havanın titreşimini elektrik işaretlere dönüştüren basınç algılayıcıları kullanılarak vücuttaki sesler elektronik ortama aktarılır. Bu iş için mikrofonlar kullanılır. Kullanılan mikrofonların yalıtılmış olmaları gerekir, çünkü ortamdaki sesler vücuttan gelen sese eklenerek çıktıyı bozar.
 
 **Maddenin ana başlıkları:** Tarihçe · Elektronik stetoskoplar
 
@@ -161,4 +201,5 @@ Stetoskop ile vücuttaki sesleri dinleme işine oskültasyon (auscultation) deni
 - [Lisansüstü ve Akademik Kariyer — Hemşirelik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Hemşirelik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

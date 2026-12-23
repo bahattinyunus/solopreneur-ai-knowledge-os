@@ -2,7 +2,7 @@
 
 # 🧩 Arap Dili ve Edebiyatı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -41,6 +41,16 @@ flowchart LR
 Arapça (اللغة العربية, el- lugat'ul ʿarabiyye ya da sadece عَرَبِيّ,ʿarabī), Afroasya dilleri ailesinin Sami koluna mensup bir dildir. Batıda Atlantik Okyanusu'ndan doğuda Umman Denizi'ne, kuzeyde Akdeniz'den güneydoğuda Afrika Boynuzu ve Hint Okyanusuna uzanan geniş bir coğrafyada konuşulmaktadır. Tüm lehçeleri ile birlikte 420 milyonu aşkın kişi tarafından konuşulduğu tahmin edilmektedir. Arap Birliği'ne üye 22 ülke ile Çad ve Mali dâhil olmak üzere 24 ülkede resmî dildir. Aynı zamanda kısmî olarak tanınan Sahra Demokratik Arap Cumhuriyeti, Somaliland ile Tanzanya'da (Zanzibar) resmî dil statüsündedir. Arap Birliği'nin ve Birleşmiş Milletler'in kabul edilen altı resmî dilinden biridir. Nijer, Senegal ve Kıbrıs Cumhuriyeti'nde ulusal/azınlık dili olarak tanınmıştır. Arapça İran, İsrail, Pakistan, Filipinler ve Güney Afrika Cumhuriyeti anayasalarında özel dil statüsüne sahiptir.
 
 Arapça kendi içerisinde çeşitli değişkelere ayrılır. Bu değişkeler birbirleriyle farklı oranlarda karşılıklı anlaşılabilirler gösterebilirler veya hiç göstermezler. Bu nedenden ötürü bazı kaynaklar bunları ayrı birer dil olarak ele almaktadır. Arapçanın standartlaştırılmış formu olan ve Kur'an Arapçasını temel alan Fasih Arapça, Arap dünyasında yazı dili olarak kullanılan Arapça alfabesidir. İslam'ın kutsal kitabı Kur'an, Kur'an Arapçası ile yazılmıştır ve bu Müslümanların ibadet dilidir.
+
+### 🔎 Sınıflandırma
+
+Arapça ve ilgili değişkeleri, bir dil ailesi olan Afro-Asya dilleri içerisinde bulunur. Dil, bu aile içerisinde Sami dilleri kolunda yer alır. Glottolog'a göre Doğu Sami dilleri olan Akadca ve Ebla dili dışında kalan tüm Sami dilleri Batı Sami dilleri grubunda yer almaktadır. Aramice, Kenan dilleri (İbranice ve Fenikece) ve Amorice Kuzeybatı Sami dillerini oluştur ve Arapça bu grup ve Eski Güney Arapçası ile birlikte Orta Sami dilleri adlı bir ara grupta sınıflandırılır.
+
+### 🔎 Coğrafî dağılım
+
+Arapça, Arap Yarımadası'ndaki Bereketli Hilâl boyunca Atlantik Okyanusu'na kadar ulaşan geniş bir alanda konuşulan bir dildir. Dünyada yaklaşık 350 milyon insanın anadili olan Arapça, bir milyarı aşkın Müslüman'ın ibadet dili olması yanı sıra; Suudi Arabistan, Yemen, Birleşik Arap Emirlikleri gibi 22 Arap ülkesinin resmî dilidir. Bu dilin dünyadaki önemi ve rolünün büyüklüğü sonucunda Birleşmiş Milletler, 1974'te Arapçayı altıncı resmî dil kabul etmiştir.
+
+Arapça, şu ülkelerde tek resmî dildir, resmî dillerden biridir ya da azınlıkla konuşulmaktadır: Bahreyn, Birleşik Arap Emirlikleri, Cezayir, Cibuti, Çad, Eritre, Etiyopya, Fas, Filistin, Irak, İsrail, Katar, Komorlar, Kuveyt, Libya, Lübnan, Mali, Mısır, Moritanya, Batı Sahra (Kısmen tanınan devlet), Senegal, Suudi Arabistan, Somali, Sudan, Suriye, Tunus, Umman, Ürdün Yemen.
 
 **Maddenin ana başlıkları:** Sınıflandırma · Coğrafî dağılım · Tarih · Arap alfabesi · Lehçeleri · Dilbilgisi · Söz varlığı ve diğer dillerle etkileşimleri
 
@@ -83,6 +93,16 @@ Binbir Gece Masalları (kısaca Binbir Gece; Arapça: كتاب ألف ليلة �
 Eserin yabancı bir dile ilk çevirisi, Türkçeye 15. yüzyılda Abdi tarafından yapılır. Bu çeviriden sonra bu hikâyeler, Binbir Gece Masalları olarak anılmaya başlanır. Eser, Fransızcaya 1704 yılında çevrilmiş, ilk modern Arapça derlemesi ise 1835'te Kahire'de yapılmıştır. Fransızcaya 1704'te çevrilmişse de, eserin ve ihtiva ettiği hikâyelerin bir kısmının daha önceden Batı'ya geldiği düşünülmektedir.
 
 Binbir Gece Masalları, Arap edebiyatının en güzel eserlerinden biri olarak görülür. Gerek eskiliği gerekse anonim oluşu, bu masalların hızla yayılmasına yol açmıştır.
+
+### 🔎 Tarihçe
+
+8. yüzyılda, Abbasi Halifesi Harun Reşid zamanında Bağdat önemli bir kozmopolit şehirdi ve İran, Hindistan, Çin, Afrika ve Avrupa'dan gelen tüccarlar ve âlimlerle dolup taşmaktaydı. Bu dönemde şehrin kültürel yapısı da gelişmiş ve Arap kültürü, özellikle diğer Doğu kültürleriyle harmanlanmıştı. Binbir Gece Masalları'ndaki hikâyeler işte bu dönemde, halk hikâyeleri olarak ortaya çıkmıştır. Sözle aktarılan bu hikâyeler, sonunda tek bir eserde derlenmiştir. Hikâyelerin çekirdeğini, eski bir Fars kitabı olan Hazâr Afsâna (Bin Efsane) oluşturmuştur. 9. yüzyıl dolaylarında hikâyeleri derleyenin ve Arapçaya çevirenin masalcı Ebu Abdullah Muhammed el-Gahşigar olduğu söylenmektedir. Eserdeki hikâyelerin çerçevesini oluşturan Şehrazad öyküsünün ise, esere 14. yüzyıl dolaylarında katıldığı düşünülmektedir.
+
+### 🔎 Konusu
+
+Binbir Gece Masalları, Arap edebiyatının en güzel eserlerinden biri olarak görülür. Gerek eskiliği gerekse anonim oluşu, bu masalların hızla yayılmasına yol açmıştır. Hatta çok sonraları "Binbir Gündüz Masalları" adında başka bir seri de ortaya çıkmıştır. Hemen hemen tüm dünya dillerine çevrilen masallar arasında "Ali Baba ve Kırk Haramiler" ve "Alaaddin'in Sihirli Lambası" da yer almaktadır.
+
+Hikâyeye göre Fars kralı Şah Şehriyar, Hindistan ile Çin arasındaki bir adada hüküm sürer. Şehriyar, karısının kendisini aldattığını öğrenir, öfkelenir ve tüm kadınların sadakatsiz, nankör olduğuna inanmaya başlar. Kadınlardan intikam alma düşüncesiyle önce karısını öldürtür, sonra da vezirine her gece kendisine yeni bir hanım bulmasını emreder. Her gece yeni bir kadın alan Şehriyar, geceyi hanımıyla geçirdikten sonra, tan vaktinde hanımını idam ettirir. Bir süre bu böyle devam eder.
 
 **Maddenin ana başlıkları:** Tarihçe · Konusu · Farklı basımları · Uyarlamalar
 
@@ -145,4 +165,5 @@ Arap alfabesinin tarihi 3. yüzyıla dayanır.
 - [Lisansüstü ve Akademik Kariyer — Arap Dili ve Edebiyatı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Arap Dili ve Edebiyatı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

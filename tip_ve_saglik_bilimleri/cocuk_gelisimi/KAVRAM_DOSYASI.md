@@ -2,7 +2,7 @@
 
 # 🧩 Çocuk Gelişimi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -54,6 +54,22 @@ Uluslararası Eğitim Bürosu Direktörü olarak, 1934'te "yalnızca eğitim, to
 
 Ernst von Glasersfeld'e göre, Jean Piaget "yapılandırmacı yaklaşımın büyük öncüsüydü." Ancak fikirleri 1960'lara kadar geniş çapta popüler hale gelmedi. Bu fikirler sonrasında gelişim psikolojisi adı altında psikoloji biliminin önemli bir alt disiplinini oluşturdu. [26] 20. yüzyılın sonunda Piaget, B.F. Skinner'dan sonra o dönemin en çok alıntı yapılan ikinci psikologuydu.
 
+### 🔎 Yaşamı
+
+9 Ağustos 1896 tarihinde Neuchâtel'de doğdu. 1918 yılında Neuchâtel Üniversitesinde Bilim Doktorası'nı tamamladı. 1921 senesinde çocuk psikolojisi üzerine çalışmaya başladı. Cenevre Üniversitesi'ndeki profesörlük görevine 1929 yılında atandı. 1940'ta Psikoloji Laboratuvarı'nın yöneticisi oldu. Aynı yıl İsviçre Psikoloji Cemiyeti'nin başkanı oldu. Cenevre'deki Uluslararası Epistemoloji Merkezi'ni 1955 yılında kurdu ve yönetti. 1972'de Erasmus Ödülü'nü kazandı. Yaşamının sonlarına doğru, 1977 yılında, kendi talebiyle ve Cambridge Üniversitesi işbirliğiyle kendi çalışmaları ve kuramının epistemolojisini anlattığı Piaget on Piaget isminde bir film yapılmıştır. 16 Eylül 1980 tarihinde Cenevre'de ölmüştür.
+
+### 🔎 Teorik çalışmaları
+
+Genetik epistemoloji ve bilişsel gelişim alanında çığır açıcı çalışmalar yapmış olan Piaget, çocukta düşünce ve dil gelişiminin bir süreklilik içinde değil de, evrelerden ge­çerek oluştuğunu ve birey çevre ilişkilerinde etkin bir şekilde yapılandığını ortaya koy­muştur.
+
+Dış dünyadan yalnızca izlenimler almakla kalmayıp zekasını etkin bir tarzda yapılandıran çocukta bilişsel yapı, Piaget'ye göre, dört evrede gerçekleşir:
+
+Somut işlemler dönemi (6/7-11/12 yaşlar) - (somut işlemsel dönem olarak da adlandırılır.)
+
+Soyut işlemler dönemi (11/12 ve sonrası) - (formel işlemsel dönem olarak da adlandırılır.)
+
+Jean Piaget, çocuk zihniyetinin yetişki­nin zihniyetiyle hiçbir ilişkisi olmadığını öne sürmüştür. Çocuğun mantığı kendine özgü olduğu gibi, ona göre, düşüncesi de benmerkezlidir. O kendisi için gelişir, kendi tarzında eğlenir; aklın kavramsal bilgileriyle ilgisi yoktur, çelişki bilmez.
+
 **Maddenin ana başlıkları:** Yaşamı · Teorik çalışmaları · Temel eserleri
 
 **Komşu kavramlar:**
@@ -94,6 +110,14 @@ Yeni doğmuş olan bir bebek her açıdan anne ve babasına muhtaçtır. Sağlı
 
 İlk aylarda bebeğin gelişimini yakından takip etmek ve bu süreç içerisinde bebekle yakından ilgilenmek çok önemlidir. İlk aylarda bebek, el ve ayaklarını refleks olarak oynatabilir. Yüzüstü yatarken başını çok kısa bir süre için bile olsa yukarı kaldırabilir. Havada ayaküstü tutulunca yürüme hareketleri yapmaya çalışır. Parlak ve hareket eden nesneleri özellikle de etrafında hareket eden insanları izler. Kendisiyle konuşulmasından çok hoşlanır. İşitme duyusu zamanla daha da güçlenir ve seslere karşı tepki vermeye başlar. Yakınlarının özellikle annesinin göz ve ten temasından hoşlanır.
 
+### 🔎 Bebek ve beslenme
+
+Doğumdan itibaren ilk 6 ay için bebeğin anne sütüyle beslenmesi gerekli ve yeterlidir. Çünkü anne sütü bebeklerin gelişebilmeleri için gerekli olan tüm besinleri içerir, bulaşıcı hastalıklara karşı ona bağışıklık kazandırır. Emzirme, aynı zamanda, anne ile çocuk arasında, çocuğun ruhsal açıdan sağlıklı gelişmesini etkileyen yakın bir ilişkinin doğmasına yardımcı olur.
+
+### 🔎 Bebek ve uyku
+
+Yeni doğan bebekler ilk haftalarda günde 17-18 saat uyur. 3. ayda ise uykusu günde 15 saate düşer. Ancak bu uyku hiçbir zaman gece olsun gündüz olsun aralıksız olarak 2-3 saati geçmez. 3- 6 ay arasında gündüz uykuları ortalama 4- 5 saattir. 9. ayla birlikte gündüz uykusu bir saat kısalır. Bebeklerin bu dönemde gündüz ortalama 3 saat öğle uykusu olur. Gece uykusu ise ortalama 11 saate uzamıştır. Yaklaşık 18. aya kadar bu düzen bu şekilde devam eder. 18. aydan sonra bebeğin günlük uyku sürelerinde azalma görülmeye başlar.
+
 **Maddenin ana başlıkları:** Bebek ve beslenme · Bebek ve uyku · Aşılar
 
 **Komşu kavramlar:**
@@ -131,4 +155,5 @@ Yeni doğmuş olan bir bebek her açıdan anne ve babasına muhtaçtır. Sağlı
 - [Lisansüstü ve Akademik Kariyer — Çocuk Gelişimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Çocuk Gelişimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

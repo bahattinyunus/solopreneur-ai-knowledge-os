@@ -2,7 +2,7 @@
 
 # 🧩 Futbol Bilimi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,14 @@ Futbol, on birer oyuncudan oluşan iki takım arasında, kendine özgü bir topl
 
 Her iki kısa kenarında birer kalenin yer aldığı, dikdörtgen şeklindeki bir sahada oynanır. Oyuncuların amacı, temelde ayak olmak üzere, eller ve kollar hariç vücudun kısımlarını kullanarak topu karşı takımın kalesine sokarak gol atmaktır. İstisnai olarak her iki takımın kalesini koruyan kaleciler, ceza alanı olarak adlandırılan, kendileri için belirlenmiş alanların sınırları dâhilinde topa elle müdahale edebilmektedir. Topun, sahanın uzun kenarlarından saha dışına çıkması durumunda taç atışı (topa son olarak hangi takım oyuncusu temas etmişse karşı takım kullanır), kısa kenarlarından dışarı çıkması durumunda ise köşe (bir oyuncunun, topu kendi kale çizgisi dışına çıkarması durumunda karşı taraf lehine kale çizgisi ile yan çizgisinin kesiştiği noktadan kullanılır) veya aut vuruşu (topun, hücum oyuncuları tarafından kale çizgisi dışına vurulması sonucunda ceza sahası içindeki kale sahasından vuruşu yapılarak top oyuna sokulur) ile oyun yeniden başlar. Kırk beşer dakikalık iki devreye ayrılan 90 dakikadan oluşan bir maçta karşı takımdan daha fazla gol atmayı başaran takım galip gelirken atılan gol sayılarının eşit olması durumunda maç berabere tamamlanır. Bazı müsabakalardaki kurallara göre normal süresi berabere tamamlanan maçlarda on beşer dakikalık iki devre hâlinde oynanan uzatma dakikaları, eşitliğin bu sürede de bozulmaması durumunda penaltı vuruşları sonucunda galip gelen taraf belirlenir.
 
+### 🔎 Etimoloji
+
+"Futbol" kelimesi Türkçeye, İngilizcedeki foot ("ayak") ve ball ("top") kelimelerinin birleştirilmesiyle oluşturulan football kelimesinden geçmiştir. İngilizcede football adını taşıyan diğer futbol sporlarından ayırmak amacıyla, modern futbolun ilk kurallarını belirleyen kurumun adı olan Futbol Birliğinden (İngilizce: The Football Association) yola çıkılarak association football ("birlik futbolu") ifadesi kullanılmaktadır. Football association ifadesindeki soc hecesine -er eki getirilerek oluşturulan ve İngilizce konuşan bazı ülkelerde futbolu tanımlamak için kullanılan soccer kelimesinin çıkışı 1880'lere denk gelir. Günümüzde, İngilizce konuşan ülkelerin bazıları futbolu tanımlamak için yalnızca football ifadesini kullanırken bu kelime diğer bazı dillere değişerek girmiş ve bu şekilde kullanılmaya başlanmıştır.
+
+### 🔎 Tarihçe
+
+FIFA, futbola benzeyen ve bilimsel kanıtlara sahip olan ilk oyunu, MÖ 300-200 yıllarında Çin'de askerî eğitim amacıyla oynanan cuju olarak göstermektedir. Kıl ve tüyle doldurulmuş deriden yapılan bir topun, iki bambu kamışıyla sabitlenen 30–40 cm yüksekliğindeki bir kaleye sokulmasını amaçlayan bu oyunda, topa el ve kollar dışındaki her yerle temas etmek mümkündü. Birkaç yüzyıl sonra Japonya'da, cuju'dan izler taşıyan ve varlığına ilk kez 644 yılında rastlanan kemari adlı oyun ortaya çıktı. Cuju'nun aksine rekabete dayalı olmayan kemari'de amaç, dairesel bir alan içerisinde yer alan oyuncuların topa ayaklarıyla vurarak topu yere düşürmeden birbirine göndermeleriydi.
+
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · Temel oynanış · Kurallar ve ölçüler · Yönetim kurumları · Yarışmalar · Kadın futbolu · Türevleri ve günlük oynanış
 
 **Komşu kavramlar:**
@@ -68,6 +76,16 @@ Mart 2008'de, futbol oyun kurallarını belirlemekle sorumlu Uluslararası Futbo
 
 Her iki kale çizgisinin ortasına birer kale yerleştirilir. Zemine dik iki direkle, bunları birleştiren ve zemine paralel olan bir üst direkten oluşur. Kale direkleri tahta, metal veya onaylanmış diğer malzemelerden üretilmiş; kare, dikdörtgen, yuvarlak veya elips şeklinde ve beyaz renkli olmalıdır.
 
+### 🔎 Sınırları
+
+Oyun alanı dikdörtgen şeklindedir. Sahanın yanlarında yer alan iki uzun çizgi taç çizgisi, kısa kenarlarda yer alan çizgiler ise kale çizgisi olarak adlandırılır. Kale çizgileri 45 ile 90 m (50 ile 100 yd) arasında ve birbirleriyle aynı uzunlukta olmalıdır. Taç çizgileri de yine birbirleriyle aynı uzunlukta ve 90 ile 120 m (100 ile 130 yd) arasında olmak zorundadır. Diğer taraftan, uluslararası maçlarda bu uzunluklar kale çizgileri için 64 ile 75 m (70 ile 80 yd), taç çizgileri için ise 100 ile 110 m (110 ile 120 yd) olarak belirlenmiştir. Sahanın tüm çizgileri aynı kalınlıkta olup, 12 cm'nin (5 in) üzerinde olmamalıdır. Sahanın dört köşesine de yüksekliği en az 1,5 m (5 ft) olan ve ucu sivri olmayan birer bayrak direği dikilmesi zorunludur. Orta saha çizgisi hizasında, taç çizgisinin en az 1 m (1 yd) dışına da dikilebilmektedir.
+
+### 🔎 Kaleler
+
+Her iki kale çizgisinin ortasına birer kale yerleştirilir. Zemine dik iki direkle, bunları birleştiren ve zemine paralel olan bir üst direkten oluşur. Kale direkleri tahta, metal veya onaylanmış diğer malzemelerden üretilmiş; kare, dikdörtgen, yuvarlak veya elips şeklinde ve beyaz renkli olmalıdır. İki direk arasındaki mesafe 7,32 m (8 yd), üst direkle zemin arasındaki mesafe ise 2,44 m'dir (8 ft). Tüm direklerin boyutları eşit olmalı ve 12 cm'yi (5 in) geçmemelidir. Genellikle kalelerin arkasına birer file konulsa da, bu durum kurallar tarafından zorunlu kılınmamıştır.
+
+Günümüzdeki kale direklerinin kullanımına ilk kez Sheffield Kuralları'nda yer verildi. 1863 yılında, İngiltere Futbol Federasyonu tarafından belirlenen 7,32 m'lik (8 yd) kale genişliği, günümüze kadar korundu.
+
 **Maddenin ana başlıkları:** Sınırları · Kaleler · Kale ve ceza alanı · Diğer ölçüler · Zemin
 
 **Komşu kavramlar:**
@@ -86,6 +104,24 @@ Her iki kale çizgisinin ortasına birer kale yerleştirilir. Zemine dik iki dir
 Futbolda diziliş, oyuncuların sahadaki pozisyonlarının ne şekilde olduğunu tanımlayan terim. Takımlar, oyun tarzlarına göre çeşitli dizilişler gerçekleştirmektedirler.
 
 Futboldaki dizilişleri tanımlamak için, oyuncuların sahanın boylamasına yer aldıkları pozisyonlar göz önünde bulundurulur. Pozisyonu sabit olan kaleciler dizilişin dışındadır. Kendi kalesine en yakın oyuncu grubundan başlanarak, aynı hat üzerindeki oyuncu sayısına göre diziliş belirtilir. Dört defans, dört orta saha ve iki forvet oyuncusundan oluşan bir diziliş 4-4-2 olarak adlandırılır. Oyunun bu üç ana pozisyonu da kendi içerisinde alt gruplara ayrıldığından, bu alt grupları ifade etmek için daha fazla rakamdan oluşan dizilişler de kullanılmaktadır. 4-2-3-1 dizilişinde orta saha oyuncuları, ikisi defansif ve üçü ofansif olmak üzere iki ana gruba ayrılmıştır.
+
+### 🔎 Terminoloji
+
+Dizişler, oyuncuları (kaleci hariç) sahadaki konumlarına göre kategorize ederek tanımlamaktadır. Defans oyuncularına öncelik verilir. Örneğin 4-4-2, dört defans, dört orta saha ve iki forveti tanımlamak için kullanılır.
+
+Geleneksel olarak, aynı kategorideki oyuncular (örneğin 4-4-2'deki dört orta saha oyuncusu) genellikle saha boyunca oldukça düz bir çizgide oynarlar, dışarıda olanlar ise genellikle biraz daha ileri bir pozisyonda oynarlar. Birçok modern dizilişte durum böyle değildir ve bu da bazı analistlerin kategorileri iki ayrı gruba ayırmasına ve dört, hatta beş numaralı dizilişleri kullanmasını sağlamıştır. Yaygın bir örnek, orta saha oyuncularının iki savunma ve bir hücum oyuncusuna bölündüğü 4-2-1-3'tür; bu nedenle bu dizilişin 4-3-3 tipi olduğu düşünülebilir.
+
+Numaralandırma sistemi 1950'lerde 4-2-4 sistemi geliştirilene kadar mevcut değildi.
+
+### 🔎 Dizilişlerin seçimi ve kullanımı
+
+Dizilişlerin seçimi genellikle teknik direktörün oynatabileceği futbolcu tipleriyle ilgilidir.
+
+Dar dizilişler: Merkezî orta saha oyuncularının çok olduğu takımlar veya merkezden daha iyi hücum yapan takımlar, dizilişte dört veya beş merkezî orta saha oyuncusuna yer vererek 4-1-2-1-2 veya 4-3-2-1 gibi dar dizilişleri benimseyebilir. Bununla birlikte, dar dizilişlerde genişlik sağlamak ve geniş alanlardaki hücumu destekleyebilmek için bek oyuncularına ihtiyaç duyar.
+
+Geniş dizilişler: Forvet ve kanatlarının güçlü olduğu takımlar, 4-2-3-1, 3-5-2 ve 4-3-3 gibi dizilişleri benimseyebilir. Geniş dizilişler hücum yaparken oyunun geniş alana yayılmasını ve defans oyuncularının daha fazla alana odaklanabilmesini sağlar.
+
+Takımlar oyun sırasında dizilişlerini değiştirme gereği duyabilir.
 
 **Maddenin ana başlıkları:** Terminoloji · Dizilişlerin seçimi ve kullanımı · Tarihsel dizilişler · Çağdaş dizilişler · 1-6-3 · Eksik futbolcuyla dizilişler
 
@@ -111,6 +147,18 @@ Turnuva öncesindeki üç yıl boyunca süren eleme aşaması vardır. FIFA'ya �
 Günümüze kadar düzenlenmiş olan toplam 23 turnuvada 8 farklı takım şampiyonluğa ulaşmıştır. Her turnuvaya katılmış olan tek takım konumundaki Brezilya, kazandığı 5 şampiyonluk ile kupanın en başarılı takımıdır. İtalya ve Almanya 4 kez, Arjantin 3 kez, İspanya, Fransa ve Uruguay 2 kez, İngiltere ise bir kez şampiyonluk kazanmıştır.
 
 Turnuvanın son şampiyonu, 2026'da düzenlenen turnuvada finalde Arjantin'i uzatmalar sonrasında 1-0 yenen İspanya'dır.
+
+### 🔎 Tarihçe
+
+Dünyada ilk uluslararası millî futbol maçı 20 Kasım 1872'de Glasgow'da İskoçya ve İngiltere arasında oynandı ve 0-0 bitti. İlk uluslararası turnuva ise 1884 yılında düzenlenmeye başlanan British Home Championship'ti. 20. yüzyılda tüm dünyada popülerleşmesinin ardından futbol, 1900 ve 1904 Yaz Olimpiyatları'nda madalya verilmeyen gösteri sporu olarak yer aldı (daha sonraları Uluslararası Olimpiyat Komitesi tarafından resmî yarışma olarak kabul edildi). 1906 Ara Olimpiyatları'nda da futbol kendine yer buldu.
+
+1904'te kurulan Uluslararası Futbol Federasyonları Birliği (FIFA), 1906'da İsviçre'de Olimpiyatlar dışında bir uluslararası futbol turnuvası organize etmeye çalışsa da bu girişim başarılı olamadı. Londra'da düzenlenen 1908 Yaz Olimpiyatları'nda futbol ilk kez resmî yarışma olarak kabul edildi.
+
+### 🔎 Kupa
+
+Dünya Kupası organize edilmeye başladığında, şampiyon olan takımlara dört seneliğine Jules Rimet Kupası verilmekte, bir sonraki turnuvanın şampiyonuna ise kupa devredilmekteydi. Konulan kurala göre üç kez şampiyon olan takım daimi olarak kupayı alacaktı. Brezilya, 1970 Dünya Kupası'nda 3. kez şampiyon olarak bu kupayı müzesine götürme hakkı kazandı. Ancak kupa, 1983'te Brezilya'da çalındı ve o zamandan beri bulunamadı.
+
+Julet Rimet Kupası'nı Brezilya'nın alması sonrasında turnuvada şampiyonluğa ulaşan takımlara verilmek üzere yeni bir kupanın tasarlanması ihtiyacı doğdu. Yedi farklı ülkeden gelen 53 farklı tasarım arasından İtalyan heykeltıraş Silvio Gazzaniga'nın tasarımı seçildi ve 1974'ten itibaren şampiyon olarak takımlara verilmeye başlandı. Yeni kupa 36,5 cm yüksekliğinde 6,175 kg ağırlığındaydı ve 18 ayar altından yapılmıştı.
 
 **Maddenin ana başlıkları:** Tarihçe · Kupa · Format · Ev sahipleri · Yayın ve tanıtım · Seyirciler · Sonuçlar · Ödüller
 
@@ -150,4 +198,5 @@ Turnuvanın son şampiyonu, 2026'da düzenlenen turnuvada finalde Arjantin'i uza
 - [Araştırma ve Bitirme — Futbol Analitiği: Beklenen Gol (xG), Mekânsal Kontrol ve Dinamik Pozisyon Değerleme](04_Arastirma_ve_Bitirme/arastirma_futbol_analitigi_beklenen_gol_xg_ve_mekansal_kontrol.md)
 - [Lisansüstü ve Akademik Kariyer — Lisansüstü Futbol Bilimi Literatürü ve Spor Bilimi Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — UEFA Antrenörlük Lisansları, NSCA ve Performans Bilimi Sertifikasyonları](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

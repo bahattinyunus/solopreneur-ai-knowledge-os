@@ -2,7 +2,7 @@
 
 # 🧩 Gemi İnşaatı ve Gemi Makineleri Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,16 @@ Genel olarak tüm mühendislik alanlarında olduğu gibi; matematik, fizik ve bu
 
 Türkiye'de gemi inşaatı ve gemi makineleri mühendisliği programında alınması gereken eğitimin süresi 4 yıldır.
 
+### 🔎 Çalışma alanları
+
+Gemi inşaatı ve gemi makineleri mühendislerinin temel çalışma alanları; tersaneler, tasarım büroları, denizcilik şirketleri, denetim kuruluşları, üniversiteler ile ürün ve servis sağlayıcı firmalardır. Bu alandaki mühendislerin farklı sektörlerde görev alması da mümkündür.
+
+Ayrıca bazı ek eğitimlerin tamamlanmasının ardından gemilerde uzak yol vardiya mühendisi olarak çalışmak mümkündür. Sonraki eğitimler ve sınavlar sonucunda ise daha üst yeterliliklere terfi imkânı bulunmaktadır.
+
+### 🔎 Gereken nitelikler
+
+Genel olarak tüm mühendislik alanlarında olduğu gibi; matematik, fizik ve bu alanları temel alan diğer branşlarda yetenekli olmak, üç boyutlu düşünebilmek, karşılaşılan bir durumu analiz edebilmek, elde edilen sonuçlara göre hızlı ve doğru karar verebilmek önemlidir. Ayrıca yaratıcı olabilmek, eleştiriye açık olmak ve takım çalışmasına uyum sağlayabilmek de bu meslekte gerekli ve geliştirilebilir beceriler arasındadır.
+
 **Maddenin ana başlıkları:** Çalışma alanları · Gereken nitelikler · Eğitim
 
 **Komşu kavramlar:**
@@ -75,6 +85,18 @@ Tasarım mühendisleri: Çoğunlukla ofis ortamında; bilgisayar destekli çizim
 Saha mühendisleri: Doğrudan tersanelerde veya gemi üzerinde üretim takibi, kalite kontrol ve teorik tasarımda öngörülemeyen pratik sorunların çözümü aşamalarında aktif rol oynarlar.
 
 Halk arasında veya isminden dolayı bazen deniz biyolojisi veya oşinografi ile karıştırılsa da, bu disiplin tamamen mekanik bilimler üzerine kuruludur ve biyolojik araştırmaları kapsamaz.
+
+### 🔎 Çalışma alanları
+
+Bu alandan mezun olan mühendisler; gemi ve yat tasarımı yapan mühendislik ofislerinde, tersanelerde, liman işletmelerinde veya açık deniz yapıları inşa eden tesislerde görev alabilirler. Ayrıca Türk Loydu, Alman Loydu (DNV GL) veya İngiliz Loydu (Lloyd's Register) gibi uluslararası klaslama ve denetim kuruluşlarında enspektör olarak çalışabilirler. Disiplinin temelinde makine ve malzeme bilimi yattığı için, mezunların otomotiv veya havacılık sanayisinde istihdam edildiği de görülmektedir.
+
+Sektörde çalışan mühendisler genellikle iki ana kola ayrılır:
+
+Tasarım mühendisleri: Çoğunlukla ofis ortamında; bilgisayar destekli çizim (CAD), gerilme analizleri, hesaplamalı akışkanlar dinamiği ve simülasyon programları üzerine uzmanlaşırlar.
+
+### 🔎 Akademik tarihçe
+
+Gemi ve deniz mühendisliğinin akademik kökenleri, geleneksel makine mühendisliğine dayanır. Teknolojik gelişmelere paralel olarak, başlangıçta makine mühendisliğinin bir alt dalı olarak öğretilmiş; ancak deniz yapılarının karmaşıklaşmasıyla bağımsız bir birime dönüşmüştür. Türkiye'deki ilk bağımsız akademik örgütlenme, İstanbul Teknik Üniversitesi bünyesinde gerçekleşmiştir.
 
 **Maddenin ana başlıkları:** Çalışma alanları · Akademik tarihçe
 
@@ -115,6 +137,22 @@ Geminin elektriğini üreten sitemdir. Bağımsız makineler olabildiği gibi, g
 
 Kazan, gemide ihtiyaç duyulan ısıyı sağlamak üzere buhar üreten sistemdir. Üretilen buhar ısıtma amacı ile ısı değiştiricilerde, tank ısıtma devrelerinde, sıcak su ve klima sistemlerinde kullanılır. Yardımcı kazan olarak adlandırılır. Eğer kazan buhar türbinli bir gemide türbine buhar sağlıyorsa ana kazan olarak adlandırılır.
 
+### 🔎 Ana Makine
+
+Ana makine, geminin ilerlemesini sağlayan gücü üreten makinelerdir. Bu amaç dışındaki tüm sistemler yardımcı olarak tanımlanır.
+
+Geçmişte bir çarkı günümüzde ise pervane veya jetleri tahrik ederek itme sağlayan bu sistemler gemi tipine ve büyüklüğüne göre buhar makinesi, buhar türbini, içten yanmalı motor veya gaz türbini olabilmektedir.
+
+### 🔎 Yardımcı Makineler
+
+Ana makinenin işletilmesine yardımcı olan ve geminin ilerlemesi dışındaki işlevleri yerine getiren tüm sistemler yardımcı makineler veya sistemler olarak sınıflandırılır.
+
+Geminin elektriğini üreten sitemdir. Bağımsız makineler olabildiği gibi, geminin pervane şaftına iletilen gücü kullanan şaft jeneratörleri de sıklıkla kullanılmaktadır. Genellikle dizel motor ve alternatörden oluşan bir sistemdir.
+
+Kazan, gemide ihtiyaç duyulan ısıyı sağlamak üzere buhar üreten sistemdir. Üretilen buhar ısıtma amacı ile ısı değiştiricilerde, tank ısıtma devrelerinde, sıcak su ve klima sistemlerinde kullanılır. Yardımcı kazan olarak adlandırılır. Eğer kazan buhar türbinli bir gemide türbine buhar sağlıyorsa ana kazan olarak adlandırılır.
+
+Kompozit tipte olan kazanlar gemi seyir halindeyken ana makine egzoz gazlarını kullanarak buhar üretir. Seyir dışında ise yakıtın yakılması ile elde edilen ısı kullanılır.
+
 **Maddenin ana başlıkları:** Ana Makine · Yardımcı Makineler · Güverte Yardımcı Makineleri · Seyir ve Manevra Yardımcı Sistemleri
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Gemi_makineleri) · CC BY-SA 4.0 — Görsel: Nimbus227 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RR_Marine_Spey_RRHT_Derby.jpg)*
@@ -144,4 +182,5 @@ Kazan, gemide ihtiyaç duyulan ısıyı sağlamak üzere buhar üreten sistemdir
 - [Lisansüstü ve Akademik Kariyer — Gemi İnşaatı ve Gemi Makineleri Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Gemi İnşaatı ve Gemi Makineleri Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

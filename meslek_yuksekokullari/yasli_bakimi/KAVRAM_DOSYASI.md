@@ -2,7 +2,7 @@
 
 # 🧩 Yaşlı Bakımı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,18 @@ Elderly care, also known as eldercare or aged care, aims to serve the daily need
 Elderly care emphasizes the social and personal requirements of senior citizens who wish to age with dignity while needing assistance with daily activities and healthcare. Elderly care can be unpaid such as by unpaid caregivers, or provided by businesses and organisations for a fee.
 
 Eldercare includes a broad range of practices and institutions, as there is a wide variety of elderly care needs and cultural perspectives on the elderly throughout the world.
+
+### 🔎 Cultural and geographic differences
+
+The form of care provided for older adults varies greatly by country and even region, and is changing rapidly. Older people worldwide consume the most health spending of any age group. There is also an increasingly large proportion of older people worldwide, especially in developing nations with continued pressure to limit fertility and shrink families.
+
+Traditionally, care for older adults has been the responsibility of family members and has been provided within the extended family home. In modern societies, care is increasingly provided by state or charitable institutions The reasons for this change include shrinking families, longer life expectancy and geographical dispersion of families. Although these changes have affected European and North American countries first, they are now increasingly affecting Asian countries.
+
+### 🔎 Issues in elder care
+
+There are major discrepancies within elder care. An important issue to acknowledge is who is taking care of the elderly primarily. In many households, this responsibility falls to family members. The issue that stems from the assumption that family will take care of the elderly is in many households the time spent with elder care can take away from time that would be spent providing for the family financially. This leads to larger disparities within socioeconomic class with the elderly.
+
+An important issue here is also gender discrepancy amongst caregivers. There is a societal assumption often that leaves women in charge of caregiving primarily. Without access to other options for elder care, this leaves many women in a position that leads to higher rates of caregiver burnout.
 
 **Maddenin ana başlıkları:** Cultural and geographic differences · Issues in elder care · Elder abuse · Shared-decision making · Promoting independence · Improving physical mobility · Improving personal mobility
 
@@ -137,4 +149,5 @@ Yaşamın bu döneminde hastalıkların yoğunlaşmasıyla birlikte koruyucu hek
 - [Lisansüstü ve Akademik Kariyer — Yaşlı Bakımı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Yaşlı Bakımı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

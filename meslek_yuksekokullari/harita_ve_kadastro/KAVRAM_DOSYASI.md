@@ -2,7 +2,7 @@
 
 # 🧩 Harita ve Kadastro — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -39,6 +39,14 @@ flowchart LR
 ![Kadastro](../../assets/lessons/cadastre.webp)
 
 Kadastro, bir bölgedeki özel arsaların kaydıdır; bu arsalar sistematik şekilde numaralandırılır, her birinin çevresi ve parsel tanımlayıcısı büyük ölçekli haritalarda gösterilir, hem haritada hem de kayıt defterinde bu arsanın niteliği, büyüklüğü, değeri ve onunla ilgili hukukî haklar belirtilir. Gündelik dilde kadastronun birkaç anlamı vardır: Birincisi, özel arsaların bir kamu kuruluşunda tutulan kayıtlarıdır. İkinci anlamı bu kayıtları tutan ve onları idare eden kuruluşun adıdır. Üçüncü anlamı bu kuruluşun yaptığı işlerdir. Türk Dil Kurumu kadastroyu "bir ülkedeki her çeşit arazi ve mülk yerinin, alanının, sınırlarının ve değerlerinin devlet eliyle belirlenip plana bağlanması işi" olarak tanımlar. Türk Kadastro Kanunu'nda kadastro "taşınmaz malların sınırlarının arazi ve harita üzerinde belirtilerek hukuki durumlarının ve üzerindeki hakların tespit edilmesi işlemi" olarak tanımlanmıştır. Sıfat hali "kadastral"dir. Kadastral haritalara güncel dilde tapu haritası veya kadastro paftası da denir. Kadastrolar dünyada çoğu ülkede, tapu sicili gibi başka belgelerin eşliğinde kullanılır.
+
+### 🔎 Etimoloji
+
+Kadastro, Fransızca "Cadastre", o dile de İtalyanca "catastro" sözcüğünden gelmiştir. Catastro sözcüğünün kaynağı Yunanca κατάστιχον ([katastikhon], defter veya kayıt) ve ondan önce κατά στίχον ([kata stikhon] "çizgi üzerinden") sözcükleridir; yani kadastro arsa sınırlarını belirleyen köşe taşları arasındaki düz çizgiler ve mesafeler boyunca ilerlemek kavramından türetilmiştir. Bizans İmparatorluğunda toprak vergisinin adı katastikon olmuş, Venedik Cumhuriyeti kendi vergi sistemi için Bizans sistemini uygulamış ve bu adı catasticon olarak yeniden İtalyancalaştırmıştır.
+
+### 🔎 Amaç
+
+Kadastro kayıtlarının üç amacı vardır: 1) ödenecek emlak vergisi miktarını belirlemek için bir toprağın değerini kaydetmek, 2) mülkiyet haklarının korunması için toprağın boyutlarını ve sınırlarını belirlemek, 3) imar planlaması ve kırsal kalkınma için bir temel oluşturmak. Farklı ülkelerde bu amaçların hangisinin önde geldiğine bağlı olarak kadastronun farklı anlamları, farklı kurumlaşmaları olabilir. Örneğin eski Doğu Bloğu ülkelerinde özel mülkiyet olmamasına rağmen kadastro daireleri vardı, bunların amacı beş yıllık kalkınma planlarına destek olmaktı; bu ülkelerin kadastro kayıtlarında toprak kalitesi, su kaynakları ve yollara yakınlık, iklim şartları gibi bilgiler bulunurdu. Batı Avrupa'da kadastronun amacı toprak vergisinin toplanmasını sağlamakken, Büyük Britanya'da esas amaç mülkiyet haklarının korunmasıdır.
 
 **Maddenin ana başlıkları:** Etimoloji · Amaç · Tarih · Kadastral harita · Tapu kayıtları ile ilişki
 
@@ -107,6 +115,10 @@ Coğrafi bilgi sistemi, coğrafya, haritacılık ve bilgisayar bilimleri ile ilg
 
 Coğrafi bilgi sistemleri (CBS), İngilizce Geographical Information Systems (GIS) ifadesinin Türkçeye çevrilmiş hali olup kullanıcıların çok farklı disiplinlerden olması nedeniyle, bu kavram da değişik şekillerde tanımlanmaktadır.
 
+### 🔎 Kullanım alanları
+
+CBS teknolojisi bilimsel araştırmalar, kaynak yönetimi, varlık yönetimi, alt yapılar (doğalgaz, elektrik, su, vb.), arkeoloji, jeoloji, jeokimya, çevresel etki değerlendirmesi, peyzaj mimarlığı, kentsel planlama, kartografya, kriminoloji, coğrafi tarih, pazarlama, lojistik, maden haritalama, haritacılık, tarım (ekili tarım alanlarının tespiti ve toplam mahsulün hesaplanması, tarımsal ürünler için en uygun yerlerin belirlenmesi), askeri uygulamalar, hayvancılık (hayvancılığın yapılabileceği en uygun arazilerin tespiti), hava, deniz ve kara trafiği izleme (araç takip sistemleri), meteoroloji, arama kurtarma ve diğer amaçlar için kullanılabilir. Örneğin, CBS doğal afetlerde acil müdahaleleri kolaylaştırmak için hesaplamalar yapmaya olanak tanır. CBS yeni sulak alanların bulunmasında ve bu alanların korunmasında kullanılabilir.
+
 **Maddenin ana başlıkları:** Kullanım alanları · Tarihi
 
 **Komşu kavramlar:**
@@ -145,4 +157,5 @@ Coğrafi bilgi sistemleri (CBS), İngilizce Geographical Information Systems (GI
 - [Lisansüstü ve Akademik Kariyer — Harita ve Kadastro: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Harita ve Kadastro: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Fars Dili ve Edebiyatı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,12 @@ flowchart LR
 
 Rivayete göre, Gazneli, sarayında Firdevsî'ye tarihî, efsanevî birçok resimlerle; av ve savaş silahlarıyla süslenmiş mükemmel bir mekân tahsis etmiştir. Firdevsî bunlardan esinlenmiş, özellikle ıssız bağlarda, zümrüt kırlarda gezerek; çimler ve serviler altında oturarak; suların çağıltısını, bülbüllerin ötüşünü dinleyerek bu destanı kaleme almıştır.
 
+### 🔎 İçerik
+
+Şehnâme, tarih öncesi zamanlardan başlayıp Sasani İmparatorluğu sonuna dek tüm eski İran krallarını inceler. Bunlar; Keyûmers (Orta Farsça:Kayômart), Hōşeng, Tahmûrâs, Cemşid, Zahhak, Feridūn, Menûçehr, Key Kubad, Key Kâvus, Key Hüsrev, Bahman, Dārā (III. Darius), Iskandar (Büyük İskender), I. Ardeşir, I. Şapur, I. Hürmüz, V. Behram, I. Hüsrev, III. Yezdigirt gibi krallar, ana tema Zabulistan prensi efsanevi kahramanı Rostam (Rüstem), Esfandiār (Goštāsp'ın oğlu) ve Afrāsiab gibi kahramanları ve suçluları içerir.
+
+İranlıların Turanlılarla olan mücadeleleri İranlı hissiyatı ile yazılmıştır. Türkler'in İran'a göçleri ve hâkim olmaları sonrasında İranlıları onurlandırmak için Gazneli Mahmud'un teşviki ile kendisi de bir İranlı olan Tuslu Firdevsî tarafından kaleme alınmıştır. Eserde geçen olaylar çoğunlukla İranlı Yunus ile Turan kralı Efrasiyab arasındaki epik çekişmeler şeklindedir.
+
 **Maddenin ana başlıkları:** İçerik
 
 **Komşu kavramlar:**
@@ -67,6 +73,20 @@ Rivayete göre, Gazneli, sarayında Firdevsî'ye tarihî, efsanevî birçok resi
 Fars edebiyatı, Farsça sözlü kompozisyonlardan ve yazılı metinlerden oluşan dünyanın en eski edebiyatlarından biridir. 2500 yıldan uzun bir dönemi kapsayan Fars edebiyatına ait kaynaklar bugünkü İran sınırlarının ötelerine, Orta Asya, Batı Asya, Anadolu, Hint alt kıtası, Mısır ve Balkanlar'a yayılmıştır. Gaznelilerin Orta ve Güney Asya'yı fethinden sonra Afganistan, Pakistan, Hindistan ve Orta Asya'ya yayılmıştır. Yalnız İranlılar değil, Türk, Kafkas, Hint, Pakistanlı ve Slav şair ve yazarların Fars dilinde oluşturdukları eserler de Fars edebiyatı içinde sayılmaktadır.
 
 Fars edebiyatının kökleri, Antik Çağ'da Birinci Pers İmparatorluğu döneminde konuşulan Eski Farsça ve daha sonra Sasaniler Orta Farsçası döneminden kalıp günümüze kadar ulaşmış eserlere dayanmaktadır. Ancak, İskender'in fethi sonrası Pers İmparatorluğu başkenti Persepolis'teki kütüphanelerin yakılıp yıkılması nedeniyle Antik Çağ'a ait Fars edebiyatı eserlerinin çoğu yok olmuştur. Bu dönemden korunmuş olarak günümüze ulaşan Behistun Yazıtı'nın tarihi MÖ 6. yüzyıla uzanmaktadır. Yazıt üzerindeki çivi yazısı yazmalar Eski Farsçanın yanı sıra diğer Antik Çağ uygarlık dilleri olan Elamca, Babilce ve Akadca metinler de içermektedir. Bunlara bağlı olarak Fars edebiyatının günümüze ulaşan ürünlerinin büyük bir kısmı, Müslümanların İran'ı ele geçirmesini takip eden dönemlerde oluşturulmuştur. Abbâsîler'in iktidarı ile birlikte (MS 750), İranlılar İslam Halifeliğinin katipleri ve bürokratları ve giderek artan bir şekilde yazarları ve şairleri haline gelip Farsça ve Arapça yazmaya başlamıştır.
+
+### 🔎 İslamiyet Öncesi
+
+İskender'in fethi sonrası Birinci Pers İmparatorluğu'nun ve başkent Persepolis'teki kütüphanelerin yakılıp yıkılması nedeniyle Antik Çağ'a ait Fars edebiyatı eserlerinin çoğu yok olmuştur. Geriye kalanların çoğu I. Pers İmpatatorluğu krallarının, özellikle de Büyük Darius (MÖ 522-486) ve I. Serhas'ın kraliyet yazıtlarından oluşmaktadır. Bu dönemden korunmuş olarak günümüze ulaşan Behistun Yazıtı'nın tarihi MÖ 6. yüzyıla uzanmaktadır. Yazıt üzerindeki çivi yazısı yazmalar Eski Farsçanın yanı sıra diğer Antik Çağ uygarlık dilleri olan Elamca, Babilce ve Akadca metinler de içermektedir.
+
+İslam öncesi İran edebiyatına ait eserler Eski Farsça, Orta Farsça, Partça, Soğdca gibi dillerde oluşturulmuştur. Bu dönemdeki eserler dini eserler, inançsal konulardaki tefsir eserleri ve din dışı eserler olmak üzere üçe ayrılmaktadır.
+
+### 🔎 I - Kahramanlık şiiri devri: (10. yüzyıl)
+
+Bu devrin başlıca şairleri, en eski Acem şairi sayılan Rûdegî, Keygâvus, Ulusrî, Dakikî ve Şehnâme adlı Acemlerin en büyük kahramanlık destanını yazan Firdevsî'dir. Şehnâme'den:
+
+« بسی رنج بردم در این سال سی «Otuz yıl çok acı ve zorluk çektim
+
+عجم زنده کردم بدین پارسی » Farsça ile Acem'e hayat ve can verdim»
 
 **Maddenin ana başlıkları:** İslamiyet Öncesi · I - Kahramanlık şiiri devri: (10. yüzyıl) · II - Saray şiiri devri (11. yüzyıl) · III - Mistik ve moral devir (13. yüzyıl) · IV - Lirik şiirin parlak devri (14. yüzyıl) · V - Duraklama devri (15. - 16. yüzyıllar) · VI - Yeni devir (17. - 19. yüzyıllar) · VII - Çağdaş devir
 
@@ -93,6 +113,12 @@ Hâfız-ı Şirâzî, gerçek adıyla Hoca Şemseddin Muhammed (Farsça: حاف�
 Hafız eserlerini bir araya getiren divanı Türkçeye ilk defa Abdülbaki Gölpınarlı tarafından tercüme edilmiştir (İstanbul 1944). Hafız'ın divanı ve şiirleri Batı dillerine de çevrilmiş, en önemli çeviri Joseph von Hammer-Purgstall tarafından yapılmıştır. (Der Diwan von Mohammed Schemseddin Hafıs, Stuttgart 1812-1813) Hafız'ı Hammer'in çevirisinden okuyan ve onun şiirlerine ilgi duyan Goethe, her birine Farsça baş­lık verilmiş on iki bölüm halinde topladığı lirik şiirlerini Doğu-Batı Divanı adıyla yayımlamıştır. (Stuttgard 1819)
 
 Hafız, İran edebiyatını olduğu gibi Türk edebiyatını da etkilemiştir. Yahya Kemal Beyatlı'nın Rindlerin Ölümü şiiri, Hafız'ın sanatını konu eder.
+
+### 🔎 Hayatı
+
+İran, Şiraz'da doğmuştur. Doğumu için verilen tarihler 1317 ile 1326 arasında değişmektedir. Asıl adı Hace Şemseddin Muhammed'dir. Farsçanın en büyük şairlerinden biri olduğu kabul edilir. İran tasavvuf şiirinin öncülüğünü yapmıştır. Şiirlerinde gerçeküstü öğeler de bulunur. Hafız-ı Şirazi, fikirlerindeki kuvvet, görüşlerindeki hususiyet ve edasındaki rindlik bakımından bütün şarkın en lirik şairlerinden biri sayılmış ve şöhreti gün geçtikçe doğuya ve batıya yayılmıştır. Kabri İran'ın Şiraz kentinde, şiirlerinde anlattığı gibi bahçelerin içerisindedir.
+
+Hafız eserlerini bir araya getiren divanı Türkçeye ilk defa Abdülbaki Gölpınarlı tarafından tercüme edilmiştir (İstanbul 1944). Hafız'ın divanı ve şiirleri Batı dillerine de çevrilmiş, en önemli çeviri Joseph von Hammer-Purgstall tarafından yapılmıştır.
 
 **Maddenin ana başlıkları:** Hayatı · Etkileri
 
@@ -151,4 +177,5 @@ Hafız, İran edebiyatını olduğu gibi Türk edebiyatını da etkilemiştir. Y
 - [Lisansüstü ve Akademik Kariyer — Fars Dili ve Edebiyatı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Fars Dili ve Edebiyatı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

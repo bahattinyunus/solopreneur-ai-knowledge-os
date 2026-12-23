@@ -2,7 +2,7 @@
 
 # 🧩 Radyo Televizyon ve Sinema — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -38,6 +38,16 @@ flowchart LR
 ![Film](../../assets/lessons/film.webp)
 
 Film, hareketli resimlerin seri şekilde gösterilmesi ile ortaya çıkan bir yapıttır. Filmin eş anlamlısı yanka sözcüğüdür. Filmler, gerçek insan ve objelerin kamerayla kayıt edilmesiyle veya animasyon teknikleri, özel efektler gibi teknikler ile her iki unsurun yaratılmasıyla ortaya çıkar. Filmlerde bir seri tekil çerçeveler oluşturulur ancak bu çerçeveler ardışık ve hızlıca gösterildiğinde, optik illüzyon oluşur ve bu optik illüzyon izleyicinin, sırayla hızla izlenen ayrı çerçeveler arasındaki sürekli hareketi algılamasına neden olur (Phi fenomeni nedeni ile). Film yapım süreci hem bir sanat hem de bir endüstridir. Sinematografinin kısaltması olan "sinema" kelimesi genellikle film yapımcılığını, film endüstrisini ve ilgili sanatları ifade etmek için kullanılır.
+
+### 🔎 Film tarihi
+
+İki boyutlu imajların hareketli olarak gösterilmesi mekanizmasının varlığı 1860'lı yıllara kadar geri gider. Bu yıllarda zoetrope ve praxinoscope denilen basit optik aygıtların gelişmişi olan aygıtlar kullanılmaktaydı.
+
+Fotoğrafçılıkta hâlâ kullanılan selüloit filmin geliştirilmesiyle nesnelerin gerçek zamanlı hareketini yakalamak mümkün olmuştur. İlk versiyonlarda izleyicinin akış halindeki resimleri görmesi için özel bir aygıtın içine bakması gerekiyordu. 1880'lere kadar olan gelişmelerle kameraların gerçek zamanlı görüntüleri yakalaması filme kayıt etmesi ve perde üzerine yansıtarak tüm bir izleyici kitlesine izletilmesi mümkün olmuştur. "Hareketli resimler" (motion pictures) denilen bu gösterilerde görüntüler üzerinde herhangi bir sinema tekniği kullanılarak oynanamamaktaydı.
+
+### 🔎 Film kuramı
+
+Film kuramı film/sinemaya bir sanat olarak uygulanacak özlü, sistematik kavram arayışıdır. Klasik film kuramı teknik, öyküleme, tür, öznellik, yazarlık gibi klasik konular için uygulanacak yapısal bir çatı sağlamaktadır. Daha yakın dönemde analizler psikoanalitik film kuramı, yapısalcı film kuramı, feminist film kuramı ortaya çıkmıştır.
 
 **Maddenin ana başlıkları:** Film tarihi · Film kuramı · Film eleştirisi · Bağımsız film yapımı
 
@@ -108,6 +118,18 @@ AM'nin açılımı amplitude modulationdur, Türkçeye genlik modülasyonu olara
 
 Frekansı çok düşük olduğundan dalgalar atmosferden yansıyarak çok geniş kapsama elde edebilir. Özellikle geceleri kıtalararası yayın yapmak mümkündür.
 
+### 🔎 Yayın türleri
+
+FM'nin açılımı frequency modulationdur, Türkçeye frekans modülasyonu olarak çevrilmiştir. Radyo dalgalarının VHF (Very high frequency - Çok yüksek frekans) bölümünü kullanır. Dünyanın Japonya ve Rusya hariç tamamında 87,5-108 MHz frekans aralıkları kullanılır. Japonya'da 76-90 MHz, Rusya'da ise 65,9-74 MHz frekans aralıkları kullanılmaktadır.
+
+FM yayıncılıkta sinyalin frekansı, gönderilecek ses bilgisine göre genellikle ±75 kHz civarında olacak şekilde değiştirilir. Böylece ses bilgisi alıcıya aktarılır.
+
+Yüksek frekanslı olduğundan çevredeki parazitlerden (Güneş gibi) daha az etkilenir.
+
+Çalışma mantığından dolayı kanallar arasında en az 200 kHz'lik bant genişliği gerektirir.
+
+Sinyalin menzili maksimum ufuk çizgisi ile sınırlıdır, dağlar ve binalar da sinyali önemli ölçüde zayıflatır.
+
 **Maddenin ana başlıkları:** Yayın türleri
 
 **Komşu kavramlar:**
@@ -147,4 +169,5 @@ Frekansı çok düşük olduğundan dalgalar atmosferden yansıyarak çok geniş
 - [Lisansüstü ve Akademik Kariyer — Radyo Televizyon ve Sinema: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Radyo Televizyon ve Sinema: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

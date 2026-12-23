@@ -2,7 +2,7 @@
 
 # 🧩 Ekolojik Restorasyon — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,30 @@ Habitat restoration involves the deliberate rehabilitation of a specific area to
 
 Scientists estimate that the current species extinction rate, or the rate of the Holocene extinction, is 1,000 to 10,000 times higher than the normal, background rate. Habitat loss is a leading cause of species extinctions and ecosystem service decline. Two methods have been identified to slow the rate of species extinction and ecosystem service decline: conservation of quality habitat and restoration of degraded habitat. The number and size of ecological restoration projects have increased exponentially in recent years, with hundreds of thousands of projects across the globe.
 
+### 🔎 Definition
+
+The Society for Ecological Restoration defines restoration as "the process of assisting the recovery of an ecosystem that has been degraded, damaged, or destroyed." Restoration ecology is the academic study of the science of restoration, whereas ecological restoration is the implementation by practitioners. Ecological restoration includes a wide diversity of methods including erosion control, reforestation, removal of non-native species and weeds, revegetation of disturbed areas, daylighting streams, the reintroduction of native species, habitat and range improvement for targeted species and establishing wildlife corridors. Many scholars and practitioners argue that ecological restoration must include local communities and stakeholders: they call this process the "social-ecological restoration".
+
+### 🔎 Rationale
+
+There are many reasons to restore ecosystems. Some include:
+
+Restoring natural capital such as drinkable water or wildlife populations
+
+Helping human communities and the ecosystems upon which they depend adapt to the impacts of climate change (through ecosystem-based adaptation)
+
+Mitigating climate change (e.g. through carbon sequestration)
+
+Helping threatened or endangered species
+
+Moral reasons: human intervention has unnaturally destroyed many habitats, and there exists an innate obligation to restore these destroyed habitats
+
+Regulated use/harvest, particularly for subsistence
+
+Cultural importance to indigenous people
+
+The environmental health of nearby populations
+
 **Maddenin ana başlıkları:** Definition · Rationale · Theoretical foundations · Applications · Challenges · Contrasting restoration ecology and conservation biology · International Principles &amp; Standards for the Practice of Ecological Restoration · Implementation by country/region
 
 **Komşu kavramlar:**
@@ -67,6 +91,14 @@ Scientists estimate that the current species extinction rate, or the rate of the
 Yeniden ağaçlandırma (zaman zaman yeniden ağaçlandırma), genellikle ormansızlaşma yoluyla tükenen mevcut ormanların ve ormanlık alanların (ağaçlandırma) doğal veya kasıtlı olarak yeniden stoklanmasıdır.
 
 Ağaçlandırma, ormansızlaşmanın etkilerini düzeltmek veya havadaki kirliliği ve tozu emerek, doğal yaşam alanlarını ve ekosistemleri yeniden inşa ederek, ormanlar atmosferik karbondioksitin biyolojik olarak özümsenmesini ve hasadı kolaylaştırdığı için küresel ısınmayı azaltarak insan yaşamının kalitesini iyileştirmek için kullanılabilir. kaynaklar için, özellikle kereste, ama aynı zamanda kereste dışı orman ürünleri elde etmektir. 21. yüzyılın başında, iklim değişikliğini hafifletmek için yeniden ağaçlandırma yeteneğine, bunu yapmanın en iyi yöntemlerinden biri olarak daha fazla önem verilmektedir. Bu amaçla, uluslararası toplum, Sürdürülebilir Kalkınma Hedefi 15'in her tür ormanın sürdürülebilir yönetiminin uygulanmasını hedeflediğini, ormansızlaşmayı durdurmayı, bozulmuş ormanları eski haline getirmeyi ve ağaçlandırma ve yeniden ormanlaştırmayı artırmayı hedeflediğini kabul etti.
+
+### 🔎 Yönetim
+
+Yönetilen yeniden ağaçlandırmada tartışılan bir konu, sonraki ormanın orijinal ormanla aynı biyolojik çeşitliliğe sahip olup olmayacağıdır. Ormanın yerini yalnızca bir ağaç türü alırsa ve diğer tüm bitki örtüsünün tekrar büyümesi engellenirse, sonuç tarımsal ürünlere benzer bir monokültür ormanı olacaktır. Bununla birlikte, çoğu yeniden ağaçlandırma, genellikle birden fazla türe ait olmak üzere, bölgeden alınan farklı fidelerin dikilmesini içerir. Bir diğer önemli faktör de, çok çeşitli bitki ve hayvan türlerinin net bir şekilde ortaya çıkabilecek doğal rejenerasyonudur. Bazı bölgelerde orman yangınlarının yüzlerce yıldır bastırılması, büyük tek yaşlı ve tek tür orman meşcerelerine yol açmıştır. Küçük kesimlerin ve/ veya öngörülen yakmanın günlüğe kaydedilmesi, aslında daha çeşitli ağaç meşe yaşları ve türleri yaratarak bu alanlardaki biyolojik çeşitliliği arttırır.
+
+### 🔎 Hasat için
+
+Ağaçlandırma sadece kazayla tahrip olmuş ormanların geri kazanılması için kullanılmamalıdır. Finlandiya gibi bazı ülkelerde, ormanların çoğu odun ürünleri, kağıt hamuru ve kağıt endüstrisi tarafından yönetilmektedir. Böyle bir düzenlemede, diğer mahsuller gibi, kesilenlerin yerine ağaçlar dikilir. 1996 tarihli Finlandiya Orman Yasası, ormanın kesildikten sonra yeniden dikilmesini zorunlu kılar. Bu gibi durumlarda endüstri, ağaçları yeniden ağaçlandırmayı kolaylaştıracak şekilde kesilebilir. Ağaç ürünleri endüstrisi, ağaç dikme işi için çok sayıda yaz işçisi istihdam ederek, kestiği ağaçların çoğunu sistematik olarak değiştirir. Örneğin, 2010 yılında Weyerhaeuser, 50 milyon fidan dikti. Bununla birlikte, eski bir ormanı bir plantasyonla yeniden dikmek, eskisinin yerini yenisiyle aynı özelliklere sahip olması anlamına gelmez.
 
 **Maddenin ana başlıkları:** Yönetim · Hasat için · İklim değişikliğinin azaltılması için · Yöntemler · Uygulama · İlgili kavramlar · Eleştiriler
 
@@ -116,6 +148,14 @@ A key feature of rewilding is its focus on replacing human interventions with na
 
 While rewilding initiatives can be controversial, the United Nations has listed rewilding as one of several methods needed to achieve massive scale restoration of natural ecosystems, which they say must be accomplished by 2030 as part of the 30x30 campaign.
 
+### 🔎 Origin
+
+The term rewilding was coined by members of the grassroots network Earth First!, first appearing in print in 1990. It was refined and grounded in a scientific context in a paper published in 1998 by conservation biologists Michael Soulé and Reed Noss. Soulé and Noss envisaged rewilding as a conservation method based on the concept of 'cores, corridors, and carnivores'. The key components of rewilding incorporate large core protected areas, keystone species, and ecological connectivity based on the theory that large predators play regulatory roles in ecosystems. '3Cs' rewilding therefore relied on protecting 'core' areas of wild land, linked together by 'corridors' allowing passage for 'carnivores' to move around the landscape and perform their functional role. Inside these cores, human development, especially the building of roads, is strictly limited.
+
+### 🔎 History
+
+Rewilding was developed as a method to preserve functional ecosystems and reduce biodiversity loss, incorporating research in island biogeography and the ecological role of large carnivores. In 1967, The Theory of Island Biogeography by Robert H. MacArthur and Edward O. Wilson established the importance of considering the size and fragmentation of wildlife conservation areas, stating that protected species and areas remained vulnerable to extinctions if populations were small and isolated. In 1987, William D. Newmark's study of extinctions in national parks in North America added weight to the theory. The publications intensified debates on conservation approaches. With the creation of the Society for Conservation Biology in 1985, conservationists began to focus on reducing habitat loss and fragmentation.
+
 **Maddenin ana başlıkları:** Origin · History · Guiding principles · Rewilding and climate change · Types of rewilding · Elements · Criticism · Rewilding in different locations
 
 **Komşu kavramlar:**
@@ -155,4 +195,5 @@ While rewilding initiatives can be controversial, the United Nations has listed 
 - [Lisansüstü ve Akademik Kariyer — Ekolojik Restorasyon: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Ekolojik Restorasyon: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

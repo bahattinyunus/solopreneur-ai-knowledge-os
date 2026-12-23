@@ -2,7 +2,7 @@
 
 # 🧩 Özel Eğitim Öğretmenliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -41,6 +41,24 @@ flowchart LR
 
 Özel eğitimde bireyin ihtiyaç ve gereksinimlerini karşılamak için kişiye özel bireyselleştirilmiş eğitim programı (BEP) hazırlanır.
 
+### 🔎 Özel eğitim öğrencisi
+
+Bireysel ve gelişim özellikleri ile eğitim yeterlilikleri açısından akranlarından anlamlı düzeyde farklılık gösteren bu bireyler; Zihin yetersizliği, görme veya işitme yetersizliği, ortopedik yetersizlik, dil ve konuşma güçlüğü veya öğrenme güçlüğü gibi yetersizlik veya özel yetenekli bireyler gibi yüksek yeterliliğe sahip bireylerden oluşur. Gereksinimler; zihinsel, fiziksel, davranışsal, duyusal ve duygusal olabilir. Bu gereksinimlerin karşılanması engelleri ortadan kaldırır. Lakin bu yetersizliği veya hastalığı ortadan kaldırmaz! Gereksinimler engelin sayısına bağlı olarak 2 grupta incelenir:
+
+Zihinsel yetersizlik ve ortopedik yetersizlik
+
+Görme ve işitmeye eşlik eden zihinsel yetersizlik
+
+Ortopedik yetersizlik ve Görme yetersizliği ve dahası...
+
+### 🔎 Eğitim Programı
+
+Özel gereksinimli bireyler farklı seviyelerde ve tanılarda olabilir. Bu yüzden bütün öğrencileri içine alacak bir ortak eğitim programı hazırlanamaz. Her öğrencinin özel gereksinimlerine dayanan onların farklılıklarını dikkate alan bireyselleştirilmiş bir eğitim programı(BEP) hazırlanır.
+
+Özel eğitime gereksinim duyan öğrencilerin eğitim alacakları kurumları eğitsel tanılarını gerçekleştiren Rehberlik Araştırma Merkezi(RAM) belirler. Öğrenciler kurumlara yönlendirilirken topluma entegrasyonu en çok sağlayan ve özel gereksinimlerin en ideal şekilde karşılandığı ortamlara yönlendirilirler. Yetersizliği olan öğrenciler aşağıda belirtilen 5 eğitim ortamından en uygun olanına yönlendirilir:
+
+Tam zamanlı kaynaştırma: Bu sistemde öğrenci, normal gelişim gösteren akranlarının gittiği okula gidererek "kaynaştırma" öğrencisi statüsünde herkesin aldığı eğitimi alır.
+
 **Maddenin ana başlıkları:** Özel eğitim öğrencisi · Eğitim Programı
 
 **Komşu kavramlar:**
@@ -69,6 +87,14 @@ sağ ve sol yandan birinci (temsilî C harfi)
 
 Braille sistemi aslında Charles Barbier'nin Napolyon'un talebi doğrultusunda, askerlerin gece karanlığında ışık olmaksızın anlaşmalarını sağlamak için geliştirildiği sisteme dayanır. Barbier'nin sistemi çok karışık ve öğrenilmesi zordu zira askeriye tarafından da reddedilmişti. 1821 yılında Charles Barbier, Paris Millî Enstitüsünün körler bölümünü ziyaret etti ve Louis Braille ile tanıştı. Braille, Barbier'nin en büyük eksiğinin, alfabesinin sahip olduğu temsilî harflerin insanın parmağını hareket ettirmedikçe anlaşılamaması olduğunu söyledi. Bu buluşta bir sembolden diğerine hızlıca geçilemiyordu. Kendisinin değişikliği, kör alfabesinde devrim yapan 6'lı nokta sistemiydi.
 
+### 🔎 Braille alfabesi
+
+Braille yazım sistemi, karakterleri dünyada ilk kez ikili şema ile gösteren yazı sistemidir. Ana dili Fransızca olan Braille'ın Fransızcadaki aksan harflerini göstermekte kullandığı gibi, Braille yazı sisteminde, Japonca ve Türkçe gibi diğer dillerdeki sesleri göstermek için de yeni semboller oluşturulur. ÖrneğinTürkçe için Ö, Ü, Ğ, Ç, Ş seslerini göstermek için de yeni semboller oluşturulur. Bunun haricinde kullananlarına sadece 64 mümkün seçenek sunan yazım sistemi, matematik ve müzik sembolleri içinde tasarlanan işaretleri kapsayabilir. Ayrıca, öğrenenlere daha hızlı okuma teknikleri de öğretilir.
+
+### 🔎 Türk Braille alfabesi
+
+Türk Braille alfabesi, Türkiye Türkçesinin yazımında kullanılan Braille alfabesidir. Bu Braille alfabesi, uluslararası kullanımı takip etmektedir. Ünlüler içinde /ö/, /ü/ sesleri, Fransız/Alman formuna, Ünsüzlerden /ç/, /ğ/, /ş/ ise İngilizce “ch, gh, sh” formlarına yakın bir forma sahiptir. Bunların dışında, /ı/ ünlüsü, "i”nin aşağı kaydırılması ile gösterilir.
+
 **Maddenin ana başlıkları:** Braille alfabesi · Harfler ve sayılar · Diğer imler · Türk Braille alfabesi · Latin alfabesinde olmayan harfler · Latin alfabesi kullanmayan diller · Braille'den önce · Braille Günü
 
 **Komşu kavramlar:**
@@ -94,6 +120,20 @@ Sağırların bulunduğu toplumların olduğu her yerde işaret dilleri kullanı
 
 Dünyada kaç tane işaret dili olduğu bilinmemektedir. Genelde her ülkenin kendi işaret dili bulunmakla beraber, bazılarında bu sayı birden fazladır. Ethnologue'un 2013 edisyonunda 137 tane işaret dili sayılmaktadır. Bazı işaret dillerinin yasal statüsü bulunurken diğerlerinin hiçbir statüsü bulunmamaktadır.
 
+### 🔎 Tarihçe
+
+Sağır topluluklar tarih boyunca işaret dillerini kullanmışlardır. İşaret diline dair en eski yazılı kayıt MÖ 5. yüzyıla dayanmaktadır, Platon'un Kratylos diyaloğunda Sokrates şöyle der: “Eğer sesimiz veya dilimiz olmasaydı ve birbirimize bir şeyler anlatmak isteseydik, tıpkı şu an ahraz insanların yaptığı gibi ellerimizi, kafamızı ve bedenimizin geri kalanını hareket ettirerek işaretler yapmaya çalışmaz mıydık?”
+
+19. yüzyıla kadar işaret dillerine dair bilinenlerin çoğu dilin dokümantasyonundan ziyade sözel dilden işaret diline kelime aktarımı yapmayı kolaylaştırmak için üretilen el ile yapılan alfabeleri (parmak alfabeleri) ile sınırlıydı. Pedro Ponce'de León'un (1520 – 1584) ilk parmak alfabesini geliştirdiği söylenir.
+
+### 🔎 Dilbilim
+
+Dilbilimsel anlamda “gerçek dil” olmadıklarına dair genel yanlış kanının aksine işaret dilleri herhangi bir konuşma dil kadar kompleks ve zengindir. Profesyonel dilbilimciler birçok işaret dilini inceleyip bütün dillerdeki temel özelliklere sahip olduklarını bulmuşlardır.
+
+İşaret dilleri “pandomim” değillerdir, diğer bir deyişle işaretler uzlaşımsaldır, genellikle rastgeledir ve konuşma dillerin çoğunun olduğu gibi yansıma kelimelerden oluşmazlar. İkoniklik (iconicity) işaret dillerinde konuşma dillerden daha sistematik ve yaygınken, farklar kategorik değildir. Görsel kanal, anlam ve form arasındaki yakın ilişkilerin daha iyi bir şekilde kurulmasına olanak sağlar. Bu, işaret dillerinin konuşma dillerin görsel yorumu oldukları anlamına gelmez.
+
+İşaret dilleri, konuşma dillerinde olduğu gibi, anlamsız ve temel sesbirimleri anlamlı birimler olacak şekilde kullanırlar.
+
 **Maddenin ana başlıkları:** Tarihçe · Dilbilim · Toplum · İşaret diline benzeyen iletişim sistemleri
 
 **Komşu kavramlar:**
@@ -113,6 +153,18 @@ Eğitimde Bütünleştirme veya Toplumsallaşma, tüm öğrencilerin eğitime ve
 Bu uygulamaların uygulanması değişkenlik göstermektedir. Okullar, bütünleştirme modelini çoğunlukla hafif ila orta düzeyde özel gereksinimleri olan öğrenciler için kullanır. Tamamen kapsayıcı okullar nadirdir ve "genel eğitim" ve "özel eğitim" programlarını ayırmaz; bunun yerine, okul tüm öğrencilerin birlikte öğrenmesi için yeniden yapılandırılır.
 
 Bütünleştirme yöntemi, geçmişte çocukların yeterince bütünleşmeyeceği sebebiyle endişe yaratan "entegrasyon" veya "kaynaştırma" modellerinden farklıdır.
+
+### 🔎 Tam kapsayıcı okullar ve genel veya özel eğitim politikaları
+
+Tamamen kapsayıcı okullar, nadir de olsalar, "genel eğitim" ve "özel eğitim" programları arasındaki ayrımı ortadan kaldırır. Bu yaklaşım, 1980'lerde yaşanan tartışmalara örneğin Toplum Entegrasyon Projesi ve evde eğitim ile özel eğitim-genel eğitim sınıfları arasındaki tartışmalara artık değinmez. Bunun yerine, okul tüm öğrencilerin birlikte öğrenmesi için yeniden yapılandırılır. Her türlü kapsayıcı okul yaklaşımı, ilköğretim ve lise eğitiminde geleneksel yöntemlerden uzaklaşmak için yönetimsel ve idari değişiklikler gerektirir
+
+Bütünleştirme, şu anda da okulların ayrılmaz bir parçası olarak varlığını sürdürmektedir (örneğin, Powell & Lyle, 1997'den itibaren en az kısıtlayıcı ortam ilkesine göre en kapsayıcı ortamda eğitim) ve Türkiye ve diğer dünya ülkelerinde eğitim reformu girişimlerinin önemli bir parçasıdır.
+
+### 🔎 Öğrencilerin sınıflandırılması ve eğitim uygulamaları
+
+Eğitim sistemlerinin çoğunda öğrenciler, tanısal, eğitsel ve psikolojik testlerin yanı sıra başka yöntemlerle de engellilik durumlarına göre sınıflandırılır. Ancak kapsayıcılık, kendi planlama yöntemleriyle de ilişkilendirilmiştir. Bu yöntemlerden biri, Jack Pearpoint'un öncülüğünü yaptığı ve 2015 yılında da liderliğini sürdürdüğü MAPS yöntemidir. Diğer bir yöntem ise, John O'Brien ve Connie Lyle O'Brien tarafından geliştirilen ve kapsayıcılığı okul yenilenmesinin itici gücü olarak gören kişi merkezli planlamadır
+
+Bütünleştirici eğitim anlayışının iki alt türü vardır: Bunlardan ilki bazen normal kapsayıcılık veya kısmi kapsayıcılık olarak adlandırılır, diğeri ise tam kapsayıcılıktır.
 
 **Maddenin ana başlıkları:** Tam kapsayıcı okullar ve genel veya özel eğitim politikaları · Öğrencilerin sınıflandırılması ve eğitim uygulamaları
 
@@ -154,4 +206,5 @@ Bütünleştirme yöntemi, geçmişte çocukların yeterince bütünleşmeyeceğ
 - [Lisansüstü ve Akademik Kariyer — Özel Eğitim Öğretmenliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Özel Eğitim Öğretmenliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

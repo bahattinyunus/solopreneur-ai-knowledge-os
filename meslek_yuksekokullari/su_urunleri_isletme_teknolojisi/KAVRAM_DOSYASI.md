@@ -2,7 +2,7 @@
 
 # 🧩 Su Ürünleri İşletme Teknolojisi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -82,6 +82,16 @@ The boats that are used for trawling are called trawlers or draggers. Trawlers v
 
 Trawling can be contrasted with trolling. While trawling involves a net and is typically done for commercial usage, trolling instead involves a reel, rod and a bait or a lure and is typically done for recreational purposes. Trawling is also commonly used as a scientific sampling, or survey, method.
 
+### 🔎 Types
+
+Trawling can be divided into bottom trawling and midwater trawling, depending on how high the trawl (net) is in the water column.
+
+Bottom trawling is towing the trawl along (benthic trawling) or close to (demersal trawling) the sea floor. Bottom trawling is an industrial fishing method in which a large net with heavy weights is dragged across the seafloor, scooping up everything in its path. Bottom trawling can be disadvantageous because it can stir up significant amounts of sediments that lie on the sea bed and can harm some marine species. It also causes water pollutants to mix with some plankton, which in turn will move into the food chain, which will then create harmful algae blooms leading to insufficient oxygen.
+
+### 🔎 Net structure
+
+When two boats are used (pair trawling), the horizontal spread of the net is provided by the boats, with one or in the case of pelagic trawling two warps attached to each boat. However, single-boat trawling is more common. Here, the horizontal spread of the net is provided by trawl doors (also known as "otter boards"). Trawl doors are available in various sizes and shapes and may be specialized to keep in contact with the sea bottom (bottom trawling) or to remain elevated in the water. In all cases, doors essentially act as wings, using a hydrodynamic shape to provide horizontal spread. As with all wings, the towing vessel must go at a certain speed for the doors to remain standing and functional. This speed varies, but is generally in the range of 2.5–4.0 knots.
+
 **Maddenin ana başlıkları:** Types · Net structure · Environmental effects · Studies on population and trawling · Bycatch · Anti-trawling devices
 
 **Komşu kavramlar:**
@@ -99,6 +109,16 @@ Trawling can be contrasted with trolling. While trawling involves a net and is t
 ![Kültür balıkçılığı](../../assets/lessons/aquaculture.webp)
 
 Kültür balıkçılığı (Akuakültür, su ürünleri yetiştiriciliği, akvakültür), okyanus ve deniz sularında gıda veya diğer amaçlar için balıklar, kabuklular, yumuşakçalar, algler, su bitkileri gibi sucul organizmalarının yetiştirilmesi, okyanusların kapalı bölümlerinde, deniz suyunun doldurulduğu tanklar ve göletlerde yapılan özel yetiştiriciliktir. Tuzlu su havuzlarında balık ve karides gibi kabuklu su ürünleri, istiridye, deniz yosunu yetiştirme işi de kültür balıkçılığının bir türüdür. Akuakültür, çok eski, 4.000 ila 5.000 yıldır yapılmaktadır. Ancak, büyük bir endüstri ve insanlık için bir gıda kaynağı olarak yalnızca elli ila altmış yıldır yapılmaktadır. Su ürünlerinin yetiştiriciliği yüzlerce türden oluşan bir endüstri olmasına rağmen, üretimin büyük çoğunluğu sadece birkaç tür tarafından domine edilmektedir.
+
+### 🔎 Kültür balıkçılığı tarihi
+
+Çin'de MÖ 2000 yıllarında tabiattan elde edilen balıkların beslenerek yetiştirilmesi ile kültür balıkçılığı başlamış oldu. Akuakültür, yaklaşık 4.000 yıllık bir geleneğe sahiptir. Çin'de başlamış olup, muhtemelen bir imparatorun sürekli bir balık arzı nedeniyle ortaya çıkmıştır. Balıkların göletlerde tutulmasına yönelik tekniklerin, Çin'de balıkçıların fazla avlarını nehirlerde veya nehir yataklarının bir tarafını baraj yaparak oluşturulan küçük su birikintilerinde geçici olarak canlı tutmalarıyla başladığı tahmin edilmektedir. Bir diğer olasılık ise, eski balık yakalama uygulamalarından geliştiği ve bu uygulamaların balık yakalama-tutma, ardından balık yakalama-tutma-büyütme ve nihayetinde tam yetiştiricilik uygulamalarına dönüşmesiyle sürekli olarak iyileştiğidir.
+
+Yunanistan'da ise MÖ 600 yıllarında istiridye yetiştiriciliği yapılmıştır.
+
+### 🔎 Yöntemler
+
+Dünyada üç farklı çevrede (tatlı su, acı su ve deniz) pek çok türde su ürünleri yetiştiriciliği uygulamaları yapılmaktadır. Yetiştiricilik sistemleri, stok yoğunluğu, girdilerin seviyesi ve yönetim derecesine bağlı olarak ekstansiften yoğuna kadar değişir.
 
 **Maddenin ana başlıkları:** Kültür balıkçılığı tarihi · Yöntemler · Kültür balıkçılığında kullanılan yapılar · Dünyada kültür balıkçılığı · Türkiye'de kültür balıkçılığı · Sorunlar
 
@@ -129,4 +149,5 @@ Kültür balıkçılığı (Akuakültür, su ürünleri yetiştiriciliği, akvak
 - [Lisansüstü ve Akademik Kariyer — Su Ürünleri İşletme Teknolojisi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Su Ürünleri İşletme Teknolojisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

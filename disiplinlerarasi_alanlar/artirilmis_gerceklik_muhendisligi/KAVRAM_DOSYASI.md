@@ -2,7 +2,7 @@
 
 # 🧩 Artırılmış Gerçeklik Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -41,6 +41,12 @@ flowchart LR
 Artırılmış gerçeklik (İngilizce: Augmented reality; AR), gerçek dünyadaki çevrenin ve içindekilerin, bilgisayar tarafından üretilen; ses, görüntü, grafik ve GPS verileriyle zenginleştirilerek meydana getirilen canlı veya dolaylı fiziksel görünümüdür. Bu kavram kısaca gerçekliğin bilgisayar tarafından değiştirilmesi ve artırılmasıdır. Teknoloji kişinin gerçekliğini zenginleştirme işlevini görür. Buna karşın sanal gerçeklikte ise gerçek dünya yerine tasarlanıp canlandırılmış bir dünya vardır.
 
 Zenginleştirme gerçek zamanlı gerçekleşir ve çevredeki ögeler ile etkileşim içindedir. Gelişen zenginleştirilmiş gerçeklik teknolojisinin de yardımıyla kullanıcı etrafındaki bilgi ile etkileşime girebilir. Bulunulan çevreyle ilgili yapay bilgi ve ögeler gerçek dünyayla bağdaşabilir. Zenginleştirilmiş gerçeklik teriminin literatüre 1990 yılında Boeing üzerinde çalışan Thomas Caudell tarafından kazandırıldığına inanılır.
+
+### 🔎 Artırılmış gerçeklik uygulama örnekleri
+
+Artırılmış gerçeklik örneğinden biri olan; "Aurasma" bir görüntü tanıma teknolojisidir. İşletmeler ve bireyler Aurasma'yı hem kendi artırılmış gerçeklik deneyimlerini oluşturmak ve paylaşmak, hem de çevrelerindeki gizli dijital içeriği keşfetmek için kullanır. Öğretmenler, bu platformu kullanan en etkin grup arasında yer almaktadır.
+
+Artırılmış gerçeklik ile ilgili uygulamalar henüz çok yeni olsa da, dünyada bilişim sektörünü domine eden Microsoft ve Google gibi firmalar bu yeni teknolojiye büyük yatırımlar yapmaktadırlar. Google, 2012 yılında tanıttığı ve büyük ilgi çeken Glass projesini şimdilik rafa kaldırsa da, Mattel firmasıyla birlikte View Master gözlüğünün tanıtımını yaptı. Microsoft ise Windows 10 ve HoloLens ile 2016 yılından itibaren kullanıcılarına interaktif hologramlar sunmayı planlıyor.
 
 **Maddenin ana başlıkları:** Artırılmış gerçeklik uygulama örnekleri · Artırılmış gerçeklik ve eğitim
 
@@ -99,6 +105,12 @@ Artırılmış gerçeklik (İngilizce: Augmented reality; AR), gerçek dünyadak
 
 Zenginleştirme gerçek zamanlı gerçekleşir ve çevredeki ögeler ile etkileşim içindedir. Gelişen zenginleştirilmiş gerçeklik teknolojisinin de yardımıyla kullanıcı etrafındaki bilgi ile etkileşime girebilir. Bulunulan çevreyle ilgili yapay bilgi ve ögeler gerçek dünyayla bağdaşabilir. Zenginleştirilmiş gerçeklik teriminin literatüre 1990 yılında Boeing üzerinde çalışan Thomas Caudell tarafından kazandırıldığına inanılır.
 
+### 🔎 Artırılmış gerçeklik uygulama örnekleri
+
+Artırılmış gerçeklik örneğinden biri olan; "Aurasma" bir görüntü tanıma teknolojisidir. İşletmeler ve bireyler Aurasma'yı hem kendi artırılmış gerçeklik deneyimlerini oluşturmak ve paylaşmak, hem de çevrelerindeki gizli dijital içeriği keşfetmek için kullanır. Öğretmenler, bu platformu kullanan en etkin grup arasında yer almaktadır.
+
+Artırılmış gerçeklik ile ilgili uygulamalar henüz çok yeni olsa da, dünyada bilişim sektörünü domine eden Microsoft ve Google gibi firmalar bu yeni teknolojiye büyük yatırımlar yapmaktadırlar. Google, 2012 yılında tanıttığı ve büyük ilgi çeken Glass projesini şimdilik rafa kaldırsa da, Mattel firmasıyla birlikte View Master gözlüğünün tanıtımını yaptı. Microsoft ise Windows 10 ve HoloLens ile 2016 yılından itibaren kullanıcılarına interaktif hologramlar sunmayı planlıyor.
+
 **Maddenin ana başlıkları:** Artırılmış gerçeklik uygulama örnekleri · Artırılmış gerçeklik ve eğitim
 
 **Komşu kavramlar:**
@@ -136,4 +148,5 @@ Zenginleştirme gerçek zamanlı gerçekleşir ve çevredeki ögeler ile etkile�
 - [Lisansüstü ve Akademik Kariyer — Artırılmış Gerçeklik Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Artırılmış Gerçeklik Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

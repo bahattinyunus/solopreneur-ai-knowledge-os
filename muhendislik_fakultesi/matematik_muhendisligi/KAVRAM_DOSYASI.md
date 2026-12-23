@@ -2,7 +2,7 @@
 
 # 🧩 Matematik Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -68,6 +68,24 @@ f(x)=12π∫−∞∞(12π∫−∞∞f(x′)e−ikx′dx′)eikxdk,
 
 ifadesine ulaşılır. Parantez içindeki ifadenin 2πδ(x−x′) olduğu görülebilir. Anlaşıldığı üzere f(x)↦F(k) eşlemesine Fourier Dönüşümü, F(k)↦f(x) eşlemesine de Ters Fourier Dönüşümü denir ve bu eşlemeler (mapping) yapılırken baş harfleri büyük yazılarak gösterilir (FD ve TFD).
 
+### 🔎 Giriş
+
+Aşağıdaki görüntülerde Fourier dönüşümünün veren bir görsel ilüstrasyon sağlama ölçümü olan bir frekans bir özel fonksiyon içinde mevcuttur. Fonksiyon f(t) = cos(6πt) e−πt2 3 hertz'te salınım göstermektedir (eğer t ölçüsü saniyeler ise) ve 0 a doğru hızla gitme eğilimdedir. (bu denklem içinde saniye faktörü bir zarf fonksiyonu ve bir kısa vuruş içinde sürekli sinüzoidal şekillerdir. Bunun genel formu bir Gauss fonksiyonudur). Bu fonksiyon özel seçilmiş idi var olan bir gerçek Fourier dönüşümü için kolayca çizilebilir. İlk görüntü bu grafı içerir. f̂(3) hesaplamak için sırayla e−2πi(3t)f(t) integrali olmalıdır. İkinci görüntü bu fonksiyonun gerçel ve sanal kısımlarını gösterir. İntegrand'ın gerçel kısmı hemen hemen her zaman pozitif, çünkü eğer f(t) negatif ise, e−2πi(3t)'nin gerçek kısmı da negatiftir.
+
+### 🔎 Önemli Fourier dönüşümlerinin tabloları
+
+Aşağıdaki tablolar, bir kapalı bir şekilde Fourier dönüşümleri kaydedebilir.f(x), g(x) ve h(x) fonksiyonlar için burada f̂ ile Fourier dönüşümü, sırasıyla ĝ ve ĥ ile ifade edilir. Sadece en yaygın üç kural dahildir. Bu, bu giriş 105 Fourier Fourier dönüşümü ile ve ters olarak düşünülebilir bir fonksiyonun ve orijinal fonksiyonunun dönüşümü arasında bir ilişki veren fark için yararlı olabilir.
+
+Bu tabloda Fourier dönüşümleri bulunabilir Erdélyi 1954 veya Kammler 2000, appendix.
+
+bu tablo içinde Fourier dönüşümleri Campbell & Foster 1948 içinde bulunabilir, Erdélyi 1954 veya Kammler 2000 in eki.
+
+Fourier dönüşümleri bu tablo (Erdélyi 1954) içinde bulunabilir veya Kammler 2000 in eki.
+
+400 için: Değişkenler ξx, ξy, ωx, ωy, νx ve νy gerçek sayılardır.
+
+401 için: Her iki fonksiyon birim hacmine sahip olmayabilen Gauss vardır.
+
 **Maddenin ana başlıkları:** Giriş · Önemli Fourier dönüşümlerinin tabloları
 
 **Komşu kavramlar:**
@@ -113,6 +131,24 @@ Sayısal analiz, diğer adıyla numerik analiz veya sayısal çözümleme, matem
 
 Modern bilgisayarların icadından önce sayısal yöntemler kağıt üstünde uygulanıyordu. Her ne kadar 20. yüzyıl itibari ile ilgili hesaplamalar bilgisayarlar aracılığı ile yapılsa da, bu yazılımları oluşturan matematiksel algoritmaların temeli eski formüllere dayanmaktadır.
 
+### 🔎 Temeller
+
+Direkt yöntemler sonucu tek bir adımda verirken, yinelemeli yöntemler sonuca birden fazla adım veya iterasyonda ulaşır. Özellikle doğrusal olmayan problemlerin hesaplanmasında yinelemeli yöntemlerin kullanılması gerekebilir; buna karşın, matris faktörizasyonu ve lineer programlama gibi direkt sayısal yöntemler de mevcuttur.
+
+Basit bir problemin direkt olarak cebir ve sayısal yineleme yöntemi ile çözümü şu şekilde karşılaştırılabilir:
+
+Yineleme yöntemi olarak ikiye bölme metodu kullanılabilir; bu yöntemde fonksiyonun işaret değiştirdiği nokta tespit edilmeye çalışılır. Denklemi buna uygun olarak f(x) = 3x3 − 24 şeklinde yeniden yazabilir ve başlangıç değerleri olarak a = 0, b = 3, f(a) = −24 ve f(b) = 57 verebiliriz.
+
+Tabloya göre sonuç 1.875 ile 2.0625 arasındadır. Algoritma bu aralık 0.2'den daha az bir hata ile herhangi bir sonucu verebilir.
+
+### 🔎 Alt dalları
+
+Fonksiyonların bir nokta için kesin hesabının etkili ya da mümkün olmadığı durumlarda Horner yöntemi gibi sayısal yöntemler kullanılabilir. Kök bulma algoritmaları için ise ikiye bölme metodu, Newton metodu, kiriş yöntemi ve Müller metodu örnek verilebilir.
+
+Özellikle doğrusal denklem sistemlerinin matris çözümlerinde sayısal yöntemler sıklıkla kullanılır; bunlardan bazılarına Gauss eleme yöntemi ve LU ile QR ayrışımları örnek gösterilebilir. Büyük boyutlu sistemlerde ise Jacobi metodu, Gauss-Seidel yöntemi veya konjuge gradyan metodu gibi yinelemeli çözümlemeler kullanılır. Doğrusal olmayan sistemler doğrusala yakınsabilir ve bu sistemler için Newton'un doğrusal olmayan sistem yöntemi kullanılabilir.
+
+Optimizasyon, bir fonksiyonun bazı sınırlamalar altındaki maksimum ya da minimum koşullarını sağlayan değerinin tespiti ile ilgilenir.
+
 **Maddenin ana başlıkları:** Temeller · Alt dalları
 
 **Komşu kavramlar:**
@@ -152,4 +188,5 @@ Modern bilgisayarların icadından önce sayısal yöntemler kağıt üstünde u
 - [Lisansüstü ve Akademik Kariyer — Matematik Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Matematik Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

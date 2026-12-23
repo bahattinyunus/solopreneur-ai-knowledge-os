@@ -2,7 +2,7 @@
 
 # 🧩 Evde Hasta Bakımı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -58,6 +58,24 @@ mobility support, including short walks, conveyance to and from health instituti
 
 counselling, including behaviour management, psychological support and reminding devices, and
 
+### 🔎 Purpose
+
+Homecare is an alternative to institutional care such as that provided in group accommodations and nursing home. Research shows that clients receiving home health care may incur lower costs, receive equal to better care, and have increased satisfaction in contrast to other settings.
+
+### 🔎 Services included
+
+The services included vary considerably between jurisdictions, volunteer organizations, and markets. Some examples of homecare services are:
+
+assistance with activities of daily living (ADLs), such as bathing, toileting, food preparation, feeding, incontinence care, laundry, and changing bed linens,
+
+paramedical aid and qualified nursing care, such as injections, management of pressure sores, catheter and stoma care, carrying out physician orders, tracking vital signs, drawing blood, and documentation of health status,
+
+communication between patient, family and physician,
+
+mobility support, including short walks, conveyance to and from health institutions, or adapted public transportation services,
+
+counselling, including behaviour management, psychological support and reminding devices, and
+
 **Maddenin ana başlıkları:** Purpose · Services included · Caregivers
 
 **Komşu kavramlar:**
@@ -99,6 +117,24 @@ Hastane yatakları ve bakım yatakları gibi diğer benzer yatak türleri yalnı
 
 Diğer faktörlerin yanı sıra, mevcut işlev ve özelliklere bağlı olarak, farklı tipte hastane yatakları için çeşitli artılar ve eksiler vardır.
 
+### 🔎 Hasta yataklarının tarihi
+
+Yan korkulukları ayarlanabilen ilk yataklar Birleşik Krallık'ta 1815 ile 1825 arasında ortaya çıktı.
+
+1874'te Ohio, Cincinnati'de bulunan döşek şirketi Andrew Wuest and Son; kaldırılabilir, menteşeli bir yatak başına sahip bir döşek iskeletinin patentini aldı. Bu, modern hasta yatağının öncüsüydü.
+
+Modern 3 kademeli ayarlanabilir hasta yatağı, Indiana Üniversitesi Tıp Fakültesi Cerrahi Bölümü başkanı Willis Dew Gatch (1877-1962) tarafından 1909 senesinde icat edildi. Bu tip yatak bazen Gatch Yatağı olarak adlandırılır. Ayarlama kolu Henry Ford tarafından eklendi.
+
+Modern düğmeli hasta yatağı 1945'te icat edildi ve lazımlık ihtiyacını gidermek umuduyla başlangıçta dahili bir tuvalet içeriyordu.
+
+### 🔎 Hasta yataklarının özellikleri
+
+Hasta yataklarının gövdesi çelikten, demirden veya alüminyum'dan yapılmaktadır. Metal üzerine uygulanan elektrostatik toz boya ve kromaj ile küflenmeye ve erozyona karşı tedbir alınır. Ayrıca boyama ve krom işlemi ile hijyen de sağlanır.
+
+Hasta yatağının başlıkları için metal, ahşap veya PVC kullanılmaktadır. Farklı maddelerin de kullanıldığı bilinmektedir. Genelde sökülebilir olarak üretilen başlıklar, hastayı fiziki bir alanda sınırlamak dışında amaçlarla da kullanılırlar. Hastanın durumunu belirten dosyaların, kumandaların, idrar torbalarının ve benzeri cisimlerin monte edilmesi için de kullanılırlar.
+
+Yan korkuluklar, hastanın düşmesini engellemek ve yine farklı amaçlar için de kullanılırlar. Sökülebilen ve yükseklik ayarı yapılabilen yan korkuluklar metal, ahşap, alüminyum ve PVC kullanılarak üretilirler.
+
 **Maddenin ana başlıkları:** Hasta yataklarının tarihi · Hasta yataklarının özellikleri
 
 **Komşu kavramlar:**
@@ -120,6 +156,14 @@ Palyatif bakım (Latince: palliare "örtmek" kökünden türemiştir), ciddi, ka
 Dünya Sağlık Örgütü (DSÖ), palyatif bakımı şu şekilde tanımlamaktadır:Hayati tehlike arz eden hastalıklarla ilgili sorunlarla karşı karşıya kalan hastaların ve ailelerinin yaşam kalitesini, ağrı ile fiziksel, psikososyal ve manevi diğer sorunların erken teşhisi, kusursuz değerlendirmesi ve tedavisi yoluyla acının önlenmesi ve hafifletilmesi suretiyle iyileştiren bir yaklaşım.1990'lardan itibaren birçok palyatif bakım programı, hastalığa özgü bir yaklaşım benimsemişti. Ancak, 2000'li yıllarda bu alanın gelişmesiyle birlikte DSÖ, daha geniş kapsamlı ve hasta merkezli bir yaklaşım benimsemeye başladı; palyatif bakım ilkelerinin, kronik ve nihai olarak ölümcül olan her türlü hastalığa mümkün olduğunca erken bir aşamada uygulanması gerektiğini öne sürdü. Bu değişim önemliydi; zira hastalık odaklı bir yaklaşım izlendiğinde, hastanın ihtiyaçları ve tercihleri tam olarak karşılanamıyor ve ağrı, yaşam kalitesi, sosyal destek gibi bakım unsurlarının yanı sıra manevi ve duygusal ihtiyaçlar da göz ardı ediliyordu. Oysa hasta merkezli bir model, acının dindirilmesine öncelik verir ve terminal dönemdeki hastaların yaşam kalitesini artırmak için bakımı kişiye özel olarak düzenler.
 
 Palyatif bakım, her yaş grubundan ciddi/kronik hastalığı olan bireyler için uygundur ve bakımın ana hedefi olarak ya da tedavi edici bakım ile birlikte sunulabilir.
+
+### 🔎 Kapsam
+
+Palyatif bakım, üç alanda sağlık hizmetlerinin kalitesini artırabilir: Fiziksel ve duygusal rahatlama, hasta-hekim iletişiminin ve karar verme sürecinin güçlendirilmesi, ayrıca hastane, ev ve hospis dahil olmak üzere çeşitli sağlık hizmetleri ortamlarında bakımın koordineli ve kesintisiz bir şekilde sürdürülmesi. Palyatif bakımın genel amacı, ağrı ve semptom yönetimi, bakım verenlerin ihtiyaçlarının belirlenmesi ve desteklenmesi ile bakım koordinasyonu yoluyla, ciddi hastalığı olan, kişinin günlük işlevselliğini veya yaşam kalitesini düşüren ya da bakım verenlerin yükünü artıran herhangi bir yaşamı tehdit eden durumu olan bireylerin yaşam kalitesini iyileştirmektir. Palyatif bakım, hastalığın herhangi bir aşamasında, iyileştirici veya yaşam süresini uzatma amaçlı diğer tedavilerle birlikte uygulanabilir ve yaşam sonu bakımı alan kişilerle sınırlı değildir.
+
+### 🔎 Tarihçe
+
+Palyatif bakım alanı, genellikle Dame Cicely Saunders ile ilişkilendirilen hospis hareketinden doğmuştur. Saunders, 1967 yılında ölümcül hastalığı olan hastalar için St. Christopher's Hospice'i kurmuştur ve Elisabeth Kübler-Ross ise 1969 yılında çığır açan eseri "On Death and Dying"i yayımlamıştır. 1974 yılında, Balfour Mount "palyatif bakım" terimini ortaya attı. Aynı yıl, Paul Henteleff, Winnipeg'deki Saint Boniface Hastanesinde yeni bir "ölümcül hastalık bakımı" biriminin müdürü oldu. 1987'de Declan Walsh, Ohio'daki Cleveland Clinic Kanser Merkezinde bir palyatif tıp servisi kurdu; bu servis daha sonra genişleyerek, ABD'deki ilk palyatif bakım klinik ve araştırma burs programının eğitim merkezi ve aynı zamanda ilk akut ağrı ve palyatif bakım yataklı birimi haline geldi.
 
 **Maddenin ana başlıkları:** Kapsam · Tarihçe · Palyatif bakım uygulamaları · Etik · Dinler · Toplum · Medya · Araştırma
 
@@ -160,4 +204,5 @@ Palyatif bakım, her yaş grubundan ciddi/kronik hastalığı olan bireyler içi
 - [Lisansüstü ve Akademik Kariyer — Evde Hasta Bakımı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Evde Hasta Bakımı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

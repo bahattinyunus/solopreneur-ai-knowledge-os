@@ -2,7 +2,7 @@
 
 # 🧩 Mimarlık — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -40,6 +40,16 @@ Mimarlık evrensel bir meslektir. İnsanlık tarihinin her döneminde önemli ol
 
 Bu çevre kırsal veya kentsel olabileceği gibi, yapıları veya mekanları kuşatan yakın dış çevre de mimari tasarımın kapsamına girer. Mekan, içinde yaşamın gerçekleştiği fizik ortam olarak tanımlanabilir. Mekanın oluşabilmesi ve üretilebilmesi için yapılara, yaşamın her gün artan çeşitliliği göz önüne alınırsa, oldukça karmaşık ilişkiler düzeni içinde yapılaşmış fizik çevreye gereksinme vardır. Mimari tasarımın öznesi olan yaşam, coğrafi, iklimsel, kültürel, demografik farklılıklar içerir.
 
+### 🔎 Tarihçe
+
+MÖ 1. yüzyılda yaşamış olan Romalı mimar Vitruvius De Architectura adlı kitabında başarılı bir mimarlık için "Utilitas, Firmitas, Venustas" (kullanışlılık, sağlamlık, güzellik) etmenlerinin gerekli olduğunu ileri sürmüştür. Rönesans'ta bu tanım, "Comodita, perpetuita, bellezza" (kullanışlılık, süreklilik- kalıcılık, güzellik) olarak benimsenmiştir. 1581'de bir İngiliz yazarı mimarlığı "yapı bilimi" olarak tanımlarken 19. yüzyılda İngiliz eleştirmen John Ruskin mimarlığın "yapılara uygulanan süslemeden başka bir şey olmadığı"nı ileri sürüyordu. Amatör bir eleştirici olan Sir Henri Watton "The Elements of Architecture" (1624) adlı kitabında mimarlığın üç koşula (kullanılışlılık, sağlamlık, güzellik) yanıt vermesi gerektiğini belirtir. Frank Lloyd Wright'a göre de "mimarlık biçim haline gelmiş yaşamdır."
+
+### 🔎 Mimari disiplin
+
+Yaratıcı düşünceyi teknik uzmanlıkla harmanlar. Bir mimar, bir yapının yalnızca görsel çekiciliğini değil, aynı zamanda dayanıklılığını, güvenliğini ve çevresel uyumunu da göz önünde bulundurmalıdır. Bu nedenle mimarlık, mühendislik, malzeme bilimi ve çevre bilimleri gibi alanlarla sıkı bir iş birliği içindedir. Aynı zamanda, tarih, sosyoloji ve antropoloji gibi sosyal bilimlerden beslenerek tasarlanan mekanların kültürel ve toplumsal bağlamını dikkate alır.
+
+Mimarlık disiplininin temel unsurlarından biri, tasarım sürecidir. Bu süreç, bir fikrin kavramsal eskizlerden başlayarak detaylı planlara ve nihayetinde inşa edilmiş bir yapıya dönüşmesini kapsar. Günümüzde dijital teknolojiler, 3D modelleme ve yapay zeka gibi araçlar bu süreci dönüştürmüş, mimarlara daha karmaşık ve yenilikçi tasarımlar yapma imkanı sunmuştur.
+
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · Mimari disiplin · Mimari türler
 
 **Komşu kavramlar:**
@@ -61,6 +71,14 @@ Bu çevre kırsal veya kentsel olabileceği gibi, yapıları veya mekanları ku�
 Mimar Sinan (Osmanlıca: معمار سنان; y. 1488/1490 – 17 Temmuz 1588) veya Koca Mi'mâr Sinân Ağa ya da doğum adıyla Sinaneddin Yusuf (Osmanlıca: قوجه معمار سنان آغا), Osmanlı İmparatorluğu'nda Kanunî Sultan Süleyman, II. Selim ve III. Murad dönemlerinde baş mimar, mühendis ve matematikçiydi. Edirne'deki Selimiye Camii, Büyükçekmece'deki Kanunî Sultan Süleyman Köprüsü ve Višegrad'daki Sokullu Mehmed Paşa Köprüsü dâhil olmak üzere 300'den fazla büyük yapının inşasını gerçekleştirdi. Ayrıca medreseler, külliyeler ve köprüler gibi daha küçük ölçekli projeler de tasarladı. Yetiştirdiği öğrenciler, İstanbul'daki Sultanahmet Camii ve Mostar'daki Mostar Köprüsü'nü inşa etti.
 
 Bir taş ustasının oğlu olan Sinan, 1511'de Yavuz Sultan Selim döneminde Yeniçeri Ocağı'na alındı ve teknik eğitim görerek askerî mühendis oldu. 1514'te Çaldıran Muharebesi'ne, 1517'de ise Ridâniye Muharebesi'ne katıldı. Kanuni Sultan Süleyman döneminde Belgrad Seferi, Rodos Seferi ve Mohaç Meydan Muharebesi'nde görev aldı. Bu süreçte önce Yayabaşılığa, ardından Zemberekçibaşılığa ve son olarak Başteknisyenliğe terfi etti. Yeniçeri seferlerine katılarak mimari ve mühendislik bilgisini geliştirdi; tahkimatlar, yollar, köprüler ve su kemerleri gibi askerî altyapı projelerinde uzmanlaştı. Yaklaşık elli yaşındayken Osmanlı İmparatorluğu'nun baş mimarlığına atandı. Orduda edindiği teknik deneyimi, görkemli dini yapılar ile çeşitli sivil yapıların inşasında kullandı ve bu görevde yaklaşık elli yıl hizmet verdi.
+
+### 🔎 Yaşamı
+
+Sinaneddin Yusuf, Kayseri'nin Agrianos (günümüzdeki Ağırnas) köyünde Ermeni veya Rum ya da Hristiyan Türk, olarak doğduğu düşünülmektedir. Ayrıca doğduğu Rum köyünde Ermeniler yaşamıyordu Hristiyan Türkler ve Rumlar birlikte yaşıyordu. Akrabalarının Kıbrıs'a sürgününü iptal ettirmek için II. Selim'e yazdığı mektupta akraba isimleri Üleysi, Kudanşah, Sarıoğlu Düvenci'dir. Ayrıca Örfî Mehmet Ağa'nın Tarih-i Edirne eserinde Mimar Sinan kendi dedesinin adının Toğan Yusuf olduğunu söylemiştir ve bu isimlerin hepsi Türkçe kökenlidir. Ayrıca devşirme olarak alındıktan sonra Türkleştirmek amaçlı bir aileye verildiği veya Türkçe bilmediğine dair bir belge bulunulamamıştır. 1511'de Yavuz Sultan Selim zamanında devşirme olarak İstanbul'a gelmiş Yeniçeri Ocağı'na alınmıştır.
+
+### 🔎 Eserleri
+
+Mimar Sinan 81 cami, 51 mescit, 55 medrese, 26 darül-kurra, 17 türbe, 17 imarethane, 3 darüşşifa (hastane), 5 su yolu, 8 köprü, 20 kervansaray, 36 saray, 8 mahzen ve 48 de hamam olmak üzere 375 eser yapmıştır. Ayrıca, Edirne ilindeki Selimiye Camii Dünya Kültür Mirası listesindedir.
 
 **Maddenin ana başlıkları:** Yaşamı · Eserleri · Popüler kültürde yeri · Vasiyeti
 
@@ -98,6 +116,22 @@ Arazinin tam olarak ölçümünden sonra Wright tüm ağaçlar ve bazı kayalar 
 
 Sonuçları hem Kaufmann’ı hem de Mimarlar Camiasını şok etmiştir. 1935'ten 1937’ye kadar yapımı süren Şelale Evi Kaufmann ailesi tarafından 1937’den 1963’e kadar hafta sonu ve tatil evi olarak kullanılmıştır.
 
+### 🔎 Konum
+
+Şelale Evi ABD'nin Pensilvanya eyaletine bağlı Pittsburgh şehrinde yer alan Allegheny Dağları'nın 80 kilometre güneydoğusunda yer almaktadır.
+
+Birkaç kilometre uzaklıkta Uniontown kasabasında yer alan ve yine Frank Lloyd Wright tarafından tasarlanmış olan Kentuck Knob Evi yer almaktadır.
+
+### 🔎 Tarihçe
+
+Erkek giyim perakendecisi olan Kaufmann ailesi, küçük bir şelalenin yanında, üzerinde birkaç kulübe bulunan bir araziye sahipti. Kulübelerin yıkılmaya başlanmasıyla birlikte aile yeni bir evin yapımı hakkında düşünmeye başlamıştı. Edgar J. Kaufmann Frank L. Wright ile iletişime geçerek, şelale manzarası olan bir ev isteğini dile getirmişti. Araziyi gördükten sonra Wright işverenine şunları söyledi;
+
+“Eviniz benim hayal gücümde zaten şekil almıştır. Tam olarak Bach müziği ahenginde olacak.”
+
+Arazinin tam olarak ölçümünden sonra Wright tüm ağaçlar ve bazı kayalar korunarak, binanın şelalenin üzerinde yapılmasını önerdi ve müşterisine şöyle dedi;
+
+“Ben sizin şelale ile yaşamanızı istiyorum ona sadece bakmanızı değil. O hayatınızın bir parçası olmalı”.
+
 **Maddenin ana başlıkları:** Konum · Tarihçe · Mimari
 
 **Komşu kavramlar:**
@@ -133,4 +167,5 @@ Sonuçları hem Kaufmann’ı hem de Mimarlar Camiasını şok etmiştir. 1935't
 - [Lisansüstü ve Akademik Kariyer — Lisansüstü Mimarlık Kuramı, Kentsel Morfoloji ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — LEED, BREEAM, Passive House, ISO 19650 (BIM) ve Ruhsat Standartları](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

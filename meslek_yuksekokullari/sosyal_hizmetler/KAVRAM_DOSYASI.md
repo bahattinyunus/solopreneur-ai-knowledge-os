@@ -2,7 +2,7 @@
 
 # 🧩 Sosyal Hizmetler — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -66,6 +66,22 @@ Spor ve Dinlenme Aktiviteleri: Spor salonları, yüzme havuzları, oyun alanlar�
 
 Toplantı ve Sosyal Etkinlikler: Düğünler, partiler, topluluk toplantıları ve diğer sosyal etkinlikler için mekan sağlar.
 
+### 🔎 Tarihçe
+
+Toplum merkezleri, 19. yüzyılın sonlarında ve 20. yüzyılın başlarında sanayileşmenin artması ve şehirleşmenin hızlanmasıyla birlikte sosyal ve kültürel ihtiyaçların karşılanması amacıyla ortaya çıkmıştır. İlk toplum merkezlerinden bazıları, işçi sınıfı mahallelerinde sosyal hizmetler sağlamak üzere kurulmuştur. Özellikle İngiltere ve Amerika Birleşik Devletleri'nde toplum merkezleri, yoksul kesimlere hizmet eden kuruluşlar olarak önemli bir rol oynamıştır.
+
+### 🔎 İşlevler ve Kullanım Alanları
+
+Toplum merkezlerinin işlevleri topluluğun ihtiyaçlarına bağlı olarak değişiklik gösterebilir, ancak genellikle aşağıdaki faaliyetleri kapsar:
+
+Eğitim ve Öğrenme Programları: Okuma-yazma dersleri, dil kursları, mesleki eğitim programları ve yaşam becerileri kursları gibi etkinlikler düzenlenir.
+
+Sanatsal ve Kültürel Etkinlikler: Tiyatro, müzik, sanat sergileri ve el sanatları gibi kültürel faaliyetler için alan sağlar.
+
+Spor ve Dinlenme Aktiviteleri: Spor salonları, yüzme havuzları, oyun alanları ve egzersiz programları sunarak sağlıklı yaşamı teşvik eder.
+
+Toplantı ve Sosyal Etkinlikler: Düğünler, partiler, topluluk toplantıları ve diğer sosyal etkinlikler için mekan sağlar.
+
 **Maddenin ana başlıkları:** Tarihçe · İşlevler ve Kullanım Alanları · İnsani Yardım ve Toplum Merkezleri · Modern Toplum Merkezleri
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Toplum_merkezi) · CC BY-SA 4.0 — Görsel: Sanfranman59 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sonoma_Grammar_School,_276_E._Napa_St.,_Sonoma,_CA_6-12-2010_5-02-54_PM.JPG)*
@@ -83,6 +99,16 @@ Gönüllüler, faaliyetlerini resmî veya özel herhangi bir kurum veya kuruluş
 Kişinin içinde yaşadığı çağ; üyesi olduğu toplumun dinî, kültürel, sosyo-ekonomik değerleri ve yaşadığı yerin coğrafi özellikleri gönüllülük alanlarını belirler. Örneğin birtakım doğal afetlere coğrafi olarak maruz kalan ülkelerde afet gönüllülüğü yaygındır. Türkiye'de bayramlarda geleneksel olarak yapılan yardımlar ve kan bağışı gibi faaliyetler en yaygın gönüllülük alanlarındandır.
 
 Gönüllülerin eylemleri, ilgili taraflara fayda sağlamanın yanı sıra toplumsal dayanışma ve barış yaratılmasında ve toplumun genel refahına katkı sağlamakta; ayrıca bireysel olarak kendilerinin katılım, uyum sağlama, empati kurma gibi becerilerini geliştirmede etkilidir. En önemli ve somut gönüllülük kurumlarına Vikipedi ve Türkiye'den Kızılay, AKUT, Lösev ve TEGV örnek gösterilebilir.
+
+### 🔎 Etimoloji
+
+Gönüllü sözcüğünü kökeninde yer alan "gönül" kelimesi, yüreğin manevi (soyut) yönü ya da yürekte bulunduğu varsayılan duygu kaynağı olarak tanımlanmaktadır. Türkçedeki gönüllülük kelimesinin İngilizcedeki karşılığı olan, "bireyin maddi bir çıkar beklemeksizin çevresine yarar sağlamak için kendi iradesiyle doğru olduğunu düşündüğü faaliyetlerde bulunması" anlamındaki "volunteer" kelimesinin, Fransa'da acil durumlarda askerî hizmet için harekete geçen sivilleri tanımlamak için 1750'ye kadar kullanılmış olan "voluntaire" kelimesinden türediği düşünülür. Bu Fransızca sözcük ise Latincede kişinin özgür iradesi anlamında kullanılan "Latin voluntarius" sıfatına dayanır.
+
+Gönüllülüğün farklı dillerde ifade ediliş biçimleri için bireyler arası çalışmaya ve üretime yani kollektivizm kavramına vurgu yapan sözcükler kullanılmaktadır.
+
+### 🔎 Tanımlamalar
+
+Liberteryenist filozoflara göre, birçok legal sistemde görüldüğü üzere, bir kişinin bir organizasyona veya siyasi partiye bağlayıcı etkisinin bulunabilmesi için gönüllülük esasına ihtiyaç bulunmaktadır. Anarşist düşünürlere göre de toplumu oluşturan bireyler eylemlerini bu esasa göre dizayn etmelidir. Bunun dışında hukuki davalarda da bu esas aranmaktadır. Örneğin, hüküm giyen bir suçlu, o ülkedeki hukuk sisteminde suç olarak tanımlanan bir eylemi "gönüllü" olarak işlemişse daha fazla ceza alabilmektedir.
 
 **Maddenin ana başlıkları:** Etimoloji · Tanımlamalar · Gönüllülüğün tarihi · Gönüllülük türleri · Tanınmaları
 
@@ -118,4 +144,5 @@ Gönüllülerin eylemleri, ilgili taraflara fayda sağlamanın yanı sıra toplu
 - [Lisansüstü ve Akademik Kariyer — Sosyal Hizmetler: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Sosyal Hizmetler: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

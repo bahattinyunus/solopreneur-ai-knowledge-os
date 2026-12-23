@@ -2,7 +2,7 @@
 
 # 🧩 Elektronörofizyoloji — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -78,6 +78,14 @@ EMG, iki bölümden oluşan bir tetkiktir. Birinci bölümde; iletim çalışmas
 
 Bel ve boyun fıtıkları, kas hastalıkları, motor nöron hastalığı, nöropatiler, sinir hasarı gibi ön tanısı olan hastalara uygulanır.
 
+### 🔎 Elektriksel karakteristikler
+
+Elektrik kaynağı, kas zar potansiyelidir ve yaklaşık -90 mV'tur. Tetkik edilen kasa bağlı olarak ölçülen EMG potansiyel değerleri asgari 50 μV, azami 20 ile 30 mV arasındadır.
+
+Kas motor birimin tekrarlanan değeri, kasın evvelki aksonal hasar ve diğer faktörlerin büyüklüğüne bağlı olarak yaklaşık 7-20 Hz'dir. Motor birimlerdeki hasar esnasında potansiyel değerinin 450 ile 780 mV arasında olması beklenir.
+
+EMG, iki bölümden oluşan bir tetkiktir. Birinci bölümde; iletim çalışmasında sinirlerin ne kadar hızla iletim yaptığını hesaplar. Kasların üzerine yerleştirilen elektrotla ilgili sinire çok hafif bir elektriksel uyarım verilir. Hastaya hiçbir zararı yoktur. Sadece kalp pili olan hastalarda bu tetkik kalpte ritim bozukluğuna (aritmi) neden olabileceği için yapılmaz. İkinci bölümde ise, çok ince özel olarak yapılmış, sadece bir hastaya kullanılıp atılan "disposable" iğneler kullanılır.
+
 **Maddenin ana başlıkları:** Elektriksel karakteristikler
 
 **Komşu kavramlar:**
@@ -100,6 +108,16 @@ Sinir hücresi ya da nöron sinir sisteminin temel fonksiyonel birimidir. Başl�
 
 Soma bölgesinde çekirdek (nucleus) ve hücrenin yaşamsal işlevlerini sağlayan mekanizma bulunur. Dendiritler ise isimlerini Yunanca bir sözcük olan dendrondan almışlardır. Bu şekilde isimlendirilmelerinin sebebi şekillerinin bir ağaca benzemesidir. Dendiritler nöral iletişimin önemli alıcılarıdır. Bir nörondan diğerine geçen mesajlar, mesajı yollayan hücrenin terminal butonlarıyla mesajı alan hücrenin dendirit membranı ya da soma (hücre gövdesi) bölümü arasındaki birleşme yerleri olan sinapslar aracılığıyla iletilir/transfer edilir. Sinapslar işlevlerinden yola çıkılarak isimlerini Yunancada "bir araya gelmek" anlamındaki sunaptein sözcüğünden almışlardır. Sinapstaki iletişim terminal butondan öteki hücrenin membranına kadar olmak üzere tek yönlü bir şekilde gerçekleşir. Nöronun bir diğer bölümü olan akson, çoğu kez miyelin kılıfı ile kaplı uzun ve ince bir tüp şeklindedir. Aksonun temel işlevi bilgiyi hücre gövdesinden terminal butonlara taşımaktır. Aksonun taşıdığı bu temel mesaj aksiyon potansiyeli olarak adlandırılır. Aksiyon potansiyeli, kısa bir nabız atışına benzeyen elektriksel/kimyasal bir olaydır. Bütün aksonlardaki aksiyon potansiyeli her zaman aynı ölçüde ve hızdadır.
 
+### 🔎 Nöronun İç Yapısı
+
+Çift katmanlı lipit moleküllerinden meydana gelen ve içinde özel fonksiyonlara sahip çeşitli protein molekülleri bulunan membran nöronun sınırını oluşturur. Membranda bulunan proteinler bilginin iletimi açısından önemlidir.
+
+Hücre, içinde özelleşmiş küçük yapıları barındıran jölemsi bir maddeyle doludur. Bu maddeye sitoplazma denir. Sitoplazmanın içindeki özelleşmiş küçük yapılardan olan mitokondri, glikoz gibi besinleri parçalar ve böylelikle hücrenin işlevlerini gerçekleştirmesi için gereken enerji sağlanmış olur. Mitokondri, adenozin trifosfat (ATP) denilen kimyasalı üretir. Hücrenin iç kısmında çekirdek (nucleus) bulunur. Adını Latincede "kabuklu yemiş" anlamına gelen nucleustan alan çekirdek, içinde kromozomları barındırır. Kromozomlar uzun DNA dizilerinden oluşur ve protein yapmak için gerekli reçeteleri içermek gibi çok önemli bir işleve sahiptirler.
+
+### 🔎 İşlevlerine Göre Nöron Çeşitleri
+
+Üçe ayrılırlar: Duyusal nöronlar, motor nöronlar ve internöronlar (ara nöronlar). Duyusal nöronlar denilen özelleşmiş hücreler çevreden koku, tat, dokunma ve ses vasıtasıyla aldıkları bilgiyi beyne iletir. Motor nöronlar kasların kasılmasını kontrol ederek hareketi sağlar. Tamamen sinir sistemi içinde bulunan internöronlar (ara nöronlar) ise yanlarındaki nöronların yanında circuit (döngü) oluşturur (circuit lokal internöronlar tarafından gerçekleştirilir). Nakilci internöronlar ise beynin bir bölgesinde bulunan lokal internöronun oluşturduğu döngüyü (circuit) başka bir yerdeki döngüye bağlar. Beyindeki nöron döngüleri bu bağlantılardan yararlanarak öğrenme, algı için gereken işlevleri gerçekleştirir.
+
 **Maddenin ana başlıkları:** Nöronun İç Yapısı · İşlevlerine Göre Nöron Çeşitleri
 
 **Komşu kavramlar:**
@@ -121,6 +139,18 @@ Soma bölgesinde çekirdek (nucleus) ve hücrenin yaşamsal işlevlerini sağlay
 Elektrofizyolojide, aksiyon potansiyel, bir hücrenin elektriksel zar potansiyelinin kısa bir süre içinde aniden yükselmesi ve azalmasıdır. Aksiyon potansiyeli, zar potansiyeli olarak adlandırılan hayvan hücrelerinde birkaç türde meydana gelir. Bunlar, sinir hücreleri (nöron), kas hücreleri (veya kas lifleri) ve endokrin hücreler ve bazı bitki hücreleridir. Sinir hücrelerinde, hücreler arasındaki iletişimde başrol oynar. Diğer tür hücrelerde ana işlevi hücreler arası süreçleri etkinleştirmektir. Örneğin kas hücrelerinde bir aksiyon potansiyel, kasılmaya yol açan olaylar zincirinin ilk halkasıdır. Pankreastaki beta hücrelerinde, insülinin salınmasını sağlar. Sinir hücrelerindeki aksiyon potansiyeli ("sinir uyartıları" olarak da bilinir) ve aksiyon potansiyelinin geçici sıklığı "çivi treni" (İngilizce "spike train") olarak adlandırılan bir sinir hücresi tarafından oluşturulur. Aksiyon potansiyelini yayan sinir hücresine "ateş" (İngilizce "fire") denir.
 
 Hayvan hücrelerinde iki tür birincil aksiyon potansiyeli vardır. Bir tür gerilim kapılı sodyum kanallar tarafından, diğeri de gerilim kapılı kalsiyum kanalları tarafından açığa çıkartılır. Sodyum tabanlı aksiyon potansiyelleri genellikle bir milisaniyeden daha az sürerken, kalsiyum tabanlı aksiyon potansiyelleri 100 milisaniye veya daha uzun sürebilir.
+
+### 🔎 Önsöz
+
+Hayvanlar, bitkiler ve mantarlardaki hemen hemen tüm hücreler, piller gibi işlev görür. Duyusal olarak, hücrenin içi ve dışı arasında bir gerilim farkı oluşturur. İç kısım pilin negatif kutbu olur. Bir hücredeki gerilim genellikle milivolt (mV) olarak ölçülür. Bir hayvan hücresinde normal gerilim 70 mV'tur. Çünkü hücreler çok küçüktür. Bu büyüklükteki gerilim, hücre zarı içinde çok güçlü elektrik kuvvet oluşturur.
+
+Büyük hücrelerde, potansiyel zamanla çok az değişir. Bazı tür hücreler elektriksel olarak etkindir ve gerilim dalgalanır. Bunların bazılarında gerilim ara sıra, çok hızlı yükselip alçalarak dalgalanır. Böylece tekbiçimli form oluşur. Bu yükselip alçalma çevrimleri aksiyon potansiyeli olarak bilinir. Aksiyon potansiyellerinin süreleri farklılık gösterir. Bu yüzden bunlar analog sinyaldir.
+
+### 🔎 Nörotransmisyon
+
+Bitki hücreleri, kas hücreleri, kalpteki özel hücreler gibi bazı hücre türlerinde aksiyon potansiyeli oluşur. Bununla birlikte ana tetikleyici hücre sinir hücresidir ve aksiyon potansiyeli için en basit mekanizmaya sahiptir.
+
+Sinir hücreleri elektriksel olarak ikazlanmaya müsait hücrelerdir. Genellikle bir veya daha çok dendrit, tek bir hücre gövdesi (soma), bir akson ve bir veya daha fazla akson ucu ikazlanabilir. İki tür kimyasal sinapstan biri dendrit, diğeri akson ucudur.
 
 **Maddenin ana başlıkları:** Önsöz · Nörotransmisyon
 
@@ -160,4 +190,5 @@ Hayvan hücrelerinde iki tür birincil aksiyon potansiyeli vardır. Bir tür ger
 - [Lisansüstü ve Akademik Kariyer — Elektronörofizyoloji: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Elektronörofizyoloji: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

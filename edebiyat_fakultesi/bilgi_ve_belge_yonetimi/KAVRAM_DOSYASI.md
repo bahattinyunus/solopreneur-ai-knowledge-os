@@ -2,7 +2,7 @@
 
 # 🧩 Bilgi ve Belge Yönetimi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -38,6 +38,18 @@ flowchart LR
 
 Kütüphane anlamına gelen ve genellikle Batı dünyasında yaygın olarak kullanılan ‘bibliothek’ kelimesinin aslı Eski Yunancadır ve biblion kitap, baskılı ürünlerin saklandığı yer demektir. Türkçedeki kütüphane ise, Farsça ve Arapça kökenli kütüb (kitaplar) ile Farsça hane (ev) sözcüklerinden türemiştir ve kitapların evi anlamına gelmektedir. Her iki dilde de kütüphane terimi, kitapların saklandığı yer anlamında kullanılmaktadır.“Kütüphaneler, elde edilen bilginin toplanması, depolanması ve dağıtılması fonksiyonlarını gören hizmet işletmeleridir” Toplumsal gereksinimleri karşılamak için kurulan kütüphaneler, her türlü kayıtlı bilgi kaynağını bilgi gereksinimi olan kullanıcıya etkin biçimde sunar böylece bağlantı işlevini sağlamaktadır.
 
+### 🔎 Tarihçe
+
+İlk kütüphaneleri, MÖ 2600 civarında Sümerlere ait tapınaklarda keşfedilen çivi yazısıyla oluşturulan eski formlardaki tabletlerin bulunduğu arşivler oluşturmaktadır. Bu arşivler tarihin başlangıcı ve tarih öncesi dönemlerin son zamanlarını işaret etmekte ve ticari faaliyetlere ilişkin tutulmuş kayıtlarla ticari stoklara ilişkin bilgileri barındırmaktaydı. Ayrıca bu benzeri içeriklere, hükûmet belgelerinde ve tapınaklardaki Eski Mısırlılarca icat edilen papirüslerin üzerindeki kayıtlarda da rastlanmaktadır. İlk keşfedilen özel arşivler yazışma ve stok kayıtlarının yanı sıra yeni katiplerin eğitimi için efsanelerle ilgili metinlerin standartlaştırılmasını sağlamak amacıyla Ugarit'te tutulan kayıtlardan oluşmaktadır.
+
+### 🔎 Kütüphane türleri
+
+Millî Kütüphane, Üniversite Kütüphaneleri ve Özel Kütüphaneler bu sınıfta yer almaktadır.
+
+“Millî kütüphaneler, adları ne olursa olsun, bir yasa ya da diğer düzenlemelerle derleme görevini yerine getiren ve ülke yayınlarını sağlayıp koruma sorumluluğunu taşıyan kütüphanelerdir. Ayrıca, şu görevleri de yerine getirirler: Ulusal bibliyografyayı yayınlamak, ülke hakkında yazılmış kitaplar dâhil olmak üzere yabancı yayınları sağlamak, toplu kataloglar hazırlamak, geriye dönük ve güncel bibliyografyalar yayınlamak”
+
+Üniversite kütüphanelerinin amaçları, bilimsel çalışma ve araştırma imkânı sağlamak, bilgi ve teknoloji üretmek, bilim verilerini yaymak, ulusal alanda kalkınmaya destek olmak, yurt içi ve yurt dışı kurumlarla işbirliği yaparak bilim dünyasının seçkin bir üyesi haline gelmek, evrensel ve çağdaş gelişmeye katkıda bulunmaktır.
+
 **Maddenin ana başlıkları:** Tarihçe · Kütüphane türleri · Görseller
 
 **Komşu kavramlar:**
@@ -67,6 +79,18 @@ Modern arşivler; iş dünyası, hastaneler, televizyonlar gibi kurumların üre
 Arşiv sözcüğünün kökü, eski Yunanca arkheion sözcüğünün Latince'ye geçmiş hali olan archivum'dur. Anlam açısından arşiv; resmi dairelerin, çeşitli kurumların veya kişilerin işlerini yürütürken, üzerindeki işlemler tamamlanmış ve korunması gereken belgelerin düzenli bir şekilde, belirli kurallara göre bir araya getirilerek saklandığı yerdir. Arşivler, belgelerin çıktığı yerler olan devletin, şehrin veya kurumun, ailenin hizmetinde oluşuna göre devlet arşivi, şehir arşivi, özel arşiv, aile arşivi gibi isimler alırlar.
 
 Arşiv malzemesinin çekirdeğini; devlet dairelerinde, büyük kurumlarda günlük işlemler esnasında çıkan yazışmalar ve dosyalar meydana getirir. Fakat bütün bu kâğıtlar arşiv malzemesi değildir. Toplanan malzeme arşivlerde uzmanları tarafından seçilip belirli kurallara göre sınıflanarak saklanır. Bu sınıflandırmanın sonradan faydalanma sırasında kolaylık sağlayacak şekilde olmasına dikkat edilir. Arşivleri oluşturan malzeme; kesinliği olan dokümanlar olduğu için, geçmiş faaliyetlerin yaşayan ve gerçek delilleridir.
+
+### 🔎 Arşivin Tanımı
+
+Arşiv sözcüğünün kökü, eski Yunanca arkheion sözcüğünün Latince'ye geçmiş hali olan archivum'dur. Anlam açısından arşiv; resmi dairelerin, çeşitli kurumların veya kişilerin işlerini yürütürken, üzerindeki işlemler tamamlanmış ve korunması gereken belgelerin düzenli bir şekilde, belirli kurallara göre bir araya getirilerek saklandığı yerdir. Arşivler, belgelerin çıktığı yerler olan devletin, şehrin veya kurumun, ailenin hizmetinde oluşuna göre devlet arşivi, şehir arşivi, özel arşiv, aile arşivi gibi isimler alırlar.
+
+Arşiv malzemesinin çekirdeğini; devlet dairelerinde, büyük kurumlarda günlük işlemler esnasında çıkan yazışmalar ve dosyalar meydana getirir. Fakat bütün bu kâğıtlar arşiv malzemesi değildir. Toplanan malzeme arşivlerde uzmanları tarafından seçilip belirli kurallara göre sınıflanarak saklanır.
+
+### 🔎 Arşivin Tarihçesi
+
+Arşivin tarihi çok eski milletlere kadar dayanır. Eski Mısır ve Roma'da birçok devlet, tapınak ve aile arşivlerine sahipti. Mezopotamya'nın Nippur şehrinde, MÖ 2000 yılından başlayarak tablet halinde belgelerin saklandığı bir devlet arşivi bulunmuştur. Hattuşaş (Boğazköy)'ta yapılan kazılar sonucunda da, MÖ 1800-1200 yılları arasında Hititlere ait muharebe, antlaşma, kanun, kral yıllıkları ve daha birçok belgelerin saklandığı büyük bir devlet arşivi ortaya çıkarılmıştır. Bu arşiv muhtevasının önemli bir kısmı İstanbul, bir kısmı da Ankara arkeoloji müzelerindedir.
+
+Zamanla bir arşiv bilimi oluştu ki, bu bilim arşivin günlük düzenini ve toplumdaki fonksiyonunu kurdu. Bu geleneğin kökeni ve nereden geldiği bilinmiyor ama bilinen en eski kullanım rehberleri Alman asilzadesi Jacob von Rammingen'in yazdığı rehberlerdir.
 
 **Maddenin ana başlıkları:** Arşivin Tanımı · Arşivin Tarihçesi · Arşivin Görev ve Fonksiyonları · Arşivden Yararlanma · Arşivleri Kullanma Hak ve Özgürlüğü · Arşiv Türleri · Türk Arşivciliği · Arşivcilik
 
@@ -101,6 +125,18 @@ Dünyadaki en büyük uluslararası kütüphane kataloğu, kâr amacı gütmeyen
 ![İskenderiye Kütüphanesi](../../assets/lessons/library_of_alexandria.webp)
 
 Büyük İskenderiye Kütüphanesi, Antik Dünya'nın en büyük ve en önemli kütüphanelerinden biri. Kütüphane, Müzler'e, sanatın dokuz tanrıçasına adanmış daha geniş bir araştırma enstitüsü olan İskenderiye Müzesi'nin bir parçasıydı. İskenderiye'de evrensel bir kütüphane kurma fikri, oraya sürgün edilen Atinalı devlet adamı Faleronlu Demetrios tarafından, I. Ptolemaios Soter'e önerilmiş olabilir. I. Ptolemaios, kütüphane için planlar yapmış olsa da, kütüphane muhtemelen oğlu II. Ptolemaios döneminde inşa edilmiştir. Kütüphane, Ptolemaios krallarının kitap satın alma konusundaki agresif ve kararlı tutumu nedeniyle, kısa sürede çok sayıda papirüs ve parşömen kütüphaneye eklenmiştir. Belirli bir dönemde tam olarak kaç parşömenin bulunduğu bilinmemekle birlikte, tahminler kütüphanenin en parlak döneminde 40.000 ila 400.000 arasında değişmektedir.
+
+### 🔎 Tarihçe
+
+İskenderiye şehri MÖ 332 yılında, Makedonyalı Büyük İskender tarafından kuruldu. Onun ölümüyle imparatorluğun dağılışı sonunda kumandanlarından Lagus'un oğlu Ptolemaios I Soter'in eline geçti. O da Mısır'da krallığını ilan etti. Mısır'da 300 yıl devam eden bu hanedanın ilk hükümdarı olup, 323 yılında 24 yaşında iken 24 yıl hüküm sürmüştür. Savaşı sevmeyen Ptolemaios, hiçbir zaman ülkesinin sınırlarını genişletmek hevesine kapılmadı. Bilim ve edebiyata düşkünlüğüyle, Mısırlıların gelenek ve göreneklerini; akabinde dinlerini de benimseyerek halkın sevgisini kazandı. Eski kanunları, dini törenleri muhafaza etmekle kalmayıp, Antik Mısır hükümdarlarının lakabı olan Firavun unvanını aldı ve onları taklit ederek öz kız kardeşiyle evlendi.
+
+Bu yeni devletin merkezi İskenderiye şehriydi. Yeni firavun burayı baştan başa onarıp genişleterek o devrin en meşhur başkenti haline getirdi.
+
+### 🔎 Kütüphanenin yakılışı
+
+Genel kanı bu kütüphanenin, çıkan çeşitli fanatik görüşler nedeniyle, antik Pagan tapınakları ve yapıların imhası sırasında Hristiyanlar tarafından yakıldığı yönündedir.
+
+Bu görüşe göre 391 yılında Doğu Roma'nın Mısır Valisi Theophilos, İskenderiye'de Mısır'ın eski din mensuplarına ait Osiris tapınağında olan bir arsayı, kilise inşa edilmesi için Hristiyanlara verdi. Burada yapılacak kilisenin temel kazıları sırasında üzerinde eski dine ait yazılar bulunan bir taş çıktı. Hristiyanlar bunu bir alay konusu yaptılar. Bu olay şehirde oldukça kalabalık halde bulunan Pagan inancına mensup olanları kızdırdı ve sonunda İskenderiye'de dini bir ayaklanma çıktı. İki taraf çarpıştı, insanlar kitle halinde kılıçtan geçirildi. İskenderiye Kütüphanesi'nin olduğu bölge yerle bir edildi. İmparator I.
 
 **Maddenin ana başlıkları:** Tarihçe · Kütüphanenin yakılışı · Yeni kütüphane · Popüler kültürde İskenderiye Kütüphanesi
 
@@ -140,4 +176,5 @@ Büyük İskenderiye Kütüphanesi, Antik Dünya'nın en büyük ve en önemli k
 - [Lisansüstü ve Akademik Kariyer — Bilgi ve Belge Yönetimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Bilgi ve Belge Yönetimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Mühendislik Ortak Dersleri — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,18 @@ Mühendislik, köprüler, tüneller, yollar, araçlar ve binalar dahil olmak üz
 
 Modern anlamda mühendis, bilim insanlarının ürettiği teorik bilgiyi teknisyen ve ustaların uygulayabileceği pratik bilgiye dönüştüren kişidir. Demir yolları inşaat mühendisi Arthur Mellen Wellington'a göre mühendislik, "Beceriksiz birinin iki dolara kötü yaptığı bir şeyi bir dolara iyi yapma sanatıdır.".
 
+### 🔎 Tanım
+
+Amerikan Mühendislerinin Mesleki Gelişim Konseyi (ECPD, ABET)'in öncülü) "mühendisliği" şu şekilde tanımlamıştır:
+
+Yapıları, makineleri, aparatları veya imalat süreçlerini veya bunları tek tek veya birlikte kullanan işleri tasarlamak veya geliştirmek; veya tasarımlarını tam olarak bilerek inşa etmek veya işletmek; veya belirli çalışma koşulları altında davranışlarını tahmin etmek; bunların tümünü amaçlanan işleve, işletme ekonomisine, can ve mal güvenliğine saygı duyarak tasarlamak için bilimsel ilkelerin yaratıcı uygulamasıdır.
+
+### 🔎 Etimoloji
+
+Mühendis kelimesi Arapça geometri (hendese) ile meşgul olan, geometri bilen kişi anlamına gelmektedir.
+
+Mühendis Türk Dil Kurumuna göre şöyle tanımlanmaktadır: İnsanların her türlü ihtiyacını karşılamaya dayalı çeşitli yapılar yol, köprü, bina, peyzaj, çevre gibi şehircilik ve imar dışı alanların ilkeleri, bayındırlık; tarım, beslenme gibi gıda; fizik, kimya, biyoloji, elektrik, elektronik gibi fen; uçak, gemi, otomobil, motor, iş makineleri gibi teknik ve sosyal alanlarda uzmanlaşmış, belli bir mühendislik dalında mühendislik eğitimi görerek mezun olmuş ve "mühendis" ünvanını kullanmayı kanunen hak eden kimse. Mühendisin eş anlamlısı kıvcı sözcüğüdür.
+
 **Maddenin ana başlıkları:** Tanım · Etimoloji · Mühendislik felsefesi · Mühendislik dalları · Disiplinlerarası mühendislik · Diğer mühendislik dalları
 
 **Komşu kavramlar:**
@@ -70,6 +82,18 @@ Kalkülüs, aslında "küçük çakıl taşı" anlamına gelen Latince bir kelim
 
 Özellikle mühendislik alanında, tüm modellemelerin temelini ve fiziksel olaylarını matematiksel yani somut bir ortama çevirmek için kullanılır. İçerisinde fonksiyon, limit, türev, integral ve diziler gibi konuları içerir. Kalkülüsün temeli cebir, trigonometri ve analitik geometri konularının üzerine inşa edilmiştir.
 
+### 🔎 Prensipler
+
+Kalkülüs genellikle çok küçük miktarlarla çalışılarak geliştirilir. Tarihsel olarak, bunu yapmanın ilk yöntemi sonsuz küçükler idi. Bunlar, gerçek sayılar gibi ele alınabilen, ancak bir anlamda "sonsuz derecede küçük" olan nesnelerdir. Örneğin, sonsuz küçük bir sayı 0'dan büyük olabilir, ancak 1, 1/2, 1/3,... dizisindeki herhangi bir sayıdan ve dolayısıyla herhangi bir pozitif gerçek sayıdan daha küçük olabilir. Bu bakış açısıyla kalkülüs, sonsuz küçükleri işlemek için bir teknikler topluluğudur. dx ve dy sembolleri sonsuz küçük olarak alındı ve dy/dx türevi basitçe onların oranıydı.
+
+Sonsuz küçüklük yaklaşımı 19. yüzyılda gözden düştü çünkü sonsuz küçük kavramını kesinleştirmek zordu. Bununla birlikte, kavram 20. yüzyılda sonsuz küçüklerin işlenmesi için sağlam temeller sağlayan standart olmayan analiz ve smooth sonsuz küçük analizin tanıtılmasıyla yeniden canlandırıldı.
+
+### 🔎 Uygulamalar
+
+Matematiksel olarak modellenmiş ve optimal çözüm aranan bir problemi çözmek için aktüerya bilimi, bilgisayar bilimi, istatistik, mühendislik, ekonomi, işletme, tıp, demografi ve fizik bilimlerinin her dalında kalkülüs kullanılır. Birinin (sabit olmayan) değişim oranlarından toplam değişime geçmesine ya da tam tersine gitmesine izin verir ve birçok kez bir problemi incelerken birini bildiğimiz ve diğer bilmediğimizi bulmaya çalışırız.
+
+Fizik özellikle kalkülüs kullanır; klasik mekanik ve elektromanyetizma içindeki tüm kavramlar kalkülüs yoluyla ilişkilidir. Yoğunluğu bilinen bir cismin kütlesi, cisimlerin atalet momenti ve korunumlu alandaki bir cismin toplam enerjisi kalkülüs kullanılarak hesaplanabilir.
+
 **Maddenin ana başlıkları:** Geçmiş · Prensipler · Uygulamalar
 
 **Komşu kavramlar:**
@@ -93,6 +117,20 @@ Teknik resim, bir şeyin nasıl çalıştığını veya üretildiğini anlamak �
 Teknik resim, tasarımdan üretime, pazarlamadan kullanıma kadar bir ürünün başından geçen her aşamada ilgili kişilere yol gösterir. Teknik resim, ürünün malzemesini, nasıl imal edileceğini, boyutlarını, toleranslarını, yüzey kalitesini, sertlik değerlerini, ısıl işlemini vb. tüm imalat yöntemlerini daha sonrasında ürünün montajını, taşınmasını ve hatta kullanımını belirli kurallar ve standartlar çerçevesinde anlatır.
 
 Daha önceleri çeşitli takımların (cıvata, somun ve sembol şablonları, aydınger kağıdı, iletki (minkale), gönyeler, kurşun kalemler, silgiler, resim kâğıtları, çini mürekkebi, resim masası, resim tahtası, cetvel, daire şablonu, pistole'ler (yay cetvelleri), yazı şablonları, rapido takımı, T cetveli (85 veya 100 cm), pergel takımı vs.) yardımıyla el ile çizilen teknik resimler, gelişen teknolojiye ayak uydurmuş ve günümüzde büyük bir oranda bilgisayarlarda CAD (Computer-Aided Design) programları yardımıyla çizilmektedir.
+
+### 🔎 CAD (Bilgisayarlı Tasarım)
+
+Solid Edge 2D Drafting ücretsizdir. Yani çizim masasından kalkıp bilgisayara geçmek istiyorsanız hemen indirin-kurun-çizin. Solid Edge 2D Teknik resim programı parametrik yapıya sahip olmakla birlikte kullanımı son derece kolaydır.
+
+En yaygın çizim programı AutoCAD'dir. Ancak katı modelleme (3 boyutlu çizim) kabiliyetleri gelişmiş değildir. Bu tür çizimler için 3ds-max,
+
+Sketchup, CATIA, UGNX, Solidworks, Autodesk Inventor Solid Edge ve PRO/ENGINEER gibi programlar kullanılır. Günümüzde kullandığımız birçok araç ve alet bu programlarla tasarlanmaktadır.
+
+AutoCAD ile sayılan diğer programlar arasındaki fark, 3 boyutlu çizim kabiliyetlerindeki gelişmişlikten çok parametrik (ölçülerin ve çizimlerin geri dönüşümlü değiştirilebilinirliği) olup olmamalarından kaynaklanmaktadır. AutoCAD bir parametrik çizim programı değildir.
+
+### 🔎 CAM (Bilgisayarlı Üretim)
+
+Bu tip çizim ya da modelleme programları sayesinde günümüz teknolojik koşulları çerçevesinde CNC tezgâhlarda üretim yapılmaktadır. Bu tür uygulamalar için CAM (Computer Aided Manufacturing) programları kullanılmaktadır.Cam yapmak için solidcam, catia, ezcam, powermill, mastercam vb.birçok CNC kod üreten program vardır.
 
 **Maddenin ana başlıkları:** CAD (Bilgisayarlı Tasarım) · CAM (Bilgisayarlı Üretim) · Teknik resimde kullanılan araçlar · Görüntüler
 
@@ -151,4 +189,5 @@ Zamanla cetveller üzerine yeni skalalar eklenmiş ve çok fonksiyonlu cetveller
 - [Lisansüstü ve Akademik Kariyer — Mühendislik Ortak Dersleri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Mühendislik Ortak Dersleri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

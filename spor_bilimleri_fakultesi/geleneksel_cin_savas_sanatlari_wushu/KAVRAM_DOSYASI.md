@@ -2,7 +2,7 @@
 
 # 🧩 Geleneksel Çin Savaş Sanatları (Wushu) — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,22 @@ Kelime olarak, güç iş, zor teknik ve sanat anlamına gelir. Wushu'da saldır�
 
 Wushu ustaları çalışmalarını bir kültür olarak tanımlarlar.
 
+### 🔎 Tarihçe
+
+Bugüne kadar yüzlerce Wushu stili geliştirilmiştir. Ancak tarihsel gelişim ve ilkel savunma silahlarının zamanla ortadan kaybolması, Wushu sanatının içerik ve tarz olarak değişerek, yarışma kurallarının belirlenmesi sayesinde yavaş yavaş bir spor haline gelmesini sağlamıştır.
+
+Modern Wushu, 1949'dan sonra Çin Halk Cumhuriyeti'nde geliştirilerek bir gösteri sporu olarak yapılmaya başlandı.
+
+1985'te Avrupa Wushu Federasyonu kuruldu. 1988'de Uluslararası Wushu Federasyonu Pekin'de kurularak daha da genişledi. Bugün 83 ülkede federasyonu bulunmaktadır.
+
+1999 yılında, Uluslararası Wushu Federasyonunun, Uluslararası Olimpiyat Komitesi'ne yapmış olduğu başvuru kabul edildi ve Wushu sporu, Olimpiyat Oyunlarına dahil edildi.
+
+### 🔎 Wushu Felsefesi
+
+Wushu bir spor dalı olarak, insanı yaralayan uygulamalı dövüş tekniklerinden farklıdır. Wushu'nun rutin hareketleri dövüş yöntemlerini içermesine rağmen, insanın vücut yapısını geliştirmeyi ve savunma niteliğindeki saldırı kabiliyetini yükseltmeyi amaçlıyor. Aynı zamanda, sporcunun kendisini ifade etme şekli olarak da görülmektedir.
+
+Wushu, Çin halkı ve Çin geleneksel kültürünün özünü yansıtan bir spordur. Yani Wushu, sadece sıradan bir spor dalı değil, aynı zamanda Çin'in milli sporu ve Çin halkının akıl eseri olarak, bir açıdan da Doğunun milli kültürünü yansıtır.
+
 **Maddenin ana başlıkları:** Tarihçe · Wushu Felsefesi · Türkiye'de Wushu
 
 **Komşu kavramlar:**
@@ -85,6 +101,28 @@ Taiciçüen (太極拳, pinyin Tàijíquán) genellikle Tai-Chi olarak bilinen �
 Sonraki yüzyıllarda dövüş sanatlarında kullanılmaya başlanan öğretinin birçok ilk başlatıcısı olduğu ileri sürülmüştür. Bunlar daha çok uygulamacıların geliştirdiği farklı tekniklerdir. Misal Tai-Chi'nin hem dirilik için hem de dövüşme sanatı olarak ilk yapanlardan kabul edilen Çen ailesinden Çen Vang Ting'dir. Günümüze kadar farklı tarzları ulaşmış olan Tai-Chi'de en eski yöntemin Çen tarzı olduğu bilinmektedir. Günümüzdeki diğer tüm tarzlar Çen ailesi tarafından öğretilen düzeneğe dayanır. 19. yüzyıla kadar Çen ailesi içinde korunan sanat 1820'de aile dışından ilk defa Yang Lu Çan tarafından öğrenilmiş ve halka tanıtılmıştır. Yang Lu Çan'ın kendi birikimi ile yorumladığı kendi adıyla anılan Yang tarzı en yaygın kullanılan tarzdır. Yang ailesinden sanatı öğrenen farklı ustalar Wu/Hao, Wu ve Sun tarzlarını geliştirmişlerdir.
 
 Tai-Chi günümüzde çoğunlukla sağlık ve uzun yaşam amacıyla başvurulan bir beden çalışması olarak bilinse de ilk çıkışında yumuşak savaşma sanatı ve uygulamaları olarak kullanılmaktaydı. Hareketler tümüyle gevşeyerek ve yumuşak tavırla uygulanır ve kasların en gergin halde kullanıldığı diğer mücadele sanatlarından ayrılır.
+
+### 🔎 Stiller
+
+Tai chi'nin beş ana stili, onları oluşturan Çinli aileler için adlandırılmıştır:
+
+Çen stil (陳氏) (Chen Wangting) (1580–1660)
+
+Yang stil (楊氏) (Yang Luchan) (1799–1872)
+
+Wu veya Wu/Hao stil Tai Chi Chuan (武氏) (Wu Yuxiang) (1812–1880)
+
+Wu stil Tai Chi Chuan (吳氏) (Wu Quanyou) (1834–1902) ve oğlu (Wu Jianquan) (1870–1942)
+
+Dünyadaki popülerliğine göre sırasıyla şu stiller yaygın olarak çalışılmaktadır: Yang, Wu, Çen, Sun ve Wu/Hao. Stiller temel teoriyi paylaşır, ancak eğitimleri farklıdır.
+
+Aile okulları uluslararası toplum tarafından standart olarak kabul edilse de, bu stilleri düzinelerce yeni stil, karma stil ve dal takip etti.
+
+Mevcut stillerin çoğu, nesiller boyu bir aile sırrı olarak aktarılan Çen tarzından geldi. Çen ailesi günlükleri, bugün tai chi olarak bilinen şeyin mucidi olarak ailenin 9. neslinden Chen Wangting'i kaydeder. Yang Luchan, aile dışında tai chi öğrenen ilk kişi oldu.
+
+### 🔎 Sağlığa Faydaları
+
+Tai-Chi'nin sağlığa faydaları geleneksel Çin tıbbının beden ve salkım mekanizmalarına dayalı olarak açıklanmakta ancak söz konusu faydalar modern bilim tarafından ele alınmamakta veya desteklenmemekteydi. Günümüzde bazı Tai-Chi öğretmenleri Tai-Chi'nin Batı'da kabulü açısından bilimsel araştırmaların yapılmasını desteklemektedirler. Araştırmalar uzun dönemli Tai-Chi çalışmalarının istatistiksel bakımdan önemli olmamakla birlikte denge kontrolü, esneklik ve kardiyovasküler fitness alanlarında bazı etkileri olduğunu göstermektedir.
 
 **Maddenin ana başlıkları:** Stiller · Sağlığa Faydaları
 
@@ -143,4 +181,5 @@ Bu sanat sadece erkeklere özgü bir sanattır ve kızlar bu sanatın içinde ye
 - [Araştırma ve Bitirme — Geleneksel Çin Savaş Sanatları (Wushu): Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
 - [Lisansüstü ve Akademik Kariyer — Geleneksel Çin Savaş Sanatları (Wushu): Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Geleneksel Çin Savaş Sanatları (Wushu): Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

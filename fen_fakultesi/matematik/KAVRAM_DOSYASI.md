@@ -2,7 +2,7 @@
 
 # 🧩 Matematik — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,18 @@ Matematikçiler örüntüleri araştırır ve bunları yeni konjektürler formü
 
 İlk titiz kayıtlara Yunan matematiğinde rastlanır. (Özellikle Öklid'in Elementler kitabında) Giuseppe Peano (1858-1932), David Hilbert (1862-1943) ve diğerlerinin geç 19 yüzyılda belitsel sistemler üzerine kurdukları çalışmalarından beri matematiksel araştırmada doğruyu kurmanın geleneği değişti. (Artık uygun olarak seçilen aksiyom ve tanımlardan titiz bir şekilde tümdengelim yapılmaktadır.) Matematik Rönesans'a kadar görece yavaş gelişti. Sonra matematikteki yenilikler diğer yeni bilimsel keșiflerle etkileșerek matematiksel keșiflerde günümüzde hâlâ devam eden hızlı bir artış sağladı.
 
+### 🔎 Kökeni
+
+Matematik kelimesi, köken olarak Antik Yunanca'daki μάθημα (máthema) kelimesinden türetilmiştir. Bu kelime, "öğrenme", "bilme", "bilgi" veya "öğretim" anlamlarına gelir. Yunanca μαθηματικός (mathematikós) kelimesi ise "öğrenmeye yatkın" veya "öğrenmekten hoşlanan" anlamında kullanılmıştır. Matematik terimi, Latincede mathematica, Fransızcada ise mathématique formunda yer almış ve Türkçeye Fransızca üzerinden geçmiştir.
+
+Osmanlı döneminde, matematik terimi yerine genellikle Arapça kökenli riyaziye kelimesi kullanılmıştır. Riyaziye, hesaplama ve matematik anlamlarına gelir. Modern Türkçede matematik, öğrenme, bilim ve bilgiyle ilişkilendirilen bu tarihsel kökenlerin bir devamı olarak kullanılmaktadır.
+
+### 🔎 Matematik eğitimi
+
+Matematik, hem bilimsel alanlarda hem de günlük yaşamda sıkça karşılaşılan bir disiplindir. Temelleri mantığa dayanan bu alan, bireylere zihinsel gelişim sağlarken rasyonel düşünme becerisi kazandırır. Matematik eğitimi, bireylere sistemli, mantıklı ve tutarlı bir düşünce yapısı kazandırmanın yanı sıra özgür ve ön yargısız bir düşünce ortamı yaratır.
+
+Matematik dersleri, ilköğretimden yükseköğretime kadar tüm eğitim seviyelerinde yer alır. İlköğretim düzeyinde matematik, temel kavramların anlaşılması ve ortaöğretime hazırlık amacı taşırken; ortaöğretim düzeyinde ise yükseköğretim ve ileri düzey akademik çalışmalara temel oluşturur. Bu süreç, bireylerin problem çözme, analitik düşünme ve düzenli çalışma becerilerini geliştirmelerine olanak tanır.
+
 **Maddenin ana başlıkları:** Kökeni · Matematik eğitimi · Matematiğin alanları · Matematiğin konuları · Matematik yazılımları
 
 **Komşu kavramlar:**
@@ -82,6 +94,30 @@ Mandelbrot kümesinin topolojik sınırının Hausdorff boyutu 2 dir. Lebesgue �
 
 Mandelbrot kümesi, ikinci derece polinomlarının dinamikleri için bir parametre uzayıdır. Başka bir ifadeyle, keyfi seçilmiş ikinci derece her p polinomu için, Mandelbrot kümesinde öyle bir c sayısı bulmak mümkündür ki, fc ile p nin asimptotik dinamikleri topolojik olarak aynıdır.
 
+### 🔎 Tanım
+
+Yazı boyunca fc:ℂ→ℂ ile f(z)=z2+c polinomunu göstereceğiz. z=0 sayısının fc altındaki değeri fc(0)=c dir. Benzer şekilde z=c sayısının fc altındaki değeri fc(c)=c2+c dir. fc fonksiyonunun bir önceki aşamada elde edilen sayıya, yani c2+c ye uygulanması yeni bir sayı, yani (c2+c)2+c yi, üretecektir. Bu işlemi yapmaya devam edersek,
+
+karmaşık sayı dizisini elde ederiz. Bu dizinin limit değerinin sonlu bir sayı olup olmaması c değerine bağlıdır. Bunun nedeni fc tipindeki ikinci derece polinomların yinelemeli uygulamalarının yarıçapı 2 den büyük her karmaşık çemberi sonsuza götürmesindendir.
+
+Dizinin, sonlu bir sayıya yakınsadığı c değerlerinin kümesine Mandelbrot Kümesi denir. Başka bir ifadeyle, Mandelbrot kümesi öyle bir kümedir ki c sayısı bu kümeden seçildiğinde yukarıdaki dizi sonlu bir sayıya yakınsar.
+
+### 🔎 Temel özellikler
+
+Mandelbrot kümesi tıkızdır. Yarıçapı 2 olan dairenin kapalı altkümesidir.
+
+Mandelbrot kümesinin gerçel sayı kümesi ile kesişimi [-2,0.25] dir.
+
+Mandelbrot kümesinin alanı yaklaşık olarak 1.50659177 ± 0.00000008.
+
+Mandelbrot kümesinin lokal bağlantılı olup olmadığı bilinmemektedir.
+
+Mandelbrot kümesinin topolojik sınırının Hausdorff boyutu 2 dir. Lebesgue ölçümü bilinmemektedir.
+
+Mandelbrot kümesi, ikinci derece polinomlarının dinamikleri için bir parametre uzayıdır. Başka bir ifadeyle, keyfi seçilmiş ikinci derece her p polinomu için, Mandelbrot kümesinde öyle bir c sayısı bulmak mümkündür ki, fc ile p nin asimptotik dinamikleri topolojik olarak aynıdır.
+
+Mandelbrot kümesi bir fraktaldır fakat tamamen kendine benzer değildir. Misiurewicz noktalarında lokal olarak kendine benzerdir.
+
 **Maddenin ana başlıkları:** Tanım · Temel özellikler · Sanat ve Mandelbrot Seti
 
 **Komşu kavramlar:**
@@ -103,6 +139,24 @@ Pisagor teoremi (Yunanca: Πυθαγόρειο θεώρημα) veya Pisagor bağ
 burada c hipotenüsün uzunluğunu, a ve b üçgenin diğer iki tarafının uzunluklarını temsil eder. Tarihî anlamda çok tartışılan teorem, adını eski Yunan filozof ve matematikçi Pythagoras'dan ‪(Πυθαγόρας, MÖ 570 – MÖ 495) almıştır.
 
 Bu teorem, birçok matematiksel teoremin ispatlanmasını sağlamıştır. Binlerce yıl öncesine dayanan geometrik ispatlar ve cebirsel ispatlar da dahil olmak üzere bu, çok çeşitlidir. Bu teorem, yüksek boyutlu uzaylardan, Öklid olmayan uzaylara, doğru üçgen olmayan nesnelere ve aslında hiç üçgen olmayan nesnelere, n boyutlu katılara çeşitli şekillerle entegre edilip genelleştirilebilir. Pisagor teoremi, matematiksel soyutlamanın, mistik ya da entelektüel gücün sembolü olarak matematiğin ilgisini çekmiştir; edebiyat, sinema, müzikal, şarkı ve çizgi filmlerde de popüler olmuştur.
+
+### 🔎 Yeniden düzenleme ispatı
+
+Şekilde gösterilen iki büyük karenin her biri dört özdeş üçgen içerir ve iki büyük kare arasındaki tek fark, üçgenlerin farklı şekilde konumlandırılmasıdır. Bu nedenle, iki büyük karenin her birinin içindeki beyaz boşluk eşit alana sahip olmalıdır. Beyaz boşluğun alanını eşitlemek Pisagor teoremini verir, Q.E.D.
+
+Heath, Öklid'in Elementler'i'ndeki Önerme I.47 üzerine yaptığı yorumda bu kanıtı verir ve Bretschneider ve Hankel'in, Pisagor'un bu ispatı biliyor olabileceğine dair önerilerinden bahseder.
+
+### 🔎 Teoremin diğer biçimleri
+
+Eğer c hipotenüs uzunluğunu, a ve b diğer iki tarafın uzunluğunu gösteriyorsa Pisagor teoremi, cebirsel olarak şöyle ifade edilir:
+
+Hem a hem de b'nin uzunlukları biliniyorsa, c şu şekilde hesaplanır:
+
+Hipotenüs c'nin ve en az bir tarafın (a veya b) uzunluğu biliniyorsa, diğer tarafın uzunluğu şu şekilde hesaplanır:
+
+Pisagor denklemi, dik üçgenin kenarlarını basit bir şekilde ilişkilendirir. Böylece herhangi bir iki tarafın uzunluğu biliniyorsa üçüncü tarafın uzunluğu bulunabilir. Teoremin başka bir sonucu, herhangi bir dik üçgende hipotenüsün diğer taraflardan herhangi birinden daha büyük, ancak toplamlarından daha az olmasıdır.
+
+Bu teoremin genelleştirilmesi, diğer iki tarafın uzunlukları ve aralarındaki açı göz önüne alındığında, herhangi bir üçgenin herhangi bir tarafının uzunluğunun hesaplanmasını sağlayan kosinüs yasasıdır.
 
 **Maddenin ana başlıkları:** Yeniden düzenleme ispatı · Teoremin diğer biçimleri · Teoremin diğer ispatları · Sayısal örnekler
 
@@ -127,6 +181,52 @@ Bu teorem, birçok matematiksel teoremin ispatlanmasını sağlamıştır. Binle
 Elementler, her kitabında belitler ve tanımlar seti ile başlar. Sonra bu belitlerden çıkardığı önermeleri sadece cetvel ve pergel kullanarak adımlarını göstererek ispat eder. Çarpma ve sayılar bile geometrik bir biçimde kullanılmış ve ispat edilmiştir. Her önermede kullanılan şekillerin çizilişi önceki önermelerin birinde gösterilmiştir.
 
 19.yüzyıla kadar "geometri" olarak sadece öklidyen geometri biliniyordu ve mümkün olan tek geometri olarak kabul ediliyordu. 19. yüzyılda ise beşinci belit olan "paralel doğrular hiçbir zaman kesişmez" kabulünün yapılmadığı, hiperbolik ve eliptik açılardan oluşan Öklit Dışı Geometri keşfedilmiştir.
+
+### 🔎 İçerik
+
+1. kitap, 5 belit ve 5 genel geçer bilgiyi içerir. Pisagor teoremi, alanların ve açıların eşitliği, paralellik, üçgenin iç açılar toplamı ve birçok geometrik şeklin çizilmesini içerir.
+
+2. kitap, "geometrik cebir" olarak da isimlendirilebilen dörtgenlerin eşliğini içerir ve altın oranın ve düz çizgilerden oluşan herhangi bir şekille eşit alana sahip bir karenin nasıl çizilebileceğini göstererek biter.
+
+3. kitap, çemberlerle ilgilenir: merkez bulma, açılar, teğetler, bir noktanın kuvveti. Ayrıca Thales teoremini de içerir.
+
+4. kitap, iç çember ve 4,5,6 ve 15 kenarlı düzgün çokgen çizimini gösterir.
+
+5. kitap, uzunluklarla ilgilidir, yüksek ihtimal Eudoxus tarafından ortaya atılan oranlar teoremlerini ispatlar.
+
+7. kitap, sayı teorisiyle ilgilidir: bölünebilirlik, asal sayılar, EBOB, EKOK.
+
+### 🔎 Versiyonlar
+
+1557: Jean Magnien ve Pierre de Montdoré, gözden geçiren Stephanus Gracilis (Yunancadan Latinceye)
+
+1564-1566: Pierre Forcadel de Béziers (Fransızca)
+
+1594: Typografia Medicea (Nasir al-Din al-Tusi'nin Arapça çevirisinden)
+
+1604: Jean Errard de Bar-le-Duc (Fransızca)
+
+1661: John Leeke ve Geo. Serle (İngilizce)
+
+1672: Claude François Milliet Dechales (Fransızca)
+
+1694: Ant. Ernst Burkh v. Pirckenstein (Almanca)
+
+1720: Jagannatha Samrat (Nasir al-Din al-Tusi'nin Arapça çevirisinden Sanskritçe)
+
+1731: Guido Grandi (İtalyanca için özet)
+
+1738: Ivan Satarov (Fransızcadan Rusçaya)
+
+1745: Ernest Gottlieb Ziegenbalg (Danimarkaca)
+
+1780: Baruch Ben-Yaakov Mshkelab (İbranice)
+
+1781: 1788: James Williamson (İngilizce)
+
+1789: Pr. Suvoroff nad Yos. Nikitin (Yunancadan Rusça)
+
+1807: Józef Czech (Yunanca, Latince ve İngilizce basımlara dayalı Lehçe)
 
 **Maddenin ana başlıkları:** İçerik · Basımlar · Versiyonlar
 
@@ -168,4 +268,5 @@ Elementler, her kitabında belitler ve tanımlar seti ile başlar. Sonra bu beli
 - [Lisansüstü ve Akademik Kariyer — Lisansüstü Matematik Literatürü ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Matematikte Endüstriyel Standartlar, Kantitatif Sertifikasyon ve Kariyer](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Stoisizm ve Mental Dayanıklılık — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,20 @@ Aristotelesçi etiğin yanı sıra Stoacı gelenek de erdem etiğinin başlıca 
 
 Stoacılık MS 3. yüzyıla kadar Roma ve Yunan dünyasında gelişti ve taraftarları arasında İmparator Marcus Aurelius da vardı. MS 4. yüzyılda Hristiyanlığın devlet dini olmasından sonra bir düşüş yaşamıştır.
 
+### 🔎 Tarih
+
+Stoacılık adı, MÖ 4. yüzyılın sonlarına doğru Kıbrıslı Zenon ve takipçilerinin fikirlerini tartışmak için toplandıkları Atina'daki Agora'nın kuzey tarafındaki efsanevi ve tarihi savaş sahneleriyle süslü bir sütun dizisi olan Stoa Poikile'den (Antik Yunanca: ἡ ποικίλη στοά) veya "boyalı sundurma"dan gelmektedir. Epikürcülerin aksine Zenon felsefesini kamusal bir alanda öğretmeyi seçmiştir. Stoacılık başlangıçta Zenonizm olarak biliniyordu. Ancak, muhtemelen Stoacılar kurucularını mükemmel bilge olarak görmedikleri ve felsefenin bir kişi kültü haline gelme riskinden kaçınmak için bu isim kısa süre sonra bırakıldı.
+
+Zenon'un fikirleri, kurucu babası Antisthenes'in Sokrates'in öğrencisi olduğu Kiniklerin (kendisine Tebli Krates tarafından getirilmiştir) fikirlerinden geliştirilmiştir.
+
+### 🔎 Felsefi sistem
+
+Felsefe insan için dışsal bir şey sağlamayı vaat etmez, aksi takdirde kendi gerçek konusunun ötesinde bir şeyi kabul etmiş olurdu. Marangozun malzemesi tahta, heykeltıraşınki bronz olduğu gibi, yaşama sanatının konusu da her insanın kendi yaşamıdır.
+
+Stoacılar mantık, monistik fizik ve natüralist etik ideallerinden inşa edilen birleşik bir dünya açıklaması sunmuşlardır. Bunlardan etiği insan bilgisinin ana odağı olarak vurgulamışlardır, ancak mantıksal teorileri daha sonraki filozoflar için daha ilgi çekici olmuştur.
+
+Stoacılık, yıkıcı duyguların üstesinden gelmenin bir yolu olarak özdenetim ve metanetin geliştirilmesini öğretir; felsefe, açık ve tarafsız bir düşünür olmanın kişinin evrensel aklı (logos) anlamasını sağladığını savunur. Stoacılığın birincil yönü bireyin etik ve ahlaki refahını geliştirmeyi içerir: "Erdem, Doğa ile uyum içinde olan bir iradeden oluşur".
+
 **Maddenin ana başlıkları:** Tarih · Felsefi sistem · Miras
 
 **Komşu kavramlar:**
@@ -68,6 +82,16 @@ Marcus Aurelius, praetor Marcus Annius Verus ve karısı Domitia Calvilla'nın o
 
 Antoninus, 161 yılında öldükten sonra Marcus, Lucius Aurelius Verus adını alan üvey kardeşiyle birlikte tahta geçti. Marcus Aurelius'un hükümdarlığı döneminde Roma İmparatorluğu pek çok askeri çatışmaya sahne oldu. Doğu'da Romalılar, Part İmparatorluğu ve isyancı Ermenistan Krallığı ile savaştı. Marcus, Markoman Savaşları'nda Markomanlar, Quadi ve Sarmatian Iazyges'i yendi. Bunlar ve diğer Cermen halkları, İmparatorluk için rahatsız edici bir gerçeklik oluşturmaya başladı.
 
+### 🔎 İlk yılları
+
+Marcus, 26 Nisan 121 tarihinde Roma'da doğdu. Doğum adı bazen Marcus Annius Verus olarak verilir, ancak kaynaklar bu adı ona babasının ölümü ve reşit olduktan sonra büyükbabası tarafından gayri resmî olarak evlat edinilmesi üzerine verir. Doğduğunda ya da gençliğinin bir noktasında Marcus Annius Catilius Severus veya Marcus Catilius Severus Annius Verus olarak biliniyor olabilir. Antoninus tarafından tahtın vârisi olarak evlat edinildikten sonra Marcus Aelius Aurelius Verus Caesar ve tahta çıktıktan sonra ölümüne kadar Marcus Aurelius Antoninus Augustus olarak tanındı. Salamisli Epifanios, Ağırlıklar ve Ölçüler Üzerine adlı eserinde yer verdiği Roma imparatorları kronolojisinde onu Marcus Aurelius Verus olarak adlandırır.
+
+### 🔎 Roma imparatoru
+
+Antoninus Pius'un (7 Mart 161) ölümü üzerine Lucius Verus'la birlikte ikili imparatorluk koşullarını kabul etti. (Augusti). Teoride yasal olarak eşit olmalarına rağmen, Verus hem daha genç hem de daha az tanınmış olması sebebiyle pratikte ikinci sıradaydı.
+
+Müşterek dönüşüm belki de Marcus Aurelius'un sürekli olarak imparatorluğun dışında birileriyle savaşta olması nedeniyle askeri deneyimlerden hareketle hayata geçirilmişti. İmparatorun hem Germen hem de Pers cephesindeki birliklere aynı anda kumanda edecek yeteneği henüz olmadığından bir hayli otoriter bir yöneticiye ihtiyaç vardı. Ancak Jül Sezar ve Vespasian örneklerinde olduğu gibi herhangi bir komutanın yetkiyle birliklerin başına geçirilmesi zamanla bu generallerin birliklerin yardımıyla yönetimi ele geçirip kendilerini diktatör olarak ilan etmeleriyle sonuçlanma riskine sahipti.
+
 **Maddenin ana başlıkları:** İlk yılları · Roma imparatoru · Savaşları · Çin'le ilk temas · Ölümü ve halefi · Evliliği ve çocukları · Popüler kültürde Marcus Aurelius
 
 **Komşu kavramlar:**
@@ -91,6 +115,16 @@ Lucius Annaeus Seneca veya Genç Seneca (MÖ 4, Córdoba - MS 65, Roma), Romalı
 Seneca, Córdoba, Hispanya'da dünyaya geldi, Roma'da retorik ve felsefe eğitimi aldı. Babası Yaşlı Seneca, abisi Lucius Junius Gallio Annaeanus ve yeğeni şair Lucanus'tu. İmparator Claudius döneminde, MS 41'de Korsika Adasına sürgün edildi fakat çok geçmeden 49'da Nero'ya eğitim vermesi amacıyla dönmesine izin verildi. Nero 54 yılında tahta geçtiğinde, Nero için Sextus Afranius Burrus ile birlikte danışmanlık yaptı ve ilk beş yıl üzerinde etkin bir rol oynadı. Seneca'nın Nero'ya karşı tesiri zamanla azalmaya başladı. Bunun ardından yüksek ihtimalle masum olmasına karşın, 65 yılında bir komploya karıştığı iddiasıyla kendi bileklerini keserek idam edilmesine karar verildi. Bu kararı büyük bir metanet ve soğukkanlılıkla karşılayarak "intihar" etti. Bu ölümü ondan sonra birçok resme konu oldu.
 
 Bir yazar olarak, felsefe üzerine yazdığı eserler ve birçoğu tragedya olan oyunlarıyla tanınmaktadır. Ahlaki konulara değinen 12 düzyazı ve 124 tane mektup kaleme almıştır. Bu eserler antik Stoacılık için büyük öneme sahiptir. Kaleme aldığı trajediler arasında Medea, Thyestes ve Phaedra en önemlileri kabul edilir.
+
+### 🔎 Hayatı
+
+Roma'ya küçük yaşta teyzesi tarafından getirilmiş ve Mısır valisinin eşi olan bu kudretli kadının gözetiminde büyümüştür. Babası atlı sınıfına (equites) üyedir ve derlediği söylevlerle Latin edebiyatında Rhetor Seneca ve Stoacı ahlak görüşleriyle tanınan Seneca, ahlakın temeline doğaya uygun yaşama ilkesiyle, bir bilge idealini yerleştirmiştir. Zamanın toplumunu bir vahşi hayvanlar topluluğu olarak gören Seneca, bilge kişisini, kendi kendine yeten, hazza olduğu kadar eleme karşı da duygusuz, korku bilmez, evrenin gerçek efendisi, erdemi özgür iradesinin sonucu olan ve ölümden korkmayan kişi olarak tanımlamıştır.
+
+Her ne kadar Stoacı maddeciliği benimsemiş olsa da, Tanrı'nın aşkın olduğunu öne süren Seneca, pratik felsefeyi öne çıkarmış ve gerçek erdemle değerin, dışarıda değil de, insanın içinde olduğunu belirtmiştir.
+
+### 🔎 Felsefe tarihindeki önemi
+
+Seneca, felsefe tarihinde, Roma Stoası ya da Yeni Stoa denen öğretinin üç kurucusundan ilki olarak nitelendirilir. Epiktetos ve Marcus Aurelius'un geliştirdikleri bu öğreti insanın bir istenç varlığı olduğu görüşüne dayanır. Seneca'nın başlıca özelliği, düşüncelerinin us ilkelerine ve istence dayanmasına karşın, yer yer derin duygusallıkla kaynaşmasıdır. Bu tutumundan dolayı da, kimi felsefe tarihçileri, onu kendi kendisiyle çelişki içinde bulunmakla suçlamıştır. Seneca için insanın başlıca davranış ilkesi istençtir, ancak insanın bir de duygu yanı vardır, onu da istencin ışığında görmek gerekir. Doğa olaylarının açıklanışında Aristoteles' in geliş­tirdiği ve az çok gözleme dayanan yöntemi benimseyen Seneca bir takım gizli güçlerin varlığına da inanmıştır. Ona göre doğa olaylarının nedenleri doğaldır, ancak bunların birer belirti olabileceği de gözden uzak tutulmamalı­dır.
 
 **Maddenin ana başlıkları:** Hayatı · Felsefe tarihindeki önemi · Eserleri · Türkçeye çevrilen kitapları · İnternet kaynakları
 
@@ -117,6 +151,18 @@ Epiktetos gençliğini Neron tarafından azat edilmiş oldukça zengin Epaphrodi
 Sonunda azat edildi ve Roma'da sağlık sorunlarıyla nispeten zor bir hayat sürdürdü. Topal olduğu yaygın bir şekilde kabul edilir. Her ne kadar sebebi konusunda fikir ayrılıkları olsa da, sakat kaldığı biliniyor. Kimi kayıtlar efendisi Epaphroditus'un zulmünün bir sonucu olarak sakat kaldığını söylerken, kimi başka kayıtlar Epaphroditus'un Epiktetos'un çalışmalarını şevkle destekleyen ideal bir efendi olduğunu belirtiyor. 89 – 95 yılları arasında bir tarihte Domitianus tarafından diğer filozoflarla sürgüne gönderildi.
 
 Hayatının en ünlü dönemini başlatan aslına bakılırsa Domitianus'un sürgün kararıdır. Sürülmesinin ardından Epiktetos Nicopolis'e gitti ve orada ünlü bir felsefe okulu kurdu. Bu okul imparator Hadrianus tarafından bile ziyaret edildi ve en meşhur öğrencisi Flavius Arrianus hakkını vererek büyük bir tarihçi oldu.
+
+### 🔎 Hayatı
+
+Epiktetos gençliğini Neron tarafından azat edilmiş oldukça zengin Epaphroditos'un kölesi olarak Antik Roma'da geçirdi. Köle olarak bile Epiktetos zamanını oldukça verimli kullandı, Musonius Rufus'un gözetiminde stoacı felsefeyle uğraştı.
+
+Sonunda azat edildi ve Roma'da sağlık sorunlarıyla nispeten zor bir hayat sürdürdü. Topal olduğu yaygın bir şekilde kabul edilir. Her ne kadar sebebi konusunda fikir ayrılıkları olsa da, sakat kaldığı biliniyor. Kimi kayıtlar efendisi Epaphroditus'un zulmünün bir sonucu olarak sakat kaldığını söylerken, kimi başka kayıtlar Epaphroditus'un Epiktetos'un çalışmalarını şevkle destekleyen ideal bir efendi olduğunu belirtiyor. 89 – 95 yılları arasında bir tarihte Domitianus tarafından diğer filozoflarla sürgüne gönderildi.
+
+### 🔎 Düşüncesi
+
+Stoa felsefesi tarihsel olarak üçe ayrılır: "Eski Stoa", "Orta Stoa" ve "İmparatorluk Stoası". Epiktetos, öğretinin MS birinci ve ikinci yüzyıllarındaki "İmparatorluk Stoası" döneminin öne çıkan temsilcilerindendir. Aslen Antik Yunan topraklarında doğmuş olan akım, Roma dünyasına taşındığında Roma'nın geleneksel değerleri ve politik düzeniyle çatışmayan bir ahlak öğretisine kavuşmuştur. Epiktetos'un öğretisinde erdemi yüceltilen tarihsel figürler arasında Sokrates gibi Yunanların dışında Romalıların iyi bildiği Romalı figürler de bulunur.
+
+Bilindiği kadarıyla, Epiktetos hiçbir şey yazmadı. Çalışmalarından kalan her şey, Anabasis Alexandri eserinin yazarı, öğrencisi Flavius Arrianus tarafından yazıya döküldü. Temel eseri, orijinali 8 kitaptan oluşan konuşmaların muhafaza edilmiş 4 cildidir. Arrianus ayrıca Enkhridion ya da el kitabı olarak başlıklandırılan bir özet de derlemiştir.
 
 **Maddenin ana başlıkları:** Hayatı · Düşüncesi · Anısına Yapılanlar
 
@@ -158,4 +204,5 @@ Hayatının en ünlü dönemini başlatan aslına bakılırsa Domitianus'un sür
 - [Lisansüstü ve Akademik Kariyer — Lisansüstü Stoacı Felsefe, Pozitif Psikoloji ve Karar Kuramı Literatürü](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Performans Psikolojisi, Liderlik Standartları ve Dayanıklılık Akreditasyonu](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

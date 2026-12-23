@@ -2,7 +2,7 @@
 
 # 🧩 Adli Bilişim Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -48,6 +48,14 @@ Bu yöntem, birden çok sabit diskte kayıtlı veriyi ilişkilendirmek amacıyla
 
 Mobil cihaz analizi, bir mobil cihazdan dijital delil veya verilerin geri kazanılmasına ilişkin adli bilişimin bir alt koludur. Bir mobil cihazın dahili bir iletişim sistemine (örn., GSM) ve genellikle tescilli depolama mekanizmalarına sahip olması Bilgisayar Adli analizinden ayırır. Soruşturmalar genellikle silinen verilerin derinlemesine kurtarılmasından ziyade çağrı verileri ve iletişim (SMS / E-posta) gibi basit verilere odaklanır.
 
+### 🔎 Delil incelemesi
+
+Maddi gerçeğe uygun bir delil elde edilebilmesi için, olay yerinden toplanan materyallerin incelemesini yapacak her türlü cihaz ve konusunda uzman personelin bulunduğu bir laboratuvar ortamına gerek duyulmaktadır. Her türlü ihtimale karşı; inceleme yazılımları, birçok dönüştürücü cihaz ve tamir bakım setleri gibi araç gereçlerin her an hazır tutulması gerekmektedir. İnceleme için laboratuvarlardaki en önemli gereksinimlerden birisi de adli bilişim için özel olarak kullanıma sunulmak üzere tasarlanmış programlardır.
+
+İşletim sisteminin kendi tuttuğu kayıtlar da incelenir. Windows'un Prefetcher bileşeninin.pf uzantılı dosyaları, bir programın bilgisayarda çalıştırıldığını gösterebilir.
+
+Bu yöntem, birden çok sabit diskte kayıtlı veriyi ilişkilendirmek amacıyla kullanılmaktadır. Kullanım alanının sosyal ağları da kapsayacak biçimde genişletilmesine ilişkin çalışmalar sürmektedir.
+
 **Maddenin ana başlıkları:** Delil incelemesi
 
 **Komşu kavramlar:**
@@ -71,6 +79,24 @@ Sabit disk sürücüsü ya da hard disk kısaca HDD veri depolanması amacı ile
 Bilgisayar sabit diskleri genellikle bilgisayarların içinde sabitlenmiş durumda bulunurlar, bilgisayarlara USB ile dışarıdan bağlanabilen taşınabilir olanları da vardır.
 
 Sabit diskler dünya çapında resmî olarak inç birimiyle ölçülür (1 inç = 25,4 mm). Sabit diskler yaygın olarak 1,8 inç (46 mm), 2,5 inç (64 mm), 3,5 inç (89 mm) ve 5,25 inç (133 mm) boyutlarında mevcuttur.
+
+### 🔎 Yapı
+
+Sabit disklerde veri yazımı; metal, cam veya plastikten yapılmış, yüzeyi demir oksit ya da başka manyetik özellikteki malzeme ile kaplı diskler üzerine yapılır. Bu kayıt ortamlarında veriler mıknatıslanma yolu ile kaydedildiğinden istenerek silinene kadar sabit kalırlar, elektrik kesintileri gibi durumlarda bilgisayar bellek yongalarındaki gibi kaybolmazlar, bu nedenle "sabit" olarak adlandırılmışlardır. Bir sabit diskte çoğunlukla metal olan bir veya birden fazla sayıda kayıt diski bulunur. Metal diskler 3600, 4200, 5400, 5900, 7200, 10000, 15000 RPM (devir/dakika) gibi hızlarla dönerken disk yüzeyleri üzerinde gezinen kafa veya kafalar okuma-yazma işlemlerini yaparlar.
+
+### 🔎 Tarihçe
+
+Sabit disklerden önce yerlerine kullanılan veri depolama birimleri manyetik şeritler ve "manyetik davul" olarak adlandırılan birimlerdi. 1950 yılında yapılmış olan ilk ticari örnek ERA 110 manyetik davul, 1 megabit (1 bit=1/8 bayt) veri saklayabilmekte ve bir sözcüğü 5000 saniyede okuyabilmekteydi.
+
+1956 - IBM firması 50 adet 61 cm çapında diskten oluşan 5 MB'lık 305 RAMAC'ı üretti.
+
+1973 - IBM 3340 Winchester markalı 30 MB'lık ünlü sabit diski üretti, bazı ülkelerde sabit disk hala bu şekilde adlandırılmaktadır.
+
+1980 - Seagate firması günümüzdeki 5,25 inç (133 mm)'lik CD sürücülerinin iki katı yükseklikteki 5 MB'lık ST 506 modelini üretti.
+
+1983 - IBM'in ürettiği PC/XT bilgisayarları ile birlikte sabit disk birçok kişisel bilgisayar için temel donanım haline geldi.
+
+1985 - Günümüzdeki 5,25 inç (133 mm)'lik CD sürücülerinin büyüklüğünde (1,6 inç (41 mm) yükseklikte) sabit diskler üretildi.
 
 **Maddenin ana başlıkları:** Yapı · Tarihçe · Özellikler · Aktarma Süresi ve Aktarma Hızı (seek time) · Dosya Atama Tablosu · Gelişmeler · Sorunlar
 
@@ -106,6 +132,18 @@ An HWB device shall return without modification any access-significant informati
 
 Any error condition reported by the storage device to the HWB device shall be reported to the host.
 
+### 🔎 Description
+
+Forensic disk controllers intercept write commands from the host operating system, preventing them from reaching the drive. Whenever the host bus architecture supports it the controller reports that the drive is read-only. The disk controller can either deny all writes to the disk and report them as failures, or use on-board memory to cache the writes for the duration of the session.
+
+A disk controller that caches writes in memory presents the appearance to the operating system that the drive is writable, and uses the memory to ensure that the operating system sees changes to the individual disk sectors it attempted to overwrite. It does this by retrieving sectors from the disk if the operating system hasn't attempted to change them, and retrieving the changed version from memory for sectors that have been changed.
+
+### 🔎 Uses
+
+Forensic disk controllers are most commonly associated with the process of creating a disk image, or acquisition, during forensic analysis. Their use is to prevent inadvertent modification of evidence.
+
+Using hardware to protect the hard drive from writes is very important for several reasons. First, many operating systems, including Windows, may write to any hard disk that is connected to the system. At the very least, Windows will update the access time for any file accessed, and may write things to the disk unexpectedly - such as creating hidden folders for the recycle bin or saved hardware configuration. Virus infections or malware on the system used for analysis may attempt to infect the disk being inspected. Additionally, the NTFS file system may attempt to commit or rollback unfinished transactions, and/or change flags on the volume to mark it as "in use".
+
 **Maddenin ana başlıkları:** Description · Uses
 
 **Komşu kavramlar:**
@@ -125,6 +163,16 @@ Any error condition reported by the storage device to the HWB device shall be re
 ![Hex editörü](../../assets/lessons/hex_editor.webp)
 
 Bir hex düzenleyici [hex editör] (veya ikili dosya düzenleyici veya bayt düzenleyici), bir bilgisayar dosyası oluşturan temel ikili verilerinin değiştirilmesine izin veren bir bilgisayar programıdır. 'Hex' adı, ikili verileri temsil etmek için standart bir sayısal format olan 'hexadecimal'dan gelir. Tipik bir bilgisayar dosyası, içeriği dosyayı oluşturmak için birleştirilen depolama ortamında birden fazla alan kaplar. Floppy veya sabit disklerin fiziksel bölümlerindeki disk sektörü verilerini ayrıştırmak ve düzenlemek için tasarlanmış hex düzenleyiciler, bazen sektör düzenleyicileri veya disk düzenleyicileri olarak da adlandırılır.
+
+### 🔎 Ayrıntılar
+
+Bir hex düzenleyici ile kullanıcı, diğer üst düzey uygulama yazılımının dosya biçimi ile ilişkilendirebileceği aynı içeriğin yorumlanmasının aksine, bir dosyanın ham ve tam içeriğini görebilir veya düzenleyebilir. Örneğin, görüntü düzenleme yazılımının aynı dosyayı yorumlama ve gösterme şeklinin aksine, bu ham görüntü verileri olabilir.
+
+Hex düzenleyiciler, düzeltmeleri yapmak için özel bir program yazmanın faydalı olmayabileceği sistem veya uygulama programı sorunları nedeniyle veri bozulmasını düzeltmek için kullanılabilir. Hatalı verilerin düzeltilmesini engelleyebilecek uygulama düzenleme kontrollerini atlamak için kullanışlıdırlar. Yeniden derlemeye alternatif olarak birkaç talimatı değiştirmek veya eklemek için yürütülebilir programları "yamamak (patchlemek)" için kullanılmışlardır.
+
+### 🔎 Erken tarihçesi
+
+Bilgisayarların icadından ve farklı kullanımlarından bu yana, çeşitli dosya formatları oluşturulmuştur. Bazı özel durumlarda, verilere bir dizi ham rakam olarak erişebilmek uygun olmuştur. SUPERZAP (AMASPZAP) adlı bir program IBM OS/360 sistemleri için ham disk kayıtlarını düzenleyebilen ve çalıştırılabilir dosyaların biçimini de anlayabilen bir programdı. hexadecimal rakam çiftleri (her çift bir baytı temsil edebilir) mevcut standarttır, çünkü günümüzde kullanılan makinelerin ve dosya formatlarının büyük çoğunluğu verileri 8 bitlik bayt birimleri veya grupları halinde işler. Onaltılı (Heksadesimal) ve ayrıca sekizli (oktal) yaygındır çünkü bu rakamlar bir bayttaki hangi bitlerin ayarlandığını görmeyi sağlar.
 
 **Maddenin ana başlıkları:** Ayrıntılar · Erken tarihçesi · Şablon sistemleri · Betik sistemleri · Eklenti sistemleri
 
@@ -165,4 +213,5 @@ Bir hex düzenleyici [hex editör] (veya ikili dosya düzenleyici veya bayt düz
 - [Lisansüstü ve Akademik Kariyer — Adli Bilişim Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Adli Bilişim Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

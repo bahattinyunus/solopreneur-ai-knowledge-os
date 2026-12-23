@@ -2,7 +2,7 @@
 
 # 🧩 Deniz Hukuku ve Stratejisi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,10 @@ Sözleşme, 1973–1982 yılları arasında gerçekleştirilen Birleşmiş Mille
 
 Birleşmiş Milletler Genel Sekreteri, onay ve katılım belgelerini kabul etmektedir. Sözleşmeye taraf devletlerin toplantılarına ise Birleşmiş Milletler tarafından destek sağlanmaktadır.
 
+### 🔎 Arka plan
+
+Birleşmiş Milletler Deniz Hukuku Sözleşmesi, kökeni 17. yüzyıla uzanan eski “denizlerin serbestliği” kavramının yerini almıştır. Bu kavrama göre, ulusal haklar bir devletin kıyılarından itibaren uzanan belirli bir su kuşağıyla sınırlıydı. Hollandalı hukukçu Cornelius van Bynkershoek tarafından geliştirilen “top atışı” kuralına göre bu kuşak genellikle 3 deniz mili (5,6 km; 3,5 mil) (üç millik sınır) olarak kabul edilmekteydi. Ulusal sınırların ötesindeki tüm sular uluslararası sular sayılırdı. Buna göre uluslararası sular, Hugo Grotius'un ileri sürdüğü "mare liberum" (denizlerin serbestliği) ilkesine uygun olarak tüm devletlerin kullanımına açık, ancak hiçbirine ait olmayan sular olarak tabir edilmiştir.
+
 **Maddenin ana başlıkları:** Arka plan
 
 **Komşu kavramlar:**
@@ -72,6 +76,10 @@ Gerçekten de, BMDHS'ye göre, insan yerleşimine uygun olmayan veya kendi ekono
 
 Türkiye, anlaşmanın aksine, Girit ya da Sicilya gibi üzerinde yerleşim olan adaların MEB'e sahip olma hakkını tanımayan eşsiz bir bakış açısına sahiptir: Bu alan devletin denize olan kıyı kenarından, denize doğru 200 deniz mili (370 km) dışına kadar uzanır. Argo kullanımında, bu terim devletin kabul edilen karasularının tamamında ve hatta 200 deniz millik sınırın ötesinde kıta sahanlığı içerecek şekilde kullanılmaktadır.
 
+### 🔎 Tanımı
+
+Genel olarak MEB, bir ülkenin karasularının ölçülmeye başladığı esas hatlardan itibaren denize/okyanusa doğru 200 deniz mili (370 km) kadar uzanır. Bu kuralın istisnası ise, ülkelerin MEB'leri örtüştüğü / birbiri ile çakıştığı zamanlarda, diğer bir deyişle ülkenin karasularının ölçülmeye başladığı esas hatlardan itibaren diğer ülkeye ait deniz sınırına ulaşıncaya kadar 400 deniz mili (740 km) mesafe bulunmadığındadır. Böyle bir durum meydana geldiğinde ise, MEB devletlerin deniz sınırı tasvir edilerek belirlenir. Genellikle bu gibi durumlarda MEB, en yakın devletin varsayılan sınırları ile örtüştüğü alandır.
+
 **Maddenin ana başlıkları:** Tanımı · Alanlarına göre sıralama · [6][7] Kaynakça
 
 **Komşu kavramlar:**
@@ -95,6 +103,16 @@ Karasuları, egemen bir devletin kara topraklarına bitişik, genişliğini ulus
 Karasuları ile ilgili iki farklı bakış vardır. Birinci görüş; karasularını devletin ayrılmaz bir parçası, ülkenin su altında kalmış toprakları olarak ifade eder. İkinci görüşte karasuların açık denizin devamı olduğunu, devletlerin ancak sahil kenarında faaliyet yapabileceğini kabul eder. Günümüzde devletler birinci görüşü kabul etmektedir.
 
 Devletler kara topraklarında sahip olduğu haklara; karasularında, karasuların üzerindeki hava sahasında, deniz tabanında, tabanın altında da sahiptir. Karasularının bitiminden sonra uluslararası sular başlar.
+
+### 🔎 Tarihi süreç
+
+Uluslararası deniz hukuku tarihi MÖ 500 yıllarında başlamasına rağmen karasuları sorunu daha yakın zamanlarda ortaya çıkmıştır. Batı Avrupa'da deniz haydutluğuna karşı 16-17. yüzyılda ortaya çıkmıştır. Bu yüzyıllarda karadan görülen deniz alanı karasuyu olarak kabul edilmiştir. 18 yüzyılda silahların etki alanı, yani top atım mesafesi karasuları olarak uygulanmıştır. Top menzili ölçüsü bugün bazı ülkelerin halen kullandıkları 3 deniz mili genişliğin temelini oluşturmaktadır.
+
+Denizlerde güçlü olan devletler kara sularının genişliğinin 3 deniz mili, gelişmekte olan devletler ise 200 deniz mili olması gerektiğini iddia etmişlerdir. 1982 tarihli Birleşmiş Milletler Deniz Hukuku Sözleşmesinde karasuları 12 milden fazla olmamak şartıyla devletlerin kendilerinin belirleyebilecekleri kabul edildi. Günümüzde devletlerin çoğunluğu karasularının genişliğini 12 mil olarak uygulamaktadır.
+
+### 🔎 Türkiye karasuları
+
+Türkiye Cumhuriyeti karasularının genişliğini 15.5.1964 tarihli Karasuları kanunu ile 6 deniz mili olarak belirlenmiştir. Kanunda karasularını geniş tutan komşulara karşı aynı genişlik uygulanması esası kabul edilmiştir. Uluslararası Deniz Hukuku anlaşmasının 12 mile kadar genişliğe izin vermesi üzerine 1964 yılına ait kanunda değişikliğe gidilmiştir. 20.05.1982 yılında çıkarılan 2674 Karasuları kanunu ile Karasularının 6 mil olması esası kabul edilmiştir. Bakanlar kuruluna bazı denizlerde hakkaniyet ilkesine uyularak karasuların genişliğini 6 milin üzerine çıkarma yetkisi verilmiştir.
 
 **Maddenin ana başlıkları:** Tarihi süreç · Türkiye karasuları · Yunanistan karasuları
 
@@ -131,6 +149,20 @@ Gros tonaj: Geminin tüm kapalı yerlerinin hacmidir.
 Gemilerinin kayıtlarının tutulduğu sicile verilen addır. Türkiye sahilleri Gemi Sicili Nizamnamesi'ne göre on sicil dairesine bölünmüştür: İskenderun, Mersin, Antalya, İzmir, Çanakkale, Bandırma, İstanbul, Zonguldak, Samsun, Trabzon.
 
 Savaş gemileri ve kamuya ait gemiler dışında hacmi 18 gros tonilatoyu (50,94 metreküp) aşan ticari gemilerin gemi siciline kaydı zorunludur.
+
+### 🔎 Gemi
+
+Türk Ticaret Kanunu madde 931 uyarınca "Tahsis edildiği amaç, suda hareket etmesini gerektiren, yüzme özelliği bulunan ve pek küçük olmayan her araç, kendiliğinden hareket etmesi imkânı bulunmasa da, bu Kanun bakımından “gemi” sayılır." Gemi kurtarılamayacak şekilde battığında ya da tamir edilemeyecek hale geldiğinde gemi olma niteliğini yitirir. Her gemi, diğer gemilerden farklı bir ad taşımak zorundadır. Geminin adı her iki tarafına ve kıçına yazılır ve gemi siciline kaydedilir.
+
+Her geminin bağlama limanı bulunması zorunluluğu vardır. Türk Ticaret Kanunu madde 819'a göre bağlama limanı "gemiye ait seferlerin idare olunduğu limandır". Bağlama limanı da geminin kıçına okunaklı harflerle yazılır.
+
+Gemilerin hacmini ifade etmek için Türkiye'de İngiliz gemi ölçüm sistemi kabul edilmiştir. Buna göre geminin hacmi aşağıdaki gibi ölçülür:
+
+### 🔎 Gemi Sicili
+
+Gemilerinin kayıtlarının tutulduğu sicile verilen addır. Türkiye sahilleri Gemi Sicili Nizamnamesi'ne göre on sicil dairesine bölünmüştür: İskenderun, Mersin, Antalya, İzmir, Çanakkale, Bandırma, İstanbul, Zonguldak, Samsun, Trabzon.
+
+Savaş gemileri ve kamuya ait gemiler dışında hacmi 18 gros tonilatoyu (50,94 metreküp) aşan ticari gemilerin gemi siciline kaydı zorunludur. Sicile aynı zamanda mülkiyet, ipotek ve intifa gibi gemi üzerindeki ayni haklar da kaydolunur. Türk gemi siciline tescil şartları şunlardır: 1. Geminin Türk bayrağı çekme hakkına sahip olması 2. Yabancı bir gemi siciline kayıtlı olmaması 3. Tescili caiz bir gemi olması. Gemi, kurtarılamayacak şekilde batar, tamir edilemez hale gelir ya da Türk bayrağı çekme hakkını yitirirse talep üzerine sicilden silinir.
 
 **Maddenin ana başlıkları:** Gemi · Gemi Sicili · Gemi ipoteği · Türk bayrağı çekme hakkı · Donatan · Navlun Sözleşmeleri · Denizde Yolcu Taşıma Sözleşmesi · Müşterek Avarya
 
@@ -172,4 +204,5 @@ Savaş gemileri ve kamuya ait gemiler dışında hacmi 18 gros tonilatoyu (50,94
 - [Lisansüstü ve Akademik Kariyer — Deniz Hukuku ve Stratejisi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Deniz Hukuku ve Stratejisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

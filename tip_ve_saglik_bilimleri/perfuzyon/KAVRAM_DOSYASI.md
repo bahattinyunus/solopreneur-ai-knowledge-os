@@ -2,7 +2,7 @@
 
 # 🧩 Perfüzyon — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -50,6 +50,24 @@ Operations requiring the opening of the chambers of the heart, for example mitra
 
 CPB can be used for the induction of total body hypothermia, a state in which the body can be maintained for up to 45 minutes without perfusion (blood flow). If blood flow is stopped at normal body temperature, permanent brain damage can occur in three to four minutes — death may follow.
 
+### 🔎 Uses
+
+CPB is commonly used in operations or surgical procedures involving the heart. The technique allows the surgical team to oxygenate and circulate the patient's blood, thus allowing the surgeon to operate safely on the heart. In many operations, such as coronary artery bypass grafting (CABG), the heart is arrested, due to the degree of the difficulty of operating on a beating heart.
+
+Operations requiring the opening of the chambers of the heart, for example mitral valve repair or replacement, require the use of CPB. This is to avoid engulfing air systemically, and to provide a bloodless field to increase visibility for the surgeon. The machine pumps the blood by using an oxygenator, allowing red blood cells to pick up oxygen, as well as allowing carbon dioxide levels to decrease. This mimics the function of the heart and the lungs, respectively.
+
+### 🔎 Usage scenarios
+
+Cardiac valve repair and/or replacement (aortic valve, mitral valve, tricuspid valve, pulmonic valve)
+
+Repair of large septal defects (atrial septal defect, ventricular septal defect, atrioventricular septal defect)
+
+Repair and/or palliation of congenital heart defects (Tetralogy of Fallot, transposition of the great vessels)
+
+Transplantation (heart transplantation, lung transplantation, heart–lung transplantation, liver transplantation)
+
+Repair of some large aneurysms (aortic aneurysms, cerebral aneurysms)
+
 **Maddenin ana başlıkları:** Uses · Usage scenarios · Contraindications and special considerations · Risks and complications · Components · Technique · History
 
 **Komşu kavramlar:**
@@ -73,6 +91,20 @@ Kalp ya da yürek, pek çok hayvanda bulunan kaslı bir organdır. Bu organ dola
 Kalp, göğüs boşluğunda, 2 akciğer arasında, sternumun arkasında, diyafram kası üzerinde ve 4. 5. ve 6. costa'ların arka yüzünde, üçte ikisi orta çizginin solunda, üçte biri ise sağında yer almaktadır.
 
 Elimizi göğsümüzün sol tarafına koyduğumuzda, kalbimizden gelen sesin nedeni kulakçık ile karıncık arasındaki kapakçıkların açılıp kapanmasıdır.
+
+### 🔎 Köken bilim
+
+Kalp sözcüğünün Türkçedeki karşılığı Yürek'tir, Arapça ḳlb kökünden gelen kalb قلب sözcüğünden alıntıdır. Bu sözcük, Akadca aynı anlama gelen kablu sözcüğü ile eş kökenlidir. Hastane bölümlerinden birisi olan ve kalp düzeneğinin tedavileriyle ilgilenen Kardiyoloji sözcüğü ise; Eski Yunanca kardía καρδία sözcüğünden alıntıdır.
+
+### 🔎 Yapı
+
+Kalbin dört odası vardır, iki üst atriyum, alıcı odacıklar ve iki alt ventrikül, boşaltma odası. Atriyum, atriyoventriküler septum içinde bulunan atriyoventriküler kapaklar vasıtasıyla ventriküllere açılır. Bu ayrım kalbin yüzeyinde koroner sulkus olarak da görülebilir.
+
+Sağ üst atriyumda sağ atrial apendiks veya kulak kepçesi adı verilen kulak şeklinde bir yapı vardır ve sol üst atriyumda sol atrial apendiks adı verilen başka bir yapı vardır.
+
+Sağ atriyum ve sağ ventrikül birlikte bazen sağ kalp olarak adlandırılır. Benzer şekilde, sol atriyum ve sol ventriküle birlikte bazen sol kalp denir. Ventriküller, kalbin yüzeyinde anterior longitudinal sulkus ve posterior interventriküler sulkus] olarak görülen interventriküler septum ile birbirinden ayrılır.
+
+Kalbin içerisinde 4 adet odacık bulunmaktadır:
 
 **Maddenin ana başlıkları:** Köken bilim · Yapı · Fizyoloji
 
@@ -120,6 +152,14 @@ Perfusionists form part of the wider cardiovascular surgical team which includes
 
 Perfusionists are trained theoretically in a wide range of surgeries – including general surgery, adult cardiac surgery (such as CABG, valve replacements, aortic aneurysm repair, aortic dissection repair, Bentall procedure, and ASD/VSD closure), coronary angiography, cannulation, pediatric and congenital cardiac surgeries (such as TOF repair, arterial switch for TGA, TAPVC/PAPVC repair, Fontan procedure, Glenn shunt, BT shunt, coarctation repair, and Norwood/Rastelli procedures), as well as thoracic surgeries and transplant procedures – although they do not perform surgical procedures themselves.
 
+### 🔎 Duties
+
+Perfusionists form part of the wider cardiovascular surgical team which includes cardiac surgeons, anesthesiologists, and residents. Their role is to conduct extracorporeal circulation as well as ensure the management of physiologic functions by monitoring the necessary variables. The perfusionist provides consultation to the physician in selecting appropriate equipment and techniques to be used.
+
+### 🔎 Training and certification
+
+In the United States, a four-year bachelor's degree is a prerequisite for admission into an accredited perfusion program, typically with a concentration in biology, chemistry, anatomy and physiology, varying depending on specific perfusion program. As of 2025, there are 23 accredited perfusion training programs, of which 18 are master's degrees, 3 bachelor's degrees, and one certificate program Training typically consists of two years of academic and clinical education. A perfusion student will typically begin his or her training in a didactic fashion in which the student will closely follow instructions from a certified clinical perfusionist in the confines of a cardiac surgery procedure. Academic coursework may be concurrent or precede this clinical instruction. Early in their clinical training, the perfusion student may have little involvement outside of an observational role.
+
 **Maddenin ana başlıkları:** Duties · Training and certification
 
 **Komşu kavramlar:**
@@ -159,4 +199,5 @@ Perfusionists are trained theoretically in a wide range of surgeries – includi
 - [Lisansüstü ve Akademik Kariyer — Perfüzyon: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Perfüzyon: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

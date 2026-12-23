@@ -2,7 +2,7 @@
 
 # 🧩 Optik Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,22 @@ Bazı optik fenomenleri dalga parçacık ikiliğini ortaya çıkarır. Bu etkile
 
 Bir bilim ve fizik dalı olarak optik, astronomi, mühendislik, fotoğrafçılık ve tıp (ağırlıklı olarak oftalmoloji ve optometri) gibi bilim dallarıyla ilintilidir ve bu dallarla birlikte çalışır.
 
+### 🔎 Tarihçe
+
+Optiğin tarihi Antik Mısır ve Mezopotamya uygarlıklarının merceği geliştirmesiyle başlar. Bilinen ilk mercekler, M.Ö. 700'lerde Asurlular tarafından cilalı kristalden ya da genellikle kuartz, yapılmıştır. Layard/Nimrud Merceği bunun bir örneğidir. Antik Romalılar, cam kürelere su doldurup mercek olarak kullanmışlardır. Optik alanında gelişmeler, ışık hakkındaki genel teoriler ile Yunan ve Hint filozofların geliştirdiği görme kuramlarını beraberinde getirdi. Bu ilerlemeler, Greko-Romen kültüründe geometrik optiğin gelişimini sağladı. "Optik" sözcüğü Yunanca görünüş, görünüm anlamına gelen "ὀπτική" sözcüğünden türemiştir.
+
+Yunan felsefesi görme eyleminin nasıl gerçekleştiği konusunda iki teoriye ayrılmıştır; emisyon (yayılma) ve içe giriş teorisi. İçe giriş teorisine göre nesnelerden nesnenin kopyaları (eidola) göze gelir ve kopya göz tarafından yakalanınca görme eylemi gerçekleşir.
+
+### 🔎 Klasik optik
+
+Klasik optik iki ana dala ayrılır: geometrik optik ve fiziksel optik. Geometrik optikte ya da ışın optiği, ışığın düz çizgiler üzerinde yol aldığı varsayılır. Fiziksel optikte ya da dalga optiği, ışık elektromanyetik bir dalga olarak düşünülür.
+
+Geometrik optik, dalga boyu optik elemanlar ve modellenen sistem için çok küçükse fiziksel optiğin indirgenmiş hali olarak düşünülebilir.
+
+Geometrik optik ya da ışın optiği, ışığın dalga olarak yayılmasını farklı ortamlara geçerken yansıma veya kırılma yasalarıyla düz yolda ilerleyen ışınlar şeklinde gösterir. Bu yasaların ampirik keşfi 984 yıllarına kadar uzanır. Bu süreç içinde optik cihaz ve araç tasarımında bu yasalar kullanılmıştır. Yasalar şu şekilde özetlenebilir:
+
+Işık ışını iki geçirgen yüzey arasından geçerken yansıyan ve kırılan ışınlar olmak üzere ikiye ayrılır.
+
 **Maddenin ana başlıkları:** Tarihçe · Klasik optik · Modern optik
 
 **Komşu kavramlar:**
@@ -67,6 +83,28 @@ Bir bilim ve fizik dalı olarak optik, astronomi, mühendislik, fotoğrafçılı
 Mercek ya da lens ışığın yönünü değiştiren (kıran), ışık ışınlarını birbirine yaklaştıran ya da uzaklaştıran optik alet.
 
 Basit mercek tek bir optik elemanın kullanıldığı, bileşik mercek ise iki optik elemanın bir arada olduğu mercek tipidir. Bileşik mercek, basit mercek kullanıldığında ortaya çıkan sapınç olayının etkisini azaltmak için kullanılır. Mercekler genelde camdan ve saydam plastikten yapılır. Lensler, gereken şekle göre taşlanır, parlatılır veya kalıplanır. Bir mercek, ışığı odaklamadan kıran bir prizmadan farklı olarak, bir görüntü oluşturmak için ışığı odaklayabilir. Mikrodalga lensler, elektron lensler, akustik lensler veya patlayıcı lensler gibi görünür ışık dışındaki dalgaları ve radyasyonu benzer şekilde odaklayan veya dağıtan cihazlara da "mercekler" denir.
+
+### 🔎 Tarihi
+
+Lens (mercek) kelimesinin kökeni Latince'deki lentil kelimesinden gelmektedir. Lentil Latincede mercimek demektir.
+
+İnsan yapımı en eski mercek antik Asur kentlerinden Nimrud'da bulunmuştur. David Brewster bu merceğin büyüteç olarak ya da ateş başlatma amaçlı kullanıldığını düşünmektedir çünkü Asurlular zamanında bulunan ince işlemeli oyma resimlerin büyüteç kullanılmadan yapılması imkânsızdır.
+
+İçinde merceklerin geçtiği ilk yazılı eser Antik Yunan filozoflarından Aristofanes'in Bulutlar (MÖ 424)'ıdır. Bu eserde bir mercek, yangın çıkartma amacıyla kullanılmıştır.
+
+### 🔎 Terimler
+
+Mercekler temel olarak iki eğrisel kırıcı yüzeyden oluşur. (Kimi zaman bu yüzeylerden biri düz olabilir.)
+
+Bu eğrileri uzatıp çember yaptığımızda oluşan çemberlerin yarıçapları eğrilik yarıçapı olarak adlandırılır. R1 ve R2 olarak gösterilir.
+
+f merceğin odak uzaklığı, optik eksene paralel gelen ışınların toplandığı (ince kenarlıda) ya da bir noktadan çıkıyormuşçasına dağıldığı nokta(kalın kenarlıda)
+
+n merceğin yapıldığı maddenin kırıcılık indisi
+
+Bir merceğin odak uzaklığı mercekçi denklemi kullanılarak hesaplanır.
+
+Mercekçi denklemindeki R1 ve R2'nin işareti seçilirken içbükeylik dikkate alınır. Eğer yüzey dışbükeyse + işaretli, içbükeyse - işaretli olur. Eğer yüzey eğri değil de düzse R=∞ alınır.
 
 **Maddenin ana başlıkları:** Tarihi · Terimler · Çeşitleri · Sapınç · Kullanıldığı alanlar
 
@@ -92,6 +130,10 @@ Bir prizma, ışığın farklı dalga boylarına göre farklı bir şekilde kır
 
 Prizmalar, optik aletlerde ve spektrometrelerde kullanılır. Spektrometreler, ışığın farklı dalga boylarını ölçerek, bir maddenin kimyasal bileşimini belirlemek için kullanılır. Prizmalar ayrıca, fotoğraf makinesi objektiflerinde, dürbünlerde ve teleskoplarda da kullanılır.
 
+### 🔎 Prizma imalatı
+
+Prizmalar kullanım amaçlarınca özelleştirilebilen optik araçlardır. Bu sebeple birçok çeşit prizma imalatı yöntemi bulunmaktadır. Ancak genel olarak prizma üretimi, ilk olarak, belirli bir sınıf ve cam türünden oluşan bir cam bloku (bir "blanck") elde edilir. Bu blok daha sonra metal elmaslı bir tekerlek tarafından bir neredeyse tamamen taşlanmış bir cam bloku şeklinde taşlanır veya oluşturulur. Bu aşamada, camın büyük bir kısmı hızlı bir şekilde tıraşlanır ve düz ama yine de pürüzlü yüzeyler elde edilir. Bu noktada, prizma olacak boyutlar çok yakın ve istenen özelliklere çok yakındır. Sonraki adım, yüzeyden alt tabakaları kaldıran ince taşlama işlemidir; bu aşama pürüzsüzleştirme olarak bilinir. İlk aşamadan kalan çizikler ikinci aşamada çıkarılır. Pürüzsüzleştirme işleminden sonra, cam yüzeyleri buzulu ve opak görünmektedir.
+
 **Maddenin ana başlıkları:** Prizma imalatı
 
 **Komşu kavramlar:**
@@ -115,6 +157,24 @@ Fiberoptik ya da optik fiber, kendi boyunca içinden ışığın yönlendirebild
 Işık, iç yansımalar aracılığıyla Optik fiberin merkezinde tutulmaktadır. Bu sayede fiber bir dalga kılavuzu gibi hareket etmektedir. Çoklu yayınma hatlarını ya da çapraz modları destekleyen fiberlere çok modlu fiberler (İngilizce, multimode fibers- MMF) denilir. Sadece tek bir modu destekleyen fiberlere ise tek modlu fiberler (İngilizce, singlemode fibers - SMF) denilmektedir. Çok modlu fiberler genellikle geniş çaplı bir merkeze sahiptir ve daha çok gücün iletilmesinin gerekli olduğu kısa mesafeli iletişim hatlarında kullanılırlar. Tek modlu fiberler ise 200 metrenin üzerindeki iletişim hatlarında kullanılmaktadırlar.
 
 Fiberoptik kabloları birbirine eklemek elektrik tellerini ya da kablolarını eklemekten çok daha karmaşık bir işlemdir. Fiberlerin birleştirilecek uçları dikkatlice ayrılmalı ve mekanik olarak ya da elektrik arkı ile eritilerek birleştirilmelidir. Ayrıca daha sonra ayrılabilecek şekilde tasarlanmış özel konnektörler de mevcuttur.
+
+### 🔎 Tarihi
+
+Işığın haberleşmede kullanılması çok eskiye dayanmaktadır. İlk çağlarda itibaren kullanılmaya başlanmıştır. Kızılderililerin dumanla haberleşmesi bir optik haberleşme yöntemidir.
+
+İlk adı ışık kablo olarak 1842'de kullanılmıştır. Bunun nedeni ışığın yansımalar yaparak bir kablo içerisinden akmasıdır.Bu popüler tanım
+
+1884 yılında Colladonun hazırladığı bir makalede geçmektedir.18.yy sonlarına gelindiğinde Avrupa'da, semafor denilen işaret kollarından yararlanılan, optik telgraf sistemleri kullanılmaya başlanmıştır.
+
+Modern anlamıyla ışığın iletiminden yararlanarak haberleşme sağlama çalışmaları eskiye dayanmaktadır. Graham Bell, gün ışığını taşıyıcı sinyal olarak kullanıp telefon sinyallerini yaklaşık 200 metrelik bir uzklığa göndermeyi başardı. Ancak bu buluş teknolojik yetersizlik ve hava koşullarının olumsuz etkisinden dolayı yaygınlaşamadı.
+
+### 🔎 Plastik fiberler
+
+Fiberler günlük hayatta plastikten de üretilebilir. Plastik kaplamalı fiberler ve silika özlü fiberler buna örnek olabilir. Fiber özü basitçe katı bir kaplama sağlamak için yüksek sıcaklıkta ısıtarak polimer banyosu içinden çekilir. Çok düşük enerjinin taşındığı, büyük öz yarıçaplı basamak indisli fiber üretimini bu işlem kolaylıkla ayarlar. Fazla maliyeti olmayan uygulamalarda bu tarz fiberler orta mesafe, orta bant genişliği iletişim sistemlerinde kullanılabilir. Fiberler plastikten de yapılabilir. Plastikten yapılan bu fiberler çok yüksek kayıplardan etkilenmektedir. Bunun sebebi büyükçe bir Rayleigh katkısıdır.
+
+Camdan daha esnek bir yapıya sahip olan plastikler bu özelliklerinden dolayı daha büyük yarıçaplı plastik fiber üretimine katkı sağlamaktadır.
+
+Telekomünikasyon alanında kullanılan fiberoptik kablolar veri taşıma altyapılarında kullanılan bir veri kablosu çeşididir.
 
 **Maddenin ana başlıkları:** Tarihi · Plastik fiberler · Elektrik güç transferi · Preform · Türleri
 
@@ -156,4 +216,5 @@ Fiberoptik kabloları birbirine eklemek elektrik tellerini ya da kablolarını e
 - [Lisansüstü ve Akademik Kariyer — Optik Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Optik Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

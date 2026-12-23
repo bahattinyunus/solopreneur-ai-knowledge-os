@@ -2,7 +2,7 @@
 
 # 🧩 Çalışma Ekonomisi ve Endüstri İlişkileri — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -98,6 +98,32 @@ Sanayi Devrimi'ne geçiş; elle üretim yöntemlerinden makinelere geçişi, yen
 
 Sanayi Devrimi sürecinde, başlangıçtaki teknolojik ve mimari yeniliklerin çoğu İngiliz kaynaklıydı. 18. yüzyılın ortalarında Britanya; Kuzey Amerika, Hindistan, Afrika ve Karayipler'deki kolonileriyle küresel bir ticaret imparatorluğunu kontrol eden dünyanın lider ticaret ülkesiydi. Britanya, Doğu Hindistan Şirketi'nin faaliyetleri aracılığıyla Hindistan alt kıtasında, özellikle de sanayileşme öncesi Babür Bengal'inde büyük bir askeri ve siyasi hegemonyaya sahipti. Ticaretin bu ölçekte gelişmesi ve iş dünyasının yükselişi Sanayi Devrimi'nin başlıca nedenleri arasındaydı. Bu dönemde, mahkemelerin mülkiyet hakları lehine karar vermesi gibi hukuk alanındaki gelişmeler de devrimi kolaylaştırdı.
 
+### 🔎 Nedenleri
+
+Düşünsel nedenlerin yanında Sanayi Devrimi'ni doğuran diğer unsurlar şunlardır:
+
+16. yüzyıldan başlayarak Avrupa'nın nüfus verilerinde artış yaşanmıştır.
+
+Tarımdaki gelişmeler bu sektördeki nüfus ihtiyacını azaltarak bu nüfusun kentlere göç etmesine neden olmuştur. Böylece kent sanayisine hazır iş gücü ortaya çıkmıştır.
+
+Yaşam standartları yükselmiş aynı zamanda eskiden lüks sayılan şeker, kahve, çay gibi mallar artık orta sınıf ve alt sınıflar için doğal bir gereksinim olmaya başlamıştır. Bu da dolaylı olarak tüketim malı talebinde artışa neden olmuştur.
+
+Geniş çaplı kaynak sömürüsü anlayışı Sanayi Devrimi'nin en önemli finans kaynağı olmuştur. Gerek İspanyollar tarafından sömürülen Orta Amerika altınları; gerekse de İspanyol gemilerini vuran, sömürge devletine ait olan İngiliz gemileri Avrupa'ya tonlarca altın getirmiştir. Bütün bu yaşananlar 16. ve 17.
+
+### 🔎 İngiltere'de Sanayi Devrimi
+
+Sanayi Devrimi'nin önce İngiltere'nin Manchester kentinde başlamasının başlıca sebepleri şunlardır:
+
+İngiltere'de uzun süredir bir anayasal monarşi düzeni oluşmuştur. Bu düzenin temelinde mülkiyet hakkının ve bireysel hak ve özgürlüklerin korunması ön plana çıkmıştır.
+
+18. yüzyıl İngiltere'si zaten dünyanın mali merkezi konumunda olup borsa ve bankacılık sektörleri açısından diğer ülkelerden çok ileri bir konumda yer almıştır.
+
+Parlamento, kapitalizm ilkeleri doğrultusunda iç piyasada özgür rekabeti önleyici bütün engelleri kaldırmıştır.
+
+İngiltere, sanayi için gerekli en temel ham maddeler olan kömür ve demir yönünden zengin yer altı kaynaklarını bünyesinde bulundurmaktaydı.
+
+İngiltere, dünyanın en büyük sömürge imparatorluğu konumundaydı. Bu da ona ham madde kaynakları ve üretilmiş mallar için geniş pazar olanağı sağlamıştır.
+
 **Maddenin ana başlıkları:** Nedenleri · İngiltere'de Sanayi Devrimi · Teknolojik gelişmeler · Sonuçları
 
 **Komşu kavramlar:**
@@ -136,4 +162,5 @@ Sanayi Devrimi sürecinde, başlangıçtaki teknolojik ve mimari yeniliklerin ç
 - [Lisansüstü ve Akademik Kariyer — Çalışma Ekonomisi ve Endüstri İlişkileri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Çalışma Ekonomisi ve Endüstri İlişkileri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

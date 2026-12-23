@@ -2,7 +2,7 @@
 
 # 🧩 Geleneksel Çin Veteriner Hekimliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -50,6 +50,20 @@ In the 20th century, animal acupuncture was first introduced in the United State
 
 Acupuncture is used mainly for functional problems such as those involving noninfectious inflammation, paralysis, or pain.
 
+### 🔎 History
+
+Traditional Chinese veterinary medicine (TCVM) has been practiced on animals for thousands of years. For nearly 3,000 years, from the Zhou dynasty and the reign of Emperor Mu around 930 BCE. Up until the Yuan dynasty of the 14th century, Chinese medicine was used sparingly on large animals. Much of the focus was on the treatment of horses since they were so essential to the military. In more modern times it has been used increasingly on pet animals. Acupuncture is one of the five branches of TCVM.
+
+In historical Asian culture, people known as "horse priests" commonly used acupuncture. The flow of information from the East to the West regarding animal treatment, including acupuncture, is thought to have started from Mesopotamia around 300 BC. Acupuncture remained a major interest in veterinary medicine for centuries. Its use for dogs was first described in the Tang dynasty.
+
+### 🔎 Practice
+
+Acupuncture is used mainly for functional problems such as those involving noninfectious inflammation, paralysis, or pain. For small animals, acupuncture has been used for treating arthritis, hip dysplasia, lick granuloma, feline asthma, diarrhea, and certain reproductive problems. For larger animals, acupuncture has been used for treating downer cow syndrome, facial nerve paralysis, allergic dermatitis, respiratory problems, nonsurgical colic, and certain reproductive disorders.
+
+Acupuncture has also been used on competitive animals. There are veterinarians who use acupuncture along with herbs to treat muscle injuries in dogs and cats. Veterinarians charge around \$85 for each acupuncture session.
+
+Veterinary acupuncture has also recently been used on more exotic animals, such as chimpanzees (Pan troglodytes) and an alligator with scoliosis, though this is still quite rare.
+
 **Maddenin ana başlıkları:** History · Practice · Efficacy · Related methods · Organizations
 
 **Komşu kavramlar:**
@@ -73,6 +87,16 @@ Tek toynaklılar (Perissodactyla) takımının, Atgiller (Equidae) familyasını
 İnsanlara hizmet eden hayvanların en kabiliyetlilerindendir. İnsanların, harp meydanlarında, izinsiz gösteri kontrolünde, yük taşımada, yarış, cirit, çit atlama ve av sporlarında yardımcısıdır. Silah gürültüsüne ve bando sesine rahatlıkla alışır. Atlar aynı zamanda dizlerini kilitleyebilir.
 
 At, cesur ve atılgan olduğu gibi sahibine son derece itaatkârdır. Sahibi dilerse dolu dizgin, dörtnala koşar, isterse aheste yürür, isterse durur.
+
+### 🔎 Özellikler
+
+Tek toynaklılar (Perissodactyla) takımının, Atgiller (Equidae) familyasının tek mevcut cinsi olan Equus cinsine ait bir memelidir. Erkeğine aygır, dişisine kısrak, yavrusuna tay, yumurtaları çıkarılmış, iğdiş edilmiş olana da beygir denir. Küçük başlı ve kısa kulaklıdır. Yelesi ve kuyruk ucu uzun kıllıdır. Ömrü 20 ila 30 sene civarındadır. Arapçada binek ve yük hayvanı olan ata; dabbe, matiyye, Farsçada semend, tusen denir. Firdevsî'nin Şehnâme efsanelerinde adı geçen çil ata da rahş (رخش) denir. Hepsi otla beslenir. Geviş getirmezler. Memeleri kasık bölgesinde arka ayaklarına yakındır. Üçüncü parmakları geniş bir tırnakla çevrilmiş olup “toynak” adını alır. Bunun üzerine basarak yürürler. Ayrıca atların insanlardan 18 tane fazla kemiği vardır.
+
+### 🔎 Irklar
+
+Evcil atlar: Bazı bilim adamlarına göre atı ilk evcilleştiren topluluğun İskitler olduğu ileri sürülmektedir. Bu bölge, Türklerin tarih sahnesine çıktığı Avrasya bozkır kuşağıdır ve göçebe-atlı kültürün doğduğu coğrafyadır. Günümüzde bilim dünyasında, atın evcilleştirilmesinin Avrasya bozkır hattında (Pontus–Hazar–Altay–Türkistan) gerçekleştiği genel kabul görmektedir.
+
+Yakın dönem genetik çalışmalarda atın tek bir merkezde değil, farklı coğrafyalarda yerel yabani at popülasyonlarının evcil sürülere katılmasıyla genetik çeşitlilik kazandığı ileri sürülmüş olsa da, atın ana yurdunun Avrupa olduğu iddiasını destekleyen tek bir arkeolojik evcilleştirme bulgusu bulunmamaktadır. Avrupa’daki Chauvet, Lascaux, Niaux, Cougnac, Cosquer ve Pech Merle mağaralarındaki at tasvirleri Paleolitik döneme ait sanatsal betimlemeler olup, evcilleştirme kanıtı değildir.
 
 **Maddenin ana başlıkları:** Özellikler · Taksonomi ve Evrim · Irklar · Atın rengi (don) · Atın tarihçesi · Fotoğraf galerisi · Kitap
 
@@ -122,6 +146,22 @@ Veteriner tıp uygulamaları genelde profesyonel gözlem dahilinde yapılmaktad�
 
 Veteriner tıp bilimi zoonoz hastalıklar (insanlara hayvanlardan bulaşan hastalıklar) konusunda, gıda güvenliği konusunda ve dolaylı veya doğrudan insan sağlığını etkileyen konularda temel araştırmalar yapar. Veteriner hekim bilim insanları, araştırdıkları konuya göre epidemiyologlar, biyologlar, beşeri hekimler ve diğer sağlık ve doğa bilim insanlarının yanı sıra hayvan refahı konularında mühendisler ile iş birliği yapabilirler. Çalışmalarında etik olarak hayvan refahı konusuna dikkat ederler.
 
+### 🔎 Tarih
+
+Kahun'un mısır papiruslarında (1900 BCE) ve eski Hindistan'da Veda literatüründe veteriner tıpla ilgili ilk yazılı kayıtlar bulunmuştur.[1] (Shalihotra) (Budizm) Hindistanın ilk Budist imparatorluğunun Asoka Fermanları'nda: "Her yerde Kral Piyadasi (Büyük Asoka) hayvanlar için ve insanlar için kullanılan iki çeşit ilaç yapmıştır (चिकित्सा). O insanlar ve hayvanlar için nerede şifalı bitkiler var ise, oradan alıp yetiştirilmesini emretti" yazmaktadır.[2]
+
+Antik Yunan'da ise bir veteriner cerrah olan Agathotychus'a rastlanır.
+
+Ekonomik değerleri nedeniyle, ilk düzenli tedavi uygulamalarında atlar üzerine odaklanılmıştır. Orta Çağ'da, nalburlar nalburluk ile diğer genel konuları birleştirerek At hekimliğinin ilk örneklerini sunmuşlardır.
+
+### 🔎 Veteriner tıp çalışanları
+
+Veteriner bakım ve hekimlik uygulamaları genellikle bir Veteriner hekim tarafından yapılır. Bu unvan genellikle beşeri hekimlikle eşdeğer bir unvandır ve yüksek lisans eğitimi gerektirir.
+
+Birçok ülkede, Veteriner tıp uygulamalarını Veteriner hekimler veya Veteriner hekimlerin gözetiminde, yardımcı veteriner sağlık çalışanları yapabilmektedir. Veteriner hekim unvanı alabilmek için veteriner fakültesi eğitimini bitirmek ve mesleği düzenleyici kuruluşa kaydolmak gereklidir. Bu şartları sağlamadan uygulama yapan kişiler suç işlemiş olurlar.
+
+Birçok Veteriner hekim klinik ortamda çalışır ve hayvanları doğrudan tedavi eder. Bu tedavi ve uygulamalar genel olarak birçok türü kapsayabilir veya hekim belli bir türde kendini geliştirebilir (kedi-köpek, çiftlik hayvanları vb) ya da belli bir alanda uzmanlaşabilir (dahiliye, cerrahi, hayvan besleme vb.)
+
 **Maddenin ana başlıkları:** Tarih · Veteriner tıp çalışanları
 
 **Komşu kavramlar:**
@@ -161,4 +201,5 @@ Veteriner tıp bilimi zoonoz hastalıklar (insanlara hayvanlardan bulaşan hasta
 - [Lisansüstü ve Akademik Kariyer — Geleneksel Çin Veteriner Hekimliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Geleneksel Çin Veteriner Hekimliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

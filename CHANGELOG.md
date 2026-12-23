@@ -3,6 +3,17 @@
 Bu dosya, deponun ve canlı sitenin öne çıkan değişikliklerini tarih sırasıyla tutar.
 İçerik eklemelerinin tam dökümü için `git log` kullanın.
 
+## 2026-12-23 — Kavram dosyalarında derinleşme bölümleri
+
+### İçerik
+- Her kavramın altına, Vikipedi maddesinin ilk iki ana bölümünden (tarihçe, uygulamalar, türler…) derlenen **“🔎” derinleşme metinleri** eklendi.
+
+- [Öğrenme ve Kanıt Atölyesi](OGRENME_VE_KANIT_ATOLYESI.md): özgün Türkçe çalışma rehberi; tanım ve karşı örnek, iddia defteri, makale kartı, kaynak karşılaştırması, disiplinlerarası aktarım, düşük riskli uygulama ve öz değerlendirme. Bölüm dosyalarından bağlantı verilir.
+
+### Araçlar
+- `scripts/fetch_concept_dossiers.py`: `deep_sections` madde gövdesini ana bölümlere ayırır, kaynakça türü bölümleri ve formül satırlarını atlar; eksik kavramlar bir sonraki çalıştırmada tamamlanır.
+- `tests/test_concept_dossiers.py`: 1 yeni test.
+
 ## 2026-12-23 — Kavram dosyaları: 360 bölüm, 1.295 kavram
 
 ### İçerik

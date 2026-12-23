@@ -2,7 +2,7 @@
 
 # 🧩 Biyoloji — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,16 @@ Biyologlar, bir hücrenin moleküler biyolojisinden bitki ve hayvanların anatom
 
 Dünya üzerinde 3,7 milyar yıldan daha uzun bir süre önce ortaya çıkan yaşam son derece çeşitlidir. Biyologlar, arkea ve bakteriler gibi prokaryotik organizmalardan protistler, mantarlar, bitkiler ve hayvanlar gibi ökaryotik organizmalara kadar çeşitli yaşam biçimlerini incelemeye ve sınıflandırmaya çalışmışlardır.
 
+### 🔎 Tarih
+
+Tıbbı da içeren bilimin en eski kökleri MÖ 3000 ila 1200 yıllarında Antik Mısır ve Mezopotamya'ya kadar uzanmaktadır. Onların katkıları antik Yunan doğa felsefesini biçimlendirmiştir. Aristoteles (MÖ 384-322) gibi Antik Yunan filozofları biyolojik bilginin gelişimine büyük katkıda bulunmuşlardır. Biyolojik nedenselliği ve yaşamın çeşitliliğini araştırmıştır. Sonra gelen Theophrastus, bitkilerin bilimsel olarak incelenmesine başlamıştır. Orta Çağ İslam dünyasında biyoloji üzerine yazan bilimle uğraşanlar arasında Cahiz (781-869), botanik üzerine yazan Dîneverî (828-896) ve anatomi ve fizyoloji üzerine yazan Razi (865-925) yer alır. Tıp özellikle Yunan filozof geleneğinde çalışan İslam bilginleri tarafından iyi çalışılmış, doğa tarihi ise büyük ölçüde Aristotelesçi düşünceye dayanmıştır.
+
+### 🔎 Kimyasal temel
+
+Tüm organizmalar kimyasal elementlerden oluşur; oksijen, karbon, hidrojen ve azot tüm organizmaların kütlesinin çoğunu (%96), kalsiyum, fosfor, kükürt, sodyum, klor ve magnezyum ise geri kalanının tümünü oluşturur. Değişik elementler birleşerek yaşam için temel olan su gibi bileşikler oluşturabilir. Biyokimya, canlı organizmalar içindeki ve bunlarla ilgili kimyasal süreçlerin incelenmesidir. Moleküler biyoloji, moleküler sentez, modifikasyon, mekanizmalar ve etkileşimler de olmak üzere hücreler içindeki ve arasındaki biyolojik aktivitenin moleküler temelini anlamaya çalışan biyoloji dalıdır.
+
+Yaşam, yaklaşık 3,8 milyar yıl önce oluşan Dünya'nın ilk okyanusundan ortaya çıktı. O zamandan beri su, her organizmada en çok bulunan molekül olmaya devam etmektedir.
+
 **Maddenin ana başlıkları:** Etimoloji · Tarih · Kimyasal temel · Hücreler · Genetik · Evrim · Çeşitlilik · Ekoloji
 
 **Komşu kavramlar:**
@@ -74,6 +84,18 @@ Hücreler, Atomların molekülleri, moleküllerin makromolekülleri, makromolek�
 
 Hücreler, basit bir tanımla zar içerisindeki sitoplazma ve genetik bilgiyi çevreleyen bir çekirdekten meydana gelir ve ancak mikroskop yardımı ile görülebilirler.
 
+### 🔎 Tarihçe
+
+Robert Hooke, mikroskopla incelemekte olduğu şişe mantar parçasının yan yana dizili bitişik bölümlerden oluştuğunu görmüş. Etrafları çevrili ve içleri boş olan yapılarına uygun olarak bu yapı birimlerine "Hücre" ("Cellula") adını vermiş. Bu ismi 1665 yılında yayınladığı Micrographia adlı kitapta da kullanmıştır.
+
+Daha sonra 1671 yılında Grew ve 1672 yılında Malpighi, bitkilerde de aynı yapı birimlerinin olduğunu bulmuşlardır. 19. yüzyılın ortalarında "Hücre Kuramı" ortaya atılmıştır. Günümüze dek geliştirilen hücre kuramı (hücrelerin yapısını, özelliklerini, oluşumlarını vb. tanımlayan kuram) biyolojiye büyük ilerlemeler sağlamıştır.
+
+### 🔎 Yapısı
+
+Hücreler, Atomların molekülleri, moleküllerin makromolekülleri, makromoleküllerin makromoleküler kompleksleri oluşturmasıyla meydana gelir. Hücreler, çok hücreli organizmalarda (canlılarda) dokuların en küçük yapı taşlarıdır ve yaşamın tüm özelliklerini sergilerler. Genel olarak tüm hücreler temelde aynı yapıya sahiptirler. Fakat bulundukları dokuya ve dolayısıyla fonksiyonlara bağlı olarak bazı özelleşmeler gösterirler. Bitkisel ve hayvansal her organizma, bu temel yapı taşlarından oluşur.
+
+Hücreler, basit bir tanımla zar içerisindeki sitoplazma ve genetik bilgiyi çevreleyen bir çekirdekten meydana gelir ve ancak mikroskop yardımı ile görülebilirler.
+
 **Maddenin ana başlıkları:** Tarihçe · Yapısı · Hücre çeşitleri · Hücre zarı (Plazma zarı) · Sitoplazma · Çekirdek · Organeller · Hücrelerdeki farklı ve benzer yapılar
 
 **Komşu kavramlar:**
@@ -95,6 +117,16 @@ Deoksiribonükleik asit veya kısaca DNA, tüm organizmaların ve bazı virüsle
 Kimyasal olarak DNA, nükleotit olarak adlandırılan basit birimlerden oluşan iki uzun polimerden oluşur. Bu polimerlerin omurgaları, ester bağları ile birbirine bağlanmış şeker ve fosfat gruplarından meydana gelir. Bu iki iplik birbirine ters yönde uzanır. Her bir şeker grubuna baz olarak adlandırılan dört tip molekülden biri bağlıdır. DNA'nın omurgası boyunca bu bazların oluşturduğu dizi, genetik bilgiyi kodlar. Protein sentezi sırasında bu bilgi, genetik kod aracılığıyla okununca proteinlerin amino asit dizisini belirler. Bu süreç sırasında DNA'daki bilgi, DNA'ya benzer yapıya sahip başka bir nükleik asit olan RNA'ya kopyalanır. Bu işleme transkripsiyon denir.
 
 Hücrelerde DNA, kromozom olarak adlandırılan yapıların içinde yer alır. Hücre bölünmesinden evvel kromozomlar eşlenir, bu sırada DNA ikileşmesi gerçekleşir. Ökaryot canlılar (yani Hayvan, bitki, mantar ve Protistalar) DNA'larını hücre çekirdeği içinde bulundururken prokaryot canlılarda (yani bakteri ve arkelerde) DNA, hücre sitoplazmasında yer alır.
+
+### 🔎 Özellikler
+
+Nükleotit olarak adlandırılan birimlerden oluşan bir polimerdir. DNA zinciri 22 ila 26 Ångström arası (2,2-2,6 nanometre) genişliktedir, bir nükleotit birim 3,3 Å (0.33 nm) uzunluğundadır. Her bir birim çok küçük olmasına rağmen, DNA polimerleri milyonlarca nükleotitten oluşan muazzam moleküllerdir. Örneğin, en büyük insan kromozomu olan 1 numaralı kromozom yaklaşık 220 milyon baz çifti uzunluğundadır.
+
+DNA'nın yarısı dişi bireyden yarısı da erkek bireyden gelir. Canlılarda DNA genelde tek bir molekül değil, birbirine sıkıca sarılı bir çift molekülden oluşur. Genelde çift sarmal olarak görülen DNA'nın günümüzde farklı çeşitleri görülmüştür. Bu iki uzun iplik sarmaşık gibi birbirine sarılarak bir çift sarmal oluşturur. Nükleotit birimler bir şeker, bir fosfat ve bir bazdan oluşurlar.
+
+### 🔎 Kimyasal değişimler
+
+Kromatin adı verilen bir yapı içinde DNA'nın paketlenmesi ile kromozomlar meydana gelir. Bu paketlenme gen ifadesine etki eder. Baz değişimi (modifikasyonu) bu paketlenmeyle ilişkilidir, öyle ki gen ifadesinin az olduğu veya hiç olmadığı yerlerde sitozin bazları yüksek derecede metilasyona uğramıştır. Örneğin, sitozin metilasyonu ile 5-metilsitozin meydana gelir, bu X kromozomu inaktivasyonu için önemlidir. Ortalama metilasyon düzeyi canlıdan canlıya fark eder: solucan Caenorhabditis elegans'da sitozin metilasyonu olmaz, buna karşın omurgalı DNA'sının %1 kadarı 5-metilsitozin içerebilir. 5-metilsitozinin önemli bir baz olmasına rağmen, onun deaminasyonu sonucu bir timin bazı oluşur, bu yüzden metillenmiş sitozinler mutasyona eğilimlidirler.
 
 **Maddenin ana başlıkları:** Özellikler · Kimyasal değişimler · Biyolojik işlevleri · Proteinler ile etkileşim · Genetik Rekombinasyon · DNA metabolizmasının evrimi · Teknolojide kullanım · DNA araştırmasının tarihçesi
 
@@ -119,6 +151,20 @@ Evrim, popülasyondaki gen ve özellik dağılımının nesiller içerisinde se�
 Evrim, bir canlı popülasyonunun genetik kompozisyonunun rastgele mutasyonlar yoluyla zamanla değişmesi anlamına gelir. Genlerdeki mutasyonlar, göçler veya çeşitli türler arasında yatay gen aktarımları sonucu türün bireylerinde yeni veya değişmiş özelliklerin (varyasyonların) ortaya çıkması, evrim sürecini yürüten temel etmendir. Evrim, bu yollarla oluşan değişimlerin popülasyon genelinde daha sık veya daha nadir hale gelmesiyle işler.
 
 Dünya'daki canlı türlerinden henüz sadece 2 milyondan biraz fazlası tanımlanabilmiş ve sınıflanabilmiştir. Bazı tahminlere göre henüz tanımlanmamış 10 ila 30 milyon canlı türü vardır. Bir milimetrenin binde birinden kısa bakterilerden, yerden yüksekliği 100 metreyi, kütlesi binlerce tonu bulan sekoya servi ağaçlarına kadar dünyadaki canlı türleri, cüsse, biçim ve yaşayış biçimi açısından çok büyük farklılıklar gösterirler. Sıcak su kaynaklarında kaynama sıcaklığına yakın derecelerde yaşayan bakteriler olduğu gibi, Antarktika'daki buzullarda ya da tuz göllerinde -23 °C'ye varan sıcaklıklarda yaşayan su yosunları ve mantarlar vardır.
+
+### 🔎 Tarihçe
+
+İnsanlık tarihi boyunca değişik kültürler, insanın, diğer canlıların ve evreninin kökenini çeşitli şekillerde açıklamaya çalışmış bu çaba da pek çok farklı yaratılış mitine yol açmıştır. Yahudilik, Hristiyanlık ve İslam'da canlıların ortaya çıkışı bir yaratıcının tüm evreni yoktan (Latince: ex nihilo) var etmesiyle açıklanır.
+
+İlk Hristiyan din adamlarından Nenizili Gregor ve Augustinus, tüm canlıların tanrı tarafından yaratılmadığını, bir kısmının sonradan tanrının yaratıklarından gelişerek oluştuğunu ileri sürmüştür. Bu iddiayı harekete geçiren güdü ise biyolojik değil, dinîdir. Bu din adamları, tüm canlı türlerinin, Tufan esnasında Nuh'un gemisine sığamayacağını, bu nedenle bir kısmının sonradan ortaya çıkmış olması gerektiğini düşünüyorlardı.
+
+Antik Yunan filozofları, kendi yaratılış mitlerini oluşturmuşlardır. Anaksimandros, hayvanların şekil değiştirebildiklerini ileri sürmüştür.
+
+### 🔎 Kalıtım
+
+Canlılarda evrim, bir organizma için ayırt edici olan kalıtımsal fenotipik özelliklerin değişmesiyle oluşur. Örneğin, insanlarda göz rengi, kalıtsal bir özellik olup bir birey, "kahverengi göz özelliğini" ebeveynlerinin birinden miras almış olabilir. Kalıtım yoluyla devralınan özellikler, genler tarafından kontrol edilir ve bir organizmanın genomu içindeki tüm gen dizilerine onun genotipi denir.
+
+Bir organizmanın yapısını ve davranışlarını oluşturan gözlemlenebilir tüm gen dizisine ise onun fenotipi denir. Bu özellikler, organizmanın sahip olduğu genotipin doğal çevre ile etkileşmesi sonucu oluşur. Sonuç olarak, bir canlının sahip olduğu fenotipin birçok yönü kalıtsal olarak devredilmez. Örneğin, bronz cilt, bir kişinin genotipi ile güneş ışığı arasındaki etkileşimi sonucu meydana gelir. Böylece, insanlarda bronz cilt, çocuklara kalıtım yoluyla aktarılmaz.
 
 **Maddenin ana başlıkları:** Tarihçe · Kalıtım · Genetik varyasyonların oluşumu · Evrimi oluşturan süreçler · Evrimin canlılar üzerindeki etki ve sonuçları · Yaşamın evrimsel tarihi · Bilimsel statüsü · Uygulama alanları
 
@@ -160,4 +206,5 @@ Dünya'daki canlı türlerinden henüz sadece 2 milyondan biraz fazlası tanıml
 - [Lisansüstü ve Akademik Kariyer — Biyoloji: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Biyoloji: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

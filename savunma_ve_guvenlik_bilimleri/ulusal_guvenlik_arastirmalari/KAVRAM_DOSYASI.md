@@ -2,7 +2,7 @@
 
 # 🧩 Ulusal Güvenlik Araştırmaları — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -56,6 +56,14 @@ Sivil savunma teşkilatları, profesyonel arama ve kurtarma ekipleri, acil müda
 
 İstihbahrat kurumları ile üstü kapalı tehlikelerin önceden fark edilip önlem alınması, potansiyel tehditlere karşı casusluk ve karşı-casusluk faaliyetleri güdülmesi, elektronik istihbarat ve güvenlik kurumları arasında ortak veritabanları kullanımı ve
 
+### 🔎 Türkiye'de millî güvenlik siyasetini saptayan sorumlu organlar
+
+Devletin millî güvenlik siyasetinin belirlenmesi ve uygulanması ile ilgili kararlar alınması ve gerekli koordinasyonun sağlanması konusunda Cumhurbaşkanı'na görüş bildirmek üzere kurulmuştur.
+
+Kurul; Cumhurbaşkanı'nın başkanlığında, Genelkurmay Başkanı, Millî Savunma Bakanı, İçişleri Bakanı, Dışişleri Bakanı, Hazine ve Maliye Bakanı, Millî Eğitim Bakanı ile Kara, Deniz ve Hava Kuvvetleri Komutanları oluşur.
+
+Millî Güvenlik Kurulunun gündemi Cumhurbaşkanı tarafından düzenlenir.
+
 **Maddenin ana başlıkları:** Türkiye'de millî güvenlik siyasetini saptayan sorumlu organlar
 
 **Komşu kavramlar:**
@@ -103,6 +111,14 @@ Birleşmiş Milletler Güvenlik Konseyi (BMGK), Birleşmiş Milletler'in üye ü
 Güvenlik Konseyi, beşi daimi olmak üzere on beş üyeden oluşmaktadır: Çin, Fransa, Rusya, Birleşik Krallık ve Amerika Birleşik Devletleri. Bu ülkeler, II. Dünya Savaşı'nın galipleri olan büyük devletler ya da onların halefi olan devletlerdir. Daimi üyeler, Birleşmiş Milletler'e yeni üye devletlerin kabulü ya da Genel Sekreter adayları da dahil olmak üzere, Güvenlik Konseyi'nin her türlü önemli kararını veto edebilir. Bu veto hakkı, Genel Kurul ya da Genel Kurul'un acil özel oturumları ya da oylamaları için geçerli değildir. Diğer on üye bölgesel bazda iki yıllık bir dönem için seçilir. Konseyin başkanlığı, üyeleri arasında aylık olarak dönüşümlüdür.
 
 Güvenlik Konseyi kararları genellikle üye devletler tarafından gönüllü olarak sağlanan ve BM ana bütçesinden bağımsız olarak finanse edilen askerî güçlerden oluşan Birleşmiş Milletler Barış Gücü tarafından uygulanmaktadır. Kasım 2021 itibarıyla, 121 ülkeden 87.000'den fazla personelin görev yaptığı ve toplam bütçesi yaklaşık 6,3 milyar dolar olan 12 barışı koruma heyeti bulunmaktadır.
+
+### 🔎 Üyeler
+
+Birleşmiş Milletler Güvenlik Konseyi, 15 üye ülkeye sahiptir. Bu ülkelerden beş tanesi daimi üye, on tanesi ise seçilmiş üyelerdir. Birleşmiş Milletler Güvenlik Konseyi'nin daimi üyeleri, aynı zamanda Birleşmiş Milletler'in kurucu üyeleri olan Rusya ve Çin, SSCB ve Çin Cumhuriyeti'nin halefleri olarak, konsey tarafından tanınmışlardır. Birleşmiş Milletler Güvenlik Konseyi'nde, kararları veto etme hakkı bulunan daimi üyeler Amerika Birleşik Devletleri, Birleşik Krallık, Fransa, Çin Halk Cumhuriyeti ve Rusya ile on geçici üye ülke bulunur. Dönüşümlü 10 üye ülke her iki yılda bir Birleşmiş Milletler Genel Kurulunda yapılan seçimlerle belirlenir. Konsey Başkanlığı ise ayda bir üye ülkeler arasında el değiştirir.
+
+### 🔎 İşleyiş
+
+Birleşmiş Milletler Güvenlik Konseyi Kararları, üye ülkeler tarafından verilen bir önergenin, 15 üye ülkeden dokuzu tarafından kabul edilmesi ve Birleşmiş Milletler Güvenlik Konseyi Daimi Üyesi ülkelerden birinden ret oyu almamış olması şartıyla alınır.
 
 **Maddenin ana başlıkları:** Üyeler · İşleyiş · Dünya barışına katkısı ve karşıt görüşler · Dipnot
 
@@ -164,4 +180,5 @@ En ünlü istihbarat teşkilatları CIA, KGB, Mossad ve MI6'dır.
 - [Lisansüstü ve Akademik Kariyer — Ulusal Güvenlik Araştırmaları: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Ulusal Güvenlik Araştırmaları: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

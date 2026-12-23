@@ -2,7 +2,7 @@
 
 # 🧩 Arkeoloji — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,18 @@ Arkeoloji, geçmişteki insan topluluklarının maddi kültür kalıntılarını
 
 Arkeoloji kelimesi Yunanca ἀρχé (arkhe: eski, eskiden kalma) veya ἀρχαῖος (arkhaios: eski) ve λόγος (logos: bilim, bilgi, öğreti) kelimelerinden türemiş olup "eskilerin bilimi" veya "eskinin bilgisi" anlamına gelir. Türkçede 1930'lardan itibaren yaygın olarak kullanılmaktadır.
 
+### 🔎 Yöntem ve kapsam
+
+Arkeoloji, yalnızca kazı yapmaktan ibaret olmayıp yüzey araştırması, jeofizik prospeksiyon, stratigrafi, tipoloji, mutlak ve göreli tarihleme gibi çok çeşitli yöntem ve teknikleri içerir. Türkçeye yanlış bir şekilde kazıbilim olarak çevrilmiş olsa da kazı, arkeolojik araştırma yöntemlerinden sadece bir tanesidir. Arkeoloji asıl olarak insanlığın kültürel geçmişini, kültürlerin değişimini ve birbirleriyle ilişkilerini inceler.
+
+Disiplin, yazılı tarihten önce ve sonra yaşamış insanlara ilişkin bilgi edinme olanağı sağlaması açısından özellikle önemlidir. Bu bilim dalının uzmanları olan arkeologlar araç, eşya, sikke ve yapı kalıntılarını inceleyerek, eski insanların nasıl yaşadıklarını anlayabilirler.
+
+### 🔎 Yerleşim türleri
+
+Arkeologlar çalışmalarını çoğunlukla eskiden insanların yaşadığı varsayılan yerleşimleri gün yüzüne çıkararak yürütürler. Yıkılan bir kentin üstüne yenisi yapıldığından eski kentler genellikle toprağın altında kalır ve üst üste kurulan yerleşmelerin mimari (özellikle kerpiç) yıkıntıları zamanla bir tepe oluşturur. Bu tür tepeler Türkiye'de höyük, Yunanistan'da "Magula", Yakın Doğu'da "Tell", İran'da "Teppe" olarak adlandırılır.
+
+Türkiye'deki Alacahöyük, Yalıhüyük ve Çatalhöyük gibi eski yerleşmeler höyük türünü oluşturmaktadır. Ancak her arkeolojik buluntu yeri bir höyük değildir. İnler, düz yerleşme yerleri, antik kentler de arkeolojinin araştırma alanları arasında yer almaktadır.
+
 **Maddenin ana başlıkları:** Yöntem ve kapsam · Yerleşim türleri · Alt dallar · Arkeolojinin gelişimi · Tarihler ve çağlar · Arkeolojinin amacı · Günümüzde arkeoloji
 
 **Komşu kavramlar:**
@@ -63,6 +75,16 @@ Arkeoloji kelimesi Yunanca ἀρχé (arkhe: eski, eskiden kalma) veya ἀρχα
 Göbeklitepe veya Göbekli Tepe, Türkiye'nin Güneydoğu Anadolu Bölgesi'ndeki Şanlıurfa ilinin 18 km kuzeydoğusunda, Haliliye ilçesine bağlı Örencik köyü yakınlarında yer alan Neolitik bir arkeolojik sit alanıdır. MÖ 9600-9500 civarına tarihlenen Göbeklitepe, dünyanın şu ana kadar bilinen en eski tarihî yapısıdır. Bazı popüler kaynaklarda "tarihin sıfır noktası" nitelendirmesiyle de anılmaktadır. Yapıt, dünyanın bilinen en eski megalitleri olan taş sütunlarla, bir dizi büyük dairesel yapıdan oluşmaktadır. Çanak Çömleksiz Neolitik Çağ'a ait olduğu düşünülen bu yapıda T biçimindeki 10-12 dikilitaş yuvarlak planda dizilmiş, araları ise taş duvarlarla örülmüştür. Yapının merkezinde daha yüksek boyda olan iki dikilitaş, karşılıklı olarak yerleştirilmiştir. Bu dikilitaşların çoğu üzerinde insan, eller ve kollar, çeşitli hayvan ve soyut semboller, kabartılarak veya oyularak betimlenmiştir. Bölgede yapılan kazılarda çıkartılan bazı heykel ve taşlar, günümüzde Şanlıurfa Arkeoloji Müzesi'nde sergilenmektedir.
 
 Söz konusu motifler, yer yer bir süsleme olmayacak kadar yoğun olarak kullanılmıştır. Bu kompozisyonun bir öykü, bir anlatım veya bir mesaj ifade ettiği düşünülmektedir. Hayvan motiflerinde boğa, yaban domuzu, tilki, yılan, yaban ördeği ve akbaba en sık görülen motiflerdir. Bir yerleşim yeri değil, kült merkezi olarak tanımlanmaktadır. Buradaki kült yapıların tarım ve hayvancılığa yakın olan son avcı grupları tarafından inşa edilmiş olduğu anlaşılmaktadır. Bu durumda bölgenin en erken kullanımının Çanak Çömleksiz Neolitik Çağ'a, yani günümüzden en az 11.600 yıl öncesine dayandığı ileri sürülmektedir.
+
+### 🔎 Konum ve çevre
+
+Tepede ziyaret edilen bir yatır bulunması dolayısıyla yerel olarak "Göbekli Tepe Ziyareti" olarak bilinen yükselti, yaklaşık 1 km uzunluğundaki bir kireç taşı plato üzerinde, 300x300 metrelik bir alanı kaplayan 15 metre yükseklikte bir tepedir. Platoda kült yapıların yanı sıra, taş ocakları ve işlikleri de bulunmaktadır.
+
+Buluntuların ortaya çıkarıldığı alan; batısında sarp kenarlı bir sel yatağı bulunan, kuzeybatı-güneydoğu yönünde uzanan, aralarında hafif çökmeler bulunan, çapı 150 metre kadar olan kırmızı toprak yükselti grubudur. En yüksek iki tepecikteki mezarlar ortaya çıkarılmıştır.Tepe üzerinden kuzey ve doğuya bakıldığında Toros Dağları ve Karaca Dağ etekleri, batıya bakıldığında Şanlıurfa platosu ile Fırat ovasını ayıran dağ silsilesi, güneye bakıldığında ise Suriye sınırına kadar Harran Ovası görülmektedir.
+
+### 🔎 Keşfediliş, araştırma ve kazılar
+
+Göbeklitepe, 1963 yılında İstanbul Üniversitesi ve Chicago Üniversitesi'nin yürüttüğü “Güneydoğu Anadolu Tarihöncesi Araştırmaları Projesi” (Prehistoric Research in Southeastern Anatolia) yüzey araştırmalarında tespit edilmiştir. Olağan ve doğal görünmeyen birkaç tepe, insan eliyle yapıldığı kesin olan binlerce kırık çakmak taşı döküntüyle kaplıydı. Yapılan yüzey araştırmaları sırasında höyüğün yüzeyinden toplanan buluntulara dayanılarak buranın Biris Mezarlığı (Epipaleolitik) ve Söğüt Tarlası 1 (Paleolitik ve Epipaleolitik), Söğüt Tarlası 2 (Çanak Çömleksiz Neolitik) gibi bölgenin önemli yerleşimlerinden biri olabileceği sonucuna varılmış ancak başka bir çalışma yapılmamıştır. Bölgeden ilk kez, 1980 yılında yayımlanan Peter Benedict'in "Survey Work in Southeastern Anatolia" adlı makalesinde söz edilmiştir. Ancak yine de üzerinde durulmamıştır.
 
 **Maddenin ana başlıkları:** Konum ve çevre · Keşfediliş, araştırma ve kazılar · Tabakalanma · Buluntular · Değerlendirmeler ve yorumlar · Düzenleme ve koruma · Taş tepeler
 
@@ -90,6 +112,20 @@ Kazıdan önce, arkeolojik kalıntıların varlığı veya yokluğu, yeraltı ra
 
 Kazı sırasında arkeologlar genellikle sit alanının evrelerini birer katman halinde çıkarmak için stratigrafik kazı kullanırlar. Bu, malzeme kalıntılarının zaman çizelgesinin birbirleriyle tutarlı olmasını sağlar.
 
+### 🔎 Tarihçe
+
+Arkeolojik kazıların ilk örneği MÖ 6. yüzyılda Babil Kralı Nabonidus'un binlerce yıllık bir tapınak tabanını kazmasıyla gerçekleşti. Erken Roma dönemlerinde, Julius Caesar'ın adamları bronz eserleri yağmaladı ve Orta Çağ döneminde Avrupalılar kısmen erozyondan çıkan kapları ve tarım arazilerinde ortaya çıkan silahları kazmaya başlamışlardı. Antikacılar, Kuzey Amerika ve Kuzey-Batı Avrupa'da mezar höyükleri kazdılar, bu bazen eserleri ve bağlamlarını yok etmeyi, geçmişten gelen konularla ilgili bilgileri kaybetmeyi içeriyordu. Titiz ve metodik arkeolojik kazı, on dokuzuncu yüzyılın başlarından ortalarına kadar antikacı höyük kazılarının yerini aldı ve bugün hala mükemmelleştiriliyor.
+
+Zaman içinde meydana gelen en dramatik değişiklik, eserlerin ve özelliklerin korunmasını sağlamak için alınan kayıt ve özen miktarıdır.
+
+### 🔎 Motivasyon
+
+Modern arkeolojik kazıların iki temel türü vardır:
+
+Araştırma kazısı - zaman ve kaynaklar mevcut olduğunda, sitenin tamamen ve rahat bir hızda kazılmasına olanak sağlayan bir kazı türüdür. Bu tür kazılar artık neredeyse sadece yeterli gönüllü iş gücü ve fon sağlayabilen akademisyenler veya özel toplulukların tekelindedir. Kazının boyutu da ilerledikçe yönetici tarafından belirlenebilir.
+
+Geliştirme odaklı kazı – alan yapı geliştirme tehdidi altında olduğunda profesyonel arkeologlar tarafından gerçekleştirilir. Bu genellikle geliştirici tarafından finanse edilir, yani zaman baskısı vardır ve yalnızca yapıdan etkilenecek alanlara odaklanır. Dahil olan işgücü genellikle daha yeteneklidir, ancak geliştirme öncesi kazılar da araştırılan alanların kapsamlı bir kaydını sağlar.
+
 **Maddenin ana başlıkları:** Tarihçe · Motivasyon · Türler · Kavramlar · Yöntemler · Araçlar ve teknikler · Kaydetme · Buluntuları işleme
 
 **Komşu kavramlar:**
@@ -113,6 +149,18 @@ Troya veya Truva (Yunanca: Τροία Troia veya Ίλιον İlion, Latince: Tro
 Çanakkale Boğazı'nın güneybatı ağzının hemen güneyinde ve Kaz Dağı'nın kuzeybatısında bulunan bir şehirdir. Homeros tarafından yazıldığı sanılan iki manzum destandan biri olan İlyada'da bahsi geçen Troya Savaşı'nın gerçekleştiği antik kenttir.
 
 1870'lerde Alman amatör arkeolog Heinrich Schliemann tarafından Tevfikiye köyü civarında keşfedilen antik kentte çıkan eserlerin çoğu yurt dışına kaçırılmıştır. Eserler günümüzde Türkiye, Almanya ve Rusya'da çeşitli müzelerde sergilenmektedir. Antik kent; 1998 yılından beri Dünya Mirası listesinde, 1996 yılından beri de Millî Park statüsündedir.
+
+### 🔎 Etimoloji
+
+Fransızcanın etkisiyle antik kentin bu dildeki "Troie" kelimesinin okunuşundan Türkçeye Truva olarak geçmiştir. Kentin adı Yunanca belgelerde Τροία (Troia) olarak geçer. Bazı uzmanlar, kentin Türkçe "Troya" olarak anılmasının daha doğru olduğunu savunmaktadır. Bununla birlikte Türkçe belgelerde Truva adı Truva Savaşı, Truva Atı örneklerinde görüldüğü gibi yaygın olarak kullanılmaktadır.
+
+### 🔎 Troya kent mevkii
+
+Antik kent, Çanakkale merkez ilçesine bağlı Tevfikiye köyünün batısında, "Hisarlık Tepesi'nde" bulunur (39°58′K, 26°13′D). Tepe, 200x150m boyutlarında, 31.2m rakımlı ve aynı zamanda geniş bir kalker tabakasının parçasıdır.
+
+Hisarlık Tepesi'nde bir antik kentin olduğu uzun süre bilinmese de tepenin isminden de anlaşılacağı gibi bölgede arkeolojik kalıntıların yüzeye yakın olduğu ve bu yüzden yerel sakinlerince tepeye "Hisarlık" adı verildiği görüşü savunulabilir. Ayrıca Troya kentinin kurulduğu zamanlarda Hisarlık Tepesi, Karamenderes ve Dümrek Çaylarının döküldüğü ve Çanakkale Boğazı'na açılan bir koyun kenarında, bugüne göre denize çok daha yakın bir yerde bulunduğu düşünülür.
+
+Kentin bulunduğu ve adını verdiği, bugün yaklaşık olarak Çanakkale ilini Asya kıtasında temsil eden tarihsel bölge Troas (ya da Troad) olarak adlandırılır.
 
 **Maddenin ana başlıkları:** Etimoloji · Troya kent mevkii · Tarihçe · Troya katmanları · Kazılar · Mitolojide Troya · Troya ve Türkler · Popüler kültürde
 
@@ -154,4 +202,5 @@ Troya veya Truva (Yunanca: Τροία Troia veya Ίλιον İlion, Latince: Tro
 - [Lisansüstü ve Akademik Kariyer — Arkeoloji: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Arkeoloji: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

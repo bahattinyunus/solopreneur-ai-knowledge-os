@@ -2,7 +2,7 @@
 
 # 🧩 Kontrol ve Otomasyon Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -56,6 +56,16 @@ PLC (Programlanabilir Mantıksal Denetleyici, İngilizce: programmable logic con
 
 Genel kullanımlı bilgisayarların aksine PLC birçok girişi ve çıkışı olacak şekilde düzenlenir ve elektriksel gürültülere, sıcaklık farklarına, mekanik darbe ve titreşimlere karşı daha dayanıklı tasarlanırlar. PLC'lere denetleyeceği sistemin işleyişine uygun programlar yüklenir. PLC programları, giriş bilgilerini milisaniyeler mertebesinde hızla tarayarak buna uygun çıkış bilgilerini gerçek zamanlıya yakın, cevap verecek şekilde çalışırlar.
 
+### 🔎 Giriş
+
+İçinde bir mikroişlemcisi olup karmaşık sistemlerin programlanmasında kullanılabilir. PC'lerden en temel farkı sinyal girişlerinin ve çıkışlarının (İng: Input/Output) çalışma ve işlenme şeklinde ortaya çıkmaktadır. PLC'ler ilk olarak karmaşık röle sistemlerinin yükünü hafifletmek için çıkarılmış basit mantıksal (lojik) işlemleri yapan cihazlardı. Daha az yer kaplar ve ekonomiktir
+
+### 🔎 Özellikleri
+
+Günümüzde diğer programlanabilir bilgisayarlarla arasındaki farklılıklar giderek azalmaktadır. PLC bir bakıma monitörü ve klavyesi bulunmayan bir bilgisayar gibidir. Bir diğer fark ise işletilecek verilerin gerçek ortamdan gelmesi ve sonuçların yine gerçek ortama analog veya sayısal (dijital) olarak gönderilmesidir.
+
+Mikroişlemcilerin maliyeti daha düşük olmasına rağmen, PLC'lerin tercih edilmelerinin sebebi; elektronik tasarım için harcanacak zamanı en aza indirmesidir. Aynı zamanda endüstriyel ortamların sahip olduğu zor koşullardan (manyetik alan, büyük sıcaklık farkları, toz vb.) etkilenmeden çalışabilen hazır çözümler olmalarıdır.
+
 **Maddenin ana başlıkları:** Giriş · Özellikleri · Programlama Yazılımı · Gelecek
 
 **Komşu kavramlar:**
@@ -84,6 +94,18 @@ Kartezyen robotlar, doğrusal, gantry robotlar ve x-y-z robotlar olarak da adlan
 
 Kartezyen robotun efektör organını her yöne hareket ettirebilmesi ve yönlendirebilmesi için 6 eksene (veya serbestlik derecesine) ihtiyacı vardır. 2 boyutlu ortamda, ikisi yer değiştirme ve birisi de yöneltme için olmak üzere üç eksen yeterlidir.
 
+### 🔎 Türler ve özellikler
+
+Eklemli robotlar en yaygın endüstriyel robotlardır. Birkaç serbestlik dereceli eklemleri, eklemli kollara büyük bir hareket aralığı sağlar.
+
+Otonom robot, insan kumandasına başvurmadan hareket eden robottur. İlk otonom robot ortamları, 1940'ların sonlarında W. Grey Walter tarafından yapılan Elmer ve Elsie olarak bilinir. Tarihte biyolojik beyinlerin yaptığı gibi "düşünmek" üzere programlanmış ve özgür iradeli olmaları amaçlanan ilk robotlardı. Elmer ve Elsie, şekilleri ve hareket etme biçimleri nedeniyle sıklıkla kaplumbağa olarak etiketlendi. Işık uyarısına tepki hareketi olan fototaksi yetenekleri vardı.
+
+Kartezyen robotlar, doğrusal, gantry robotlar ve x-y-z robotlar olarak da adlandırılır. Takım hareketi için üç prizmatik eklemi ve boşlukta yöneltilmesi için üç döner eklemi vardır.
+
+### 🔎 Daha az hareket yetenekli paralel manipülatörler ve eş zamanlı hareket
+
+Tam paralel bir manipülatör, tam 3T3R hareketliliği için 3 öteleme 3T ve 3 dönme 3R koordinatı tarafından belirlenen 6 serbestlik derecesine (DoF) kadar bir nesneyi hareket ettirebilir. Ancak, bir manipülasyon görevi 6 DoF'den az gerektirdiğinde, 6 DoF'den az olan daha az hareketlilik dereceli manipülatörlerin kullanımı daha basit mimari, daha kolay kontrol, daha hızlı hareket ve daha az maliyet açısından avantajlar sağlayabilir. Örneğin, 3 DoF Delta robotunun daha az 3T hareketliliği vardır ve hızlı alma ve yerleştirme öteleme konumlandırma uygulamaları için çok başarılı olduğu kanıtlanmıştır. Daha az hareketlilik dereceli manipülatörlerin çalışma alanı 'hareket' ve 'kısıtlama' alt uzaylarına ayrıştırılabilir. Örneğin, 3 konum koordinatı 3 DoF Delta robotunun hareket alt uzayını oluşturur ve 3 yönelim koordinatı kısıtlama alt uzayındadır.
+
 **Maddenin ana başlıkları:** Türler ve özellikler · Daha az hareket yetenekli paralel manipülatörler ve eş zamanlı hareket
 
 **Komşu kavramlar:**
@@ -107,6 +129,12 @@ PID (İngilizce: Proportional Integral Derivative) oransal-integral-türevsel de
 Geçmişte istatistik değerleri olmayan bir sürecin ve bilginin olmadığı durumlarda, PID denetleyici algoritması tarihsel olarak en iyi denetleyici olarak kabul edilmiştir. PID kontrol algoritması üç parametre ile, özel proseslerin gereksinimleri için kontrol eylemi sağlayabilir. Denetleyicinin tepkisi hatanın denetlenerek yanıtlanması olarak tarif edilebilir.
 
 Bazı uygulamalarda, uygun bir sistem kontrolü sağlamak için sadece bir veya iki işlem kullanmak gerekebilir. Bu, diğer parametrelere sıfır değeri vererek elde edilebilir. Bu durumda PID, ilgili denetim eylemlerinin yokluğuna göre PI, PD, P veya I olarak tanımlanir. Türevsel eylem, ölçüm gürültüsüne maruz kaldığından PI kontrolörleri daha yaygındır. Bir Integral öğesinin olmaması kontrol hareketi nedeniyle sistemin istenilen değere ulaşmasını engelleyebilir.
+
+### 🔎 Temel işlevi
+
+PID algoritması hata değerini azaltmak için üç ayrı sabit parametreyi kontrol eder, bu sebeple bazen üç aşamalı kontrol olarak adlandırılır: oransal, P ile gösterilir; integral, I ile gösterilir; türevsel, D ile gösterilir. Sezgisel olarak, bu değerler mevcut değişim göz önüne alınarak şu şekilde yorumlanabilir; P mevcut hataya bağlıdır, I geçmiş hataların toplamı ve D gelecekteki hataların bir tahminidir. Sistem, bu üç eylemin ağırlıklı toplamı yoluyla kontrol edilerek istenen duruma getirilir. Örnek olarak, bir kontrol vanasının pozisyonu ya da bir ısıtma elemanının çıkış gücü kontrol edilerek istenilen akış veya sıcaklık seviyesi en düşük hata ile elde edilmeye çalışılır.
+
+Yandaki blok şeması bu parametrelerin nasıl hesaplandığını ve uygulandığını göstermektedir. Şemada görüldüğü gibi PID denetleyici sürekli olarak bir e(t) hata değerini hesaplamaktadır.
 
 **Maddenin ana başlıkları:** Temel işlevi
 
@@ -145,4 +173,5 @@ Bazı uygulamalarda, uygun bir sistem kontrolü sağlamak için sadece bir veya 
 - [Lisansüstü ve Akademik Kariyer — Kontrol ve Otomasyon Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Kontrol ve Otomasyon Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

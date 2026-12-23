@@ -2,7 +2,7 @@
 
 # 🧩 Sosyal Hizmet — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -86,6 +86,26 @@ Topluluk, 19. yüzyıl sonuna kadar siyasi bir kavram olarak ele alınmış; 20.
 
 Tönnies, modern öncesi ve sonrasındaki toplumsal yapı arasındaki farkı anlatmak için Gemeinschaft (cemaat/toplum) ve Gesellschaft (cemiyet/topluluk) şeklinde iki ayrı kavram kullanmıştır. Gemeinschaft, akrabalık, dostluk, tarihsel ve geleneksel bağlarla birbirine bağlı, aidiyet duygusuna sahip olan genellikle kırsal kesimlerde görülen topluluğu ifade ederken Gesellschaft ise Sanayi Devrimi'yle birlikte köyden kente doğru gerçekleşen göçler sonucunda refahı en üst seviyeye çıkarma amacıyla sıkı işbirliği içinde çalışan, birbirine yabancı ve mesafeli bireylerin oluşturduğu kent toplumlarını ifade eder.
 
+### 🔎 Farklı disiplinlerde topluluk tanımları
+
+Ekoloji biliminin bakış açısıyla topluluk, belli bir alanda yaşayan farklı canlı türlerin tüm popülasyonlarını ifade eder.
+
+Topluluk, 19. yüzyıl sonuna kadar siyasi bir kavram olarak ele alınmış; 20. yüzyılda antropoloji ve sosyoloji bilimlerinin gelişmesi ile "topluluk" kavramı "toplum"dan oldukça farklı bir kavram olarak kabul edilmeye başlanmıştır. Bu ayrımın yerleşmesi sosyolojinin kurucuları olarak gösterilen Emile Durkheim ve Ferdinand Tönnies'e kadar gider.
+
+Tönnies, modern öncesi ve sonrasındaki toplumsal yapı arasındaki farkı anlatmak için Gemeinschaft (cemaat/toplum) ve Gesellschaft (cemiyet/topluluk) şeklinde iki ayrı kavram kullanmıştır.
+
+### 🔎 Topluluk modelleri
+
+Kuruluş amaçları, işleyiş şekilleri, teşkilatlanmaları, boyutları gibi açılardan birbirinden farklı pek çok topluluk modeli vardır. Bunlardan bazıları şunlardır:
+
+Mahalle topluluğu, aynı mahallede yaşayan kimselerin mahalleye ilişkin genel sorunları tartışmak, çözüm üretmek için oluşturdukları topluluklardır.
+
+Hemşehri grupları; aynı köy, kasaba ya da beldede doğmuş ve büyümüş kişilerin veya oraya aynı yerden göç etmiş kişilerin bir araya gelmesi ile oluşturulan gruplardır.
+
+Çevrimiçi öğrenme topluluğu, üyelerinin anlık mesajlaşma araçları, mesaj panoları, bloglar gibi dijital araçlar kullanarak bir konuda bilgi ve beceri edinmede birbirlerine yardımcı oldukları topluluklardır.
+
+Armağan çemberi, katılımcıların karşılığında bir şey beklemeden verebilecekleri şeyleri ve ihtiyaç duydukları şeyleri paylaştıkları; armağanların ve ihtiyaçların eşleştirildiği yardımlaşma/hayırseverlik topluluklardır.
+
 **Maddenin ana başlıkları:** Farklı disiplinlerde topluluk tanımları · Topluluk modelleri · Topluluk oluşturma · Topluluk geliştirme · Topluluk üyeleri
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Topluluk) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bigdayout_crowd2.jpg)*
@@ -113,4 +133,5 @@ Tönnies, modern öncesi ve sonrasındaki toplumsal yapı arasındaki farkı anl
 - [Lisansüstü ve Akademik Kariyer — Sosyal Hizmet: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Sosyal Hizmet: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

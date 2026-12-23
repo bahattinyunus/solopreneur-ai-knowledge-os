@@ -2,7 +2,7 @@
 
 # 🧩 Organik Tarım — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -37,6 +37,14 @@ flowchart LR
 
 Organik tarım, bitki nöbetleşmesi, yeşil gübre, kompost, "biyolojik zararlı kontrolü"nü içeren ve toprak üretkenliğini sağlamada mekanik işlemeye dayanan; sentetik gübre, pestisit, hormon, hayvan yem katkıları ve genetiği değiştirilmiş organizmaların kullanımını reddeden veya sınırlayan tarım yöntemidir. Organik tarımda toprak ve su gibi doğal çevrenin tarım eliyle kirletilmesini engellemek, temiz malzeme ve teknikler kullanılarak üretilen tarım ürünleri ile insan, hayvan ve çevrenin sağlığı üzerinde olumlu katkı sağlamak amaçlanır. Yapay tohumlar ve kimyasal ilaçlama yöntemleri kullanılmadan insana ve çevreye en faydalı şekilde besin üretmeyi hedefler.
 
+### 🔎 Yaygınlık
+
+1990'dan beri organik ürün pazarı hızlı bir artış göstermiş ve 2007 yılında 46 milyar dolara ulaşmıştır. Bu talep artışı, organik üretim yapılan tarım alanlarının artışına yol açmıştır. Yaklaşık 32.2 milyon hektarda organik üretim yapılmaktadır ve toplam tarım alanlarının %0.8'ini temsil etmektedir. Ayrıca, 2007 yılında doğadan toplanan organik ürünler 30 milyon hektardan hasat edilmektedir.
+
+### 🔎 Kurallar ve amaç
+
+Bu yöntemde çevreye veya insan sağlığına olumsuz etkiler yapan kimyasal gübre, ilaçlama, hormon uygulamaları gibi verim artırıcı yöntemler kullanılmaz. Organik tarım doğal üretim yöntemlerinin günümüz agronomik bilgiler ışığında yapılmasıdır. Organik tarımda izin verilen kimyasal elementlerin toprağa ilave edilmesi, elementer kükürt gibi ekolojik sisteme ve insan sağlığına zararlı kabul edilmeyen ilaç uygulamaları yapılması mümkündür. Ekolojik (organik) üretim yapan bir çiftçi, uluslararası bir denetleme şirketi tarafından verilen sertifikayı almak zorundadır. Bu sertifikayı alabilmesi için ürünlerini gerekli koşullarda üretmelidir. Gerekli koşullar sağlandığında bu denetçi firmalar ürünü denetleyerek sertifika verirler. "Ekolojik tarım" ismi üzerinde önemli anlaşmazlıklar vardır.
+
 **Maddenin ana başlıkları:** Yaygınlık · Kurallar ve amaç · Organik sebze yetiştiriciliği · Organik hobi bahçeleri · Dış okuma
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Organik_tar%C4%B1m) · CC BY-SA 4.0 — Görsel: Hajhouse · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Organic-vegetable-cultivation.jpeg)*
@@ -61,6 +69,28 @@ Proje çalışmaları başladığında, Kaliforniya Üniversitesi, bu evsel atı
 
 Bunun üzerine Eyalet, Evsel Atıkları tüketicinin evlerinde kompost'a nasıl çevrilebileceği üzerine bir proje sipariş etti.
 
+### 🔎 Yapımı
+
+Evsel Organik Mutfak Atıklarının ayrıştırılarak, kimi uygulamalarda solucanlar yardımıyla geri dönüşüm yapılarak yüksek kaliteli organik gübre elde etmek için tasarlanan bir araçtır.
+
+ABD Kaliforniya eyaletinde, evsel atıkları değerlendirme için geliştirilen bir proje sonucu dünya ilk kez KompostBox ile tanıştı.
+
+Eyaletin amacı, kâğıt, plastik, cam vb. evsel atıkları değerlendiren “Evsel atıkları değerlendirme” projelerine bir yenisini eklemek ve evlerden çöpe atılan ve koku, sinek yaratan sebze, meyve benzeri organik atıkları ayrıştırarak geri dönüşüme dahil edip, tekrar doğaya kazandırmaktı. Çünkü evlerden atılan sebze ve meyve atıkları, aslında kompostlaştırıldığında (yığın haline getirip, bekletildiğinde) verimli bir gübre haline gelmekteydi.
+
+### 🔎 Tarımda kırmızı Kaliforniya solucanının faydaları
+
+Kırmızı Kaliforniya solucanı 40 yıla yakındır başta ABD olmak üzere birçok Avrupa ülkesinde tarım sektöründe kullanılıyor. Kırmızı Kaliforniya solucanı adıyla bilinen Lumbricus rubellis ve Eisenia foetida solucan gübreleri, toprağın dengesini düzenlemesi ve bitkileri beslemesi amacıyla üretilip kullanılır.
+
+Solucan gübresi yüksek oranda (rhizobium) ve asimbiyotik (serbest ve azot fiske eden bakteriler ve mikoriza mantarları) bakteriler içerir. Bu sayede toprağa canlılık kazandırmaktadır.
+
+Toprakta bulunan zararlı bakterileri pasife ederek bakterilerin zararlı etkilerini ortadan kaldırır.
+
+Don, aşırı sıcaklık gibi bitkilere zarar veren hava şartlarına karşı bitkileri koruma altına alır.
+
+Topraktaki asit seviyesini dengeler ve tarıma daha elverişli hale getirir.
+
+0 ekolojik ve organik olması tercih edilmesinin başlıca sebeplerinden biridir.
+
 **Maddenin ana başlıkları:** Yapımı · Tarımda kırmızı Kaliforniya solucanının faydaları
 
 **Komşu kavramlar:**
@@ -78,6 +108,18 @@ Bunun üzerine Eyalet, Evsel Atıkları tüketicinin evlerinde kompost'a nasıl 
 > Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
 
 In agriculture, cover crops are plants that are planted to cover the soil rather than for the purpose of being harvested. Cover crops manage soil erosion, soil fertility, soil quality, water, weeds, pests, diseases, biodiversity and wildlife in an agroecosystem—an ecological system managed and shaped by humans. Cover crops can increase microbial activity in the soil, which has a positive effect on nitrogen availability, nitrogen uptake in target crops, and crop yields. Cover crops reduce water pollution risks and remove CO2 from the atmosphere. Cover crops may be an off-season crop planted after harvesting the cash crop. Cover crops are nurse crops in that they increase the survival of the main crop being harvested, and are often grown over the winter.
+
+### 🔎 Soil erosion
+
+Although cover crops can perform multiple functions in an agroecosystem simultaneously, they are often grown for the sole purpose of preventing soil erosion. Soil erosion is a process that can irreparably reduce the productive capacity of an agroecosystem. Cover crops reduce soil loss by improving soil structure and increasing infiltration, protecting the soil surface, scattering raindrop energy, and reducing the velocity of the movement of water over the soil surface. Dense cover crop stands physically slow down the velocity of rainfall before it contacts the soil surface, preventing soil splashing and erosive surface runoff. Additionally, vast cover crop root networks help anchor the soil in place and increase soil porosity, producing suitable habitat networks for soil macrofauna. It keeps the enrichment of the soil good for the next few years.
+
+### 🔎 Soil fertility management
+
+One of the primary uses of cover crops is to increase soil fertility. These types of cover crops are referred to as "green manure". They are used to manage a range of soil macronutrients and micronutrients. Of the various nutrients, the impact that cover crops have on nitrogen management has received the most attention from researchers and farmers because nitrogen is often the most limiting nutrient in crop production.
+
+Often, green manure crops are grown for a specific period, and then plowed under before reaching full maturity to improve soil fertility and quality. The stalks left block the soil from being eroded.
+
+Green manure crops are commonly leguminous, meaning they are part of the pea family, Fabaceae. This family is unique in that all of the species in it set pods, such as bean, lentil, lupins and alfalfa.
 
 **Maddenin ana başlıkları:** Soil erosion · Soil fertility management · Soil quality management · Water management · Weed management · Disease management · Pest management · Biodiversity and wildlife
 
@@ -135,4 +177,5 @@ In agriculture, cover crops are plants that are planted to cover the soil rather
 - [Lisansüstü ve Akademik Kariyer — Organik Tarım: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Organik Tarım: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

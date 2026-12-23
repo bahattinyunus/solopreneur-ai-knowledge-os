@@ -2,7 +2,7 @@
 
 # 🧩 İklim Teknolojileri ve Karbon Yakalama — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -40,6 +40,24 @@ flowchart LR
 
 CO2 emisyonunun temel kaynakları arasında fosil yakıt kullanılan termik santraller, demir-çelik, şeker ve çimento fabrikaları ve rafineriler gibi endüstriyel tesisler yer almaktadır. Atmosferdeki CO2 miktarını azaltmak için; enerji tasarrufu ve enerji verimliliğinin sağlanması, yenilenebilir enerji kaynaklarının kullanımının teşvik edilmesi, alternatif enerji teknolojilerinin ve enerji üretiminde sıfır CO2 emisyonu için metotların geliştirilmesi ve CO2'nin yeraltında jeolojik depolanması gibi seçenekler bir arada uygulanmalıdır. Dünyadaki doğal CO2 rezervuarlarının varlığı, yeraltında CO2'nin güvenli bir şekilde uzun süre depolanabileceğinin kanıtıdır.
 
+### 🔎 Türkiye’ de CO2 için jeolojik depolama sahaları var mıdır?
+
+Petrol üretimini arttırıcı bir metot olarak, Türkiye'deki en büyük doğal CO2 sahası olan Dodan Sahası'ndan 1985 yılından beri CO2 boru hattı ile taşınmakta ve Batı Raman Sahası'na CO2 enjeksiyonu sürdürülmektedir. Türkiye'de CO2 depolanması için uygun jeolojik ortamların belirlenmesi ve 500 MW üzerinde kurulu gücü olan termik santral, çimento, demir çelik ve şeker fabrikalarından ve rafinerilerden açığa çıkan CO2 emisyonlarının hesaplanması, seçilecek jeolojik yapılardaki depolama kapasitesinin belirlenmesi ve seçilen bir sahada CO2'nin yeraltına depolanmasının detaylarının jeolojik ve sayısal model ile incelenerek ekonomik analizinin yapılması amacıyla bir proje yürtülmüştür. Bu çalışmada, doğal CO2 sahası olan Dodan sahası ile petrol üretim sahaları öncelikle düşünülmesi gereken yerler olarak görülmüştür.
+
+### 🔎 CO2’nin jeolojik depolanması
+
+CO2'nin jeolojik depolanması karbon yakalama ve depolama teknolojisinin temel aşamalarından biridir.
+
+Büyük ölçekli CO2 depolama için en uygun olarak değerlendirilen iki temel seçenek;
+
+1. Petrol ve gaz üretimlerinden dolayı rezervuar özellikleri iyi tanımlanmış ve ekonomik ömrünü tamamlanmış doğal gaz ve petrol sahaları,
+
+2. İçme suyu olarak uygun olmayan ve deniz suyundan bile daha fazla tuzlu su içeren derin akiferlerdir.
+
+Kömür ve bazalt yatakları gibi halen araştırılmakta olan diğer seçenekler gelecekte daha fazla depolama olanağı sağlayabilecektir.
+
+CO2, enjeksiyon kuyuları aracılığı ile gözenekleri ve/veya çatlakları bulunan derin formasyonlara basılır. CO2, önceden gözeneklerde bulunan akışkanın (doğal gaz, su veya petrol) yerini almış veya bu akışkanı sıkıştırmış olur. Yüksek gözeneklilik ve geçirgenliğe sahip kayaçlar uygun depolama formasyonlarıdır.
+
 **Maddenin ana başlıkları:** Türkiye’ de CO2 için jeolojik depolama sahaları var mıdır? · CO2’nin jeolojik depolanması · Depolama potansiyelinin örnekleri · Depolama kapasitesi
 
 **Komşu kavramlar:**
@@ -65,6 +83,14 @@ DAC has yet to be integrated into emissions trading because, at over US\$1000, t
 
 DAC was suggested in 1999 and is still in development. Several commercial plants are planned or in operation in Europe and the US.
 
+### 🔎 Methods of capture
+
+There are the three stages of CO2 capture in DAC: the contacting stage, the capture stage, and the separation stage. In the contacting stage, the DAC system transports atmospheric air containing CO2 to the equipment using large-scale fans. Subsequently, in the CO2 capture stage, CO2 rapidly and effectively binds with liquid solvents in chemical reactors or solid sorbents in filters, which must possess binding energies equivalent to that of CO2. Later in the CO2 separation stage, external energy sources facilitate the separation of CO2 from the solvents or sorbents, yielding pure CO2 and regenerated solvents or sorbents. Following the completion of these three stages, the separated pure CO2 is either utilized or stored, while the recovered solvents or sorbents are recycled for reuse in the CO2 capture process.
+
+### 🔎 Environmental impact
+
+DAC is a carbon negative technology, with its greenhouse gas emissions (GHG) estimated to range from 0.01 tCO2 emitted per tCO2 captured when renewable electricity is used to 0.65 tCO2 emitted per tCO2 captured when grid electricity and natural gas (NG) heating are used. The energy source emission factor of DAC is the primary driver of DAC's GHG emissions. The combination of renewable wind and grid electricity would also be carbon negative, providing high carbon removal benefits. The emissions factors for renewable wind and grid electricity are typically less than 0.1 tCO2 emitted per tCO2 captured if the wind plant supplies at least 50–80% of the plant capacity factor (capacity usage) when grid electricity emission factors do not exceed 0.3077 kgCO2/kWh.
+
 **Maddenin ana başlıkları:** Methods of capture · Environmental impact · Applications · Operational/developing DAC facilities · Cost · Development · Political discourse · Direct air capture shortcomings
 
 **Komşu kavramlar:**
@@ -89,6 +115,16 @@ The Keeling Curve is a graph of the annual variation and overall accumulation of
 
 Keeling's measurements showed the first significant evidence of rapidly increasing carbon dioxide (CO2) levels in the atmosphere. According to Naomi Oreskes, Professor of History of Science at Harvard University, the Keeling Curve is one of the most important scientific works of the 20th century. Many scientists credit the Keeling Curve with first bringing the world's attention to the current increase of CO2 in the atmosphere.
 
+### 🔎 Background
+
+Prior to the 1950s, measurements of atmospheric CO2 concentrations had been taken on an ad hoc basis at various locations. In 1938, engineer and amateur meteorologist Guy Stewart Callendar compared datasets of atmospheric CO2 from Kew in 1898–1901, which averaged 274 parts per million by volume (ppm), and from the eastern United States in 1936–1938, which averaged 310 ppm, and concluded that CO2 concentrations were rising due to anthropogenic emissions. However, Callendar's findings were not widely accepted by the scientific community due to the patchy nature of the measurements.
+
+Charles David Keeling, of the Scripps Institution of Oceanography at UC San Diego, was the first person to make frequent regular measurements of atmospheric CO2 concentrations in Antarctica, and on Mauna Loa, Hawaii from March 1958 onwards.
+
+### 🔎 Mauna Loa measurements
+
+In 1957–1958, the International Geophysical Year, Keeling obtained funding from the Weather Bureau to install infrared gas analyzers at remote locations, including the South Pole and on the volcano of Mauna Loa on the island of Hawaii. Mauna Loa was chosen as a long-term monitoring site due to its remote location far from continents and its lack of vegetation. Keeling and his collaborators measured the incoming ocean breeze above the thermal inversion layer to minimize local contamination from volcanic vents. The data was normalized to remove any influence from local contamination. Due to funding cuts in the mid-1960s, Keeling was forced to abandon continuous monitoring efforts at the South Pole, but he scraped together enough money to maintain operations at the Mauna Loa Observatory, which have continued to the present day.
+
 **Maddenin ana başlıkları:** Background · Mauna Loa measurements · Results and interpretation · Legacy · Keeling Plot
 
 **Komşu kavramlar:**
@@ -112,6 +148,16 @@ Keeling's measurements showed the first significant evidence of rapidly increasi
 IPCC'nin 2014 değerlendirme raporuna göre, "İklim Değişikliğini Hafifletme bir kamu yararıdır; İklim değişikliği müştereklerin trajedisi durumudur. Etkili bir iklim değişikliği hafifletme, eğer her bir ajan (birey, kurum veya ülke) kendi bencil çıkarına göre bağımsız hareket ederse elde edilemez (bakınız Uluslararası işbirliği ve Emisyon ticareti) ve bu, kolektif eyleme olan ihtiyacı ortaya koyar. Bazı adaptasyon eylemleri ise, en azından kısa vadede, eylemlerin faydaları onları üstlenen bireylere, bölgelere veya ülkelere daha fazla tahakkuk edebileceklerinden, özel bir fayda özelliklerine sahiptir."
 
 Etki azaltma örnekleri arasında enerji verimliliğini artırarak enerji talebini azaltma, düşük karbonlu enerji kaynaklarına geçerek fosil yakıtları geride bırakma ve karbondioksiti Dünya atmosferinden giderme sayılabilir. İklim değişikliğinin azaltılmasına bir diğer yaklaşım ise iklim mühendisliğidir. İklim değişikliğini azaltma önlemleri, ülkelerin ulusal çevre politika belgelerine yazılabilir. (örneğin Paris Anlaşması kapsamında ulusal olarak belirlenmiş katkılar (NDC)).
+
+### 🔎 Sera gazı konsantrasyonları ve stabilizasyonu
+
+İklim değişikliğini hafifletme ile ilgili sıkça tartışılan konulardan biri, atmosferdeki sera gazı konsantrasyonlarının dengelenmesidir. Birleşmiş Milletler İklim Değişikliği Çerçeve Sözleşmesi (UNFCCC), iklim sistemine “tehlikeli” antropojenik (yani, insan) müdahalenin önlenmesi hedefine sahiptir. Sözleşmenin 2. Maddesinde belirtildiği gibi, bu, atmosferdeki sera gazı (GHG) konsantrasyonlarının, ekosistemlerin iklim değişikliğine doğal olarak adapte olabileceği, gıda üretiminin tehdit altında olmayacağı ve ekonomik kalkınmanın sürdürülebilir bir şekilde ilerleyebileceği bir seviyede dengelenmesini gerektirir.
+
+Çok sayıda antropojenik sera gazı vardır. Bunlar arasında karbondioksit (kimyasal formül: CO2), metan (CH4), azot oksit (N2O) ve halokarbonlar olarak adlandırılan bir gaz grubu bulunur.
+
+### 🔎 Güç kaynaklarının enerji tüketimi
+
+Uzun süreli iklim değişikliği hafifletme oluşturmak için, geleneksel fosil yakıtların (petrol, kömür ve doğalgaz gibi) yüksek karbon emisyonlu yoğunluklu güç kaynaklarının, düşük karbonlu güç kaynaklarıyla değiştirilmesi gerekir. Fosil yakıtlar, insanlığa enerji talebimizin büyük çoğunluğunu ve artan bir oranda tedarik etmektedir. 2012 yılında IEA, kömürün önceki on yılın artan enerji kullanımının yarısını oluşturduğunu ve tüm yenilenebilir enerji kaynaklarından daha hızlı büyüdüğünü belirtti. Hem hidroelektrik hem de nükleer enerji, küresel toplam enerji tüketiminin üretilen düşük karbonlu güç fraksiyonunun çoğunluğunu sağlar.
 
 **Maddenin ana başlıkları:** Sera gazı konsantrasyonları ve stabilizasyonu · Güç kaynaklarının enerji tüketimi · Yöntemler ve araçlar · Sektör bazında · Maliyetler ve faydalar · Hükûmet ve hükûmetler arası eylem · Sivil toplum yaklaşımları
 
@@ -153,4 +199,5 @@ Etki azaltma örnekleri arasında enerji verimliliğini artırarak enerji talebi
 - [Lisansüstü ve Akademik Kariyer — İklim Teknolojileri ve Karbon Yakalama: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — İklim Teknolojileri ve Karbon Yakalama: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

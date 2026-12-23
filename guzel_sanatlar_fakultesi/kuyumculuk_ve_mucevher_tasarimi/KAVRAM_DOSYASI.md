@@ -2,7 +2,7 @@
 
 # 🧩 Kuyumculuk ve Mücevher Tasarımı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -87,6 +87,16 @@ Antik Yunanistan'da ise yüzük bir süs eşyası olmaktan çok sınıf farklar�
 
 Orta Çağ'a gelindiğindeyse yüzük işçiliği çok büyük değişmeler göstermiş, farklılığa ve kullanılan renklerin uyum içinde olmasına büyük önem verilmiştir. Yüzüklerin üzeri değerli taşlar ile işlenmiş, her taş değişik bir anlam ifâde etmiştir. Mühürlü yüzükler Orta Çağ'da da oldukça yaygınlık ve çeşitlilik kazanmıştır.
 
+### 🔎 Alyans
+
+Alyans Fransızca ''alliance'' kelimesinden türemiştir. Anlaşma ve ittifak anlamına gelir. Erken çağlarda evlilik yüzüğü sonsuzluğu ve kalıcılığı sembolize ediyordu. Çemberin sonsuzluğu simgelemesi evliliğin yüzükle sembolize edilmesine neden olmuştur. Hem eski Mısırlılar hem de Romalılar alyansı sol taraftaki parmağında takıyorlardı. Bunun nedeni, vena amoris sözü (Latince 'aşk damarı') olarak adlandırılan bir damarın doğrudan bu parmaktan kalbe yol açtığı fikriydi. Eski Roma'da sadece kadınlar evlilik veya nişan yüzüğü takıyordu. İkincisi, genellikle demirden yapılmıştır ve bağlanma işareti olarak kabul edilir, ancak her şeyden önce çeyiz için bir "makbuz" olarak kabul edilir. Bir yüzüğün sadece kadına verilmesi, kültüre ve topluma bağlı olarak geçen yüzyıla kadar sürdü.
+
+### 🔎 Mesleğin bir işareti olarak yüzükler
+
+Başparmağı koruyan ve onu ikinci kolunda destekleyen yüzük, birçok ordunun monte edilmiş veya ayakla savaşan okçularında olağandı.
+
+1835 yılında sınıf yüzükleri ilk olarak Amerikan askeri akademisi West Point mezunlarına verildi. İlgili gençlik subayı sınıflarının birlikteliğini, mezunlarının mezuniyet dereceleriyle dayanışmasını sembolize eder ve memurun kursunun başarıyla tamamlanması. Bu arada, bu tür halkalar tüm Amerikan askeri akademilerinde yaygındır.
+
 **Maddenin ana başlıkları:** Nişan yüzüğü · Alyans · Mesleğin bir işareti olarak yüzükler · Diğer yüzük çeşitleri
 
 **Komşu kavramlar:**
@@ -110,6 +120,14 @@ Balmumu döküm tekniği veya hassas döküm tekniği olarak da bilinir (ayrıca
 Bu tekniğin bilinen en eski örnekleri yaklaşık 6.500 yıl öncesine (MÖ 4550–4450) dayanmaktadır ve Bulgaristan'ın Varna Nekropolü'nde bulunan altın eserlere atfedilmektedir. Günümüz Pakistan'ındaki İndus Vadisi uygarlığına ait Mehrgarh'tan bir bakır muska, yaklaşık MÖ 4.000 yılına tarihlenmektedir. Güney İsrail'deki Nahal Mishmar hazinesinde bulunan ve Kalkolitik döneme (MÖ 4500–3500) ait dökme bakır nesnelerin, karbon-14 tarihleme yöntemiyle yaklaşık MÖ 3500 yılına tarihlendiği öngörülmektedir. Biraz daha geç dönemlere ait diğer örnekler ise MÖ üçüncü binyılda Mezopotamya'dan gelmektedir. Balmumu döküm tekniği, parça kalıplama işleminin baskın hale geldiği 18. yüzyıla kadar Avrupa'da yaygındı.
 
 Küçük bronz heykellerin dökümünde kullanılan adımlar oldukça standartlaştırılmıştır, ancak günümüzdeki süreç dökümhaneden dökümhaneye değişmektedir (modern endüstriyel kullanımda bu sürece hassas döküm denir).
+
+### 🔎 İşlemler
+
+Kalıplar, doğrudan yöntemle balmumundan yapılmış modelin kendisinden veya dolaylı yöntemle balmumundan yapılması gerekmeyen bir modelin balmumundan yapılmış kopyasından alınabilir. Dolaylı işlem için adımlar şunlardır (doğrudan yöntem 7. adımdan başlar):
+
+Model yapımı: Bir sanatçı veya kalıpçı, balmumu, kil veya başka bir malzemeden orijinal bir model oluşturur. Balmumu ve yağ bazlı kil, yumuşaklıklarını korudukları için genellikle tercih edilir.
+
+Kalıp yapımı: Orijinal model veya heykelden bir kalıp yapılır. Sert dış kalıplar, orijinal modelin tam negatifini oluşturan daha yumuşak iç kalıbı içerir. İç kalıplar genellikle lateks, poliüretan kauçuk veya silikondan yapılır ve dış kalıp tarafından desteklenir. Dış kalıp alçıdan yapılabilir, ancak fiberglas veya diğer malzemelerden de yapılabilir.
 
 **Maddenin ana başlıkları:** İşlemler
 
@@ -148,4 +166,5 @@ Küçük bronz heykellerin dökümünde kullanılan adımlar oldukça standartla
 - [Araştırma ve Bitirme — Kuyumculuk ve Mücevher Tasarımı: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
 - [Lisansüstü ve Akademik Kariyer — Kuyumculuk ve Mücevher Tasarımı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Kuyumculuk ve Mücevher Tasarımı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

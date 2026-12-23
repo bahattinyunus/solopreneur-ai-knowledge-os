@@ -2,7 +2,7 @@
 
 # 🧩 Süt ve Besi Hayvancılığı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -86,6 +86,10 @@ Genel olarak sığırlar süt sığırı ve et sığırı olmak üzere ikiye ayr
 
 Mandıra, inek, koyun, keçi gibi süt veren hayvanların barındırıldığı, süt ve süt ürünlerinin de elde edildiği yerdir.
 
+### 🔎 Mandıracılık hakkında
+
+Genel olarak sığırlar süt sığırı ve et sığırı olmak üzere ikiye ayrılır. Süt sığırları genelde et sığırlarından daha dayanıksızdır ve sürekli soğuğa karşı korunmak zorundadır. Süt üretimi yapılan hayvanlardan verimli ve düzenli süt alabilmek için hayvan sürekli sağılmalıdır. Bu tür sığırlar beslenirken taze ot balyaları ve taze yemler kullanılmaktadır. Bir süt ineği yılda 4 ton kadar silolanmış ot, 900 kg kadar da tahıl yer. Bu doğrultuda mandıracılık genel hatlarıyla sulak ve verimli topraklara sahip ülkelere mahsus bir hayvancılık alanıdır.
+
 **Maddenin ana başlıkları:** Mandıracılık hakkında · Mandıra
 
 **Komşu kavramlar:**
@@ -141,4 +145,5 @@ Beslenme yeri, yem alanı veya yem avlusu, et endüstrisi için hayvancılık, �
 - [Lisansüstü ve Akademik Kariyer — Süt ve Besi Hayvancılığı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Süt ve Besi Hayvancılığı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

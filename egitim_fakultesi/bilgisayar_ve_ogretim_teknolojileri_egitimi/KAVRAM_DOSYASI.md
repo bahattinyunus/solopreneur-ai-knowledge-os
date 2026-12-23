@@ -2,7 +2,7 @@
 
 # 🧩 Bilgisayar ve Öğretim Teknolojileri Eğitimi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -68,6 +68,26 @@ Akıllı Sınıfların içerisinde projeksiyon cihazı, tepegöz, dizüstü bilg
 
 Akıllı sınıflarda kullanılan akıllı tahtaya eğitmen tarafından yazılan her şey öğrencilerin bilgisayarlarına yansımaktadır. Bunun yanı sıra öğrencilerin ders esnasında yaptıkları uygulamalarda eğitmenin bilgisayarında görülebilmektedir.
 
+### 🔎 Tarihçe
+
+Akıllı sınıflar, San Diego Eyalet Üniversitesi 13 Ağustos 2008 tarihinde Wayback Machine sitesinde arşivlendi.'nin eğitim alanında artan talepleri doğrultusunda 1990'ların ortalarında ITS tarafından hayata geçirilmiştir. Bilgisayarların ve multimedya ekipmanlarının eğitim alanında yaygınlaşmasıyla beraber üniversite bu ekipmanların eğitime sağlayabileceği katkıların farkına varmıştır. 1997'de fakülte, akıllı sınıf konsollarını kampüs genelinde daha küçük sınıflara uygulama talebinde bulunmuştur. Teknolojinin ilerlemesiyle birlikte ortaya çıkan akıllı sınıflar günümüzde gelişimlerine devam etmektedir.
+
+### 🔎 Uygulamalar
+
+McGill Üniversitesi24 Aralık 2008 tarihinde Wayback Machine sitesinde arşivlendi.
+
+Chicago Üniversitesi27 Aralık 2007 tarihinde Wayback Machine sitesinde arşivlendi.
+
+Ohio-State Üniversitesi17 Ekim 2012 tarihinde Wayback Machine sitesinde arşivlendi.
+
+San Diego Eyalet Üniversitesi14 Haziran 2008 tarihinde Wayback Machine sitesinde arşivlendi.
+
+Kyoto Üniversitesi29 Ocak 2014 tarihinde Wayback Machine sitesinde arşivlendi.
+
+Bilgisayar Mühendisliği bölümünde aktif olarak kullanılmaktadır.
+
+Fizik Bölümü zemin katında (Z-53) kurulan akıllı sınıflar rektörlüğe bağlı olup, Bilgi İşlem Dairesi Başkanlığı tarafından işletilmektedir. Video konferans ve canlı yayın teknolojisi ile yapılandırılmış, fiziksel olarak farklı mekanlarda bulunan eğitmen ve katılımcıları interaktif ortamda birleştiren bir yapı olmuştur.
+
 **Maddenin ana başlıkları:** Tarihçe · Uygulamalar · Donanımı · Faydaları · Kullanım Amaçları · Mevcut Yapıda Yaşanan Problemler
 
 **Komşu kavramlar:**
@@ -88,6 +108,14 @@ Scratch, ABD’de bulunan MIT’in (Massachusetts Teknoloji Enstitüsü) gelişt
 Renkli bir arayüze sahip olduğu için çocukları yaratıcılığa teşvik ederek animasyon yapmalarını sağlar. Java, C, Python, PHP, Visual Basic gibi birçok programlama dilinin yanında Scratch hazır fonksiyonları kategorilere ayırıp kolay bir biçimde kullanıma sunar. Bu sayede programlamaya yeni başlayan kişiler, algoritma yapısını “if, else, while, for” gibi karmaşık kod yapılarını ve noktalama işaretleri gibi dikkat gerektiren kod satırlarını kullanmadan kavrayabilir.
 
 5-7 yaş arası çocuklar için Scratch'ın basitleştirilmiş hali ScratchJr programlama dili mevcuttur.
+
+### 🔎 Topluluk
+
+Scratch, kullanıcıların geliştirdikleri projeleri paylaşabilecekleri, diğer kullanıcıların çalışmalarını inceleyip "remix" (yeniden düzenleme) yapabilecekleri küresel bir çevrimiçi topluluğa sahiptir. Web sitesi üzerinde milyonlarca kullanıcının oluşturduğu bu ekosistem, çocukların birbirleriyle dijital ortamda yardımlaşarak kodlama öğrenmesini, projelerine yorum almasını ve ortak projeler geliştirmesini sağlar. Platformda paylaşılan tüm projelerin kaynak kodları açık olarak herkes tarafından incelenebilir
+
+### 🔎 Sürümler
+
+2013 yılında kullanıma sunulan Scratch 2.0 sürümüyle birlikte platform web tarayıcıları üzerinden de çalışabilir hale gelmiş ve Adobe Flash altyapısını kullanmaya başlamıştır. Ocak 2019'da yayınlanan Scratch 3.0 sürümü ise tamamen HTML5, CSS ve JavaScript (WebGL) altyapısına taşınmıştır. Bu teknolojik dönüşüm sayesinde yazılım; tablet, akıllı telefondan ve modern mobil tarayıcılarda uyumlu bir şekilde çalışabilir hale gelmiştir.
 
 **Maddenin ana başlıkları:** Topluluk · Sürümler · Eğitimdeki Yeri ve Pedagojik Yaklaşım
 
@@ -145,4 +173,5 @@ Bilgisayar laboratuvarı, kütüphaneler, okullar, hükümet binaları, fen labo
 - [Lisansüstü ve Akademik Kariyer — Lisansüstü Eğitim Teknolojileri Literatürü ve Tasarım-Tabanlı Araştırma](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Eğitim Teknolojileri Standartları, WCAG Erişilebilirlik ve EdTech Kariyeri](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

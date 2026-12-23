@@ -2,7 +2,7 @@
 
 # 🧩 Buz ve Kar Dansı Performansı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -48,6 +48,18 @@ Bu noktada Uluslararası Paten Birliği bunu engellemek için balo tarzı progra
 
 Bu dansta bütün sporcular önceden belirlenmiş bir koreografi üzerinde aynı müzikle, aynı hareketleri yaparlar. Vals, Rumba bu kısımda kullanılan müziklerdendir.
 
+### 🔎 Tarihi gelişim
+
+Buz dansı Birleşik Krallık'ta önemli bir geçmişe sahiptir. Bugün bile kullanılan zorunlu dansların birçoğu 1930'lu yıllarda İngiliz dansçılar tarafından yaratılmıştır. İlk 16 Dünya şampiyonasının 12sini İngiliz çiftler kazanmıştır. 1960'lı yıllara kadar İngiliz stili buz dansına hakim olurken bu yıllarda Doğu Avrupalı patencilerin daha hızlı kaymaya izin veren daha açık pozisyonlar kullanması, bedenin üst kısmını daha hareketli şekilde kullanmaları ve seyircilere yönelik programlar hazırlamaları dikkat çekmiştir. 1970'li yıllarda Sovyet patencilerin daha zor ayak oyunları yerine hızı önem veren stilleri ve programlarında daha fazla dramatik temaları kullanmaları onları ön plana çıkarmıştır. 1990'lı yılların başlarında tüm çiftler ballroom tarzı programlar yerine daha dramatik programları tercih etmekteydi.
+
+### 🔎 Buz dansı programları
+
+Bu dansta bütün sporcular önceden belirlenmiş bir koreografi üzerinde aynı müzikle, aynı hareketleri yaparlar. Vals, Rumba bu kısımda kullanılan müziklerdendir.
+
+Yarışmanın bu bölümü genelde buz dansı yarışmalarının ilk aşamasıdır. Grand Prix Finalinde düzenlenmez. ISU puanlama sisteminde zorunlu dans bölümlere ayırılır ve her bölüm ayrı puanlanır. Her sezon öncesinde o sezon kullanılacak olan zorunlu danslar ISU tarafından açıklanır. Ancak hangi yarışmada hangi dansın kullanılacağı sezon içinde belli olur. Örneğin 2009-2010 sezonunda büyükler düzeyinde Golden Waltz ve Tango Romantica, gençler düzeyinde ise Westminster Waltz ve Argentine Tango'dur.
+
+Bu programda ise Uluslararası Buz Pateni Federasyonun (ISU) önceden belirlediği ve duyurduğu bir tema içinde sporcular koreografilerini hazırlarlar.
+
 **Maddenin ana başlıkları:** Tarihi gelişim · Buz dansı programları · Teknik elemanlar
 
 **Komşu kavramlar:**
@@ -69,6 +81,24 @@ Bu dansta bütün sporcular önceden belirlenmiş bir koreografi üzerinde aynı
 Artistik buz pateni bireysel, çift ya da grup olarak buz üstünde dönüş, atlayış, kaldırış, adım dizisi gibi hareketlerin yapıldığı bir buz pateni sporudur. Yarışmalarda müzik eşliğinde, yapılacak dansın ya da gösterinin konusuna uygun kostümlerle gerçekleştirilir. Sporun uluslararası yönetim organı Uluslararası Paten Birliği kısa adıyla ISU'dur. Artistik buz pateni 1908 Yaz Olimpiyatları ile olimpiyat programına alınmış, 1924 Kış Olimpiyatları ile de ilk kez Kış Olimpiyat Oyunları altında yapılmıştır. ISU, Avrupa Şampiyonası, Dünya Şampiyonası, Dört Kıta Şampiyonası ve İSU Grand Prix Yarışmaları gibi yarışmalarda düzenler.
 
 Olimpiyatlar düzeyinde yarışmalar Buz Dansı, Çiftler, Tekler disiplinlerinde yapılır. Bunun dışında artistik patinaj başka pek çok değişik şekilde dörtlü ya da 10-12 kişilik gruplar halinde de icra edilebilir. Zorunlu figürler, kısa program, serbest program, zorunlu dans, orijinal dans, kısa dans, serbest dans gibi programlar bulunuyor.
+
+### 🔎 Disiplinler
+
+Tekler yarışmaları sadece 1 erkek ya da sadece 1 kadın sporcunun (ISU kurallarında "womens" olarak geçer) atlayış, dönüş, adım dizisi (step sequences), spiral ve diğer başka teknik elemanları gösterdiği disiplindir.
+
+Çiftler bir kadın ve bir erkek sporcudan oluşan çiftin, çiftlere özel teknik elemanlar olan ölüm spirali, twist kaldırışı gibi elemanlarla birlikte fırlatmalı atlayış, (erkek sporcu kadın sporcuyu havaya atar ve kadın sporcu havada atlayışı yapar), yan yana ve birlikte dönüşler yaptığı disiplindir. Çiftlerde kaldırışlarda kadın sporcu erkek sporcunun baş seviyesinin üstünde tutulur.
+
+Buz dansı yine bir kadın ve bir erkek sporcu birlikte yaptığı bir disiplindir. Çiftlerden teknik elemanlar olarak çok daha farklıdır. Buz dansı kaldırışlarında kadın sporcu erkek sporcunun omuz seviyesini tamamen geçemez.
+
+### 🔎 Temel teknik elemanlar
+
+Buz Pateninde 6 önemli atlayış (jump) vardır. Bunlardan 3'ü ayağı buza vurup güç alarak, diğer 3'ü ise havaya sıçrayarak gerçekleştirilir.
+
+Bunlardan ayağı buza vurup güç alarak yapılanlar:
+
+Bu atlayışlar tek başlarına yapılabildikleri gibi arka arkaya, kombine bir biçimde de yapılabilirler. Kombine atlamalar patenciye daha fazla puan kazandırır. Atlayışlar tekli, ikili, üçlü, dörtlü olarak gösterilebilir. Üçlü atlayış patencinin havada üç tur döndüğü anlamına gelir.
+
+Artistik patinaj dönüşleri artistik buz pateninde patencinin buzdaki bir nokta üzerinde kendi etrafında dönüş yaptığı teknik elemandır. Dönüşler sırasında bir ya da birden fazla pozisyon gösterilir. ISU Puanlama Sistemi'nde 'spin' kelimesinden ortaya çıkan Sp kısaltması ile gösterilir.
 
 **Maddenin ana başlıkları:** Disiplinler · Temel teknik elemanlar · Puanlama Sistemi
 
@@ -142,4 +172,5 @@ Figür pateni, artistik patenciler tarafından kullanılan bir buz pateni türü
 - [Araştırma ve Bitirme — Buz ve Kar Dansı Performansı: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
 - [Lisansüstü ve Akademik Kariyer — Buz ve Kar Dansı Performansı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Buz ve Kar Dansı Performansı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

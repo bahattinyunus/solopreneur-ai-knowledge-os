@@ -2,7 +2,7 @@
 
 # 🧩 Deri Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -62,6 +62,10 @@ Sepileme olarak da bilinen tabaklama (bazı yörelerde dabaklama), deri liflerin
 
 Deri yapısının bozunabilirliği kullanımında ciddi problemlere yol açarken kalıcı dayanıklılık ve aynı zamanda kullanılabilirlik sağlamada temel aşama tabaklamadır. Tabaklama işleminde kolajenin amino ve karboksil grupları çeşitli maddeler ile (mineral, bitkisel, kimyasal kökenli) aralarında bağlar kurmak sureti ile dayanıklı hâle getirilir. Deri, tabakhanede işlendiği için tabaklamak tabiri kullanılır. Tabakhanede yapılan işe tabakhanecilik, tabaklayan kişiye de sepici ya da tabak denir. Dericilik tabiri deri üretiminin yanı sıra deri konfeksiyon, deri ayakkabıcılık ve diğer deri ürün üretimlerini de kapsadığından, "dericilik" ile "tabakhanecilik" arasında bir ayrım vardır.
 
+### 🔎 Krom sepileme
+
+Krom sepileme diğer sepi metotlarına göre oldukça basit, kolay yönlendirilebilen, hızlı cereyan eden rasyonel bir sepi metodudur. Krom sepilenmiş deri son sepileme, yağlama, boyama ve finisaj işlemleri ile çok değişik tutum ve özelliklerde ürünlere dönüşebilir. Krom sepileme üç aşamada yapılır: pikaj, sepileme ve bazifikasyon. Günümüzde krom sepileme pikaj flotesinde yapılmakta toz krom dolaba verildikten 15-30 dakika sonra bazifikasyon başlanabilmekte ve 60 dakika sonra bazifikasyon bitirilmekte, sepileme 6-8 saat daha devam etmektedir. Böylece krom bileşiklerinin çökmesi ve yüzeysel bağlanması önlenmiş olur.
+
 **Maddenin ana başlıkları:** Sepi şerbeti · Sepilenmiş atıklar · Krom sepileme
 
 **Komşu kavramlar:**
@@ -84,6 +88,10 @@ Sepileme olarak da bilinen tabaklama (bazı yörelerde dabaklama), deri liflerin
 
 Deri yapısının bozunabilirliği kullanımında ciddi problemlere yol açarken kalıcı dayanıklılık ve aynı zamanda kullanılabilirlik sağlamada temel aşama tabaklamadır. Tabaklama işleminde kolajenin amino ve karboksil grupları çeşitli maddeler ile (mineral, bitkisel, kimyasal kökenli) aralarında bağlar kurmak sureti ile dayanıklı hâle getirilir. Deri, tabakhanede işlendiği için tabaklamak tabiri kullanılır. Tabakhanede yapılan işe tabakhanecilik, tabaklayan kişiye de sepici ya da tabak denir. Dericilik tabiri deri üretiminin yanı sıra deri konfeksiyon, deri ayakkabıcılık ve diğer deri ürün üretimlerini de kapsadığından, "dericilik" ile "tabakhanecilik" arasında bir ayrım vardır.
 
+### 🔎 Krom sepileme
+
+Krom sepileme diğer sepi metotlarına göre oldukça basit, kolay yönlendirilebilen, hızlı cereyan eden rasyonel bir sepi metodudur. Krom sepilenmiş deri son sepileme, yağlama, boyama ve finisaj işlemleri ile çok değişik tutum ve özelliklerde ürünlere dönüşebilir. Krom sepileme üç aşamada yapılır: pikaj, sepileme ve bazifikasyon. Günümüzde krom sepileme pikaj flotesinde yapılmakta toz krom dolaba verildikten 15-30 dakika sonra bazifikasyon başlanabilmekte ve 60 dakika sonra bazifikasyon bitirilmekte, sepileme 6-8 saat daha devam etmektedir. Böylece krom bileşiklerinin çökmesi ve yüzeysel bağlanması önlenmiş olur.
+
 **Maddenin ana başlıkları:** Sepi şerbeti · Sepilenmiş atıklar · Krom sepileme
 
 **Komşu kavramlar:**
@@ -105,6 +113,30 @@ Deri yapısının bozunabilirliği kullanımında ciddi problemlere yol açarken
 Dericilik, derinin fiziksel ve kimyasal işlemlere tabi tutulup kullanılacak hale getirilmesidir.
 
 Dericilik çok eski bir sanat dalıdır. Tarihin en eski çağlarından beri insanlar dericilikle uğraşmış, üstünde durup geliştirerek ayakkabı, terlik, elbise, yelken gibi türlü eşyalar yapmışlardır. Eski Türkler deriden sandıklar, hayvanlar için semerler yaparlardı. Ayrıca deri üstüne işlemeler yaparak süs eşyası olarak kullanırlardı. En güzel deri işleri; Türkler, Araplar, İspanyollar ve Venedikliler tarafından yapılırdı. İspanyollar dericiliği Araplardan öğrenmişlerdir. O sıralarda Anadolu'nun hemen her köşesinde dericilik gelişmiş haldeydi. İmparatorluk ordusunun koşum takımlarını yapıyorlardı. Fransızlar dericiliğe başladıkları zaman deri teknolojisini Osmanlılardan aldılar. Türkiye'de modern deri sanayi İstanbul'da II. Mahmud zamanında Beykoz deresinde tabakhane kurularak faaliyete geçmiştir. Burada yapılan deriler ordunun ayakkabı ihtiyacını karşılamak için askeri ayakkabı yapımında kullanılmaya başlanılmıştır. Kurtuluş savaşı sırasında ordunun ayakkabı ihtiyacının büyük bir kısmını karşılamıştır. Daha sonra İstanbul'da Kazlıçeşme'de, Ege bölgesinde ve Anadolu'nun bazı şehirlerinde özel ve modern deri fabrikaları açılmıştır. Bu fabrikaların ürettiği deriler, kendi ihtiyacı karşıladığı gibi çeşitli yabancı ülkelere de ihraç edilerek Türkiye'ye döviz getirmektedir. Deri üretiminde büyükbaş ve küçükbaş hayvan derilerinden istifade edilir. Bunlar sığır, keçi, oğlak, koyun ve kuzu derileridir.
+
+### 🔎 Derinin biyolojik yapısı
+
+% 65 su, % 32.5 protein, % 2 yağ, % 0,5 mineral tuzlardan ve % 0,5 diğer unsurlardan meydana gelir.
+
+Ham derinin korunması (konservasyonu): Konservasyon; kesilen hayvanın sırtından yüzülmüş ham derinin mamul deri eldesi için işlentiye alınmasına kadar geçen süre içerisinde mikroorganizma faaliyetleri sonucu bozulmasını önlemek amacıyla bünyesindeki suyun çeşitli yöntemlerle mikroorganizma faaliyetlerini durdurmak amacıyla yapılan işlemler için kullanılan terimdir.
+
+### 🔎 Önemli salamura çeşitleri
+
+Asarak veya gererek yavaş yavaş yapılır. Deri, suyunun % 55-65'ini kaybeder. Bu usul Türkiye'de kullanılmaz (sıcak bölge usulüdür).
+
+Tuz (sodyum klorür) ile yapılan salamuradır. Derinin yüzülen kısmı tuzlanır. Ağırlık kaybı % 4-15 olur.
+
+Bu salamura kıl giderme işlemi görmüş koyun, sığır, keçi derilerine uygulanır.
+
+Derinin yapısı üç tabakadan meydana gelir.
+
+Derinin % 1 kalınlığını teşkil eder (Epidermis).
+
+Derinin % 14 kalınlığındadır. Yüzme kalıntılarını da üzerinde taşıdığından (yağ ve et) kireçlik işlemi esnasında giderilir (Koryum).
+
+Derinin % 85'ini teşkil eden ve değerlendirilen kısımdır (Sübkitus).
+
+Ham derilerin stoklanacağı ambarlar serin, havadar, güneş görmeyecek şekilde olmalı, haşerelerin üremesine engel olunmalıdır. Deriler yüksek olmayan istifler halinde aralıklı olarak depo edilir.
 
 **Maddenin ana başlıkları:** Derinin kimyasal yapısı · Derinin biyolojik yapısı · Önemli salamura çeşitleri · Ham deriden gelen hatalar · Deri teknolojisi işlem basamakları
 
@@ -145,4 +177,5 @@ Dericilik çok eski bir sanat dalıdır. Tarihin en eski çağlarından beri ins
 - [Araştırma ve Bitirme — Deri Mühendisliği: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
 - [Lisansüstü ve Akademik Kariyer — Deri Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Deri Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

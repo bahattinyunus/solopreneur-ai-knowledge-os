@@ -2,7 +2,7 @@
 
 # 🧩 Konaklama İşletmeciliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,18 @@ Küçük ve düşük bütçeli oteller genellikle yalnızca temel hizmetleri sun
 
 Otellerde konukların odalarını tanıyabilmeleri için oda numaraları kullanılır. Bazı butik ve lüks otellerde odalar özel olarak dekore edilir. Bazı oteller, oda fiyatına yemek hizmetini de dahil eder. Japonya'da ise kapsül oteller yalnızca uyumak için tasarlanmış küçük odalar ve ortak banyolar sunar.
 
+### 🔎 Etimoloji
+
+Otel sözcüğü, Latince kimsesizler ve yolcular için barınak, misâfirhâne anlamına gelen "hospitale" sözcüğünden gelen Fransızca "hôtel" sözcüğünün Türkçeye geçmiş şeklidir. Fransızların 18. yüzyılda başladığı düşünülen otelcilik sektörüne öncülük yapmaları ve otelciliği ilk kez uluslararası platforma taşımaları nedeniye Türkçede otel kelimesi ve otelcilikle ilgili terimlerin büyük bir bölümü Fransızca kökenlidir.
+
+Osmanlı döneminde otel işlevini yerine getiren yerlere funduk, han ve mihmanhane gibi adlar verilmiştir.
+
+### 🔎 Geçmiş
+
+Seyahat eden insanların konaklama ihtiyaçlarını karşılamak üzere tarihin çeşitli dönelerinde çeşitli çözümler geliştirilmiştir. M.Ö 3000-1200 tarihleri arasında konaklama için özel olarak inşa edilmiş herhangi bir yapı türünün olmadığı bilinmektedir. Bu devirde insanlar yatak ve yeme-içme gereçleri de dahil olmak üzere seyahatleri sırasında gerekli olabilecek tüm eşyalarını yanlarında taşıyarak yolculuk yapar ve gittikleri yerde konaklayacak bir mekân bulamazlarsa yanlarında taşıdıkları malzemeleri kullanarak açık havada hazırladıkları yerlerde konaklarlardı.
+
+Genişleyen sınırları arasında seyahatin rahat olmasını sağlamak amacıyla Asur ve Pers uygarlıkları yeni yollar ve konaklama binaları inşa etti. M.Ö 500-300 yılları arasında bazı Eski Yunan yerleşimlerinde katagogion olarak adlandırılan konaklama yapıları ortaya çıkmaya başladı. Romalılar yaklaşık olarak M.Ö.
+
 **Maddenin ana başlıkları:** Etimoloji · Geçmiş · Otel  yönetimi · Türleri
 
 **Komşu kavramlar:**
@@ -82,6 +94,22 @@ In 2020, the United States Department of Labor Standard Industrial Classificatio
 
 472 Arrangement of Passenger Transportation
 
+### 🔎 Sectors
+
+According to the Cambridge Business English Dictionary the "hospitality industry" consists of hotels and food service, equivalent to NAICS code 72, "Accommodation and Food Service".
+
+In 2020, the United States Department of Labor Standard Industrial Classification (SIC) defines the hospitality industry more broadly, including:
+
+701 Hotels and Motels, including auto courts, bed and breakfast inns, cabins and cottages, casino hotels, hostels, hotels (except residential ones), inns furnishing food and lodging, motels, recreational hotels, resort hotels, seasonal hotels, ski lodges and resorts, tourist cabins and tourist courts
+
+704 Organization Hotels and Lodging Houses, On a Membership Basis
+
+58 Eating and Drinking Places (cf. U.S. "food service industry", U.K. "catering industry")
+
+### 🔎 Impact of the COVID‑19 Pandemic
+
+The COVID‑19 pandemic profoundly disrupted the hospitality industry, exposing its vulnerability to global crises. Hotels, restaurants, bars, and travel services experienced abrupt closures, reduced occupancy, and strict hygiene regulations, resulting in significant revenue losses and temporary layoffs. Research on adaptive legal literacy during the pandemic highlights that managers who successfully navigated this period relied on the ability to quickly interpret and apply shifting public health directives, labor laws, and safety regulations. This competency enabled hospitality professionals to implement effective hygiene protocols, manage workforce challenges, and maintain customer trust while complying with evolving governmental mandates.
+
 **Maddenin ana başlıkları:** Sectors · Impact of the COVID‑19 Pandemic · Technology · By country
 
 **Komşu kavramlar:**
@@ -103,6 +131,18 @@ In 2020, the United States Department of Labor Standard Industrial Classificatio
 > Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
 
 A hotel manager is a person who leads and administers the operation of a hotel, motel, resort, or other lodging-related establishment. Management of a hotel operation includes, but is not limited to: management of hotel staff, business management, upkeep and sanitary standards of hotel facilities, guest satisfaction and customer service, marketing management, sales management, revenue management, financial accounting, purchasing, and other functions. The title "hotel manager" or "hotelier" often refers to the hotel's general manager who serves as a hotel's head executive, though their duties and responsibilities vary depending on the hotel's size, purpose, and expectations from ownership. The hotel's general manager is often supported by subordinate department managers that are responsible for individual departments and key functions of the hotel operations.
+
+### 🔎 Management structure
+
+The size and complexity of a hotel management organizational structure varies significantly depending on the size, features, and function of the hotel or resort. A small hotel operation normally may consist of a small core management team consisting of a hotel manager and a few key department supervisors who directly handle day-to-day operations. On the other hand, a large full-service hotel or resort complex often operates more similarly to a large corporation with an executive board headed by the general manager and consisting of key directors serving as heads of individual hotel departments. Each department at the large hotel or resort complex may normally consist of subordinate line-level managers and supervisors who handle day-to-day operations.
+
+A typical organizational chart for a large resort hotel operation may often resemble the following:
+
+### 🔎 Qualifications
+
+The background and training required varies by the type of management position, size of operation, and duties involved. Industry experience has proven to be a basic qualification for nearly any management occupation within the lodging industry. A BS and a MS degree in Hospitality Management/or an equivalent Business degree is often strongly preferred by most employers in the industry but not always required.
+
+A higher level graduate degree may be desired for a general manager type position, but is often not required with sufficient management experience and industry tenure. A graduate degree may however be required for a higher level corporate executive position or above such as a Regional Vice President who oversees multiple hotel properties and general managers.
 
 **Maddenin ana başlıkları:** Terminology · Management structure · Qualifications · Working conditions · Salary
 
@@ -163,4 +203,5 @@ Bir tatil köyü yarım pansiyon, tam pansiyon, delux/her şey dahil ya da ultra
 - [Lisansüstü ve Akademik Kariyer — Konaklama İşletmeciliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Konaklama İşletmeciliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

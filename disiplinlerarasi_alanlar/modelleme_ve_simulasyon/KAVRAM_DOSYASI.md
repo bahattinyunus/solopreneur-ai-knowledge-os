@@ -2,7 +2,7 @@
 
 # 🧩 Modelleme ve Simülasyon — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -66,6 +66,24 @@ Tarihsel olarak, yöntemler ilk olarak doğrusallaşmış potansiyel denklemleri
 
 Gelişen teknoloji ile bilgisayarların artan hesap güçleri üç boyutlu yöntemlere önayak oldu. Navier-Stokes denklemlerini kullanarak akışkanları modellemeye çalışan ilk çalışmanın Los Alamos Ulusal Laboratuvarı tarafından yapıldığı düşünülmektedir.
 
+### 🔎 Arka plan ve Tarihçe
+
+Hemen hemen tüm HAD problemlerinin temel dayanağı Navier-Stokes denklemleridir(Bu denklemler tek fazlı -gaz ya da sıvı ikisi birden değil- akışkan akışlarını açıklar). Navier-Stokes denklemlerinden viskozite sonucu oluşan terimlerin çıkartılması ile Euler denklemleri elde edilir. Bazı farklı terimlerin de çıkartılması sonucu tam potansiyel denklemleri elde edilir. Son olarak sesten yavaş ve hızlı akışlarındaki(transonik veya hipersonik olmayan) küçük pertübasyonlar lineerleştirilip doğrusallaşmış potansiyel denklemlerine ulaşılır.
+
+Tarihsel olarak, yöntemler ilk olarak doğrusallaşmış potansiyel denklemlerini çözmek için geliştirilmiştir. Modern HAD'a benzeyen(Sonlu fark kullanılıp fiziksel bölgenin hücrelere ayırılması) en eski hesaplamalar Lewis Fry Richardson tarafından yapılmıştır.
+
+### 🔎 Metodoloji
+
+Problemin geometrisi ve fiziksel sınır değerleri bilgisayar destekli tasarım(CAD) kullanarak tanımlanabilir. Sonrasında veri temizlenip akışkan hacmi elde edilir.
+
+Akışkan tarafından kaplanan hacim hücrelere bölünür ve ızgara(Mesh) oluşturulur.
+
+Fiziksel model tanımlanır mesela: akışkan hareket yasaları + radyasyon + tür korunumu.
+
+Simülasyon başlatılır ve denklemler tekrarlı bir şekilde çözülür.
+
+Son olarak analiz için sonuçlar görselleştirlir.
+
 **Maddenin ana başlıkları:** Arka plan ve Tarihçe · Metodoloji
 
 **Komşu kavramlar:**
@@ -107,6 +125,14 @@ Bir ajan tabanlı modelleme (Agent-based model, ABM), sistem üzerindeki etkiler
 
 Ajan tabanlı modeller, karmaşık olayların görünümünü yeniden yaratma ve tahmin etme girişiminde birden çok aracının eş zamanlı işlemlerini ve etkileşimlerini taklit eden bir tür mikroselüt modelidir. Süreç, alt (mikro) seviyelerden daha yüksek (makro) seviyeye doğru ortaya çıkmaktadır. Bu nedenle, önemli bir düşünce, basit davranış kurallarının karmaşık davranışlar üretmesidir. K.I.S.S olarak bilinen bu ilke. ("Basit, aptalca tutun"), modelleme topluluğunda kapsamlı bir şekilde benimsenmiştir.
 
+### 🔎 Tarihsel Gelişimi
+
+Ajan tabanlı modelleme fikri, ilk olarak 1940'ların sonunda oldukça basit bir kavram olarak geliştirildi. Hesaplaması yoğun prosedürler gerektirdiğinden 1990'lı yıllara kadar yaygınlaşmadı. Ajan tabanlı modelin geçmişi, yeniden üretilebilen teorik bir makina olan Von Neumann makinesine kadar izlenebilir. Von Neumann'ın önerdiği cihaz, kendisinin bir kopyasını modifiye etmek için tam ayrıntılı talimatları izleyecekti. Konsept daha sonra bir matematikçi olan von Neumann'ın arkadaşı Stanislaw Ulam tarafından geliştirildi; Ulam, makinenin bir ızgarada bir hücre kümesi olarak kâğıt üzerine kurulmasını önerdi. Bu fikir, daha sonra hücresel otomata denilen cihazların ilkini oluşturan von Neumann'ı merak etti. Bir diğer ilerleme matematikçi John Conway tarafından tanıtıldı. Ünlü Hayat Oyunu'nu kurdu.
+
+### 🔎 Teori
+
+Çoğu hesaplamalı modelleme araştırması dengedeki veya dengeler arası hareket eden sistemleri açıklar. Bununla birlikte, ajan tabanlı modelleme, basit kuralları kullanarak, farklı türde karmaşık ve ilginç davranışa neden olabilir. Ajan tabanlı modellerin merkezinde yer alan üç fikir, nesneler, ortaya çıkış ve karmaşıklık olarak ajanlardır. Ajan tabanlı modeller, dinamik olarak etkileşim kuran kural tabanlı ajanlardan oluşur. Etkileşim içinde oldukları sistemler gerçek dünyaya benzer karmaşıklık yaratabilir. Tipik olarak ajanlar uzayda ve zamanda bulunurlar ve ağlara veya kafes benzeri mahallelerde bulunurlar. Ajanlarının yerleri ve tepki verici davranışları, bilgisayar programlarında algoritma biçiminde kodlanmıştır. Bazı durumlarda, her zaman olmasa da, ajanlar akıllı ve maksatlı olarak düşünülebilir.
+
 **Maddenin ana başlıkları:** Tarihsel Gelişimi · Teori · Uygulamaları
 
 **Komşu kavramlar:**
@@ -146,4 +172,5 @@ Ajan tabanlı modeller, karmaşık olayların görünümünü yeniden yaratma ve
 - [Lisansüstü ve Akademik Kariyer — Modelleme ve Simülasyon: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Modelleme ve Simülasyon: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

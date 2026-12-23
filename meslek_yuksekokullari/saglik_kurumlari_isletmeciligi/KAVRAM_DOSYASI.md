@@ -2,7 +2,7 @@
 
 # 🧩 Sağlık Kurumları İşletmeciliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,14 @@ Modern hastaneleŕ tanı, anamnez, fizik muayene, tedavi, aşılama, cerrahi, t�
 
 Bir bölge hastanesi, yoğun bakım için birçok yatağı ve uzun süreli bakıma ihtiyacı olan hastalar için ek yatakları ile tipik olarak bölgesindeki en büyük sağlık tesisidir. İhtisas hastaneleri arasında travma merkezi, rehabilitasyon hastanesi, çocuk hastanesi, yaşlılar için (geriatri) hastaneler, ruh ve sinir hastalıkları hastanesi, farklı tıp dalları üzerine tıp eğitimi ve tıbbi staj vermek için eğitim hastanesi, doğumevi, klinik, poliklinik, belirli hastalık kategorileri gibi özel tıbbi ihtiyaçlarla ilgilenen hastaneler bulunur.
 
+### 🔎 İlk hastaneler
+
+Hastaların bakımıyla uğraşan ilk kurumların tapınaklar olduğu anlaşılmaktadır. Epidauros'taki Asklepios Tapınağı'nda Yunanların şifa veren tanrısından yardım istemeye gelenler için yatacak yerler bulunmuyordu. MÖ 3. yüzyılda o zamanlar Buda inancı hâkim olan Hindistan'da da hastanelerin bulunduğunu gösteren bazı kanıtlar vardır. Eski Yunan'da doktorların özel muayenehanelerini veya dükkânlarını andıran, İatreia denilen ameliyat odaları vardı. İslam dünyasında bimaristan yaygın idi.
+
+### 🔎 Mimari
+
+Modern hastane binaları, tüm sistemin verimliliğini en üst düzeye çıkarırken, sağlık personelinin çabasını ve kontaminasyon olasılığını en aza indirecek şekilde tasarlanmıştır. Modern mimarlık hastanelere de sık uygulanır. Personelin hastane içinde seyahat süresi ve hastaların birimler arası ulaşımı kolaylaştırılır ve minimuma indirilir. Bina ayrıca radyoloji ve ameliyathane gibi ağır bölümleri barındıracak şekilde inşa edilmeli ve tasarımda özel kablolama, tesisat ve atık bertarafı için alan bırakılmalıdır.
+
 **Maddenin ana başlıkları:** İlk hastaneler · Mimari · Hastane türleri · Hastane ve teknoloji
 
 **Komşu kavramlar:**
@@ -67,6 +75,20 @@ Bir bölge hastanesi, yoğun bakım için birçok yatağı ve uzun süreli bakı
 Sağlık, sağlık hizmetleri veya sağlık hizmeti, insanlarda hastalık, rahatsızlık, yaralanma ve diğer fiziksel ve zihinsel bozuklukların önlenmesi, teşhisi, tedavisi yoluyla sağlığın korunması veya iyileştirilmesidir. Sağlık hizmetleri, sağlık profesyonelleri ve ilgili sağlık kuruluşları tarafından verilmektedir. Doktorlar ve diğer sağlık çalışanları bu sağlık hizmetinin bir parçasıdır. Diş hekimliği, eczacılık, diyetisyenlik, ebelik, hemşirelik, tıp, optometri, odyoloji, psikoloji, mesleki terapi, fizik tedavi, atletik eğitim ve diğer sağlık meslekleri sağlık hizmetlerinin bir parçasıdır. Birinci basamak, ikinci basamak ve üçüncü basamak sağlık hizmetlerinin yanı sıra halk sağlığında yapılan çalışmaları kapsar.
 
 Sağlık hizmetlerine erişim, sosyal ve ekonomik koşulların yanı sıra sağlık politikalarından etkilenen ülkeler, topluluklar ve bireyler arasında farklılık gösterebilir. Sağlık hizmetlerinin sağlanması, "mümkün olan en iyi sağlık sonuçlarına ulaşmak için kişisel sağlık hizmetlerinin zamanında kullanılması" anlamına gelir. Sağlık hizmetlerine erişim açısından dikkate alınması gereken faktörler arasında finansal sınırlamalar (sigorta kapsamı gibi), coğrafi engeller (ek nakliye maliyetleri, bu tür hizmetleri kullanmak için işten ücretli izin alma imkanı) ve kişisel sınırlamalar (sağlık hizmeti sağlayıcılarıyla iletişim, zayıf sağlık okuryazarlığı, düşük gelir) yer alır. Sağlık hizmetlerine yönelik sınırlamalar, tıbbi hizmetlerin kullanımını, tedavilerin etkinliğini ve genel sonucu (sağlık, ölüm oranları) olumsuz yönde etkilemektedir.
+
+### 🔎 Erişim
+
+Modern sağlık hizmetlerinin sunulması, disiplinler arası ekipler olarak bir araya gelen eğitimli profesyonel ve yardımcı profesyonellerden oluşan gruplara bağlıdır. Bu, tıp, psikoloji, fizyoterapi, hemşirelik, diş hekimliği, ebelik ve yardımcı sağlık alanlarındaki profesyonellerin yanı sıra, sistematik olarak kişisel ve nüfusa dayalı önleyici, tedavi edici ve rehabilite edici bakım sağlayan halk sağlığı pratisyenleri, toplum sağlığı çalışanları ve yardımcı personel gibi diğer pek çok kişiyi içerir.
+
+Çeşitli sağlık bakımı türlerinin tanımları, farklı kültürel, politik, örgütsel ve disipliner bakış açılarına bağlı olarak değişmekle birlikte, birinci basamak sağlık hizmetinin devam eden bir sağlık bakımı sürecinin ilk unsurunu oluşturduğu ve ayrıca, ikinci ve üçüncü basamak sağlık hizmetlerine ön hazırlık oluşturduğu kabul edilir. Sağlık hizmetleri kamusal veya özel olarak tanımlanabilir.
+
+### 🔎 İlgili sektörler
+
+Sağlık hizmetleri, hastalara hizmet sunumunun ötesine geçerek birçok ilgili sektörü kapsar ve finansman ve yönetişim yapılarının daha büyük bir resmi içinde yer alır.
+
+Bazen sağlık sistemi veya sağlık bakım sistemi olarak da adlandırılan bir sağlık sistemi, ihtiyaç sahibi nüfuslara sağlık hizmeti sunan kişilerin, kurumların ve kaynakların organizasyonudur.
+
+Sağlık hizmetleri endüstrisi, sağlık hizmetleri ve ürünleri sağlamaya adanmış çeşitli sektörleri içermektedir. Sektörü tanımlamak için temel bir çerçeve olarak, Birleşmiş Milletler'in Uluslararası Standart Endüstriyel Sınıflandırması, sağlık hizmetlerini genel olarak hastane faaliyetleri, tıbbi ve diş hekimliği uygulamaları ve "diğer insan sağlığı faaliyetleri" olarak sınıflandırır.
 
 **Maddenin ana başlıkları:** Erişim · İlgili sektörler
 
@@ -116,6 +138,10 @@ Sağlık sigortası bir sigorta türüdür. Bir kişinin tıbbi masraflara maruz
 
 Sağlık sigortası sistemleri ülkeden ülkeye farklı finansman modelleri üzerine kuruludur. Bazı ülkelerde sağlık hizmetleri genel vergilerle finanse edilirken, bazı ülkelerde zorunlu sosyal sigorta primleri temel finansman kaynağını oluşturur. Bunun yanında kamu tarafından finanse edilen sistemlerle birlikte özel sağlık sigortalarının da faaliyet gösterdiği karma modeller bulunmaktadır. Birçok ülkede temel sağlık hizmetlerine erişim kamu kaynaklarıyla güvence altına alınırken, özel sigorta uygulamaları ek hizmetler veya ilave teminatlar için kullanılmaktadır.
 
+### 🔎 Finansman modelleri
+
+Sağlık sigortası sistemleri ülkeden ülkeye farklı finansman modelleri üzerine kuruludur. Bazı ülkelerde sağlık hizmetleri genel vergilerle finanse edilirken, bazı ülkelerde zorunlu sosyal sigorta primleri temel finansman kaynağını oluşturur. Bunun yanında kamu tarafından finanse edilen sistemlerle birlikte özel sağlık sigortalarının da faaliyet gösterdiği karma modeller bulunmaktadır. Birçok ülkede temel sağlık hizmetlerine erişim kamu kaynaklarıyla güvence altına alınırken, özel sigorta uygulamaları ek hizmetler veya ilave teminatlar için kullanılmaktadır.
+
 **Maddenin ana başlıkları:** Finansman modelleri
 
 **Komşu kavramlar:**
@@ -156,4 +182,5 @@ Sağlık sigortası sistemleri ülkeden ülkeye farklı finansman modelleri üze
 - [Lisansüstü ve Akademik Kariyer — Sağlık Kurumları İşletmeciliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Sağlık Kurumları İşletmeciliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

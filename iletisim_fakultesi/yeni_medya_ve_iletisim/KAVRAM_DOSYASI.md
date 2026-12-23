@@ -2,7 +2,7 @@
 
 # 🧩 Yeni Medya ve İletişim — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,20 @@ Teknoloji, telekomünikasyon, sosyal iletişimin kelimeler, görseller, ses dosy
 
 Sosyal medya, geleneksel medyada olduğu gibi tek bir noktadan çok sayıda kişiye yayın yapmaktan çıkarak, iletişim yönü açısından çoktan çoğa paradigmasına dayalı “kullanıcı kaynaklı medya" özelliğine sahiptir. Kullanıcı Kaynaklı Medya, geleneksel medyadan farklı olarak, içeriğin bizzat kullanıcılarının kendileri tarafından üretilmesine ve paylaşılmasına olanak yaratmaktadır.
 
+### 🔎 Sosyal medyanın bölümleri
+
+Sosyal medya teknolojileri blogları, iş ağları, kurumsal sosyal ağlar, iletişim, forumlar, mikrobloglar, fotoğraf paylaşımı, ürün/hizmet değerlendirmeleri, sosyal imleme, sosyal oyunculuk, sosyal ağlar, video barındırma ve siber kültür gibi birçok farklı şekli alabilir
+
+### 🔎 Geleneksel medyadan farkları
+
+Sosyal medya; basılı gazete, televizyon ve sinema gibi geleneksel medyadan farklıklar gösterir. Genellikle geleneksel medya enformasyonun yayınlanması için belirli kaynaklara ihtiyaç duyarken, bilgiyi yayınlamak veya erişmek için sosyal medya göreceli olarak masrafsızdır ve erişim araçları herkese açıktır (bireyler bile kullanabilir). Bir matbaa yatırımı veya TV yayını yapmak için zorunlu olan lisansa ihtiyaç duyulmaz.
+
+Geleneksel medya genellikle “endüstriyel”, “broadcast” veya “mass” medya olarak tanımlanır.
+
+Sosyal medyanın ve geleneksel medyanın ortak taşıdığı bir karakteristik özellik ise küçük veya büyük kitlelere ulaşabilmeleridir; örneğin, hem bir blog yazısı hem de bir televizyon programı sıfır kişiye de ulaşabilir milyonlarca kişiye de ulaşabilir.
+
+Erişim - Hem geleneksel medya hem de sosyal medya teknolojileri herkesin genel bir kitleye erişebilmesine olanak tanır.
+
 **Maddenin ana başlıkları:** Sosyal medyanın bölümleri · Geleneksel medyadan farkları · Sosyal medya okuryazarlığı · Sosyal Medya Haberciliği · Sosyal Medya’nın topluma etkileri · Sosyal medya uzmanı · Sosyal medya platformu · Sosyal medyada propaganda faaliyetleri
 
 **Komşu kavramlar:**
@@ -64,6 +78,20 @@ Akıllı telefon (İngilizce: smartphone), cep telefonunun sağladığı klasik 
 
 İşlemcileri bataryaların uzun süre dayanabilmesini sağlayan ARM tabanlı olur ve karmaşık işlemleri sorunsuzca yapabilirler. Aynı zamanda çoğu akıllı telefonda Grafik İşlemci de mevcuttur. Bu sayede fazla poligon gerektiren kaliteli oyunları kolayca ve akıcı şekilde çalıştırabilirler.
 
+### 🔎 Donanım
+
+Çoğu akıllı telefonda oyun, uygulama performansını yukarıya taşıyayacak ve diğerlerinden farklı, özgün uygulamaların geliştirilmesine önayak olacak donanımsal özellikler bulunmaktadır. Şu ana kadar yapılmış akıllı telefonların büyük çoğunluğunda, resim açma veya video oynatma gibi işlerin rahat yapılabilmesi için ekran çözünürlüğü 4:3 veya 16:9 (geniş ekran) şeklindedir. Günümüzde ekran oranları multimedya içeriklerinin daha iyi deneyimlenebilmesi amacıyla 18:9, 19.5:9 ve 21:9 gibi geniş ekran oranlarına sahiptir. Aynı zamanda, ekranda gösterilen herhangi bir öğenin çok daha parlak ve kaliteli görüntülebilmesi için çözünürlükleri hızla yükseltilmekte, SUPER AMOLED, AMOLED, OLED ve LTPO gibi yeni teknolojilere geçilmektedir.
+
+### 🔎 Yazılım
+
+Akıllı telefonların, normal telefonlara kıyasla en büyük özellikleri özel işletim sistemleridir. Günümüzde birçok akıllı telefonda Android işletim sistemi bulunmaktadır. Mobil İşletim Sistemleri, bir cep telefonunda bulunmayan esneklik, özellik ve uygulama sayısını akıllı telefonlara verir.
+
+Dünyada, akıllı telefonlarda en fazla kullanılan mobil işletim sistemidir. Android, Google tarafından geliştirilmektedir ve akıllı telefonlar için resmi olarak sürülmüş en son sürüm Android 16 sürümüdür. Aynı zamanda Android, tablet bilgisayarlar için de kullanılmaktadır.
+
+Android yalnızca dokunmatik ekranlı telefonlar için değil, aynı zamanda (Android x86) PC ya da tablet gibi birçok cihaza açık kaynak kodlu olması sayesinde yüklenebilmektedir.
+
+Android, uygulama mağazası olarak Google Play Store kullanır. Açık kaynaklı ve Linux tabanlı bir mobil işletim sistemidir.
+
 **Maddenin ana başlıkları:** Donanım · Yazılım · Akıllı telefonların genel özellikleri · Dünya Pazarında
 
 **Komşu kavramlar:**
@@ -84,6 +112,26 @@ Podcasting, çoğunlukla dizi hâlindeki sayısal ses ve dijital medya ürünler
 Podcast sözcüğü 2000'li yıllarda "iPod" sözcüğündeki pod (küçük kapsül) ve "broadcast" (yayın) sözcüklerinden oluşturulmuştur. Podcastlar ilk defa iPod için geliştirilmiş olmakla birlikte podcast tabiri günümüzde sadece iPod için kullanılmaz.
 
 Podcastlar genel olarak hikâyecilik, sohbet ve röportaj gibi konuları içerir. Podcastlar özellikle internet üzerindeki çeşitli platformlar ve sunucular üzerinden, web siteleri, bloglar, forumlar, mobil uygulama, sosyal medya ve video platformları, bulut ve hosting hizmetleri, e-kitap ve e-spor platformlarında yayınlanmakdadır. Podcast sisteminin internetten bir programın ses ya da video kaydını indirmekten farkı 'feed' kullanılması ve böylece her yeni bölümü özel yazılımların izleyerek otomatik olarak yükleniyor olmasıdır. Podcast sistemi sayesinde amatör radyo/televizyon programlarına abone olunarak herhangi bir zamanda, herhangi bir cihazla izlenebilir.
+
+### 🔎 Çalışma ilkesi
+
+Podcasting, çevrimiçi yayının üyelik gibi yollarla kullanıcılara ulaştırılmasıdır. Birçok podcast, MP3 ve görüntü dosyaları biçimlerinde olup RSS protokolüyle yayınlanır. Podcasting, kullanıcılarının herhangi bir zamanda kullanabildikleri dergi ya da belgesel gibi eğitici yönü olan yayınların hepsini içine almaktadır. Bu elemanlardan farkı duyma ve görme yoluyla iletilmesidir.
+
+Podcasting'in ortaya çıkışındaki amaç bireylerin kendi dinletilerini dağıtmalarıydı.
+
+Hızla ve çok fazla yolla genişleyen alan günümüzde özellikle eğitim, tanıtım gibi alanlarda ve hatta emniyetten sorumlu kurumların dahi güvenlik amaçlı kullanımına girdi. Eğitim alanındaki işleviyle podcasting, öğrencilerin ve öğretmenlerin herhangi bir zaman ve yerde bilgiyi paylaşmalarını sağlayabilmektedir. Bu özelliğinden dolayı uzaktan eğitimdeki yeri önemlidir..
+
+### 🔎 Kullanım alanları
+
+Podcastların eğlence amaçlı kullanımı dışında eğitim amaçlı ve iş amaçlı kullanımı da yaygınlaşmaktadır. Örneğin öğrencilerin çeşitli dersleri podcast olarak takip etmesi ya da iş dünyasında çeşitli verilerin podcastlar sayesinde takibi mümkündür.
+
+Herhangi bir zamanda izleme veya dinleme
+
+Ücretli veya ücretsiz abonelik sistemi sayesinde yeni bölümlere kolay erişim
+
+İnternete bağlanan herhangi bir cihaz üzerinden kolayca yayın yapabilme
+
+Çabuk değişen verilerin sık sık güncellenebilmesi
 
 **Maddenin ana başlıkları:** Çalışma ilkesi · Kullanım alanları · Tarihçe · Türevleri · Podcast uygulamaları
 
@@ -122,4 +170,5 @@ Podcastlar genel olarak hikâyecilik, sohbet ve röportaj gibi konuları içerir
 - [Lisansüstü ve Akademik Kariyer — Lisansüstü Medya Kuramları, Hesaplamalı İletişim ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Gazetecilik Standartları, Dijital Analitik ve Stratejik İletişim Sertifikasyonu](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

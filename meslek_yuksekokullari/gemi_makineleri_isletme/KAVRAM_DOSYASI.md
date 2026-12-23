@@ -2,7 +2,7 @@
 
 # 🧩 Gemi Makineleri İşletme — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,22 @@ Geminin elektriğini üreten sitemdir. Bağımsız makineler olabildiği gibi, g
 
 Kazan, gemide ihtiyaç duyulan ısıyı sağlamak üzere buhar üreten sistemdir. Üretilen buhar ısıtma amacı ile ısı değiştiricilerde, tank ısıtma devrelerinde, sıcak su ve klima sistemlerinde kullanılır. Yardımcı kazan olarak adlandırılır. Eğer kazan buhar türbinli bir gemide türbine buhar sağlıyorsa ana kazan olarak adlandırılır.
 
+### 🔎 Ana Makine
+
+Ana makine, geminin ilerlemesini sağlayan gücü üreten makinelerdir. Bu amaç dışındaki tüm sistemler yardımcı olarak tanımlanır.
+
+Geçmişte bir çarkı günümüzde ise pervane veya jetleri tahrik ederek itme sağlayan bu sistemler gemi tipine ve büyüklüğüne göre buhar makinesi, buhar türbini, içten yanmalı motor veya gaz türbini olabilmektedir.
+
+### 🔎 Yardımcı Makineler
+
+Ana makinenin işletilmesine yardımcı olan ve geminin ilerlemesi dışındaki işlevleri yerine getiren tüm sistemler yardımcı makineler veya sistemler olarak sınıflandırılır.
+
+Geminin elektriğini üreten sitemdir. Bağımsız makineler olabildiği gibi, geminin pervane şaftına iletilen gücü kullanan şaft jeneratörleri de sıklıkla kullanılmaktadır. Genellikle dizel motor ve alternatörden oluşan bir sistemdir.
+
+Kazan, gemide ihtiyaç duyulan ısıyı sağlamak üzere buhar üreten sistemdir. Üretilen buhar ısıtma amacı ile ısı değiştiricilerde, tank ısıtma devrelerinde, sıcak su ve klima sistemlerinde kullanılır. Yardımcı kazan olarak adlandırılır. Eğer kazan buhar türbinli bir gemide türbine buhar sağlıyorsa ana kazan olarak adlandırılır.
+
+Kompozit tipte olan kazanlar gemi seyir halindeyken ana makine egzoz gazlarını kullanarak buhar üretir. Seyir dışında ise yakıtın yakılması ile elde edilen ısı kullanılır.
+
 **Maddenin ana başlıkları:** Ana Makine · Yardımcı Makineler · Güverte Yardımcı Makineleri · Seyir ve Manevra Yardımcı Sistemleri
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Gemi_makineleri) · CC BY-SA 4.0 — Görsel: Nimbus227 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RR_Marine_Spey_RRHT_Derby.jpg)*
@@ -61,6 +77,18 @@ Kazan, gemide ihtiyaç duyulan ısıyı sağlamak üzere buhar üreten sistemdir
 On a ship, the engine room (ER) is the compartment where the machinery for marine propulsion is located. The engine room is generally the largest physical compartment of the machinery space. It houses the vessel's prime mover, usually some variations of a heat engine (steam engine, diesel engine, gas or steam turbine). On some ships, there may be more than one engine room, such as forward and aft, or port or starboard engine rooms, or may be simply numbered. To increase a vessel's safety and chances of surviving damage, the machinery necessary for the ship's operation may be segregated into various spaces.
 
 The engine room is usually located near the bottom, at the rear or aft end of the vessel, and comprises few compartments. This design maximizes the cargo carrying capacity of the vessel and situates the prime mover close to the propeller, minimizing equipment cost and problems posed from long shaft lines. On some ships, the engine room may be situated mid-ship, such as on vessels built from 1900 to the 1960s, or forward and even high, such as on diesel-electric vessels.
+
+### 🔎 Equipment
+
+The engine room of a motor vessel typically contains several engines for different purposes. Main, or propulsion, engines are used to turn the ship's propeller and move the ship through the water. They typically burn diesel oil or heavy fuel oil, and may be able to switch between the two. There are many propulsion arrangements for motor vessels, some including multiple engines, propellers, and gearboxes.
+
+Smaller, but still large engines drive electrical generators that provide power for the ship's electrical systems. Large ships typically have three or more synchronized generators to ensure smooth operation. The combined output of a ship's generators is well above the actual power requirement to accommodate maintenance or the loss of one generator.
+
+### 🔎 Engine Control Room
+
+Modern merchant vessels have a special space inside the Engine Room called Engine Control Room (ECR). This is the place where all machinery could be remotely observed and controlled. There are situated also most of or at least main electricity breakers. ECR is connected with the Bridge through compulsory engine-room telegraph which provides visual indication of the orders and responses. Other means of communication are phone and emergency phone lines as well as LAN cables or fiber-optic cables depending on distance.
+
+Human presence is not required to be round the clock in the ER due to high level of automation and computerization. Unattended machinery spaces are common practice nowadays.
 
 **Maddenin ana başlıkları:** Equipment · Engine Control Room · Safety · History
 
@@ -93,6 +121,14 @@ Pervane, güç kaynağının tahrik miline doğrudan veya redüksiyon dişlisi a
 Thrust Bükme Kuvveti: Pervane çalışması esnasında paller üzerinde ileri doğru oluşan kaldırma etkisiyle, pal üzerindeki en ince kısım olan pal uçlarını öne doğru eğilmesine neden olan kuvvettir.
 
 Tork Bükme Kuvveti: Pervane dönüşüyle ters yönde oluşan ve pervaneyi aksi istikamette zorlayan kuvvettir
+
+### 🔎 Uçak pervanesi
+
+Pervaneli uçaklarda pervane, motordan iletilen dönüyü itme kuvvetine çeviren sistemdir. Pervane önündeki havayı uçağın hareket yönüne zıt yönde hızlandırır. Böylece motorun ürettiği mekanik enerjiyi itme veya çekme gücüne çevirir. İki veya daha fazla palden meydana gelir. Pervane palleri itme kuvveti nedeniyle yaklaşık olarak ileriye ve dönüşü nedeniyle de dönüş (rotasyon) yönünde hareket ettiği için dışarıdaki bir gözlemciye göre heliks olarak da bilinen burgu hareketini yapar.
+
+Pervane yarıçapı nedeniyle pal ucunun dönüş düzleminde kat ettiği mesafe göbeğe göre daha fazla olacağından, pal ucunun açısal hızı, abağa yakın kısımlardaki açısal hızla aynı olmasına rağmen birim zamanda kat ettiği mesafe (çizgisel hızı) daha fazladır.
+
+Havacılıkta pervane, bir motordan veya başka bir güç kaynağından gelen dönme hareketi vasıtasıyla dönen parçadır.
 
 **Maddenin ana başlıkları:** Uçak pervanesi
 
@@ -128,4 +164,5 @@ Tork Bükme Kuvveti: Pervane dönüşüyle ters yönde oluşan ve pervaneyi aksi
 - [Lisansüstü ve Akademik Kariyer — Gemi Makineleri İşletme: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Gemi Makineleri İşletme: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

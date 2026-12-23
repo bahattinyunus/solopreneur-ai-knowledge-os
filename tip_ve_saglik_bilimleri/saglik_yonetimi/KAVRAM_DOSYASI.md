@@ -2,7 +2,7 @@
 
 # 🧩 Sağlık Yönetimi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,16 @@ Sağlık sistemleri yönetimi veya sağlık bakım sistemleri yönetimi, hastane
 
 Sağlık sistemleri yönetimi, bir sağlık tesisindeki bölümlerin sorunsuz bir şekilde çalışmasını, doğru kişilerin doğru işlerde çalışmasını, kişilerin kendilerinden ne beklendiğini bilmesini, kaynakların verimli bir şekilde kullanılmasını ve tüm bölümlerin karşılıklı gelişme ve büyüme için ortak bir hedef doğrultusunda çalışmasını sağlayarak belirli sonuçların elde edilmesini sağlar [ kaynak belirtilmeli ]
 
+### 🔎 Eğitim
+
+Tarihsel sırayla gidilirse ilk sağlık yönetimi eğitimi, hastane yönetimi olarak 1914'te Chicago Üniversitesinde başlamıştır. 1948'de hastane yönetimi programlarına rehberlik etmek üzere Association of University Programs in Hospital Administration (AUPHA) kurulmuştur. 1959'da Almanya’da Hastane Enstitüsü, 1963’de Türkiye’de Sağlık Bakanlığı Sağlık İdaresi Yüksek Okulu, 1975’de Hacettepe Üniversitesi Sağlık İdaresi Yüksek Okulu, 1996’da Ankara, Marmara ve Başkent Üniversiteleri Sağlık Yönetimi Bölümleri kurulmuştur.
+
+### 🔎 Terminoloji
+
+Sağlık sistemleri yönetimi veya sağlık bakım sistemleri yönetimi, hastanelerin, hastane ağlarının ve/veya sağlık bakım sistemlerinin liderliğini ve genel yönetimini tanımlar. Uluslararası kullanımda, terim tüm seviyelerdeki yönetimi ifade eder. "sağlık yönetimi" veya "sağlık idaresi" olarak da adlandırılır.
+
+Sağlık sistemleri yönetimi, bir sağlık tesisindeki bölümlerin sorunsuz bir şekilde çalışmasını, doğru kişilerin doğru işlerde çalışmasını, kişilerin kendilerinden ne beklendiğini bilmesini, kaynakların verimli bir şekilde kullanılmasını ve tüm bölümlerin karşılıklı gelişme ve büyüme için ortak bir hedef doğrultusunda çalışmasını sağlayarak belirli sonuçların elde edilmesini sağlar [ kaynak belirtilmeli ]
+
 **Maddenin ana başlıkları:** Eğitim · Terminoloji · Hastane yöneticileri · Eğitim ve organizasyonlar · Sistem süreçleri · Araştırma · Tarih
 
 **Komşu kavramlar:**
@@ -71,6 +81,14 @@ Hastanenin Osmanlı zamanındaki adı Dârüşşifâ olup, sonraki zamanlarda ha
 Modern hastaneleŕ tanı, anamnez, fizik muayene, tedavi, aşılama, cerrahi, tıbbi test, tıbbi prosedürler, sosyal hizmetler, tıbbi araştırma'lar, klinik araştırma'lar ve başka hizmetler verebilir. Ücretli sağlık hizmetleri alınabileceği gibi Sosyal Güvenlik Kurumu gibi kurumların desteği ile de ücretsiz sağlık hizmetleri alınabilir. Eskiden sadece tıbbi tedavi yöntemleri kullanılan bu kuruluşlar, son dönemde alternatif tıp tedavi yöntemlerini de ek olarak sunmaktadır. Birçok hastanelerin tipik olarak, acil sağlık sorunlarını tedavi etmek için ilk yardım, acil sağlık hizmetleri ve acil servise sahiptir.
 
 Bir bölge hastanesi, yoğun bakım için birçok yatağı ve uzun süreli bakıma ihtiyacı olan hastalar için ek yatakları ile tipik olarak bölgesindeki en büyük sağlık tesisidir. İhtisas hastaneleri arasında travma merkezi, rehabilitasyon hastanesi, çocuk hastanesi, yaşlılar için (geriatri) hastaneler, ruh ve sinir hastalıkları hastanesi, farklı tıp dalları üzerine tıp eğitimi ve tıbbi staj vermek için eğitim hastanesi, doğumevi, klinik, poliklinik, belirli hastalık kategorileri gibi özel tıbbi ihtiyaçlarla ilgilenen hastaneler bulunur.
+
+### 🔎 İlk hastaneler
+
+Hastaların bakımıyla uğraşan ilk kurumların tapınaklar olduğu anlaşılmaktadır. Epidauros'taki Asklepios Tapınağı'nda Yunanların şifa veren tanrısından yardım istemeye gelenler için yatacak yerler bulunmuyordu. MÖ 3. yüzyılda o zamanlar Buda inancı hâkim olan Hindistan'da da hastanelerin bulunduğunu gösteren bazı kanıtlar vardır. Eski Yunan'da doktorların özel muayenehanelerini veya dükkânlarını andıran, İatreia denilen ameliyat odaları vardı. İslam dünyasında bimaristan yaygın idi.
+
+### 🔎 Mimari
+
+Modern hastane binaları, tüm sistemin verimliliğini en üst düzeye çıkarırken, sağlık personelinin çabasını ve kontaminasyon olasılığını en aza indirecek şekilde tasarlanmıştır. Modern mimarlık hastanelere de sık uygulanır. Personelin hastane içinde seyahat süresi ve hastaların birimler arası ulaşımı kolaylaştırılır ve minimuma indirilir. Bina ayrıca radyoloji ve ameliyathane gibi ağır bölümleri barındıracak şekilde inşa edilmeli ve tasarımda özel kablolama, tesisat ve atık bertarafı için alan bırakılmalıdır.
 
 **Maddenin ana başlıkları:** İlk hastaneler · Mimari · Hastane türleri · Hastane ve teknoloji
 
@@ -100,6 +118,20 @@ In certain countries, the orchestration of health system planning is decentraliz
 
 As with other social institutional structures, health systems are likely to reflect the history, culture and economics of the states in which they evolve. These peculiarities bedevil and complicate international comparisons and preclude any universal standard of performance.
 
+### 🔎 Goals
+
+According to the World Health Organization (WHO), the directing and coordinating authority for health within the United Nations system, healthcare systems' goals are good health for the citizens, responsiveness to the expectations of the population, and fair means of funding operations. Progress towards them depends on how systems carry out four vital functions: provision of health care services, resource generation, financing, and stewardship. Other dimensions for the evaluation of health systems include quality, efficiency, acceptability, and equity. They have also been described in the United States as "the five C's": Cost, Coverage, Consistency, Complexity, and Chronic Illness. Also, continuity of health care is a major goal.
+
+### 🔎 Definition
+
+The World Health Organization defines health systems as follows:
+
+A health system consists of all organizations, people and actions whose primary intent is to promote, restore or maintain health. This includes efforts to influence determinants of health as well as more direct health-improving activities. A health system is, therefore, more than the pyramid of publicly owned facilities that deliver personal health services. It includes, for example, a mother caring for a sick child at home; private providers; behaviour change programmes; vector-control campaigns; health insurance organizations; occupational health and safety legislation.
+
+Health systems should not be expressed in terms of their components only, but also of their interrelationships.
+
+Health systems should include not only the institutional or supply side of the health system but also the population.
+
 **Maddenin ana başlıkları:** Goals · Definition · Health system frameworks · Financial resources · Information resources · Management · Health systems performance · Spending
 
 **Komşu kavramlar:**
@@ -122,6 +154,18 @@ An electronic health record (EHR) is the systematized collection of electronical
 For several decades, EHRs have been touted as key to increasing quality of care. EHR combines all patients' demographics into a large pool, which assists providers in the creation of "new treatments or innovation in healthcare delivery" to improve quality outcomes in healthcare. Combining multiple types of clinical data within electronic health records has enabled clinicians to identify and stratify patients with chronic conditions. EHR systems may also support improvements in quality of care through the use of data and analytics to help prevent hospitalizations among high-risk patients.
 
 EHR systems are designed to store data accurately and to capture a patient's state across time. It eliminates the need to track down a patient's previous paper medical records and assists in ensuring data is up-to-date, accurate, and legible.
+
+### 🔎 Terminology
+
+The terms electronic health record (EHR), electronic patient record (EPR), and electronic medical record (EMR) have often been used interchangeably, but "subtle" differences exist. The EHR is a more longitudinal collection of the electronic health information of individual patients or populations. The EMR, in contrast, is the patient record created by providers for specific encounters in hospitals and ambulatory environments and can serve as a data source for an EHR.
+
+EMRs are essentially digital versions of the paper documents used in a clinician's office, typically functioning as an internal system within a practice. An EMR includes the medical and treatment history of patients treated by that specific practice.
+
+### 🔎 Comparison with paper-based records
+
+While there is ongoing debate regarding the advantages of electronic health records compared with paper records, the research literature presents a more nuanced view of their benefits and limitations.
+
+Increasing discontent and burnout among healthcare professionals is well documented as of 2023, with several studies finding that a leading cause of job frustration and increasing stress for most doctors and nurses is the increasing burden of increasingly complex record-keeping, paperwork, and administrative workloads.. Proponents of EHR note that these systems can substantially reduce such burdens, for example cutting time spent on insurance eligibility tasks by more than 80%.
 
 **Maddenin ana başlıkları:** Terminology · Comparison with paper-based records · Patient access to electronic health records · Use in research and development · Emergency medical services · Technical features · Philosophical views · Implementation
 
@@ -163,4 +207,5 @@ EHR systems are designed to store data accurately and to capture a patient's sta
 - [Lisansüstü ve Akademik Kariyer — Sağlık Yönetimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Sağlık Yönetimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

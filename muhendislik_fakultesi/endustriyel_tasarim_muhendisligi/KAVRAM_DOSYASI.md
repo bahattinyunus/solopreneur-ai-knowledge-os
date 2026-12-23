@@ -2,7 +2,7 @@
 
 # 🧩 Endüstriyel Tasarım Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,22 @@ Türk Patent ve Marka Kurumu tarafından “Bir ürünün tümünün veya bir pa
 
 Sezgisel yaratıcılığı veya hesaplanmış bilimsel karar almayı vurgulayabilir ve çoğu zaman her ikisinin bir karışımını vurgular. Malzemeler, üretim süreçleri, iş stratejisi ve hakim sosyal, ticari veya estetik tutumlar gibi çok çeşitli faktörlerden etkilenebilir. Uygulamalı sanat olarak endüstriyel tasarım, çoğunlukla estetik ve kullanıcı odaklı hususların birleşimine odaklanır ancak aynı zamanda biçim, işlev, fiziksel ergonomi, pazarlama, marka geliştirme, sürdürülebilirlik ve satış sorunlarına da sıklıkla çözümler sunar.
 
+### 🔎 Eğitim
+
+Ürün tasarımı ve endüstriyel tasarım, kullanıcı arayüzü tasarımı, enformasyon tasarımı ve etkileşim tasarımı alanlarında örtüşür.
+
+Saf sanat kolejleri ve tasarım okullarından (ürün tasarımı), karma mühendislik ve tasarım programlarına, sergi tasarımı ve iç tasarım gibi ilgili disiplinlere,
+
+estetik tasarımı neredeyse tamamen kullanım ve ergonomi ilgilerine tabi tutan okullara, sözde işlevselci okullara kadar çeşitli endüstriyel tasarım okulları bu yönlerden birinde uzmanlaşmıştır. Endüstriyel tasarım ve mühendislik tasarımı arasındaki belirli işlevsel örtüşme alanları dışında, ilki uygulamalı sanat olarak kabul edilirken, ikincisi uygulamalı bilimdir.
+
+### 🔎 Endüstriyel tasarım örnekleri
+
+Birçok endüstriyel tasarımcı, kültür ve günlük yaşam üzerinde o kadar önemli etki yapmıştır ki, çalışmaları sosyal bilim tarihçileri tarafından belgelenir. Mimar olarak tanınan Alvar Aalto, sandalye, tabure, lamba, çay arabası ve vazo gibi pek çok sayıda ev eşyası da tasarladı.
+
+Raymond Loewy, Royal Dutch Shell kurumsal logosun, orijinal BP logosu (2000 yılına kadar kullanımda), PRR S1 buharlı lokomotif, Studebaker Starlight (sonraki mermi burnu dahil), ayrıca Schick elektrikli tıraş makineleri, Electrolux buzdolapları, kısa dalga radyolar, Le Creuset Fransız fırınları ve diğer birçok öğenin yanı sıra modern bir mobilya serisinin tasarım sorumlusu olan üretken Amerikalı bir tasarımcıydı.
+
+Kariyerinin çoğunu American Motors Corporation ile geçiren Richard Teague, aynı sac parçaları kullanan çok çeşitli farklı araçlar yapmak için değiştirilebilir gövde panelleri kullanma fikrini ortaya attı.
+
 **Maddenin ana başlıkları:** Endüstriyel tasarımın gelişimi · The Arts &amp; Crafts Hareketi: El Yapımı Sanatçılık · Art Nouveau: Yeni Sanat · De Stijl &amp; The Modern Hareketi: Tasarımda 19. yüzyıl etkileri · Bauhaus: Açıklık ve şeffaflık · Art Deco: Şık ama ucuz · 1960'lar ve pop · Postmodernizm: “Yaratıcı kargaşa”
 
 **Komşu kavramlar:**
@@ -64,6 +80,16 @@ Sezgisel yaratıcılığı veya hesaplanmış bilimsel karar almayı vurgulayabi
 Bilgisayar destekli grafik-tasarım (İngilizce: Computer-aided design, CAD), bir tasarımın oluşturulmasına, değiştirilmesine, analizine veya optimizasyonuna yardımcı olmak için kullanılan bir yazılım programı. CAD yazılımı, tasarımcının üretkenliğini ve tasarım kalitesini artırmak, dokümantasyon yoluyla iletişimi geliştirmek ve üretim için bir veritabanı oluşturmak için kullanılır. Üç boyutlu ve iki boyutlu tasarımlar için farklı programlar kullanılabilir. Siemens PLM NX, SOLIDWORKS, Autodesk Maya, AutoCAD, CATIA bu programlardan bazılarıdır.
 
 Tasarımcılar uzun bir süre bilgisayarları, hesaplamaları için kullandılar. İlk gelişmeler, uçak ve otomotiv sanayisinde 3 boyutlu yüzey inşaat ve NC programlama alanında 1960 yılların sonunda yapılmıştır ve bu uzun bir süre halka yayınlanmadı. Robert Issac Newton tarafından Pawtucket, Rhode Island'da eğriler üzerinde yapılmış bazı matematiksel tanımlar 1940'lı yılların başlarında geliştirilmiştir.
+
+CAD yazılımı mühendislere ve mimarlara bütünleşik bir sistemde grafiksel kullanıcı arabirimi (GUI) bilgisayarla projeleri tasarlama, inceleme ve yönetme imkânı sağlar. Çoğu uygulamalar sınır temsili (B-Rep) ile ve NURBS geometrisi katı modellemeyi destekler ve çeşitli biçimlerde aynısının basılmasını sağlar. geometrik modelleme çekirdeği CAD uygulamalarına, katı modelleme ve yüzey modelleme özelliklerini sağlayan yazılım bileşenidir.
+
+Pazar istatistiklerine göre Autodesk, Dassault Systems, Siemens PLM Software ve PTC ticari yazılımları günümüzde CAD endüstrisinde baskındır. Kullanım istatistiklerine göre gruplannmış başlıca CAD uygulamaları listesi aşağıdadır.
+
+### 🔎 Geçmiş
+
+Tasarımcılar uzun bir süre bilgisayarları, hesaplamaları için kullandılar. İlk gelişmeler, uçak ve otomotiv sanayisinde 3 boyutlu yüzey inşaat ve NC programlama alanında 1960 yılların sonunda yapılmıştır ve bu uzun bir süre halka yayınlanmadı. Robert Issac Newton tarafından Pawtucket, Rhode Island'da eğriler üzerinde yapılmış bazı matematiksel tanımlar 1940'lı yılların başlarında geliştirilmiştir.
+
+### 🔎 Yazılım
 
 CAD yazılımı mühendislere ve mimarlara bütünleşik bir sistemde grafiksel kullanıcı arabirimi (GUI) bilgisayarla projeleri tasarlama, inceleme ve yönetme imkânı sağlar. Çoğu uygulamalar sınır temsili (B-Rep) ile ve NURBS geometrisi katı modellemeyi destekler ve çeşitli biçimlerde aynısının basılmasını sağlar. geometrik modelleme çekirdeği CAD uygulamalarına, katı modelleme ve yüzey modelleme özelliklerini sağlayan yazılım bileşenidir.
 
@@ -91,6 +117,30 @@ Prototip (Yunanca πρωτότυπον (prototipon, orijinal) ve τύπος (tip
 
 Prototip, yeni bir ürün geliştirme sürecinin önemli adımlarından biridir. Ürünün hedef kitlesiyle test edilmesini, etkileşimli hale getirilmesini ve kullanıcı geri bildirimlerinin alınmasını sağlayan bir araçtır. Prototipler, tasarımcıların ve mühendislerin, proje üzerinde ilerlerken daha iyi kararlar alabilmesine yardımcı olur. Herhangi bir ürünün geliştirilmesinde prototipin önemi büyüktür çünkü fikirlerin görsel ve işlevsel olarak test edilmesini sağlar. Prototip, sadece son kullanıcılar için değil; bazen yatırımcılar, iç kullanıcılar ve yöneticiler için de kullanılabilir. Prototipler, kağıt, ara yüz, oyun hamuru gibi çeşitli malzemelerle üretilebileceği gibi mekanik parçalar veya yazılım kodları halinde de olabilir. Önemli olan, ürünün detaylarına odaklanmak değil, tasarım sürecinin erken aşamalarında büyük hataları fark etmek ve büyük maliyetlere yol açmadan düzeltmektir.
 
+### 🔎 Prototiplerin Faydaları
+
+Hata Azaltma: Tasarım hatalarının erken aşamalarda tespit edilmesine ve düzeltilmesine imkan sağlar.
+
+Maliyet Tasarrufu: Hataların daha erken aşamalarda tespit edilmesini sağlayarak ürün geliştirme maliyetlerini azaltır.
+
+Bütüncül Yaklaşım: Parçaları birleştirerek sistemi bütün halinde görmeyi sağlar.
+
+Müşteri Geri Bildirimi: Müşteri geri bildirimleri alınarak sistemin işlevselliği değerlendirilebilir.
+
+Yenilikçilik: Çok büyük maliyetlere girmeden yeni fikirlerin test edilmesini ve değerlendirilmesini sağlar.
+
+### 🔎 Prototip Türleri
+
+Prototipler, ihtiyaç duyulan detay seviyesine göre üç farklı türde hazırlanabilir:
+
+Düşük Detay Prototipler (Low-Fidelity): Hızla yapılan, genellikle basit ve düşük maliyetli prototiplerdir. Tasarımın temel işlevlerini test etmek amacıyla kullanılır. Kağıt, karton gibi malzemelerle yapılabilir.
+
+Orta Detay Prototipler (Medium-Fidelity): Kısıtlı fonksiyonlar içeren, ancak tasarım detaylarına girilmemiş prototiplerdir. Amaçlanan sistemin tamamı değilse de bazı özelliklerini canlandırır.
+
+Yüksek Detay Prototipler (High-Fidelity): Nihai ürüne daha yakın, detaylı ve fonksiyonel prototiplerdir. Çoğunlukla gerçek malzemeler kullanılarak ve tam işlevsel olarak yapılır. Kullanıcı deneyimi ve fonksiyonel testler için idealdir.
+
+Prototipleme (İngilizce prototyping), prototip geliştirme için kullanılan kavramdır.
+
 **Maddenin ana başlıkları:** Prototiplerin Faydaları[2] · Prototip Türleri[3]
 
 **Komşu kavramlar:**
@@ -116,6 +166,20 @@ Bu işlemi gerçekleştiren cihazlara ise üç boyutlu yazıcı adı verilir. Ba
 Farklı türlerde ve tekniklerde baskı yapabilen üç boyutlu yazıcılar vardır. En yaygın kullanıma sahip olan üç boyutlu yazıcıların çalışma prensibi bilgisayar ortamında hazırlanmış herhangi bir üç boyutlu nesnenin sanal olarak katmanlara bölünmesine ve her bir katmanının eritilen
 
 ham madde dökülerek üst üste gelecek şekilde basılmasına dayanır.
+
+### 🔎 Tarihçe
+
+3B baskı konsepti ilk olarak Murray Leinster tarafından 1945 tarihli "Things Pass By" adlı kısa öyküsünde tanımlanmıştır: “Ama bu yapıcı (constructor) hem verimli hem de esnektir. Bu hareketli kola manyetronik plastikleri günümüzde evler ve gemiler yapmak için kullanılan malzemeyi besliyorum. Kol, foto-hücrelerle taradığı çizimleri takip ederek havada çizimler yapıyor. Ancak çizim kolunun ucundan plastik çıkıyor ve çıkarken sertleşiyor… yalnızca çizimleri takip ederek.”
+
+Ayrıca Raymond F. Jones tarafından, Astounding Science Fiction dergisinin Kasım 1950 yılında yayımlanan "Mesleğin Araçları" adlı öyküsünde de tanımlanmıştır. Jones, öyküde buna "Moleküler püskürtme" adını vermiştir.
+
+### 🔎 Genel ilkeler
+
+Üç boyutlu tasarımlar bilgisayar ortamında CAD (Bilgisayar Destekli Tasarım) programları ile tasarlanabilir. Ayrıca herhangi bir obje üç boyutlu tarayıcılar ile taranıp sanal ortama üç boyutlu tasarım olarak geçirilebilir. Üç boyutlu tarama işlemi gerçek bir objenin analiz edilmesi ve veri toplanması ile yapılır. Bu sayede üç boyutlu taranan herhangi bir objenin dijital ikizini basmak mümkün hale gelmektedir.
+
+Bilgisayar ortamında 3B tasarım yapmak deneyim gerektirebilir. Shapeways, Thingiverse bu tasarımların bulunabileceği web sitelerinden bazılardır. Bu web siteleri üzerinde birçok baskıya hazır üç boyutlu tasarım ücretsiz olarak indirilebilir ve basılabilir.
+
+Konvansiyonel FDM tipi 3D yazıcılarda baskı işlemi bilgisayar ortamında başlayıp yazıcının baskıyı yapmasıyla tamamlanır.
 
 **Maddenin ana başlıkları:** Tarihçe · Genel ilkeler · Kullanım alanları
 
@@ -153,4 +217,5 @@ ham madde dökülerek üst üste gelecek şekilde basılmasına dayanır.
 - [Lisansüstü ve Akademik Kariyer — Endüstriyel Tasarım Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Endüstriyel Tasarım Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

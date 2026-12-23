@@ -2,7 +2,7 @@
 
 # 🧩 Sivil Savunma ve İtfaiyecilik — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -39,6 +39,12 @@ flowchart LR
 ![İtfaiyeci](../../assets/lessons/firefighter.webp)
 
 İtfaiyeciler, can ve malları tehdit eden yangınlar başta olmak üzere tüm yangınları kontrol etmek ve söndürmenin yanı sıra insanları tehlikeli ve acil durumlardan kurtarmak, bölgeden uzaklaştırmak için yangınla mücadele konusunda eğitim almış olay yerine müdahale eden profesyonel kişilerdir.
+
+Yangınlar üç bileşenin bir araya gelip ateşin oluşması ve bu ateşin kontrolden çıkmasıyla oluşur. Ateşi oluşturan bu 3 bileşen şunlardır: Yakıt(yanacak malzeme), oksijen ve ısı'dır. Bu duruma ateş üçgeni denir. Yangınla mücadelenin amacı yangını bu bileşenlerden en az birinden mahrum etmek ve sönmesini sağlamaktır. Yangın söndürmek için itfaiyeciler; su, köpük ve kuru toz gibi maddeler kullanırlar. Bu amaçları için itfaiyeciler çeşitli ekipmanlarca donatılmıştır.
+
+İtfaiyecilerin; Orman yangınlarıyla mücadele, yapısal yangınlarla mücadele, Uçak kazalarında arama kurtarma, kentsel ve kırsal arama kurtarma, acil tıbbi hizmetler, KBRN ile mücadele, yangın önleme, toplum bilincini arttırma gibi görevleri vardır. Her ülkedeki itfaiyeci eğitimi mevzuatı farklı olduğu için görev tanımları ve çeşitleri de değişim göstermektedir.
+
+### 🔎 Görevleri
 
 Yangınlar üç bileşenin bir araya gelip ateşin oluşması ve bu ateşin kontrolden çıkmasıyla oluşur. Ateşi oluşturan bu 3 bileşen şunlardır: Yakıt(yanacak malzeme), oksijen ve ısı'dır. Bu duruma ateş üçgeni denir. Yangınla mücadelenin amacı yangını bu bileşenlerden en az birinden mahrum etmek ve sönmesini sağlamaktır. Yangın söndürmek için itfaiyeciler; su, köpük ve kuru toz gibi maddeler kullanırlar. Bu amaçları için itfaiyeciler çeşitli ekipmanlarca donatılmıştır.
 
@@ -140,4 +146,5 @@ Bilinen ilk yangın söndürücü, 1723'te İngiltere'de Ambrose Godfrey tarafı
 - [Lisansüstü ve Akademik Kariyer — Sivil Savunma ve İtfaiyecilik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Sivil Savunma ve İtfaiyecilik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

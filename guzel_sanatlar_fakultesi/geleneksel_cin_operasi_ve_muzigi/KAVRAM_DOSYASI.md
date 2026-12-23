@@ -2,7 +2,7 @@
 
 # 🧩 Geleneksel Çin Operası ve Müziği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -65,6 +65,10 @@ Genel olarak Çin'de bilinen ilk opera topluluğunun Tang Hanedanı imparatoru X
 
 Çin dönemi başlarında Çin Operasının gelişimi desteklenmiştir. Ancak Kültür Devrimi sırasında çoğu opera topluluğu dağıtılmış; Batılı eserlerle birlikte pek çok tarihi Çin operası da yasaklanmıştır.
 
+### 🔎 Tarihi
+
+Genel olarak Çin'de bilinen ilk opera topluluğunun Tang Hanedanı imparatoru Xuanzong (712–755) zamanında kurulduğu kabul edilir. “Armut Bahçesi” (梨园/梨園; líyuán) adındaki bu topluluk imparatorun kişisel zevki için gösteriler yapmaktaydı. Günümüzde de opera sanatçıları “Armut Bahçesini Öğrencileri” (梨园弟子/梨園弟子, líyuán dìzi) olarak anılmaktadır. Yuan Hanedanı dönemi (1279–1368) formu Zaju’de (雜劇, zájù) "Dan" (旦, dàn, kadın karakter), "Sheng" (生, shēng, erkek karakter), "Hua" (花, huā,boyalı yüz) ve "Chou" (丑, chŏu, palyaço) gibi Çin operasının değişmez rolleri ortaya çıktı. Ming Hanedanı dönemi ve Qing Hanedanı dönemi başlarında Wu bölgesinin operası Kunqu en popüler form oldu. Çin operasında günümüze ulaşan 368 farklı form bulunmaktadır. Bunların arasında en çok bilineni Pekin Operası'dır. Pekin Operası bugünkü halini 19.
+
 **Maddenin ana başlıkları:** Tarihi · Farklı kollar
 
 **Komşu kavramlar:**
@@ -86,6 +90,12 @@ Genel olarak Çin'de bilinen ilk opera topluluğunun Tang Hanedanı imparatoru X
 Erhu, geleneksel bir yaylı müzik enstrümanı. İki telli bir kemana benzer.
 
 Modern Çin'de her yerde bu alet bilinmesine karşılık yerli bir Çin müzik aleti değildir.
+
+Eski Türklerden alınmış bir enstrüman olduğu bilinir. Çin'de ilk olarak Tang hanedanlığı devrinde görülür. Er sözü ile Hu sözünün birleşiminden oluşmuştur. Hu (yabancı) halkların aleti anlamına gelir
+
+Moğolcada erhi/erhiy (Eski Moğolcada erekey/herekey/hereg) başparmak anlamına gelirken Eski Türkçe ve Sibirya'daki Türk dillerinde ergek/ernek/irgek/irnek başparmak manası taşır.
+
+### 🔎 Tarih ve Sözkökü
 
 Eski Türklerden alınmış bir enstrüman olduğu bilinir. Çin'de ilk olarak Tang hanedanlığı devrinde görülür. Er sözü ile Hu sözünün birleşiminden oluşmuştur. Hu (yabancı) halkların aleti anlamına gelir
 
@@ -146,4 +156,5 @@ Guzheng, uzun tarihi boyunca birçok değişiklik geçirdi. Şimdiye kadar keşf
 - [Araştırma ve Bitirme — Geleneksel Çin Operası ve Müziği: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
 - [Lisansüstü ve Akademik Kariyer — Geleneksel Çin Operası ve Müziği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Geleneksel Çin Operası ve Müziği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

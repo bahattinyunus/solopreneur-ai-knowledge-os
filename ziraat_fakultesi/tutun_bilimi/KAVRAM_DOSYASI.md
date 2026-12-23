@@ -2,7 +2,7 @@
 
 # 🧩 Tütün Bilimi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -88,6 +88,16 @@ In the 19th century, young plants came under increasing attack from certain type
 
 In Asia, Oceania, and the Indian subcontinent, the tobacco cutworm (Spodoptera litura) is a great pest to the tobacco plant. The caterpillar's vigorous eating habits can cause up to 23-50% in yield losses, resulting in economic strain to the local agricultural economies. The cabbage looper is also known to have caused damage to tobacco plants in North Carolina, which became a concern as farmers lacked a suitable method for controlling the caterpillars.
 
+### 🔎 Sowing and growth
+
+Tobacco seeds are scattered onto the surface of the soil, as their germination is activated by light. In colonial Virginia, seedbeds were fertilized with wood ash or animal manure (frequently powdered horse manure). Seedbeds were then covered with branches to protect the young plants from frost damage, and the plants were left alone until around April.
+
+In the 19th century, young plants came under increasing attack from certain types of flea beetles, Epitrix cucumeris or Epitrix pubescens, which destroyed half the U.S. tobacco crops in 1876. In the years afterward, many experiments were attempted and discussed to control the flea beetle. By 1880, growers discovered that replacing the branches with a frame covered with thin fabric effectively protected plants from the beetle. This practice spread, becoming ubiquitous in the 1890s.
+
+### 🔎 Harvest
+
+Tobacco can be harvested in several ways. In the oldest method, the entire plant is harvested at once by cutting off the stalk at the ground with a sickle. In the nineteenth century, bright tobacco began to be harvested by pulling individual leaves off the stalk as they ripened. As the plants grow, they usually require topping and suckering. "Topping" is the removal of the tobacco flowers while "suckering" is the pruning out of leaves that are otherwise unproductive. Both procedures ensure that as much of the plant's energy as possible focuses on producing the large leaves that are harvested and sold. "Cropping", "Pulling", and "Priming" are terms for removing mature leaves from tobacco plants. Leaves are cropped as they ripen, from the bottom to the top of the stalk.
+
 **Maddenin ana başlıkları:** Sowing and growth · Harvest · Global production
 
 **Komşu kavramlar:**
@@ -117,6 +127,18 @@ Curing and subsequent aging allow for the slow oxidation and degradation of caro
 Aging continues for a period of months, and often extends into the post-curing process.
 
 After tobacco is cured, it is moved from the curing barn into a storage area for processing. If whole plants were cut, the leaves are removed from the tobacco stalks in a process called stripping. For both cut and pulled tobacco, the leaves are then sorted into different grades. In colonial times, the tobacco was then "prized" into hogsheads for transportation. In brightleaf tobacco regions, prizing was replaced by stacking wrapped "hands" into loose piles to be sold at auction.
+
+### 🔎 History
+
+Curing tobacco is necessary to prepare the leaf for consumption because in its raw freshly picked state the green tobacco leaf is too wet to ignite and be smoked, and too acrid to chew. In recent times, traditional curing barns in the United States have been replaced with prefabricated metal curing boxes. Temporary curing boxes are often found at tobacco farms.
+
+### 🔎 Processes
+
+Curing and subsequent aging allow for the slow oxidation and degradation of carotenoids in the tobacco leaf. This produces various compounds in the tobacco leaves that give cured tobacco its sweet aroma, characteristic flavor, and degree of "smoothness" to the consumed product. Non-aged or low quality tobacco is often artificially flavored with these otherwise naturally occurring compounds. Tobacco flavoring is a significant source of revenue for the flavor and fragrance industry.
+
+Aging continues for a period of months, and often extends into the post-curing process.
+
+After tobacco is cured, it is moved from the curing barn into a storage area for processing. If whole plants were cut, the leaves are removed from the tobacco stalks in a process called stripping. For both cut and pulled tobacco, the leaves are then sorted into different grades.
 
 **Maddenin ana başlıkları:** History · Processes · Methods
 
@@ -155,4 +177,5 @@ After tobacco is cured, it is moved from the curing barn into a storage area for
 - [Lisansüstü ve Akademik Kariyer — Tütün Bilimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Tütün Bilimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

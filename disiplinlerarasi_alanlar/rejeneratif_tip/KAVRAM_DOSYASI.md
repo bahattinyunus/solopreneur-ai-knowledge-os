@@ -2,7 +2,7 @@
 
 # 🧩 Rejeneratif Tıp — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,18 @@ Rejeneratif tıp, "normal işlevi eski haline getirmek veya kurmak için insan v
 
 Rejeneratif tıp alanındaki bazı biyomedikal yaklaşımlar, kök hücrelerin kullanımını içerebilir. Örnek olarak, yönlendirilmiş farklılaşma (hücre terapileri) yoluyla elde edilen kök hücrelerin veya progenitör hücrelerin enjeksiyonunu; tek başına ya da aşılanmış hücreler tarafından salgı yoluyla uygulanan aktif moleküller tarafından rejenerasyonun uyarılması (immünomodülasyon tedavisi); ve in vitro büyütülmüş organ ve dokuların transplantasyonu (doku mühendisliği) söylenebilir.
 
+### 🔎 Tarihçe
+
+Antik Yunanlar, MÖ 700'lerde vücudun bazı bölümlerinin yenilenip yenilenmeyeceğini öne sürdüler. 19. yüzyılın sonlarında icat edilen deri aşılama, yapı ve işlevi eski haline getirmek için vücut dokusunu yeniden oluşturmaya yönelik en eski büyük girişim olarak düşünülebilir. 20. yüzyılda vücut parçalarının naklindeki ilerlemeler, vücut parçalarının yenilenebileceği ve yeni hücreler üretebileceği teorisini daha da ileri götürdü. Bu ilerlemeler doku mühendisliğine yol açtı ve bu alandan rejeneratif tıp çalışmaları genişledi. Bu, günümüzde yaygın olarak yürütülen kök hücre araştırmalarına yol açan hücresel terapi ile başladı.
+
+İlk hücre terapileri yaşlanma sürecini yavaşlatmayı amaçlıyordu. Bu, 1930'larda Papa Pius XII, Charlie Chaplin ve Suudi Arabistan Kralı İbn Suud gibi ünlü tarihi şahsiyetleri tedavi ettiği bilinen İsviçreli bir doktor olan Paul Niehans ile başladı.
+
+### 🔎 Araştırma
+
+Rejeneratif tıp araştırmalarına yönelik yaygın ilgi, Amerika Birleşik Devletleri ve dünyadaki kurumları rejeneratif tıpta uzmanlaşmış bölümler ve araştırma enstitüleri kurmaya sevk etmiştir: Columbia Üniversitesi Rehabilitasyon ve Rejeneratif Tıp Departmanı, Kök Hücre Biyolojisi Enstitüsü ve Stanford Üniversitesi'nde Rejeneratif Tıp, Northwestern Üniversitesi'nde Rejeneratif ve Nanotıp Merkezi, Wake Forest Rejeneratif Tıp Enstitüsü ve Oxford Üniversitesi'nde İngiliz Kalp Vakfı Rejeneratif Tıp Merkezleri. Çin'de, rejeneratif tıbba adanmış enstitüler, diğerlerinin yanı sıra Çin Bilimler Akademisi, Tsinghua Üniversitesi ve Hong Kong Çin Üniversitesi tarafından yönetilmektedir.
+
+Rejeneratif tıp, diş hekimleri tarafından, doğal yapı ve işlev elde etmek için hasarlı dişlerin onarılmasının ve restore edilmesinin yollarını bulmak için incelenmiştir.
+
 **Maddenin ana başlıkları:** Tarihçe · Araştırma
 
 **Komşu kavramlar:**
@@ -77,6 +89,26 @@ Kan, donörden alıcıya kan bağışına benzer şekilde kanın içinden geçti
 Kök hücreler ayrıca doğumdan hemen sonra umbilikal kord kanından da elde edilebilir. Bütün kök hücre tiplerinde kendinden (otolog) elde en az riski taşır ve bankalarda saklanılarak sonrası için kullanılabilirler. Ancak son çalışmalar kanser tedavilerinde otolog kök hücre kullanımının riskli olabilceğini de göstermektedir.
 
 Günümüzde yüksek oranda değişkenlik gösterebilen kök hücreler, kemik iliği nakilleri gibi tıbbi tedavilerde yaygın olarak kullanılmaktadır.
+
+### 🔎 Özellikleri
+
+Bir hücrenin kök hücre olabilmesi için şu iki özelliği bulundurması gerekir:
+
+Kendini-yenileme: farklılaşmamış safhasını sürdürerek, çok sayıda hücre bölünmesi yapabilme.
+
+Yetkinlik: özelleşmiş hücre tiplerine farklılaşabilme yetisi. Bu kuralcı açı; multipotent ya da unipotent öncül hücreler de bazen kök hücreyi tanımlasa da, kök hücrelerin herhangi bir olgun hücre tipine değişme yeteneği veren multipotent ya da unipotent özellikte olmalarını gerekmektedir. Bundan bağımsız olarak; kök hücre işlevinin bir geri-besleme mekanizmasıyla düzenlendiği de söylenmektedir.
+
+Bir kök hücre populasyonun var olmasını sağlayan 2 mekanizma vardır:
+
+Asimetrik hücre bölünmesi (zorunlu asimetrik replikasyon): bir kök hücre, kendiyle özdeş olan bir ana hücreye bölünür, diğer yavru hücre ise farklılaşır.
+
+### 🔎 Embriyonik
+
+Embriyonik kök hücre (EKH) hatları, embriyonun blaskokist ya da morulanın daha erken evrelerinde en iç hücre kümesinden köken alan epiblastlardan elde edilen kültürlerdir.
+
+Blastokist, 50-150 hücreden meydana gelen ve insan embriyosunun yaklaşık 4-5 günlük ilk evrelerindendir. EKH'ler, pluripotenttir ve üç ilkel tabakanın (ektoderm, mezoderm ve endoderm) tümüne de farklılaşabilir. Başka bir deyişle pluripotent hücreler; özgül bir hücre tipi için verilen yeterli ve gereken uyarı verildiğinde, 200'den fazla insan hücresinin tümünü oluşturabilir.
+
+Pluripotent hücreler, embriyo-dışı membranlar ya da plasentanın oluşumuna katılmazlar. Endoderm, bütün akciğerleri ve sindirim biyotasını oluştururken, ektoderm sinir sistemi ve deriyi; mezoderm ise, kaslar, kemik, kan yani endoderm ve ektoderm arasındaki her şeyi birleştiren kısmı oluşturan katmanlardır.
 
 **Maddenin ana başlıkları:** Özellikleri · Embriyonik · Fetal · Yetişkin · Amniyotik · Uyarılmış pluripotent · Hücre hattı · Tedavide kullanım
 
@@ -128,6 +160,20 @@ Rejeneratif tıp terimi özellikle yaşlanma, hastalık ya da yaralanma gibi seb
 
 An organoid is a miniaturised and simplified version of an organ produced in vitro in three dimensions that mimics the key functional, structural, and biological complexity of that organ. It is derived from one or a few stem cells from a tissue, embryonic stem cells, or induced pluripotent stem cells, which can self-organize in three-dimensional culture owing to their self-renewal and differentiation capacities. The technique for growing organoids has rapidly improved since the early 2010s, and The Scientist named it one of the biggest scientific advancements of 2013. Scientists and engineers use organoids to study development and disease in the laboratory, for drug discovery and development in industry, personalized medicine and diagnostics, gene and cell therapies, tissue engineering, and regenerative medicine.
 
+### 🔎 History
+
+Attempts to create organs in vitro started in 1907 with one of the first dissociation-reaggregation experiments where Henry Van Peters Wilson demonstrated that mechanically dissociated sponge cells can reaggregate and self-organize to generate a whole organism. In the subsequent decades, multiple labs were able to generate different types of organs in vitro through the dissociation and reaggregation of organ tissues obtained from amphibians and embryonic chicks. The formation of first tissue-like colonies in vitro was observed for the first time by co-culturing keratinocytes and 3T3 fibroblasts. The phenomena of mechanically dissociated cells aggregating and reorganizing to reform the tissue they were obtained from subsequently led to the development of the differential adhesion hypothesis by Malcolm Steinberg in 1964.
+
+### 🔎 Properties
+
+Lancaster and Knoblich define an organoid as a collection of organ-specific cell types that develops from stem cells or organ progenitors, self-organizes through cell sorting and spatially restricted lineage commitment in a manner similar to in vivo, and exhibits the following properties:
+
+It has multiple organ-specific cell types;
+
+It is capable of recapitulating some specific function of the organ (e.g. contraction, neural activity, endocrine secretion, filtration, excretion);
+
+Its cells are grouped together and spatially organized, similar to an organ.
+
 **Maddenin ana başlıkları:** History · Properties · Process · Types · Basic research · Models of disease · Personalized medicine · Organoid transplants
 
 **Komşu kavramlar:**
@@ -168,4 +214,5 @@ An organoid is a miniaturised and simplified version of an organ produced in vit
 - [Lisansüstü ve Akademik Kariyer — Rejeneratif Tıp: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Rejeneratif Tıp: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

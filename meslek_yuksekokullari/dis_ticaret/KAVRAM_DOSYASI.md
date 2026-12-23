@@ -2,7 +2,7 @@
 
 # 🧩 Dış Ticaret — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -47,6 +47,22 @@ Modern çağda farklı ekonomik konumdaki ülkeler arasındaki ticaret sürecini
 
 Uluslararası ticaret bir iktisât dalıdır ve uluslararası finans ile birlikte bir üst dal olan uluslararası iktisatı oluşturur.
 
+### 🔎 Küresel ticaretin özellikleri
+
+Bir ülkedeki bir taraftan başka bir ülkedeki bir tarafa devredilen veya satılan bir ürün menşe ülkeden ihracat ve ülkeye o ürünü almak ithalat'tır. İthalat ve ihracat, ödemeler dengesi'nde bir ülkenin cari hesabında muhasebeleştirilir.
+
+Küresel ticaret, tüketicilere ve ülkelere yeni pazarlara ve ürünlere maruz kalma fırsatı verebilir. Uluslararası pazarda hemen hemen her tür ürün bulunabilir, örneğin: yiyecek, giysi, yedek parça, yağ, mücevher, şarap, hisse senedi, dövizler ve su. Turizm, bankacılık, danışmanlık ve ulaşım gibi hizmetlerinde ticareti yapılır.
+
+Gelişmiş teknoloji (ulaşım dahil), küreselleşme, sanayileşme, dış kaynak kullanımı ve çok uluslu şirketlerin uluslararası ticaret sistem üzerinde büyük etkileri vardır.
+
+### 🔎 Yurtiçi ticaretten farklar
+
+Uluslararası ticaret, prensip olarak, iç ticaretten farklı değildir; çünkü ticarete katılan tarafların motivasyonu ve davranışları, ticaretin sınır ötesinde olup olmadığına bakılmaksızın temel olarak değişmez.
+
+Ancak pratik açıdan, ticareti uluslararası düzeyde yürütmek genellikle iç ticaretten daha karmaşık bir süreçtir. Temel fark, uluslararası ticaretin genellikle iç ticaretten daha maliyetli olmasıdır. Bunun nedeni, sınır ötesi ticaretin tipik olarak belirli tarifeler gibi ek maliyetlere yol açmasının yanı sıra zaman maliyetleri (sınırdaki gecikmeler nedeniyle), dil ve kültürel farklılıklar, ürün güvenliği, hukuk sistemi vb. gibi açık veya örtülü tarife dışı engellere de yol açmasıdır.
+
+İç ve dış ticaret arasındaki diğer bir fark, sermaye ve emek gibi üretim faktörlerinin genellikle bir ülke içinde ülkeler arasında olduğundan daha hareketli olmasıdır.
+
 **Maddenin ana başlıkları:** Küresel ticaretin özellikleri · Yurtiçi ticaretten farklar · Toplam uluslararası ticarete göre en büyük ülkeler · Değerine göre en çok ticareti yapılan emtialar (ihracat) · Gözlemler
 
 **Komşu kavramlar:**
@@ -87,6 +103,14 @@ Kara Yolu Taşıma Senedi; Uluslararası nitelikteki CMR (Convention Marchandise
 
 Gümrük, eşya ve malların ülke sınırlarından giriş ve çıkışlarında denetimlerinin yapıldığı ve vergilerin ödendiği kamu kurumudur. Gümrük vergisi'nin toplanması, bir ülkeye giren ve çıkan kişiler ve hayvanlar, nakliye araçları, kişisel eşyalar ve tehlikeli maddeler dahil olmak üzere malların akışını kontrol eder. Gümrük kara sınırlarında, deniz limanları ve hava alanlarında bulunur. Geleneksel olarak gümrük, ithalat ve ihracatta gümrük vergilerini ve diğer vergileri alan mali konu olarak kabul edilmiştir. Gümrük şimdi üç temel konuyu kapsıyor: vergilendirme, güvenlik ve ticaretin kolaylaştırılması.
 
+### 🔎 Köken bilimi
+
+Lehçe-i Osmânî adlı kitapta "gümrük" kelimesi, Rumcadan alınmış ve "emtiaya ilişkin rüsumun idare mahallinin ismidir" diye tanımlanmış ise de "Gümrük" kelimesinin Rumca'dan alınma olmayıp, Latincede ticaret manasına gelen "Commercium" kelimesinden alınmış olduğu anlaşılmaktadır. Zira, gümrük resminin ticaret eşyasından alınan bir vergi olduğu göz önüne alındığında, kelimenin manaya uygunluğu ortaya çıktığından, bu adlandırmanın esasen daha uygun bulunduğu açıktır. Fransızlar "Gümrük"e "Douane" derler. İtalyanca "Dogana" kelimesinden alınmıştır ki, Venedik ve Cenova Cumhuriyetinin Birinci Hakimi'nin unvanı olan "Doge" adına, hazineye gelir temin etmek için, Venedik'te uygulamaya konulan verginin ismi olmuştur.
+
+### 🔎 Tarihçe
+
+Gümrük ve gümrük vergisi, muhtemelen tarihte birbirinden ayrı yaşayan toplumlar, şehir devletleri, devletler, imparatorluklar var olduğu sürece var idi. Gümrük, devletlerin egemenlik alanlarının bir ifade biçimi ve hazinelerinin önemli bir gelir kaynağı olmuştur. Ülkeler, topraklarına giren kişiler, ticari mallar ve her tür maddeleri ülkenin güvenliği, ekonomisi, hükümranlık, halkın sağlığı gibi faktörleri korumak ve vergi sağlamak amaçlarıyla sınırlarda denetlemeye tabi tutmuşlardır. Bugün de gümrük vergileri, devletin maliye kapsamında topladığı vergilerden sonra en büyük gelir kaynağı olabilmektedir.
+
 **Maddenin ana başlıkları:** Köken bilimi · Tarihçe
 
 **Komşu kavramlar:**
@@ -110,6 +134,14 @@ Konteyner, uluslararası standartlara sahip taşımacılık sistemi içinde veri
 Çelik konteynerlerin standardizasyonu 1950'li yıllarda ABD Silahlı Kuvvetleri tarafından geliştirilmiştir. İlgili ISO standartları 1968-1970 yılları arasında yayınlanmıştır. Ticari deniz taşımacığında günümüz standartlarında ilk taşıma 1956 yılında Amerikalı girişimci Malcolm McLean tarafından yapılmıştır. 1972 yılında yayınlanan hükûmetlerarası denizcilik konvansiyonu ile konteyner taşımacılığı düzenlenmiştir.
 
 Tipik bir konteynerin bir ucunda kapılar bulunur; dış duvarları ise trapez kesitli çelik sacdan üretilir. Konteynerlerin en ve yükseklikleri 8 feet (2,44 metre), uzunluğu ise 20 feet (6,1 metre) veya 40 feet (12,19 metre) olabilir. Bu konteynerler, üst üste yedi kat istiflenebilir. Sekiz köşesinde sabitlenmeleri için kilit mekanizmaları bulunur. Son dönemde, standart dışı ölçülere sahip konteynerler de geliştirilmiştir; örneğin, daha geniş ölçülere sahip olanlara "High-cube" denir. Avrupa'da yaygın paletleme şekillerine uygun olarak, palet genişliğine göre ayarlanmış olan bazı konteynerler, diğerlerinden 2 inç (5 cm) daha geniştir.
+
+### 🔎 Tarihçe
+
+Çelik konteynerlerin standardizasyonu 1950'li yıllarda ABD Silahlı Kuvvetleri tarafından geliştirilmiştir. İlgili ISO standartları 1968-1970 yılları arasında yayınlanmıştır. Ticari deniz taşımacığında günümüz standartlarında ilk taşıma 1956 yılında Amerikalı girişimci Malcolm McLean tarafından yapılmıştır. 1972 yılında yayınlanan hükûmetlerarası denizcilik konvansiyonu ile konteyner taşımacılığı düzenlenmiştir.
+
+### 🔎 Tanım
+
+Tipik bir konteynerin bir ucunda kapılar bulunur; dış duvarları ise trapez kesitli çelik sacdan üretilir. Konteynerlerin en ve yükseklikleri 8 feet (2,44 metre), uzunluğu ise 20 feet (6,1 metre) veya 40 feet (12,19 metre) olabilir. Bu konteynerler, üst üste yedi kat istiflenebilir. Sekiz köşesinde sabitlenmeleri için kilit mekanizmaları bulunur. Son dönemde, standart dışı ölçülere sahip konteynerler de geliştirilmiştir; örneğin, daha geniş ölçülere sahip olanlara "High-cube" denir. Avrupa'da yaygın paletleme şekillerine uygun olarak, palet genişliğine göre ayarlanmış olan bazı konteynerler, diğerlerinden 2 inç (5 cm) daha geniştir. Konteyner kapasitesi genellikle TEU (20 feet konteyner adeti) olarak ifade edilir ki bu bir adet 20x8 feet (6,1x2,44 metre) konteynerin hacmine eşdeğerdir.
 
 **Maddenin ana başlıkları:** Tarihçe · Tanım · Türleri · Numaralandırma · Taşımacılık · Taşımacılık dışı kullanım
 
@@ -147,4 +179,5 @@ Tipik bir konteynerin bir ucunda kapılar bulunur; dış duvarları ise trapez k
 - [Lisansüstü ve Akademik Kariyer — Dış Ticaret: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Dış Ticaret: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

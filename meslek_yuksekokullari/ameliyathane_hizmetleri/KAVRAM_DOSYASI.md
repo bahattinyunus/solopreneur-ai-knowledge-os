@@ -2,7 +2,7 @@
 
 # 🧩 Ameliyathane Hizmetleri — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -66,6 +66,22 @@ A surgical instrument is a medical device designed for use by a surgeon or other
 
 In clinical use, instruments are commonly selected and arranged into sets or trays containing the instruments required for a particular operation or type of procedure. The composition of these sets varies according to surgical specialty and procedure; for example, instruments used in general surgery may be arranged into a General Tray containing cutting and dissecting instruments, grasping and holding instruments, hemostatic instruments, retractors, and instruments for wound closure. Surgical instruments may be reusable or single-use medical devices. Reusable instruments typically undergo sterile processing between uses before being returned for clinical use.
 
+### 🔎 History
+
+Surgical instruments developed to extend the actions that could be performed by the surgeon's hands and fingers. Early instruments were probably adapted from domestic, craft, and military implements, while later instruments were designed for particular operative functions. Evidence for early surgical instrumentation is drawn from archaeological finds, medical texts, illustrations, and surviving instrument collections.
+
+Specialized surgical instruments have been used since antiquity. Archaeological and documentary evidence includes copper knives associated with early Mesopotamian practice, bronze instruments from ancient Egypt, and instruments used to examine or treat bodily openings. Greek and Roman medical traditions subsequently included specialized knives, probes, hooks, forceps, catheters, and specula.
+
+### 🔎 Classification
+
+Surgical instruments are commonly classified according to their principal function. Individual instruments may nevertheless perform more than one function, and substantially different designs may be used for similar functions depending on the site and type of operation.
+
+Cutting and dissecting instruments include scalpels, surgical scissors such as Mayo scissors and Metzenbaum scissors, curettes, rongeurs, and powered saws and drills. More specialized examples include the harmonic scalpel and laser scalpel.
+
+Grasping and holding instruments include forceps and other instruments used to manipulate tissues or materials. Examples include DeBakey forceps, tweezers, and the Allis clamp.
+
+Clamping and occluding instruments include hemostatic and other forceps used to compress, hold, or occlude tissues and vessels. Examples include Kelly, Kocher, and mosquito forceps.
+
 **Maddenin ana başlıkları:** History · Classification · Design and nomenclature · Manufacture · Reprocessing · Terminology and regulatory classification · Contemporary development
 
 **Komşu kavramlar:**
@@ -108,6 +124,16 @@ A surgical technologist (also called a surg tech, scrub, scrub tech, surgical te
 
 During surgery, the role of a surgical technologist is to assist the surgery team by readying surgical instruments and equipment, preparing medications and sterile solutions, and participating in routine safety checks (such as counting instruments and supplies before and during surgery). Experienced technologists have knowledge of hundreds of surgical procedures and can anticipate the surgeon's next steps, making them a valuable asset to the surgical team.
 
+### 🔎 Roles and Responsibilities
+
+In the U.S., surgical technologists are certified and work under the supervision of a surgeon, surgeon's assistant or other surgical personnel (such as a more senior technologist), to help ensure that the operating room environment is safe, equipment functions properly, and the operative procedure is conducted under conditions that maximize patient safety. Surgical techs are in the operating room before the patient is brought in, setting up the sterile back table(s) and mayo stand(s). They gown and glove the surgeons and assistants, sterile drape the patient, and stand right up next to/across from the surgeon and assist with the surgery.
+
+During operations, surgical technologists continuously monitor the sterile field to ensure aseptic conditions are maintained, reducing the risk of surgical site infections.
+
+### 🔎 Employment
+
+Surgical technologists in the United States often work in hospitals, primarily in operating rooms. Surgical technologists also deal with equipment, such as handling a C-arm fluoroscope in angioplasty and orthopedics. A surgical technologist with experience in multiple specialties is often preferred. Other scrub technologists may work in offices of physicians or dentists who perform outpatient surgery and in outpatient care centers, including ambulatory surgery centers. In the U.S., depending on the role and employment setting, surgical technologists may go by different titles including scrub surgical technologist or circulating surgical technologist. A few technologists in private practices (also called "private scrubs") are employed directly by surgeons who have special surgical teams, such as those for liver transplants.
+
 **Maddenin ana başlıkları:** Roles and Responsibilities · Employment · History · Training, certification and professional organizations
 
 **Komşu kavramlar:**
@@ -146,4 +172,5 @@ During surgery, the role of a surgical technologist is to assist the surgery tea
 - [Lisansüstü ve Akademik Kariyer — Ameliyathane Hizmetleri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Ameliyathane Hizmetleri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

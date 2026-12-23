@@ -2,7 +2,7 @@
 
 # 🧩 Düşük İrtifa Teknolojisi ve İHA — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -45,6 +45,28 @@ flowchart LR
 Günümüzde çok farklı şekil, ebat, konfigürasyon ve karakterde araçlar üretilmektedir. Tarihsel olarak bakıldığında basitçe İHA'lar birer "drone"dur. Ancak bağımsız kumanda sistemleri çok geliştirilmiştir. Bu maddenin amacı İHA'lar ile güdümlü füzelerin farklarını ortaya çıkartmaktır. Öncelikle İHA'lar tekrar kullanılabilir. Mürettebatsız olarak kontrol edilerek durmadan belli bir irtifada uçabilir.
 
 Ayrıca bu araçlar jet motoru veya iki zamanlı motor yardımıyla uçar. Bunun yanında seyir füzeleri her ne kadar insansız ve uzaktan kumanda ile yönetiliyor olsalar bile İHA olarak sınıflandırılmazlar. İHA kısaltması bazı durumlarda İHAS (insansız hava araçları sistemleri) olarak genişletilmiştir. Amerikan Federal Havacılık Dairesi ise insansız uçuş sistemleri (İUS) adıyla genel bir sınıf belirlemiştir.
+
+### 🔎 Tarihi
+
+İlk İHA'lar A. M. Low tarafından 1916 yılında geliştirilmiştir. Takip eden yıllarda ise sınırlı sayıda üretilen Hewitt-Sperry otomatik uçak I. Dünya Savaşı sırasında kullanılmıştır. 1935 yılında ise film yıldızı ve model uçak tasarımcısı Reginald Denny ilk ölçekli RPV (İngilizce Remote Piloted Vehicle Türkçesi Uzaktan Komutalı Araç) modelini geliştirmiştir. II. Dünya Savaşı süresince çok fazla miktarda uçak üretilmiş, bunlar trenleri korumak amacıyla uçaksavar ve saldırı görevlerinde kullanılmıştır. Jet motoru bulunan ilk model 1951 yılında Teledyne Ryan firması tarafından geliştirilen Firebee I'dir. 1955 yılında ise başka bir firma Beechcraft ABD Deniz Kuvvetleri için Model 1001 modelini üretmiştir. Bununla beraber bu araçlar Vietnam Savaşı süresince birer uzaktan kumandalı uçak olmaktan daha ileriye gidemediler.
+
+### 🔎 İHA sınıflandırması
+
+İHA'lar çalışma prensiplerine göre döner kanat İHA, sabit kanat İHA, çırpan kanat İHA, VTOL İHA şeklinde isimlendirilir.
+
+İHA'ları altı farklı başlık altında sınıflandırabiliriz: (bunun yanında bazı araçlar birkaç farklı özelliği bünyesinde barındırabilir):
+
+Hedef ve yem – düşman hava savunma veya savaş uçaklarına karşı yem olarak kullanılarak hedef belirlemede yardımcı olan araçlar
+
+Keşif ve gözetleme – düşmana ait cephe bilgilerini toplayan araçlar
+
+Çatışma – yüksek riskli görevlerde kullanılan saldırı kapasitesine sahip araçlar (bakınız İnsansız hava çatışma aracı)
+
+Lojistik – kargo ve lojistik destek amaçlı araçlar
+
+araştırma ve geliştirme – gelecekte kullanılmak amacıyla farklı İHA teknolojilerinin denendiği araçlar
+
+Sivil ve ticari – sivil ve ticari amaçlar için kullanılan araçlar
 
 **Maddenin ana başlıkları:** Tarihi · İHA sınıflandırması · İHA görevleri · Tasarım ve geliştirme konuları · Sivil ölümler · Kullanımdaki İHA'lar · Diğer bilgiler
 
@@ -139,4 +161,5 @@ Orijinal eVTOL uçak tasarımları, Airbus, Boeing, Embraer, Honda, Hyundai ve T
 - [Lisansüstü ve Akademik Kariyer — Düşük İrtifa Teknolojisi ve İHA: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Düşük İrtifa Teknolojisi ve İHA: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Okul Öncesi Öğretmenliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -65,6 +65,16 @@ Anaokulu, 36-72 aylık çocukları, hayata ve ilkokula hazırlamak için, yarım
 
 Anaokulu öncesi'nde çocuklar için oyun özellikle önemlidir, çünkü onlar için oyun hem çalışma hem de çalışma, dünyayı tanımanın bir yolu ve bir eğitim biçimidir.
 
+### 🔎 Anaokulu programları
+
+Dünyanın ilk anaokulu programını, 1837 yılında Alman eğitimci Friedrich Froebel başlatmıştır. 1900'lü yılların başlarında da İtalyan eğitimci Maria Montessori okul öncesi eğitim programını bir adım daha öteye taşımıştır. Öyle ki günümüzde birçok ülkede hala uygulanmaktadır.Genelde her ülke kendi tasarladığı okul öncesi eğitim programını kullanır. Bazı programlar özgünlükleri ve yaratıcılıkları ile diğerlerinden ayrılır ve birden çok ülkede kullanılabilir. Okul öncesi eğitim programlarından başlıcaları; Reggio Emilia eğitim yaklaşımı, Montessori eğitimi, Forest School (Orman Okulu), High Scope, Waldorf eğitim'dir. Türkiye'de 2012 okul öncesi eğitim programı uygulanmaktadır.Anaokulu programları çocukların genel olarak; bilişsel, motor, özbakım, sosyal, dil alanlarını geliştirmek üzere hazırlanır.
+
+### 🔎 Okulöncesi eğitimin tarihi
+
+Küçük çocuklar için okullar ilk kez 18. yüzyılda Fransa’da, 19. yüzyılın başlarında da İngiltere ve İtalya'da açıldı. Ancak bu okullar, okul çağındaki çocukların eğitildiği öbür okullardan pek farklı değildi. Bu okullarda dinsel eğitime, alfabenin ve gündelik ev işlerinin öğretilmesine ağırlık veriliyor, oyuna çok az zaman ayrılıyordu.
+
+İngiltere'de küçük çocuklar için okullar açma düşüncesini ilk kez, bir sosyal reformcu olan Robert Owen hayata geçirdi. 1816'da İskoçya'nın New Lanark kentinde açtığı okulda, çocuklara ilginç etkinliklerde bulunabilecekleri, sağlıklı bir ortam sağlamayı amaçlamıştı. Alman eğitimci Friedrich Froebel 1841'de, “çocuk bahçesi” anlamına gelen ilk kindergarten'i kurdu. Froebel, bu okulun çocukların oyun aracılığıyla kendilerini geliştirebilecekleri ve dış dünyayı öğrenebilecekleri bir yer olacağını düşünmüştü.
+
 **Maddenin ana başlıkları:** Anaokulu programları · Okulöncesi eğitimin tarihi · Günümüzde anaokulları
 
 **Komşu kavramlar:**
@@ -90,6 +100,20 @@ Montessori metodu, İtalyan doktor Maria Montessori tarafından geliştirilmiş 
 Maria Montessori tıp eğitiminin ardından, 1897'de Roma Üniversitesi'nde pedagoji derslerine katılıp eğitim teorisini öğrenerek eğitim felsefesini ve yöntemlerini geliştirmeye başladı. 1907'de Roma'da tuttuğu bir kiralık dairede Casa dei Bambini (Çocuk Evi) adlı ilk sınıfını açtı. Montessori, çalışmalarını başından beri çocuk gözlemlerine ve onlara sunulan çevre, malzemeler ve derslerle ilgili deneylerine dayandırdı. Kendi çalışmalarını genellikle "bilimsel pedagoji" olarak niteledi.
 
 Maria Montessori Città di Castello'dan Alice ve Leopoldo Franchetti (Barones & Baron) ile 1901'de tanıştı. Çalışmalarındaki birçok teori arasında benzerlikler buldular. Maria Montessori, ilk defa öğretmenler için ders vermek ve bir "Casa dei Bambini" kurmak üzere Franchetti'lerin Città di Castello'daki evi olan Villa Montesca'ya davet edildi. Maria Montessori, Città di Castello'da iki yıl yaşadığı ve metodolojisini Alice Franchetti ile birlikte geliştirdi. O dönemde bir kitap yayınladı ve Franchetti Baronları kitabın yayınlanmasını finanse etti. 1913'te Narcissa Cox Vanderlip ve Frank A.
+
+### 🔎 Tarih
+
+Maria Montessori tıp eğitiminin ardından, 1897'de Roma Üniversitesi'nde pedagoji derslerine katılıp eğitim teorisini öğrenerek eğitim felsefesini ve yöntemlerini geliştirmeye başladı. 1907'de Roma'da tuttuğu bir kiralık dairede Casa dei Bambini (Çocuk Evi) adlı ilk sınıfını açtı. Montessori, çalışmalarını başından beri çocuk gözlemlerine ve onlara sunulan çevre, malzemeler ve derslerle ilgili deneylerine dayandırdı. Kendi çalışmalarını genellikle "bilimsel pedagoji" olarak niteledi.
+
+Maria Montessori Città di Castello'dan Alice ve Leopoldo Franchetti (Barones & Baron) ile 1901'de tanıştı. Çalışmalarındaki birçok teori arasında benzerlikler buldular. Maria Montessori, ilk defa öğretmenler için ders vermek ve bir "Casa dei Bambini" kurmak üzere Franchetti'lerin Città di Castello'daki evi olan Villa Montesca'ya davet edildi.
+
+### 🔎 Yöntemler
+
+Montessori eğitimi, insani bir gelişme modeline dayanmaktadır. Eğitimin iki temel prensibi vardır.
+
+Birincisi, çocuklar ve gelişmekte olan yetişkinler, çevreleriyle etkileşim yoluyla psikolojik olarak kendi kendini inşa etmeye çalışmaktadırlar. İkincisi, çocukların (özellikle altı yaşın altındaki) doğuştan gelen bir psikolojik gelişim yolu vardır. Maria Montessori, kendi modeline göre hazırlanmış bir ortamda özgürce seçim yapma ve hareket etme özgürlüğüne sahip çocukların, ideal gelişim için kendiliğinden hareket edeceklerine inanmıştır.
+
+"Montessori" adı altında bir dizi uygulama bulunmasına rağmen, Uluslararası Montessori Derneği (Association Montessori Internationale 15 Mayıs 2021 tarihinde Wayback Machine sitesinde arşivlendi. (AMI)) ve Amerikan Montessori Topluluğu (American Montessori Society 22 Mayıs 2021 tarihinde Wayback Machine sitesinde arşivlendi.
 
 **Maddenin ana başlıkları:** Tarih · Yöntemler · Eğitim uygulamaları · Montessori felsefesi · Çalışmalar · Marka
 
@@ -141,4 +165,5 @@ Oyun, genellikle, eğlence amaçlı yapılan bir dizi motivasyonlu aktivitedir. 
 - [Lisansüstü ve Akademik Kariyer — Okul Öncesi Öğretmenliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Okul Öncesi Öğretmenliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

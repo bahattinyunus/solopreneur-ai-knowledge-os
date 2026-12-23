@@ -2,7 +2,7 @@
 
 # 🧩 Optisyenlik — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -45,6 +45,10 @@ Gözlüğün kullanım amacı, görme bozukluğunu gidermek ya da gözleri dış
 
 Gözlük, plastik ya da metal vb. bir çerçeve içine oturtulmuş, cam, plastik ya da cam ve plastik karışımı malzemeden özel olarak yapılır. Kaynakçı ya da dalgıç gözlüğü gibi özel amaçlı kullanılanları da bulunan bu araç, bir göz doktoru tarafından yapılan ölçüm ve araştırma sonucunda, yazılan reçeteye göre, konunun uzmanı olan yetkin kişilerce (optisyen) bilimsel yöntemlerle kişiye özel olarak hazırlanır.
 
+### 🔎 Tarihçe
+
+8. yy. Mısır hiyeroglifleri'nde elde edilen bulgulara göre "basit cam mercekler"den sözedilmekteydi. Görme bozukluğunu giderme amaçlı gözlüklerin ise, 12 yy. sonları ve 13. yy başında cam endüstrisi gelişmiş olan Venedik'te kullanıldığı, bugünkü kullanım şekline en yakın halinin ingiliz bilim insanı ve filozof Roger Bacon tarafından yapıldığı bilinmektedir. İlk başlarda gözlük, elle tutulan "lorgnette" denen modeldeyken, daha sonra "kelebek" adı verilen, gözlerin önüne, burun üstüne oturtulan model geliştirildi. "Monokl" denen ve tek gözde, göz çevresi kaslarıyla sıkıştırılarak kullanılan modeller gibi aşamalar geçiren gözlük, 1727 yılında Londra'da Edward Scarlett'in gözlük sapını bulmasıyla bugünkü şekline kavuştu. İlk gözlükçü dükkânı 1783'te Philadelphia'da açıldı.
+
 **Maddenin ana başlıkları:** Tarihçe · Bazı gözlük çeşitleri
 
 **Komşu kavramlar:**
@@ -83,6 +87,26 @@ Herhangi bir sebeple hastanın daha sonraki yaşantısında gözlükten kaynakla
 
 SGK ile anlaşmalı olan optisyenler her ay fatura edeceği reçeteleri düzenler ve kuruma teslim eder.
 
+### 🔎 Türkiye'de optisyenlik
+
+Optisyenler görev yaptıkları optisyenlik müessesesinde mesul müdür sıfatı ile çalışırlar. Her optisyenlik müessesesinden bir adet optisyen sorumludur. İl Sağlık Müdürlüklerinden alınan ruhsatlar optisyenlerin yetki ve sorumluluğundadır. Türkiye'de gözlükçülük mesleğini yapabilmek için optisyenlik müesseselerinin optisyen unvanına haiz birer önlisans mezunu optisyen çalıştırması gerekmektedir.
+
+### 🔎 Optisyenlik kapsamı
+
+Göz doktoru tarafından muayene edilmiş, reçeteli hastaya kullanabileceği uygun gözlük çerçevesinin seçiminde yardımcı olur.
+
+Görmeye yardımcı optik camlar hakkında hastayı bilgilendirir ve reçetede yazan numaralar dahilinde ürün tercihini yapmasını sağlar.
+
+Pupillametre ya da optik cihazlar yardımı ile hastanın odak noktaları ve ölçülerini tespit eder.
+
+Tercih edilen optik camları laboratuvar ortamında optik cihazları kullanarak gözlük çerçevesine montajını sağlar.
+
+Montajı hazır olan gözlüğün hastanın yüzüne özel ayarlarını yapar ve hastaya teslim eder.
+
+Herhangi bir sebeple hastanın daha sonraki yaşantısında gözlükten kaynaklanan sıkıntılarında teknik servis sağlar. Kişinin gözlükten kaynaklanan sıkıntılarının giderilir giderilmesine yardımcı olur.
+
+SGK ile anlaşmalı olan optisyenler her ay fatura edeceği reçeteleri düzenler ve kuruma teslim eder.
+
 **Maddenin ana başlıkları:** Türkiye'de optisyenlik · Optisyenlik kapsamı · Optisyenliğin Gereksinimleri
 
 **Komşu kavramlar:**
@@ -100,6 +124,28 @@ SGK ile anlaşmalı olan optisyenler her ay fatura edeceği reçeteleri düzenle
 Mercek ya da lens ışığın yönünü değiştiren (kıran), ışık ışınlarını birbirine yaklaştıran ya da uzaklaştıran optik alet.
 
 Basit mercek tek bir optik elemanın kullanıldığı, bileşik mercek ise iki optik elemanın bir arada olduğu mercek tipidir. Bileşik mercek, basit mercek kullanıldığında ortaya çıkan sapınç olayının etkisini azaltmak için kullanılır. Mercekler genelde camdan ve saydam plastikten yapılır. Lensler, gereken şekle göre taşlanır, parlatılır veya kalıplanır. Bir mercek, ışığı odaklamadan kıran bir prizmadan farklı olarak, bir görüntü oluşturmak için ışığı odaklayabilir. Mikrodalga lensler, elektron lensler, akustik lensler veya patlayıcı lensler gibi görünür ışık dışındaki dalgaları ve radyasyonu benzer şekilde odaklayan veya dağıtan cihazlara da "mercekler" denir.
+
+### 🔎 Tarihi
+
+Lens (mercek) kelimesinin kökeni Latince'deki lentil kelimesinden gelmektedir. Lentil Latincede mercimek demektir.
+
+İnsan yapımı en eski mercek antik Asur kentlerinden Nimrud'da bulunmuştur. David Brewster bu merceğin büyüteç olarak ya da ateş başlatma amaçlı kullanıldığını düşünmektedir çünkü Asurlular zamanında bulunan ince işlemeli oyma resimlerin büyüteç kullanılmadan yapılması imkânsızdır.
+
+İçinde merceklerin geçtiği ilk yazılı eser Antik Yunan filozoflarından Aristofanes'in Bulutlar (MÖ 424)'ıdır. Bu eserde bir mercek, yangın çıkartma amacıyla kullanılmıştır.
+
+### 🔎 Terimler
+
+Mercekler temel olarak iki eğrisel kırıcı yüzeyden oluşur. (Kimi zaman bu yüzeylerden biri düz olabilir.)
+
+Bu eğrileri uzatıp çember yaptığımızda oluşan çemberlerin yarıçapları eğrilik yarıçapı olarak adlandırılır. R1 ve R2 olarak gösterilir.
+
+f merceğin odak uzaklığı, optik eksene paralel gelen ışınların toplandığı (ince kenarlıda) ya da bir noktadan çıkıyormuşçasına dağıldığı nokta(kalın kenarlıda)
+
+n merceğin yapıldığı maddenin kırıcılık indisi
+
+Bir merceğin odak uzaklığı mercekçi denklemi kullanılarak hesaplanır.
+
+Mercekçi denklemindeki R1 ve R2'nin işareti seçilirken içbükeylik dikkate alınır. Eğer yüzey dışbükeyse + işaretli, içbükeyse - işaretli olur. Eğer yüzey eğri değil de düzse R=∞ alınır.
 
 **Maddenin ana başlıkları:** Tarihi · Terimler · Çeşitleri · Sapınç · Kullanıldığı alanlar
 
@@ -128,6 +174,22 @@ Optik bileşenler sırasıyla optik eksen boyunca, gözün optik gücünün ço�
 Retina, optik sinir yoluyla beyinle bağlantı kurar. Gözün geri kalan bileşenleri gözün gerekli şeklini almasını sağlar, besler, bakımını yapar ve korur.
 
 Retinadaki üç tip hücre, ışık enerjisini sinir sistemi tarafından kullanılan elektrik enerjisine dönüştürür: çubuklar az yoğun ışığa yanıt verir ve düşük çözünürlüklü, siyah beyaz görüntülerin algılanmasına katkı yapar; koniler yüksek yoğunluklu ışığa yanıt verir ve yüksek çözünürlüklü, renkli görüntülerin algılanmasına katkı yapar; ve yakın zamanda keşfedilen ışığa duyarlı ganglion hücreleri, tüm ışık yoğunluklarına tepki verip retinaya ulaşan ışık miktarının ayarlanmasına, melatonin hormonunun düzenlenmesine ve baskılanmasına ve sirkadiyen ritmin sağlanmasına katkı yapar.
+
+### 🔎 Yapı
+
+İnsan yüzünün solunda ve sağında iki gözü vardır. Gözler kafatasının içinde göz çukuru denilen kemikli boşluklardadır.
+
+Göz hareketlerini kontrol eden altı adet ekstraoküler kas vardır. Gözün önden görünen kısmı beyazımsı sklera, renkli iris ve göz bebeğinden oluşur. Bunun üzerinde konjonktiva adı verilen ince bir tabaka vardır. Ön kısma gözün ön segmenti de denir.
+
+Göz mükemmel küre şeklinde değildir; daha ziyade anterior (ön) segment ve posterior (arka) segmentten oluşan kaynaşmış iki parçalı ünitedir. Ön segment kornea, iris ve lensten oluşur.
+
+Kornea şeffaftır ve daha kavislidir ve vitreus, retina, koroid ve sklera adı verilen dış beyaz kabuktan oluşan daha büyük arka segmentle bağlantılıdır. Korneanın çapı genellikle yaklaşık 11,5 milimetre (0,45 in) ve merkezine yakın kalınlığı 0,5 mm (500 μm)'dir.
+
+### 🔎 Görüş
+
+İnsan gözünün (sabitleme noktasından, yani kişinin bakışının yönlendirildiği noktadan ölçülür) görüş alanı yüzün anatomisine göre değişir, ancak tipik olarak 30° üste (yukarı, kaşla sınırlı), 45° nazal (burunla sınırlı), 70° alta (aşağı) ve 100° temporal (şakağa doğru) şeklindedir. Her iki göz için, birleşik (binoküler görüş) görüş alanı yaklaşık 100° dikey ve maksimum 190° yataydır; bunun yaklaşık 120°'si yaklaşık 40 derecelik iki tek gözlü alanla (her iki gözle görülen) çevrelenen binoküler görüş alanını (tek gözle görülen) oluşturur.
+
+Binoküler görüş için 4,17 steradyan veya 13.700 kare derecelik alandır. Yandan geniş açılarla bakıldığında iris ve gözbebeği bakan kişi tarafından hala görülebilir, bu ise kişinin bu açıda çevresel görüşünün olduğunu gösterir.
 
 **Maddenin ana başlıkları:** Yapı · Görüş · Hareket · Yakın tepki · Tıp · Pigmentasyon
 
@@ -169,4 +231,5 @@ Retinadaki üç tip hücre, ışık enerjisini sinir sistemi tarafından kullan�
 - [Lisansüstü ve Akademik Kariyer — Optisyenlik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Optisyenlik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

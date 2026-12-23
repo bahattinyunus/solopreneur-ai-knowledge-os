@@ -2,7 +2,7 @@
 
 # 🧩 Deniz Harp ve Su Altı Stratejileri — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,12 @@ Akdeniz'de bilinen en eski deniz savaşı Hitit kralı II. Şuppiluliuma'nın K�
 
 Bir diğer önemli deniz savaşı Eski Yunanlar ile Pers İmparatorluğu arasında MÖ 480 yılında bugünkü Ege Denizi sularında gerçekleşen Salamis Savaşı'dır.
 
+### 🔎 Tarihi
+
+Akdeniz'de bilinen en eski deniz savaşı Hitit kralı II. Şuppiluliuma'nın Kıbrıs kralına karşı yürüttüğü, kazanarak Kıbrıs donanmasının gemilerini yaktığı ve MÖ 1210 yılına tarihlenen bir savaştır. Bilinen bir diğer deniz savaşı Nil Deltasında Antik Mısırlıların Deniz Kavimlerine karşı yürüttüğü MÖ 1175 tarihli savaştır. Bu savaşın kaydı III. Ramses'in tapınağı Medinet Habu duvarlarına işlenmiştir.
+
+Bir diğer önemli deniz savaşı Eski Yunanlar ile Pers İmparatorluğu arasında MÖ 480 yılında bugünkü Ege Denizi sularında gerçekleşen Salamis Savaşı'dır.
+
 **Maddenin ana başlıkları:** Tarihi
 
 **Komşu kavramlar:**
@@ -72,6 +78,16 @@ II. Dünya Savaşı'nın ardından ise güdümlü füze atabilen nükleer deniza
 
 Denizaltının dalışını oluşturan esaslardan biridir. Denizaltı hareketsiz (sabit) durumdayken; dizayna göre değişen, altı denize açık veya bir vana ile kapatılabilen dalma sarnıçlarına, tepesindeki vana açılıp içindeki hava kaçırılarak su alınması ve yüzme kuvvetinin azaltılması sağlanır. Ancak sarnıçların dolması ve botun bünyesini etkilemesi çok uzun bir aşamadır. Sadece aşağı-yukarı hareket vardır.
 
+### 🔎 Tarihsel gelişimi
+
+Tarih boyunca insanlar denizlerin altına dalmak, denizleri keşfetmek ve denizlerden faydalanmak istemiştir. Denizlerin altından giden gemilerin yani denizaltıların donanmalar için bir vurucu güç unsuru haline getirme fikrinin Büyük İskender ile başladığı rivayet edilir. Binlerce yıllık bu fikir ilk olarak 19. yüzyılda kullanılmaya başlanmış ardından 20. yüzyılda ise büyük gelişme katetmiştir. II. Dünya Savaşı'nın belirleyici unsurlarından birisi de yine denizaltılar olmuştur.
+
+II. Dünya Savaşı'nın ardından ise güdümlü füze atabilen nükleer denizaltılar ortaya çıkmış ve böylece denizaltılar daha da etkin hale gelmiştir. Günümüzde geliştirdiği nükleer denizaltılar ile en çok öne çıkan ülkeler Rusya Federasyonu ve Amerika Birleşik Devletleri'dir.
+
+### 🔎 Türk denizlerinde ilk önemli denizaltı faaliyetleri
+
+Çanakkale Savaşı'nda 25 Nisan 1915 tarihinden itibaren Marmara'da en az bir denizaltı faaliyet halinde bulunmuştur. Mayıs 1915 ortalarından itibaren ise deniz ikmal yolu, artan denizaltı faaliyetleri yüzünden bütünüyle kullanım dışı kalmış, ikmal ve takviye kara ulaşım hattına bağımlı olmuştur.
+
 **Maddenin ana başlıkları:** Tarihsel gelişimi · Türk denizlerinde ilk önemli denizaltı faaliyetleri · Su altına dalma mekanizması · İtici güç · Silahları
 
 **Komşu kavramlar:**
@@ -95,6 +111,24 @@ Uçak gemilerinden sabit kanatlı savaş helikopteri ve bombardıman uçakları 
 
 "Uçak gemisi"nin tek tanımı yoktur ve modern donanmalar bu türün çeşitli tiplerini kullanır. Bu tipler bazen uçak gemilerinin alt tipleri olarak ve bazen de farklı deniz havacılık yeteneği olan gemi tipleri olarak sınıflandırılır.
 
+### 🔎 Genel Özellikleri
+
+Hız, uçak gemileri için önemlidir çünkü dünyanın herhangi bir yerine hızlı bir şekilde yerleştirilmeleri gerekir ve düşman kuvvetleri tarafından tespit ve hedeflenmeden kaçınmak için yeterince hızlı olmalıdır. Nükleer denizaltılardan kaçınmak için 30 deniz milinden daha hızlı olmalılar.
+
+Uçak gemileri, çok fazla güverte odasına ihtiyaç duydukları için en büyük savaş gemileri arasındadır.
+
+Geleneksel olarak, bir uçak gemisinin en az güç projeksiyonu ve deniz kontrol görevleri yapabilen bir gemi olması gerekiyordu.
+
+Bir uçak gemisi hava muharebe grubunu verimli bir şekilde çalıştırılabilmelidir. Bu, sabit kanatlı jetlerin yanı sıra helikopterleri de ele alması gerektiği anlamına gelir. Bu, kısa kalkış / dikey iniş operasyonlarını desteklemek için tasarlanmış gemileri de içerir.
+
+### 🔎 Tarihi
+
+1900'lü yıllarda Wright kardeşlerin insanlı uçuşu keşfetmelerinden kısa bir süre sonra uçaklar gittikçe önem kazanmışlardır. Her yeni savaş aleti gibi başlangıçta hor görülen bu aletler, kullanışlılıkları kanıtlandıktan sonra sürekli daha fazla önem kazanmışlardır.
+
+Ancak uçakların inişi ve kalkışı için gereken pistlerin sadece karada olması kullanımlarını kısıtlıyor, komutanlar için sorun çıkartıyordu. Ayrıca uçaklar, gemiler için de bir sorundu. Hem uçakları taşıyabilmek hem de düşman gemilerine karşı kullanabilmek için uçak gemileri icat edildi.
+
+İlk uçak gemisi çalışmaları, I. Dünya Savaşı'ndan da eskiye dayanır. Çeşitli değişikliklere uğratılıp uçak gemisine dönüştürülen USS Pennsylvania'ya inen Eugene Ely böylelikle bir yeniliği gerçekleştirip tarihe geçiyordu (Kasım 1910).
+
 **Maddenin ana başlıkları:** Genel Özellikleri · Tarihi · Nükleer Uçak Gemileri · Günümüzde
 
 **Komşu kavramlar:**
@@ -116,6 +150,14 @@ Uçak gemilerinden sabit kanatlı savaş helikopteri ve bombardıman uçakları 
 Sonar (Sound Navigation and Ranging), ses dalgalarını kullanarak cismin boyut, uzaklık ve diğer verileri görmemize yarayan alet. Sesin su altında yayılmasını kullanarak su altında/ üstünde gezmeyi, haberleşmeyi ve diğer cisimleri tespit etmeyi sağlayan bir tekniktir.
 
 Sonar İngilizce “Sound Navigation and Ranging” ifadesinin kısaltımı olan, ses dalgalarıyla bir cismin uzaklığını, boyutunu ve diğer verileri hakkında bilgi almak için kullanılan aletin adıdır. Sonar sistem ilk olarak denizaltıları için üretilmiştir. Ses dalgalarının su altında yayılması özelliğinden faydalanılarak, su altında/üstünde gezinmeyi, mesafe aralığını hesaplamayı, haberleşmeyi ve diğer cisimler hakkında bilgi edinmeyi sağlayan bir tekniktir. Sonarı yunuslar iletişim için, yarasalar ise yön bulmada kullanır.Sonar sistem aktif ve pasif olmak üzere ikiye ayrılır. Pasif sonar gemiler tarafından yapılan sesi dinlemektedir; Aktif sonar atış sesleri yayar ve yankıları dinler.
+
+### 🔎 Tarihi
+
+Bazı hayvanlar (yunuslar ve yarasalar) milyonlarca yıldır iletişim ve nesne tespiti için ses kullansalar da suyun insanlar tarafından kullanımı ilk olarak Leonardo da Vinci tarafından 1490'da kaydedildi. 19. yüzyılda, deniz fenerlerine bir tehlike uyarısı yapmak için bir yardımcı sualtı çanı kullanıldı. Kanadalı mühendis Reginald Fessenden, Boston'daki Denizaltı Sinyali Şirketi'nde çalışırken, daha sonra Boston Limanı'nda test edilen bir sistem olan 1912'den başlayarak deneysel bir sistem kurdu.Bu testte Fessenden derinlik sondajı, sualtı haberleşmesi (Morse kodu) ve echo range (3 km'de bir buzdağı tespit etme) gösterdi. Sözde Fessenden osilatörü, ca. 500 Hz frekans, 3 metrelik dalga boyu ve dönüştürücünün yayılan yüzünün küçük çapı (çapı 1 metreden az) nedeniyle alıcının rüzgârını belirleyemedi.
+
+### 🔎 Materyaller ve Tasarımlar
+
+1915-1940 yılları arasında gelişme konusunda çok az ilerleme oldu. 1940'ta ABD sonarları tipik olarak bir magnetostrikt dönüştürücüden ve bir küresel gövdede bir Rochelle tuz kristaline sırt sırta bağlanmış 1 fit çaplı bir çelik plakaya bağlı bir dizi nikel tüpünden oluşuyordu. Bu gemi gövdesine montajlandı ve manuel olarak istenen açıyla döndürüldü. Piezoelektrik Rochelle tuz kristali daha iyi parametrelere sahipti, fakat manyetostriktif ünite daha güvenilirdi. İkinci Dünya Savaşı süresince meydana gelen kayıplar, manyetostriktif transdüser parametrelerinde ve Rochelle tuzu güvenilirliklerinde ilerlemeyi sürdürerek hızlı araştırma yapılmasını sağladı. Rochelle tuzunun yerine alternatif olarak, üstün bir alternatif olan amonyum dihidrojen fosfat (ADP) bulundu; İlk uygulama, 24 kHz Rochelle tuz transdüserlerinin yerine geçti. Dokuz ay içinde, Rochelle tuzu eskimişti.
 
 **Maddenin ana başlıkları:** Tarihi · Materyaller ve Tasarımlar
 
@@ -148,4 +190,5 @@ Sonar İngilizce “Sound Navigation and Ranging” ifadesinin kısaltımı olan
 - [Lisansüstü ve Akademik Kariyer — Deniz Harp ve Su Altı Stratejileri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Deniz Harp ve Su Altı Stratejileri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Havacılık ve Uzay Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -66,6 +66,18 @@ Hava tünelinden (ya da rüzgâr tüneli)içine yerleştirilen gerçek ya da kü
 
 Eskiden yalnızca uçak gövdelerinin aerodinamik biçimlerinin denetiminde kullanılan hava tünellerinden, günümüzde hem mermilerin ve kara-demir yolu taşıtlarının biçimlerinin belirlenmesinde, hem de yüksek yapıların, köprülerin güç iletim hatlarının ve radar tarayıcılarının rüzgâr yükleri ile gazların güvenlikle boşaltılması için, yüksek binaların çevresinde oluşan rüzgâr girdaplarının incelenmesi için, kara yollarının bulunduğu bölgelere yağan karın ne biçimde biriktiğinin araştırılması için yapılan deneyler sayılabilir.
 
+### 🔎 Tarihçe
+
+19. yüzyıldaki uçma sevdalıları basit bir pervane sitemiyle çalışan kare kesitli her iki ucu açık bir dikdörtgenler prizması olarak yapmışlardır. Ancak daha sonraları bu tür bir sistemin içinden geçen havanın doğrusallığında (lineerliğinde) sorunlar yarattığı anlaşılmış ve bu durum onları başka arayışlara yönlendirmiştir.
+
+İngiliz bilim insanı Francis Herbert Wenham, bir seri insansız başarısız planör imal etme teşebbüsünde bulunmuş. Çalışmaları esnasında, kuş kanadı benzeri bir kanattaki taşımanın çoğunun kanadın önünde oluştuğunu bulmuştur. Bunu daha da ileri götürmüş ve ince kanatların birçok kişinin iddiasının aksine yarasa kanadı tipi kanatlardan daha iyi olduğunu, çünkü bu tür ince kanatların ağırlıklarına oranla daha çok hücum kenarları olduğunu fark etmiştir. Günümüzde bu ölçüm, kanadın açıklık oranı olarak bilinmektedir.
+
+### 🔎 Tipleri
+
+Ses altı rüzgar tünelleri, 0.8 mach (yaklaşık 1000 km/h) altında hızlarda çalışmaktadır. Rüzgar türbinlerinin, gemilerin, uçak kanat profillerinin ve diğer akış içerisinde dinamik halde bulunan araçların; aerodinamik performansını test etmek, araçların rüzgar direncini azaltmak ve yakıt verimliliğini arttıracak optimizasyonlar yapmak için kullanılır. Şehir, bina ve benzeri statik halde bulunan yapıların; aerodinamik durumunu ve dayanımını test etmek için kullanılır.
+
+Ses üstü rüzgar tünelleri, 1.2 ile 5.0 mach arasındaki (yaklaşık 1500 km/h ile 6200 km/h) hızlarda çalışmaktadır. Ses hızının üstünde hareket edebilen hava araçların ve roketlerin aerodinamik özelliklerini test etmek için tasarlanmışlardır ve şok dalgaları, sürükleme ve ısı transferi gibi yüksek hız sonucu oluşan etkileri incelemek için kullanılmaktadırlar.
+
 **Maddenin ana başlıkları:** Tarihçe · Tipleri
 
 **Komşu kavramlar:**
@@ -85,6 +97,14 @@ Eskiden yalnızca uçak gövdelerinin aerodinamik biçimlerinin denetiminde kull
 Roket motoru, genellikle yüksek sıcaklıktaki gaz olan yüksek hızlı itici bir sıvı jeti oluşturmak için tepkime kütlesi olarak depolanmış roket itici gazlarını kullanır. Roket motorları, Newton'un üçüncü yasasına göre kütleyi geriye doğru fırlatarak itme üreten tepki motorlarıdır. Çoğu roket motoru, gerekli enerjiyi sağlamak için reaktif kimyasalların yanmasını kullanır, ancak soğuk gaz iticileri ve nükleer termal roketler gibi yanmayan biçimleri de mevcuttur. Roket motorları tarafından tahrik edilen araçlara genellikle roket denir. Roket araçları, çoğu yanmalı motorun aksine kendi yükseltgen taşır, bu nedenle roket motorları, uzay aracını ve balistik füzeleri itmek için bir boşlukta kullanılabilir.
 
 Diğer jet motoru türleriyle karşılaştırıldığında, roket motorları en hafif ve en yüksek itme gücüne sahiptir, ancak en az yakıt verimliliğine sahiptir (en düşük özgül dürtüye sahiptirler). İdeal egzoz, tüm elementlerin en hafifi olan hidrojendir, ancak kimyasal roketler, egzoz hızını azaltan daha ağır türlerin bir karışımını üretir. Oberth etkisi nedeniyle roket motorları yüksek hızlarda daha verimli hale gelir.
+
+### 🔎 Terimler
+
+Kimyasal roketler, yakıtın kimyasal reaksiyonları tarafından ortaya çıkarılan ısı ile güçlendirilmiş roketlerdir. Roket motoru (katı yakıtlı roket motoru) genellikle katı roket motorları anlamına gelen roket motoruna benzer bir terimdir. Sıvı roketler (sıvı yakıtlı roket motoru) öncellikle tankların içinde yakılan sıvıların kullanıldığı roketlerdir. Karma roketler yanma odasının içinde katı bir yakıta sahiptir ve ikinci sıvı ya da gaz oksitleyicisi veya yakıtı yanması amacıyla bu gaz odasına eklenir.
+
+### 🔎 Çalışma prensibi
+
+Roket motorları, bir itme ağzı aracılığıyla yüksek hıza hızlandırılmış bir egzoz sıvısının dışarı atılmasıyla itme üretir. Akışkan genellikle, bir yanma odası içinde yakıt ve oksitleyici bileşenlerden oluşan katı veya sıvı itici gazların yüksek basınçla (inç kare başına 150 ila 4,350 pound (10 ila 300 bar)) yanması ile oluşturulan bir gazdır. Gazlar ağızdan genişledikçe çok yüksek (süpersonik) hıza çıkarlar ve buna verilen tepki, motoru ters yöne doğru iter. Termodinamik yasaları (özellikle Carnot teoremi), en iyi termal verim için yüksek sıcaklıkların ve basınçların arzu edildiğini belirttiğinden, yanma en sık uygulamalı roketler için kullanılır. Nükleer termal roketler daha yüksek verimliliğe sahiptir, ancak şu anda Dünya atmosferinde ve cislunar uzayda rutin kullanımlarını engelleyen çevresel sorunlara sahiptir.
 
 **Maddenin ana başlıkları:** Terimler · Çalışma prensibi · Tam performans · Soğuma · Mekanik sorunlar · Akustik problemler · Deneme · Güvenlik
 
@@ -108,6 +128,12 @@ Uluslararası Uzay İstasyonu (İngilizce: International Space Station ya da kı
 İstasyon, alçak Dünya yörüngesine yerleştirilmiş bir yörünge üssü, başka bir deyişle üzerinde yaşanabilen yapay bir uydudur. Yörüngede bir araya getirilen modüllerden inşa edilen istasyonun ilk parçası 1998 yılında fırlatılmıştır. İstasyonun yapısı temel olarak basınçlı modüller, destekleyici dış iskelet ve güneş panellerinden meydana gelmektedir. Dünya yörüngesinde bulunan en büyük yapay uydudur. Uygun saatlerde yeryüzünden bakıldığında çıplak gözle görülebilmektedir. ISS, bugüne kadar inşa edilen ve içerisinde mürettebat barındıran dokuzuncu uzay istasyonudur.
 
 Uluslararası Uzay İstasyonu, deneyler için uzay ve düşük yer çekimi ortamı sağlayan bir laboratuvar merkezidir. Mürettebatın biyoloji, fizyoloji, fizik, kimya, astronomi, meteoroloji ve daha birçok dalda deneyler yapmasına olanak verir. İstasyon ayrıca Ay ve Mars görevlerinde kullanılması planlanan ekipman ve sistemlerin, kullanım öncesi uzayda test edilmeleri için uygun bir ortam sağlar.
+
+### 🔎 Amaç
+
+ABD Ulusal Havacılık ve Uzay Dairesi ile Rusya Federal Uzay Ajansı arasındaki orijinal ortak niyet bildirgesine göre Uluslararası Uzay İstasyonu'nun bir laboratuvar, gözlemevi ve fabrika olması planlanmıştı. Ayrıca gelecekteki Ay, Mars ve çeşitli asteroit görevleri için ulaşım, bakım ve ara üs olarak hizmet vermesi de öngörülmüştü. 2010 yılı ABD Ulusal Uzay Politikası'nda istasyona şimdiki görevlerine ek olarak ticari, diplomatik ve eğitim amaçlı görevler verilmiştir.
+
+Uluslararası Uzay İstasyonu başka bir yerde gerçekleştirilemeyecek araştırmaların yürütülmesi için ortam görevi görmektedir. Küçük, insansız uzay araçları yer çekimsiz ortam ve uzay koşullarına maruz kalma deneyleri için olanak sağlarken uzay istasyonları onlarca yıl sürebilecek deneylere ev sahipliği yapabilir. Bu sayede insanlı uzay araçlarının görev sürelerinin ötesine geçebilen bir ortam oluşturulmuş olur.
 
 **Maddenin ana başlıkları:** Amaç
 
@@ -148,4 +174,5 @@ Uluslararası Uzay İstasyonu, deneyler için uzay ve düşük yer çekimi ortam
 - [Lisansüstü ve Akademik Kariyer — Havacılık ve Uzay Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Havacılık ve Uzay Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Gemi İnşaatı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -67,6 +67,18 @@ Saha mühendisleri: Doğrudan tersanelerde veya gemi üzerinde üretim takibi, k
 
 Halk arasında veya isminden dolayı bazen deniz biyolojisi veya oşinografi ile karıştırılsa da, bu disiplin tamamen mekanik bilimler üzerine kuruludur ve biyolojik araştırmaları kapsamaz.
 
+### 🔎 Çalışma alanları
+
+Bu alandan mezun olan mühendisler; gemi ve yat tasarımı yapan mühendislik ofislerinde, tersanelerde, liman işletmelerinde veya açık deniz yapıları inşa eden tesislerde görev alabilirler. Ayrıca Türk Loydu, Alman Loydu (DNV GL) veya İngiliz Loydu (Lloyd's Register) gibi uluslararası klaslama ve denetim kuruluşlarında enspektör olarak çalışabilirler. Disiplinin temelinde makine ve malzeme bilimi yattığı için, mezunların otomotiv veya havacılık sanayisinde istihdam edildiği de görülmektedir.
+
+Sektörde çalışan mühendisler genellikle iki ana kola ayrılır:
+
+Tasarım mühendisleri: Çoğunlukla ofis ortamında; bilgisayar destekli çizim (CAD), gerilme analizleri, hesaplamalı akışkanlar dinamiği ve simülasyon programları üzerine uzmanlaşırlar.
+
+### 🔎 Akademik tarihçe
+
+Gemi ve deniz mühendisliğinin akademik kökenleri, geleneksel makine mühendisliğine dayanır. Teknolojik gelişmelere paralel olarak, başlangıçta makine mühendisliğinin bir alt dalı olarak öğretilmiş; ancak deniz yapılarının karmaşıklaşmasıyla bağımsız bir birime dönüşmüştür. Türkiye'deki ilk bağımsız akademik örgütlenme, İstanbul Teknik Üniversitesi bünyesinde gerçekleşmiştir.
+
 **Maddenin ana başlıkları:** Çalışma alanları · Akademik tarihçe
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Gemi_in%C5%9Faat%C4%B1_ve_deniz_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Winslow Homer · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shipbuilding.png)*
@@ -111,6 +123,24 @@ The Uluburun shipwreck (c. 1325 BC) had a rudimentary keel, but it may have been
 
 In carvel-built hulls, construction began with the laying of the keel, followed by the stern and stem. Frames were set up afterward, set at key points along the keel. Later, the keelson was attached to the keel, either bolted or with treenails.
 
+### 🔎 Etymology
+
+The word "keel" comes from Old English cēol, Old Norse kjóll, = "ship" or "keel". It has the distinction of being regarded by some scholars as the first word in the English language recorded in writing, having been recorded by Gildas in his 6th century Latin work De Excidio et Conquestu Britanniae, under the spelling cyulae (he was referring to the three ships that the Saxons first arrived in).
+
+Carina is the Latin word for "keel" and is the origin of the term careen (to clean a keel and the hull in general, often by rolling the ship on its side). An example of this use is Careening Cove, a suburb of Sydney, Australia, where careening was carried out in the early colonial days.
+
+### 🔎 History
+
+The use of a keel in sailing vessels dates back to antiquity.
+
+The wreck of an ancient Greek merchant ship known as the Kyrenia ship establishes the origin of the keel at least as far back as 315 BC.
+
+The Uluburun shipwreck (c. 1325 BC) had a rudimentary keel, but it may have been more of a center plank than a keel.
+
+In carvel-built hulls, construction began with the laying of the keel, followed by the stern and stem. Frames were set up afterward, set at key points along the keel. Later, the keelson was attached to the keel, either bolted or with treenails.
+
+A plank first building system that is still in use today is clinker construction, using overlapping planks which are shaped to produce the hull form. Older systems include the bottom-based method used for the planking on either side of the keel of a cog (and also in Dutch shipbuilding up to and including the 17th century).
+
 **Maddenin ana başlıkları:** Etymology · History · Structural keels · Hydrodynamic keels
 
 **Komşu kavramlar:**
@@ -146,4 +176,5 @@ In carvel-built hulls, construction began with the laying of the keel, followed 
 - [Lisansüstü ve Akademik Kariyer — Gemi İnşaatı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Gemi İnşaatı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

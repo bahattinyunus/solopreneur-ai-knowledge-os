@@ -2,7 +2,7 @@
 
 # 🧩 Uluslararası Ticaret ve Lojistik — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -65,6 +65,18 @@ WTO, sadece üyelik açısından (1994 sonunda 128 üye) GATT'tan fazla değil, 
 
 WTO'nun esas fonksiyonları; topyekûn olarak WTO'yu oluşturan çok taraflı ticaret görüşmelerini yönetmek ve uygulamak, çok taraflı ticaret görüşmelerinde bir forum olarak görev yapmak, ticari anlaşmazlıklarına çözüm aramak, millî ticaret politikalarını denetlemek ve bu amaçlarla global ekonomik politika yapımında görevli uluslararası kuruluşlarla işbirliğine gitmektir.
 
+### 🔎 Kuruluş ve fonksiyonları
+
+WTO, 1 Ocak 1995'te kurulmuştur. Uruguay Round'a taraf olan ülkeler 15 Aralık 1993'te görüşmeleri tamamlamış ve Fas'ın Marakeş kentinde Nisan 1994'te "Nihai Karar" bakanlar tarafından imzalanmıştır. 15 Nisan 1994'te ilan edilen Marakeş Deklarasyonu, Uruguay Round'u görüşmelerini onaylamış ve Tarifeler ve Ticaret Genel Anlaşması (GATT) altında gerçekleştirilen yedi görüşmenin "dünya ekonomisini güçlendirdiği ve daha fazla ticaret, yatırım, istihdam ve gelir artışı sağladığı"nı ilan etmiştir. WTO, Uruguay Round'u görüşmelerinin şekillendiği ve bir anlaşmadır ve GATT'ın devamıdır.
+
+WTO, sadece üyelik açısından (1994 sonunda 128 üye) GATT'tan fazla değil, aynı zamanda, uygulandığı ticari faaliyetler ve ticaret politikalar açısından da daha geniş bir alanı kapsamaktadır.
+
+### 🔎 Tarife indirimleri
+
+GATT'ın 1948'de kuruluşunu takiben ortalama tarife seviyesi toplam yedi görüşmeyle kademeli olarak indirilmiştir. Uruguay Round bu başarılara bir yenisini eklemiştir. Ortalama tarife seviyeleri önemli ölçüde düşerken genel bağlı tarife seviyeleri de önemli miktarda artmıştır. Tarife indirimleri yoluyla piyasaya giriş taahhütleri Uruguay Round'unda toplam 22.500 sayfalık ulusal tarife listelerinde yer almaktadır.
+
+Pek çok kısımda beş yılda tamamlanacak olan tarife indirimleri gelişmiş ülkelerin sanayi ürünleri tarifelerinde toplam % 40'lık bir indirim sağlayan, ortalama % 6,3 olan tarifeleri, % 3,8'e indirmektedir ve gelişmekte olan ülkelerden yapılan sanayi ürünleri ithalatı değer olarak % 20'den % 44'e çıkaracaktır.
+
 **Maddenin ana başlıkları:** Kuruluş ve fonksiyonları · Tarife indirimleri · WTO ve GATT arasındaki farklar · WTO karar alma yöntemleri · WTO'da anlaşmazlıkların çözülmesi · Kalkınmakta olan ülkelere ve geçiş ekonomilerine yardım · Ticaret ve çevre · Üyeler
 
 **Komşu kavramlar:**
@@ -93,6 +105,14 @@ Liner işi: genellikle (ancak münhasıran değil) konteyner gemileri ("genel ka
 Tramp-tanker işi: genellikle bu gönderici ve alıcı arasında düzenlenen ve gemilerini dökme (kuru veya sıvı) veya dökme (tek tek elleçlenen kargolar) taşımayı teklif eden gemi sahipleri veya operatörleri tarafından gemi kira kontratı (İngilizce: charter party) olarak adlandırılan özel hazırlanmış bir sözleşmeye göre dünyadaki herhangi bir uygun limana/limanlara taşıma yapılan özel bir iştir.
 
 Daha büyük kargo gemileri genellikle nakliye hatlarınca işletilir: genellikle kargo elleçleme konusunda uzmanlaşmış şirketlerdir.
+
+### 🔎 Tanımlar
+
+"Kargo" ve "navlun" kelimeleri gündelik kullanımda birbirinin yerine kullanılabilir hale geldi. Teknik olarak, "kargo", gemide kiralık olarak taşınan malları ifade ederken, "navlun" bu tür kargoların taşınması eylemini ifade eder ancak terimler yüzyıllardır birbirinin yerine kullanılmıştır.
+
+Genel olarak, modern deniz taşımacılığı iki sınıfa ayrılır:
+
+Liner işi: genellikle (ancak münhasıran değil) konteyner gemileri ("genel kargo" 20 veya 40 fitlik konteynerlerde taşınır), "müşterek taşıyıcılar" olarak ve düzenli yayınlanan bir liman tarifesine göre çalışır. Müşterek taşımacı, halkın herhangi bir üyesinin, uzun süreli ve uluslararası kabul görmüş kurallara göre sevkiyat için kargo rezervasyonu yapabileceği, düzenlenmiş hizmeti ifade eder.
 
 **Maddenin ana başlıkları:** Tanımlar
 
@@ -125,6 +145,20 @@ Cargo aircraft are dedicated for the job—they carry freight on the main deck a
 Combi aircraft carry cargo on part of the main deck, before or after a passengers’ section, with side loading, and in the belly.
 
 The first cargo flight took place on the 7 November 1910 in the U.S. between Dayton and Columbus in Ohio. Philip Orin Parmelee piloted a Wright Model B aeroplane 65 miles (105 km) carrying a package of 200 pounds of silk for the opening of a store. Newspaper clippings quoted the Wright brothers as stating he covered the distance in 66 minutes, but the flight was officially recorded at 57 minutes, a world speed record at the time.
+
+The world's first official airmail flight by airplane took place on 18 February 1911, at a large exhibition in the United Provinces of Agra and Oudh, British India.
+
+### 🔎 Aircraft types
+
+Different cargo can be transported by passenger, cargo or combi aircraft:
+
+Passenger aircraft use the spare volume in the airplane's baggage hold (the "belly") that is not being used for passenger luggage—a common practice used by passenger airlines, who additionally transport cargo on scheduled passenger flights. Cargo can also be transported in the passenger cabin as hand-carry by an "on-board courier". This practice can often be used to cross subsidise loss-making passenger routes that would otherwise be uneconomical to operate. A passenger aircraft can also be used as a preighter in which the entire passenger cabin is temporarily dedicated to carrying freight.
+
+Cargo aircraft are dedicated for the job—they carry freight on the main deck and in the belly by means of nose-loading or side loading.
+
+### 🔎 History
+
+The first cargo flight took place on the 7 November 1910 in the U.S. between Dayton and Columbus in Ohio. Philip Orin Parmelee piloted a Wright Model B aeroplane 65 miles (105 km) carrying a package of 200 pounds of silk for the opening of a store. Newspaper clippings quoted the Wright brothers as stating he covered the distance in 66 minutes, but the flight was officially recorded at 57 minutes, a world speed record at the time. It was the first "cargo only" flight solely for the transport of goods; the first flight commissioned by a client, and the first example of multimodal air transport, since the pieces of silk were transported by car from Columbus aerodrome to the store.
 
 The world's first official airmail flight by airplane took place on 18 February 1911, at a large exhibition in the United Provinces of Agra and Oudh, British India.
 
@@ -164,4 +198,5 @@ The world's first official airmail flight by airplane took place on 18 February 
 - [Lisansüstü ve Akademik Kariyer — Uluslararası Ticaret ve Lojistik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Uluslararası Ticaret ve Lojistik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

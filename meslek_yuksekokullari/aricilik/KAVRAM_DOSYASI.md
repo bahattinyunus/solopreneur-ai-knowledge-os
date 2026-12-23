@@ -2,7 +2,7 @@
 
 # 🧩 Arıcılık — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,18 @@ Arı kolonilerinin tutulduğu ahşap veya ahşap benzeri malzemeden yapılmış 
 
 Arıcılık genellikle "arılık" denilen, coğrafi konumu ve ekolojisi bu işe uygun yerlerde yapılır. Eğer arı kolonileri bütün yıl aynı arılıkta tutularak bakımları yapılırsa buna "sabit arılıcılık" denir. Eğer arı kolonileri bal toplanma ayları olan yaz aylarında, daha çok çiçek bulunduran ve daha uygun ekolojiye sahip yayla gibi bölgelere taşınırsa buna da "seyyar arıcılık" denir.
 
+### 🔎 Tarihi
+
+Arıcılığın tarihi insanlık tarihi kadar eskidir. İspanya'nın Valensiya şehrinde bir mağarada 1919 yılında bulunan duvar resimlerinde arıcı tasvirine rastlanmıştır. Bu tasvirler arıcılığın yaklaşık olarak 15.000 yıllık geçmişi olduğunu göstermektedir. Son yıllarda Mısır'da firavun mezarlarında yapılan araştırmalarda 3.200 yıllık kurumuş bala rastlanmıştır. Okunan tabletler eski Mısırlıların 4.000 yıl öncesinden beri balı besin, ilaç ve dini amaçlarla kullandıklarını göstermektedir. MÖ 3.000 yıllarında Mezopotamya'da yaşayan Sümerlerin de balı ilaç olarak kabul ettikleri bilinmektedir.
+
+### 🔎 Uygulamalar
+
+Kovan ve ekipmanlar; Modern arıcılık uygulamalarında arının yaşam ortamı, arının dış etkenler (nem, sıcaklık, soğuk, yağmacılar, hastalık etmenleri vs.) den korunması, verim, sağlık, kontrol edilebilirlik ve arı ürünleri hasadı gibi birçok amaçla iyileştirilmiş ve bunlar için ekipman, malzeme ve ilaçlar geliştirilmiştir.
+
+Arıcılıkta kullanılan hiçbir malzeme, ilaç ve uygulamanın arı ve insan sağlığına negatif etki yapmaması, balda kalıntı bırakmaması, tadını bozmaması esastır.
+
+Ayrıca ihtiyaç duyulan koloniler için ana arı, gerekli durumlarda kullanılmak üzere besin (kek, şurup) takviyesi yapılır, koloni güçlendirilir veya kalabalık koloniler yapay bölünerek çoğaltılır.
+
 **Maddenin ana başlıkları:** Tarihi · Uygulamalar
 
 **Komşu kavramlar:**
@@ -67,6 +79,12 @@ Apis mellifera veya bal arısı, Apis cinsine bağlı bir arı türüdür. Düny
 Apis mellifera 1,2 cm uzunluğundadır. Baş ve göğüs bölümü az çok kıllıdır ve genellikle sarı tonlardaki rengi soydan soya değişir. İki büyük bileşik göz ve üç basit göz, başın tepesinde yer alır.
 
 Antarktika hariç tüm dünyada bulunur. Türün, Afrika'dan veya Asya'dan doğal yollarla Afrika, Orta Doğu ve Avrupa'ya yayıldığı düşünülmektedir.
+
+Bal arıları toplu halde yaşayan canlılardır ve kovanda yaşamın devamlılığını sağlamak için hep birlikte çalışırlar.
+
+Erkek arılar, dişilerden iridirler ancak iğneleri ve kendilerine besin toplayabilecek organları yoktur. Ana amaçları kraliçeyi döllemektir ve dölledikten hemen sonra ölürler..
+
+### 🔎 Ekoloji
 
 Bal arıları toplu halde yaşayan canlılardır ve kovanda yaşamın devamlılığını sağlamak için hep birlikte çalışırlar.
 
@@ -124,6 +142,26 @@ Bal, arılar tarafından çiçeklerden ve meyve tomurcuklarından alınarak yutu
 
 Hızlı üretim için Türkiye'de bal üreticilerinin yasal olarak kovan başına belli kg miktarı kadar toz şekerleri daha ucuza alıp, arılara yedirmeleri TARIM VE ORMAN BAKANLIĞI tarafından kanunen yasaldır. Kış gibi soğuk ortamda marketlerde satılan ballara bakınca, az kristaleşen balda toz şeker miktarının az olduğu ya da o seride arılara toz şeker verilmediği anlamına gelir. Çok kristalleşen balda ise arıya komple toz şeker, benzeri ürünler verildiği yüzde olarak çok azının bal olduğu anlamına gelir bilgisi tamamen yanlıştır, arıyı beslemek için verilen glikoz-fruktoz şurupları balın bal olarak nitelendirilmesini zorlaştırıken aynı zamanda balın kristallenmesini önler.
 
+### 🔎 Oluşum
+
+Bal, nektar ve bal özü toplama sırasında arıların kas faaliyet metabolizmasını desteklemek için tükettiği şeker olarak kullanmak veya uzun süreli besin kaynağı olarak saklamak üzere arılar tarafından üretilir. Yiyecek arama sırasında arılar, uçuş kaslarının metabolik faaliyetini desteklemek için topladıkları nektarın bir kısmını kullanır. Toplanan nektarın çoğu kusarak sindirme, sindirim ve bal olarak depolamak için kullanılır. Soğuk havalarda veya diğer besin kaynaklarının kıt olduğu durumlarda yetişkin ve larva arılar depolanmış balı yiyecek olarak kullanırlar.
+
+Bal arısı sürülerini insan yapımı kovanlar içinde yuva yapması için koruyarak, insanlar böcekleri yarı evcilleştirdi ve fazla balı hasat edebildi. Kovanda veya vahşi bir yuvada üç tür arı vardır:
+
+yeni kraliçeleri döllemek için mevsimsel olarak değişen sayıda erkek drone arılar
+
+### 🔎 Fiziksel ve kimyasal özellikleri
+
+Kristalize olma (şekerlenme): Çam ve kestane balı dışındaki ballar (çiçek balları) soğuk ortamda biraz şekerlenir. Balın su içeriği şekerlenmeyi artırır. Şekerlenme arılara biraz şeker yedirildiği için ve polen tarafından tetiklenen kristalize olma durumudur.
+
+Bal higroskopik bir madde olup havadan nem alma özelliğine sahiptir. Havada %58 rutubet olduğu zaman balda su miktarı %17.4 civarındadır.
+
+Viskozite: akıcılığa karşı koyma özelliğini ifade eder. Buna "balın bünyesi" de denir. Ağır bünyeli bir balın akıcılığı yavaş yani viskozitesi yüksek olur. Viskozite balın içerisindeki su miktarıyla yakından ilgilidir.
+
+Balın özgül ağırlığı içerisindeki su miktarı ve sıcaklığa göre değişmektedir. 20 °C de balın özgül ağırlığı 1.4225 bulunmuştur.
+
+Kırılma sayısı: Refraktometre ile ölçülür. Sıcaklık önemli rol oynadığından bu işlemde 20 °C de yapılır ve balın içindeki su miktarı tayin edilmektedir.
+
 **Maddenin ana başlıkları:** Oluşum · Fiziksel ve kimyasal özellikleri · Besin olarak kullanımı · Sağlık üzerine etkileri · Üretim · Tarihçe · Fotogaleri
 
 **Komşu kavramlar:**
@@ -163,4 +201,5 @@ Hızlı üretim için Türkiye'de bal üreticilerinin yasal olarak kovan başın
 - [Lisansüstü ve Akademik Kariyer — Arıcılık: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Arıcılık: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

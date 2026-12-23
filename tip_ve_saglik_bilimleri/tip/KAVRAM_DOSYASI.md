@@ -2,7 +2,7 @@
 
 # 🧩 Tıp — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,18 @@ Tıp, tarih öncesi çağlardan beri uygulanmaktadır ve bu zamanın çoğunda b
 
 Günümüzde geleneksel tıp veya halk tıbbı olarak bilinen bilimsel tıp öncesi tıp biçimleri, bilimsel tıbbın yokluğunda yaygın olarak kullanılmaya devam etmektedir ve bu nedenle alternatif tıp olarak adlandırılmaktadır.
 
+### 🔎 Etimoloji
+
+Tıp, hastalıkların teşhisi, prognozu, tedavisi ve önlenmesi bilimi ve uygulamasıdır. "Tıp" kelimesi Arapça ṭbb kökünden gelen ṭibb طبّ "hekimlik mesleği ve ilmi" kelimesinden türetilmiştir. Arapça kelime, Süryanice ṭbbā טבא "bilgi, ilim" sözcüğünden türetilmiştir. Bu kelime ise yine Süryanicedeki ṭbb טבב "bilme, anlama" kökünden türetilmiştir.
+
+### 🔎 Klinik uygulama
+
+Tıbbi erişilebilirlik ve klinik uygulamalar, kültür ve teknolojideki bölgesel farklılıklar nedeniyle dünya genelinde değişiklik göstermektedir. Batı dünyasında modern bilimsel tıp oldukça gelişmişken, Afrika veya Asya'nın bazı bölgeleri gibi gelişmekte olan ülkelerde nüfus, sınırlı kanıt ve etkinliğe sahip ve uygulayıcılar için gerekli resmi eğitimin olmadığı geleneksel tıbba daha fazla güvenebilir.
+
+Gelişmiş dünyada, kanıta dayalı tıp klinik uygulamalarda evrensel olarak kullanılmamaktadır; örneğin, 2007 yılında yapılan bir literatür taraması, müdahalelerin yaklaşık %49'unun yarar ya da zararı destekleyecek yeterli kanıttan yoksun olduğunu ortaya koymuştur.
+
+Modern klinik uygulamada, doktorlar ve doktor asistanları, klinik muhakeme kullanarak hastalığı teşhis etmek, prognoz etmek, tedavi etmek ve önlemek için hastaları kişisel olarak değerlendirir.
+
 **Maddenin ana başlıkları:** Etimoloji · Klinik uygulama · Kurumlar · Dallar · Eğitim ve yasal kontroller · Tıp etiği · Tarih · Kalite, verimlilik ve erişim
 
 **Komşu kavramlar:**
@@ -68,6 +80,20 @@ Kalp, göğüs boşluğunda, 2 akciğer arasında, sternumun arkasında, diyafra
 
 Elimizi göğsümüzün sol tarafına koyduğumuzda, kalbimizden gelen sesin nedeni kulakçık ile karıncık arasındaki kapakçıkların açılıp kapanmasıdır.
 
+### 🔎 Köken bilim
+
+Kalp sözcüğünün Türkçedeki karşılığı Yürek'tir, Arapça ḳlb kökünden gelen kalb قلب sözcüğünden alıntıdır. Bu sözcük, Akadca aynı anlama gelen kablu sözcüğü ile eş kökenlidir. Hastane bölümlerinden birisi olan ve kalp düzeneğinin tedavileriyle ilgilenen Kardiyoloji sözcüğü ise; Eski Yunanca kardía καρδία sözcüğünden alıntıdır.
+
+### 🔎 Yapı
+
+Kalbin dört odası vardır, iki üst atriyum, alıcı odacıklar ve iki alt ventrikül, boşaltma odası. Atriyum, atriyoventriküler septum içinde bulunan atriyoventriküler kapaklar vasıtasıyla ventriküllere açılır. Bu ayrım kalbin yüzeyinde koroner sulkus olarak da görülebilir.
+
+Sağ üst atriyumda sağ atrial apendiks veya kulak kepçesi adı verilen kulak şeklinde bir yapı vardır ve sol üst atriyumda sol atrial apendiks adı verilen başka bir yapı vardır.
+
+Sağ atriyum ve sağ ventrikül birlikte bazen sağ kalp olarak adlandırılır. Benzer şekilde, sol atriyum ve sol ventriküle birlikte bazen sol kalp denir. Ventriküller, kalbin yüzeyinde anterior longitudinal sulkus ve posterior interventriküler sulkus] olarak görülen interventriküler septum ile birbirinden ayrılır.
+
+Kalbin içerisinde 4 adet odacık bulunmaktadır:
+
 **Maddenin ana başlıkları:** Köken bilim · Yapı · Fizyoloji
 
 **Komşu kavramlar:**
@@ -91,6 +117,10 @@ Cerrahi, ilaçla ya da başka tedavi yöntemleriyle iyileştirilemeyen hastalık
 Cerh, yara; cerrahi, yara ile uğraşan bilim; cerrah ise yara ile uğraşan kişi anlamına gelmektedir.
 
 Ameliyat yapma eylemine cerrahi prosedür veya ameliyat ya da kısaca "ameliyat" denilebilir. Cerrahi cerrahi aletler, cerrahi tesis (ameliyathane) veya cerrahi hemşire ile yapılır. Çoğu cerrahi prosedür bir çift operatör tarafından gerçekleştirilir: ameliyatı gerçekleştiren ana operatör olan bir cerrah ve ameliyat sırasında prosedür içi manuel yardım sağlayan bir cerrahi asistanı.
+
+### 🔎 Tarihçe
+
+Cerrahi, insanlığın ilk günleriyle birlikte oluşmuştur. Yaşamak için avlanan insanlar yaralandıklarından kanamayı durdurma amaçlı olarak yaprak ve çeşitli bitkiler ile otlardan yararlanıldıkları bilinmektedir. Ayrıca hastalıkların doğaüstü güçlerden kaynaklandığına, cinlerin ya da kötü ruhların işi olduğuna inanılan tarih öncesi Cilalı Taş Devri'nde saralı (epilepsi) hastaları tedavi amacıyla uygulanan en eski cerrahi yöntemlerden biri, hastalığın vücuttan uzaklaşıp gidebilmesi için hastanın kafatasında küçük bir delik açmaktı. Başta İngiltere ve Fransa olmak üzere Avrupa'nın çeşitli yerlerinde ve Peru'da tarih öncesinden kalma delik kafatasları bulunmuştur. Cezayir, Melanezya ve dünyanın bazı yerlerindeki ilkel kabileler arasında bu yöntem bugün bile uygulanmaktadır.
 
 **Maddenin ana başlıkları:** Tarihçe · Cerrahi branşları
 
@@ -121,6 +151,24 @@ Bağırsaklarda ve midede ortaya çıkan sesler
 Ayrıca kan basıncını ölçmek için de kullanılır.
 
 Stetoskop ile vücuttaki sesleri dinleme işine oskültasyon (auscultation) denir. Oskültasyon, tecrübe gerektiren bir teşhis yöntemidir. Stetoskop ile kulağa ulaşan sesin normal olup olmadığını anlamak, eğitim ve deneyim gerektirir. Kalpten yayılan birçok ses vardır ve bu seslerin bazısı insandan insana farklılık gösterebilir.
+
+### 🔎 Tarihçe
+
+MÖ 400 yılında Hipokrat, kalpten gelen sesleri, göğüs kafesinin içinde kaynayan sirkeye benzetmişti. 2000 yıl sonra, 17. yüzyılda William Harvey, bu sesi akan suyun çıkardığı şırıltı olarak açıkladı.
+
+1816 yılında Rene Theophile Hyancinthe Laennec, kağıdı rulo yaparak bir ucunu hastanın kalbine diğer ucunu kulağına dayayıp kalp sesini dinledi. Kısa süre sonra rulo kağıdın yerini bir tüp aldı ve bu da stetoskobun başlangıcı oldu. Yunanca bir kelime olan stetoskop; stetos (göğüs) ve skopein (bakmak) kelimelerinin birleşmesinden oluşur. Günümüzdeki haline gelmesi için çeşitli malzemelerle deneyler yapıldı. En iyi ses iletimi, 30 cm.lik tahta silindirden elde edildi. Bu alet ile kalp sesleri daha net ayrıştırılmaya başlandı.
+
+1829'da, Dr. Charles Williams, Laennec stetoskobunu iki parçaya bölerek geliştirdi ve değişik açılara bükülüp katlanabilen bir cihaz haline getirdi.
+
+### 🔎 Elektronik stetoskoplar
+
+Mekanik stetoskoplar hafif ve taşınabilir oldukları için kullanımları kolaydır ancak sadece uzman kişiler tarafından yorumlanabilecek veri sunar. Elektronik stetoskoplar ise elde edilen veriyi kullanıcıya yorumlanmış bir şekilde sunabilmektedir.
+
+Elektronik stetoskoplar fazla yaygınlaşmamıştır, gelişmekte olan bir teknolojidir ve pahalıdır. Doktorlar mekanik stetoskopları tercih etmektedir.
+
+Elektronik stetoskopların çalışma prensipleri
+
+Elektronik stetoskop, sesi öncelikle bir dönüştürücü yardımıyla elektriksel bir niceliğe dönüştürür. Havanın titreşimini elektrik işaretlere dönüştüren basınç algılayıcıları kullanılarak vücuttaki sesler elektronik ortama aktarılır. Bu iş için mikrofonlar kullanılır. Kullanılan mikrofonların yalıtılmış olmaları gerekir, çünkü ortamdaki sesler vücuttan gelen sese eklenerek çıktıyı bozar.
 
 **Maddenin ana başlıkları:** Tarihçe · Elektronik stetoskoplar
 
@@ -162,4 +210,5 @@ Stetoskop ile vücuttaki sesleri dinleme işine oskültasyon (auscultation) deni
 - [Lisansüstü ve Akademik Kariyer — Lisansüstü Tıp Literatürü, Biyoistatistik ve Klinik Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Tıpta Lisanslama, Uluslararası Sınavlar ve Endüstriyel Standartlar](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

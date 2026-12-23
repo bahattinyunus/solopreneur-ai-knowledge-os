@@ -2,7 +2,7 @@
 
 # 🧩 Kuantum Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -58,6 +58,20 @@ Kuantum hesaplamada bilginin temel birimi olan qubit (ya da "kuantum bit"), sır
 
 Kübit (kuantum biti), kuantum hesaplamada kuantum bilgisinin temel birimidir. Klasik bilgisayarlardaki ikili bitin (0 veya 1), kuantum bilgisayarlarındaki karşılığıdır. Bir kübit, iki durumlu (veya iki seviyeli) bir kuantum mekanik sistemdir ve kuantum mekaniğinin özelliklerini gösteren en basit kuantum sistemlerinden biridir. Örnekler arasında, iki seviye olarak yukarı spin ve aşağı spin alınabilecek elektronun spini veya iki spin durumunun yatay ve dikey doğrusal polarizasyon olarak da ölçülebildiği tek bir fotonun polarizasyon durumu kabul edilebilir. Klasik bir sistemde bir bit ya 1 ya da 0 durumunda olmalıdır. Ancak kuantum mekaniği, bir kübitin aynı anda birden fazla durumun tutarlı bir süperpozisyonunda bulunmasına izin verir. Bu özellik, kuantum mekaniğinin ve kuantum hesaplamanın temel özelliklerinden biridir.
 
+### 🔎 Bit ile Kübitin Karşılaştırılması
+
+Klasik bilgisayarlarda bilgiyi temsil etmek için 0 veya 1 olarak ifade edilen ikili basamak kullanılır. Ne olursa olsun, bir bit her zaman ya 0 ya da 1 değerini almaktadır. Buna benzer olarak, bir elektrik anahtarı ise ya kapalı konumda ya da açık konumdadır. Bu sayfada bit ile ikili basamak aynı anlamda kullanılmaktadır.
+
+Klasik bilgisayar teknolojisinde, işlenmiş bir bit, düşük DC voltajının iki seviyesinden biri şeklinde uygulanır ve bu iki mantık seviyesi arasındaki geçişte, elektrik voltajı anında bir seviyeden diğerine geçemediğinden dolayı, iki mantık seviyesi arasındaki "yasak bölge" olarak adlandırılan bölge mümkün olduğunca hızlı bir şekilde geçilmelidir.
+
+Bir kübit ile klasik bit arasında birkaç benzerlik vardır. Bir kübit ölçümünün iki olası sonucu vardır; genellikle bunlar klasik bitte olduğu gibi "0" ve "1" olarak kabul edilir.
+
+### 🔎 Standart Gösterim
+
+Kuantum mekaniğinde, bir kübitin genel kuantum durumu, iki ortonormal taban durumunun (veya taban vektörlerinin) doğrusal bir süperpozisyonu şeklinde temsil edilebilir. Bu vektörler genellikle şu şekilde gösterilir:
+
+Bu vektörler genellikle geleneksel Dirac veya "bra-ket" gösterimiyle yazılır. Bu iki temel hesaplama durumu geleneksel biçimde \|0⟩ ve \|1⟩ olarak yazılır (telaffuzu: "ket 0" ve "ket 1"). Birlikte hesaplama tabanı olarak adlandırılan bu iki vektör, kübitin iki boyutlu doğrusal vektör (Hilbert) uzayını oluşturur. Kübit taban durumları ayrıca tabanların durumlarının tensör çarpımı şeklinde de birleştirilebilir. Birlikte alınan bir kübit kümesine kuantum yazmacı denir. Örneğin, iki kübit aşağıdaki çarpım taban durumları tarafından kapsanan dört boyutlu bir doğrusal vektör uzayında temsil edilebilir:
+
 **Maddenin ana başlıkları:** Bit ile Kübitin Karşılaştırılması · Standart Gösterim · Kübit durumları · Dolaşıklık · Kuantum yazmacı · Kübit çeşitlemeleri · Kübit depolama
 
 **Komşu kavramlar:**
@@ -81,6 +95,18 @@ In quantum mechanics and computing, the Bloch sphere is a geometrical representa
 Mathematically each quantum mechanical system is associated with a separable complex Hilbert space H. A pure state of a quantum system is represented by a non-zero vector ψ in H. The vectors ψ and λψ (with λ a non-zero complex number) represent the same state. A system with n mutually orthogonal quantum states can be described by a Hilbert space of dimension n. Pure states can be represented as equivalence classes, or, rays in a projective Hilbert space 𝐏(Hn)=ℂ𝐏n−1. For a two-dimensional Hilbert space, the space of all such states is the complex projective line ℂ𝐏1. This is the Bloch sphere, which can be mapped to the Riemann sphere.
 
 The Bloch sphere is a unit 2-sphere, with antipodal points corresponding to a pair of mutually orthogonal state vectors. The north and south poles of the Bloch sphere are typically chosen to correspond to the standard basis vectors \|0⟩ and \|1⟩, respectively, which in turn might correspond e.g. to the spin-up and spin-down states of an electron. This choice is arbitrary, however. The points on the surface of the sphere correspond to the pure states of the system, whereas the interior points correspond to the mixed states. The Bloch sphere may be generalized to an n-level quantum system, but then the visualization is less useful.
+
+### 🔎 Definition
+
+Given an orthonormal basis, any pure state \|ψ⟩ of a two-level quantum system can be written as a superposition of the basis vectors \|0⟩ and \|1⟩, where the coefficient of (or contribution from) each of the two basis vectors is a complex number. This means that the state is described by four real numbers. However, only the relative phase between the coefficients of the two basis vectors has any physical meaning (the phase of the quantum system is not directly measurable), so that there is redundancy in this description. The coefficient of \|0⟩ can therefore be taken to be real and non-negative. This allows the state to be described by only three real numbers, giving rise to the three dimensions of the Bloch sphere.
+
+In addition, the state is normalized, so that the total probability is one:
+
+### 🔎 u, v, w representation
+
+The Bloch vector a→=(u,v,w) can be represented in the following basis, with reference to the density operator ρ:
+
+This basis is often used in laser theory, where w is known as the population inversion. In this basis, the values u,v,w are the expectations of the three Pauli matrices X,Y,Z, allowing one to identify the three coordinates with x y and z axes.
 
 **Maddenin ana başlıkları:** Definition · u, v, w representation · Pure states · Cylindrical coordinates and Born probabilities · Density operators · Rotations
 
@@ -109,6 +135,26 @@ The dilution refrigerator was first proposed by Heinz London in the early 1950s,
 The refrigeration process uses a mixture of the two stable isotopes of helium: helium-3 and helium-4. When cooled below approximately 870 millikelvins, the mixture undergoes spontaneous phase separation to form a 3He-rich phase (the concentrated phase) and a 3He-poor phase (the dilute phase). As shown in the phase diagram, at very low temperatures the concentrated phase is essentially pure 3He, while the dilute phase contains about 6.6% 3He and 93.4% 4He. The working fluid is 3He, which is circulated by vacuum pumps at room temperature. The 3He enters the cryostat at a pressure of a few hundred millibar.
 
 In the classic dilution refrigerator (known as a wet dilution refrigerator), the 3He is precooled and purified by liquid nitrogen at 77 K and a 4He bath at 4.2 K. Next, the 3He enters a vacuum chamber where it is further cooled to a temperature of 1.2–1.5 K by the 1 K bath, a vacuum-pumped 4He bath (as decreasing the pressure of the helium reservoir depresses its boiling point). The 1 K bath liquefies the 3He gas and removes the heat of condensation. The 3He then enters the main impedance, a capillary with a large flow resistance. It is cooled by the still (described below) to a temperature 500–700 mK.
+
+### 🔎 Theory of operation
+
+The refrigeration process uses a mixture of the two stable isotopes of helium: helium-3 and helium-4. When cooled below approximately 870 millikelvins, the mixture undergoes spontaneous phase separation to form a 3He-rich phase (the concentrated phase) and a 3He-poor phase (the dilute phase). As shown in the phase diagram, at very low temperatures the concentrated phase is essentially pure 3He, while the dilute phase contains about 6.6% 3He and 93.4% 4He. The working fluid is 3He, which is circulated by vacuum pumps at room temperature. The 3He enters the cryostat at a pressure of a few hundred millibar.
+
+In the classic dilution refrigerator (known as a wet dilution refrigerator), the 3He is precooled and purified by liquid nitrogen at 77 K and a 4He bath at 4.2 K.
+
+### 🔎 Cooling power
+
+The cooling power (in watts) at the mixing chamber is approximately given by
+
+Q˙m[W]=(n˙3[mol/s])(95(Tm[K])2−11(Ti[K])2)
+
+where n˙3 is the 3He molar circulation rate, Tm is the mixing-chamber temperature, and Ti the temperature of the 3He entering the mixing chamber. There will only be useful cooling when
+
+This sets a maximum temperature of the last heat exchanger, as above this all cooling power is used up only cooling the incident 3He.
+
+Inside of a mixing chamber there is negligible thermal resistance between the pure and dilute phases, Ti≈Tm. and the cooling power reduces to
+
+A low Tm can only be reached if Ti is low. In dilution refrigerators, Ti is reduced by using heat exchangers as shown in the schematic diagram of the low-temperature region above. However, at very low temperatures this becomes more and more difficult due to the so-called Kapitza resistance.
 
 **Maddenin ana başlıkları:** Theory of operation · Cooling power · Limitations
 
@@ -149,4 +195,5 @@ In the classic dilution refrigerator (known as a wet dilution refrigerator), the
 - [Lisansüstü ve Akademik Kariyer — Lisansüstü Literatür, Seminal Makaleler ve Kuantum Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Endüstriyel Standartlar, Post-Kuantum Kriptografi ve Kuantum Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

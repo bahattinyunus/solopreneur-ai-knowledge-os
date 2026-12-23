@@ -2,7 +2,7 @@
 
 # 🧩 İnşaat Teknolojisi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,16 @@ flowchart LR
 İnşaat planlama, tasarım ve finansman ile başlar; proje inşa edilinceye ve yapı kullanıma hazır oluncaya kadar devam eder.
 
 Büyük ölçekli inşaatlar birden fazla bölüm arasında iş birliği gerektirir. Bir mimar veya inşaat mühendisi işi yönetir. Bir tasarım mühendisi veya proje yöneticisi onu denetler. Bir projenin başarılı bir şekilde yürütülmesi için etkili bir planlama şarttır. Söz konusu altyapıyı tasarlama ve yürütmeyle uğraşanlar, imar gereksinimlerini, işin çevresel etkilerini, başarılı çizelgeleme, bütçeleme, şantiye güvenliği, yapı malzemelerinin ulaşılabilirliği ve nakliyesi, lojistik ve inşaatın halka verdiği rahatsızlıklara kadar tüm detayları düşünmelidirler. İnşaat, belli bir bölgedeki bina, altyapı, havaalanı, baraj gibi geniş anlamda yapı veya yapı çevresinin oluşturulma aşamasıdır. İnşaat aslında pek çok işin aynı anda yürütüldüğü bir süreçtir. Normalde iş, tasarım mühendisi, proje mimarı, inşaat mühendisi, mimar, peyzaj mimarı ve iç mimar tarafından denetlenir ve bütün işler proje yöneticisi tarafından yönetilir.
+
+İnşaat, Arapça (ﺍﻧﺸﺎﺁﺕ) "inşâ" fiili ile Arapça çoğul eki "-ât"tan türetilmiştir. Duvarlar ya da sütunlar üstüne oturtulmuş bir çatısı bulunan, insanların, hayvanların ve malların barınması ya da başka gereksinmeleri karşılaması amacıyla yapı ve yapım işlerini tabir eden bir terimdir.
+
+### 🔎 İnşaat Süreci
+
+İnşaat planlama, tasarım ve finansman ile başlar; proje inşa edilinceye ve yapı kullanıma hazır oluncaya kadar devam eder.
+
+Büyük ölçekli inşaatlar birden fazla bölüm arasında iş birliği gerektirir. Bir mimar veya inşaat mühendisi işi yönetir. Bir tasarım mühendisi veya proje yöneticisi onu denetler. Bir projenin başarılı bir şekilde yürütülmesi için etkili bir planlama şarttır. Söz konusu altyapıyı tasarlama ve yürütmeyle uğraşanlar, imar gereksinimlerini, işin çevresel etkilerini, başarılı çizelgeleme, bütçeleme, şantiye güvenliği, yapı malzemelerinin ulaşılabilirliği ve nakliyesi, lojistik ve inşaatın halka verdiği rahatsızlıklara kadar tüm detayları düşünmelidirler. İnşaat, belli bir bölgedeki bina, altyapı, havaalanı, baraj gibi geniş anlamda yapı veya yapı çevresinin oluşturulma aşamasıdır. İnşaat aslında pek çok işin aynı anda yürütüldüğü bir süreçtir.
+
+### 🔎 Etimoloji
 
 İnşaat, Arapça (ﺍﻧﺸﺎﺁﺕ) "inşâ" fiili ile Arapça çoğul eki "-ât"tan türetilmiştir. Duvarlar ya da sütunlar üstüne oturtulmuş bir çatısı bulunan, insanların, hayvanların ve malların barınması ya da başka gereksinmeleri karşılaması amacıyla yapı ve yapım işlerini tabir eden bir terimdir.
 
@@ -89,6 +99,24 @@ Daha sonraki dönemlerde Roma İmparatorluğunda Treadwheel/Treadmill yani insan
 
 Yüksek Orta Çağ döneminde ise yük gemilerinin yüklenmesi/boşaltılmasında taş kuleler vasıtasıyla kullanılan liman vinçlerinin varlığı bilinmektedir. Bulundukları taş kuleler liman vinçlerine ekstra dayanıklılık sağlamıştır.
 
+### 🔎 Vinçlerin tarihi
+
+Vinçlerin kullanımı binlerce yıl öncesine kadar uzanmaktadır. Tarihte bilinen en eski vincin Şaduf olduğu düşünülmektedir. Şaduf ismi verilen su aracı Antik Mezopotamya uygarlıklarında icat edildi. Daha sonra Antik Mısır kalıntılarında da Şaduf sistemine rastlandı.
+
+İnşaat amaçlı kullanılan ilk vinçlerin Antik Yunan uygarlığında kullanıldığı düşünülmektedir. İnsanlar ya da hayvanlar (eşek) tarafından çekilen makaraların bina inşaatlarında dikey amaçlı yük nakliyesi için kullanıldığına dair kalıntılara rastlanmıştır.
+
+Daha sonraki dönemlerde Roma İmparatorluğunda Treadwheel/Treadmill yani insanların/hayvanların dikey eksende içinde koşması ya da yatay eksende bir mili döndürmesi ile makaranın hareket etmesini sağlayan mekanik bir sistemle daha ağır yüklerin kaldırılmasını mümkün kılan vinç kalıntılarına ulaşılmıştır.
+
+### 🔎 Türler
+
+Dört mobil vinç türü vardır: kamyona monteli, engebeli arazi, paletli ve yüzer.
+
+En temel kamyon takılı vinç biçimi, ticari kamyon şasisine yerleştirilmiş arkaya takılı, döner teleskopik bomlu vinçli "bomlu kamyon" veya " yükleyicili kamyon" ‘dur.
+
+Tekerlekli şasiye takılmış ve bir bölgeden diğerine kolayca taşınabilen vinçlerdir. Çeşitli yükleri kaldırmak ve taşımak için kullanılırlar. Ayrıca sepet eklenmiş ve personeli yüksekteki çalışma sahalarına güvenli bir şekilde ulaştıran mobil vinçler de vardır.
+
+Daha büyük, daha ağır hizmet, amaca yönelik olarak üretilmiş "kamyona monteli" vinçler iki parça halinde inşa edilir: genellikle "alt" olarak adlandırılan taşıyıcı ve "üst" olarak adlandırılan bomu içeren kaldırma bileşeni. Bunlar, üst kısmın bir yandan diğer yana sallanmasına izin verecek şekilde bir döner tabla aracılığıyla birbirine bağlanmıştır.
+
 **Maddenin ana başlıkları:** Vinçlerin tarihi · Türler
 
 **Komşu kavramlar:**
@@ -107,6 +135,12 @@ Yüksek Orta Çağ döneminde ise yük gemilerinin yüklenmesi/boşaltılmasınd
 ![Kalıp](../../assets/lessons/formwork.webp)
 
 Kalıp, beton ya da benzeri inşaat malzemelerinin, belirli bir şekli alması amacıyla döküldüğü sistemlerdir.
+
+Kör kalıp, her türlü yapıda 300 cm’e kadar betonarme yükseltilmiş döşemeler oluşturulmasını ve böylece hafif, hızlı, kolay ve ekonomik bir şekilde dolgu yapılmasını sağlayan betona şekil veren plastik kalıplara denir. Togg fabrika inşa süreciyle birlikte, yeni inşaat teknolojisi olarak kör kalıp sisteminin bilinirliği artmıştır.
+
+Gemlik Kampüsü arazi şartları anlamında deniz seviyesinde olması nedeniyle, temel üzerinde su basman dolgusu yapılması ve üretim hattının yükseltilmesi gerekiyordu. Bu anlamda 250 cm'ye varan yüksekliklerde kör kalıp sistemi kullanılarak döşeme yükseltildi. Bu sayede olası su baskınları engellenmiş oldu. Togg fabrikasında çeşitli alanlarda yaklaşık 120.000 metre kare kullanıldı.
+
+### 🔎 Türleri
 
 Kör kalıp, her türlü yapıda 300 cm’e kadar betonarme yükseltilmiş döşemeler oluşturulmasını ve böylece hafif, hızlı, kolay ve ekonomik bir şekilde dolgu yapılmasını sağlayan betona şekil veren plastik kalıplara denir. Togg fabrika inşa süreciyle birlikte, yeni inşaat teknolojisi olarak kör kalıp sisteminin bilinirliği artmıştır.
 
@@ -148,4 +182,5 @@ Gemlik Kampüsü arazi şartları anlamında deniz seviyesinde olması nedeniyle
 - [Lisansüstü ve Akademik Kariyer — İnşaat Teknolojisi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — İnşaat Teknolojisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

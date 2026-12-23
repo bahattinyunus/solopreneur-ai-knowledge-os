@@ -2,7 +2,7 @@
 
 # 🧩 Dış Ticaret — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -47,6 +47,22 @@ Uluslararası düzeyde ticaret yapmak, iç ticaretle kıyaslandığında daha ka
 Modern çağda farklı ekonomik konumdaki ülkeler arasındaki ticaret sürecini kolaylaştırmak ve ayarlamak çıkarmak için Dünya Ticaret Örgütü gibi bazı uluslararası ekonomik kuruluşlar kuruldu. Bu kuruluşlar, uluslararası ticaretin kolaylaştırılması ve büyümesi için çalışır. Hükûmetler arası ve uluslar üstü organizasyonların ve hükûmet istatistik ajanslarının istatistik servisleri, uluslararası ticaret hakkında resmi istatistikler yayınlar.
 
 Uluslararası ticaret bir iktisât dalıdır ve uluslararası finans ile birlikte bir üst dal olan uluslararası iktisatı oluşturur.
+
+### 🔎 Küresel ticaretin özellikleri
+
+Bir ülkedeki bir taraftan başka bir ülkedeki bir tarafa devredilen veya satılan bir ürün menşe ülkeden ihracat ve ülkeye o ürünü almak ithalat'tır. İthalat ve ihracat, ödemeler dengesi'nde bir ülkenin cari hesabında muhasebeleştirilir.
+
+Küresel ticaret, tüketicilere ve ülkelere yeni pazarlara ve ürünlere maruz kalma fırsatı verebilir. Uluslararası pazarda hemen hemen her tür ürün bulunabilir, örneğin: yiyecek, giysi, yedek parça, yağ, mücevher, şarap, hisse senedi, dövizler ve su. Turizm, bankacılık, danışmanlık ve ulaşım gibi hizmetlerinde ticareti yapılır.
+
+Gelişmiş teknoloji (ulaşım dahil), küreselleşme, sanayileşme, dış kaynak kullanımı ve çok uluslu şirketlerin uluslararası ticaret sistem üzerinde büyük etkileri vardır.
+
+### 🔎 Yurtiçi ticaretten farklar
+
+Uluslararası ticaret, prensip olarak, iç ticaretten farklı değildir; çünkü ticarete katılan tarafların motivasyonu ve davranışları, ticaretin sınır ötesinde olup olmadığına bakılmaksızın temel olarak değişmez.
+
+Ancak pratik açıdan, ticareti uluslararası düzeyde yürütmek genellikle iç ticaretten daha karmaşık bir süreçtir. Temel fark, uluslararası ticaretin genellikle iç ticaretten daha maliyetli olmasıdır. Bunun nedeni, sınır ötesi ticaretin tipik olarak belirli tarifeler gibi ek maliyetlere yol açmasının yanı sıra zaman maliyetleri (sınırdaki gecikmeler nedeniyle), dil ve kültürel farklılıklar, ürün güvenliği, hukuk sistemi vb. gibi açık veya örtülü tarife dışı engellere de yol açmasıdır.
+
+İç ve dış ticaret arasındaki diğer bir fark, sermaye ve emek gibi üretim faktörlerinin genellikle bir ülke içinde ülkeler arasında olduğundan daha hareketli olmasıdır.
 
 **Maddenin ana başlıkları:** Küresel ticaretin özellikleri · Yurtiçi ticaretten farklar · Toplam uluslararası ticarete göre en büyük ülkeler · Değerine göre en çok ticareti yapılan emtialar (ihracat) · Gözlemler
 
@@ -98,6 +114,14 @@ Konteyner, uluslararası standartlara sahip taşımacılık sistemi içinde veri
 
 Tipik bir konteynerin bir ucunda kapılar bulunur; dış duvarları ise trapez kesitli çelik sacdan üretilir. Konteynerlerin en ve yükseklikleri 8 feet (2,44 metre), uzunluğu ise 20 feet (6,1 metre) veya 40 feet (12,19 metre) olabilir. Bu konteynerler, üst üste yedi kat istiflenebilir. Sekiz köşesinde sabitlenmeleri için kilit mekanizmaları bulunur. Son dönemde, standart dışı ölçülere sahip konteynerler de geliştirilmiştir; örneğin, daha geniş ölçülere sahip olanlara "High-cube" denir. Avrupa'da yaygın paletleme şekillerine uygun olarak, palet genişliğine göre ayarlanmış olan bazı konteynerler, diğerlerinden 2 inç (5 cm) daha geniştir.
 
+### 🔎 Tarihçe
+
+Çelik konteynerlerin standardizasyonu 1950'li yıllarda ABD Silahlı Kuvvetleri tarafından geliştirilmiştir. İlgili ISO standartları 1968-1970 yılları arasında yayınlanmıştır. Ticari deniz taşımacığında günümüz standartlarında ilk taşıma 1956 yılında Amerikalı girişimci Malcolm McLean tarafından yapılmıştır. 1972 yılında yayınlanan hükûmetlerarası denizcilik konvansiyonu ile konteyner taşımacılığı düzenlenmiştir.
+
+### 🔎 Tanım
+
+Tipik bir konteynerin bir ucunda kapılar bulunur; dış duvarları ise trapez kesitli çelik sacdan üretilir. Konteynerlerin en ve yükseklikleri 8 feet (2,44 metre), uzunluğu ise 20 feet (6,1 metre) veya 40 feet (12,19 metre) olabilir. Bu konteynerler, üst üste yedi kat istiflenebilir. Sekiz köşesinde sabitlenmeleri için kilit mekanizmaları bulunur. Son dönemde, standart dışı ölçülere sahip konteynerler de geliştirilmiştir; örneğin, daha geniş ölçülere sahip olanlara "High-cube" denir. Avrupa'da yaygın paletleme şekillerine uygun olarak, palet genişliğine göre ayarlanmış olan bazı konteynerler, diğerlerinden 2 inç (5 cm) daha geniştir. Konteyner kapasitesi genellikle TEU (20 feet konteyner adeti) olarak ifade edilir ki bu bir adet 20x8 feet (6,1x2,44 metre) konteynerin hacmine eşdeğerdir.
+
 **Maddenin ana başlıkları:** Tarihçe · Tanım · Türleri · Numaralandırma · Taşımacılık · Taşımacılık dışı kullanım
 
 **Komşu kavramlar:**
@@ -118,6 +142,18 @@ Rotterdam Limanı Avrupa'da en geniş liman'dır. Hollanda'nın Rotterdam kentin
 105 kilometre kare (41 mil kare)'yi bulan yüzölçümü ve 40 km'ye ulaşan genişliği ile Rotterdam Kent Merkezi 'nde bulunan tarihi gemi barınağını, Delfshaven kasabasını, Maashaven/Rijnhaven/ Feijenoord bölgesi kompleksini, Nieuw-Mathenesse, Waalhaven ve Vondelingenplaat'ın çevresinde bulunan gemi barınaklarını da içinde bulundurmaktadır.
 
 Eemhaven; Botlek; Europoort ise Calandkanaal kanalı boyunca uzanmaktadır. Nieuwe Waterweg, Scheur ve Maaslakte alanı Kuzey Denizi'ne açılan projelerdir.
+
+### 🔎 Tarihçe
+
+Rotterdam Limanı ‘nın 14. yüzyıla kadar ulaşan bir geçmişi bulunmaktadır. Rotterdam bir kent olarak küçük bir kasabadan dev bir liman kenti biçimine dönüştü ve bu süreçte liman sürekli olarak genişledi. Daha önceki yüzyıllarda Nieuwe Maas ırmağının kıyılarına iskeleler inşa edildi. 19. yüzyılda Rotterdam kent merkezi ile Kuzey Denizi arasında birçok küçük su kanallarından oluşan zayıf bir bağlantı bulunuyordu, gemiler Voorne-Putten adasının etrafından dolaşmak zorunda idi ve bu da günlerce hatta bir haftadan fazla zaman alabiliyordu.
+
+20. yüzyılın ilk yarısında liman, kent merkezinden Kuzey Denizine doğru batı yönünde genişlemeye başladı. Ren ve Meuse Irmaklarının denize bağlantısını geliştirmek üzere Yeni Sukanalı anlamına gelen Nieuwe Waterweg Kanalı tasarlandı.
+
+Zaman içinde, yeni iskelelerin ve yeni gemi barınak havzalarının inşa edilmesiyle liman denize doğru genişlemeye devam etti.
+
+### 🔎 Genel özellikler
+
+Rotterdam Limanı için ilk derece önem taşıyan konular petrokimya ve Kargo Gemi Taşımacılığı işlerinin yürütülmesi olarak öne çıkmaktadır. Maden, tahıl ve diğer malların Avrupa kıtasına ve diğer dünya ülkelerine taşınması limanda bulunan rıhtımların temel ve önemli bir işlevi durumundadır. Yükler Rotterdam Limanı'ndan gemi, mavna, tren veya karayolu aracılığı ile sevk edilmektedir. 2000'den bu yana Betuweroute'da hızlı kargo trenin inşa çalışması devam etmektedir. Tren yolunun Almanya bölümünün 2007'de kullanıma açılması ile kentin batı yönünde geniş miktarda petrol rafinerileri inşa edildi. Ren ve Meuse ırmakları bölgenin etki çevresine ulaşım kolaylığı sağlamakta önemli bir yere sahiptir.
 
 **Maddenin ana başlıkları:** Tarihçe · Genel özellikler · Yönetim · Sel bariyerleri
 
@@ -159,4 +195,5 @@ Eemhaven; Botlek; Europoort ise Calandkanaal kanalı boyunca uzanmaktadır. Nieu
 - [Lisansüstü ve Akademik Kariyer — Dış Ticaret: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Dış Ticaret: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

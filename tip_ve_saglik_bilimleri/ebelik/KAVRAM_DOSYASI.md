@@ -2,7 +2,7 @@
 
 # 🧩 Ebelik — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -45,6 +45,16 @@ Ebeler genellikle kadın olmakla birlikte, bazı batı ülkelerinde erkeklere de
 Ebelik, tarihin çok eski dönemlerinden bu yana uygulanan bir tıbbî meslektir. Günümüzde de yalnızca tıbbî bakımın çok kısıtlı olduğu uzak kırsal bölgelerde değil, bebek ölüm oranının çok düşük olduğu Japonya ve Hollanda gibi gelişmiş birçok ülkede de bebeklerin çoğu, ebeler tarafından doğurtulmaktadır.
 
 Genellikle ebeler; doğum sancıları ve doğum sırasında yüksek teknoloji donanımlarından çok az yararlanırlar. Batı ülkelerinde ebelerin çoğu, epiziyotomi (dölyolu girişinin cerrâhî yöntemle genişletilmesi) gibi işlemleri güvenli biçimde yapmak için gerekli ek eğitimi görmüşlerdir.
+
+Ebelik eğitimi ülkeden ülkeye, basit çıraklık eğitiminden ebelik konusunda ek eğitim gören diplomalı ebelere, hemşire-ebelik diploması veren öğretime kadar değişir. Türkiye'de ebelik yapabilmek için ebelik programı uygulayan yükseköğretim kurumlarından diploma almış olmak gerekir. Diplomasız ve belgesiz ebelik yapanlar, hafif hapis ya da hafif para cezalarıyla cezalandırılırlar. Ebelerin reçete yazmaları yasaktır.
+
+### 🔎 Dünyada ebelik
+
+Ebelik, tarihin çok eski dönemlerinden bu yana uygulanan bir tıbbî meslektir. Günümüzde de yalnızca tıbbî bakımın çok kısıtlı olduğu uzak kırsal bölgelerde değil, bebek ölüm oranının çok düşük olduğu Japonya ve Hollanda gibi gelişmiş birçok ülkede de bebeklerin çoğu, ebeler tarafından doğurtulmaktadır.
+
+Genellikle ebeler; doğum sancıları ve doğum sırasında yüksek teknoloji donanımlarından çok az yararlanırlar. Batı ülkelerinde ebelerin çoğu, epiziyotomi (dölyolu girişinin cerrâhî yöntemle genişletilmesi) gibi işlemleri güvenli biçimde yapmak için gerekli ek eğitimi görmüşlerdir.
+
+### 🔎 Ebelik eğitimi
 
 Ebelik eğitimi ülkeden ülkeye, basit çıraklık eğitiminden ebelik konusunda ek eğitim gören diplomalı ebelere, hemşire-ebelik diploması veren öğretime kadar değişir. Türkiye'de ebelik yapabilmek için ebelik programı uygulayan yükseköğretim kurumlarından diploma almış olmak gerekir. Diplomasız ve belgesiz ebelik yapanlar, hafif hapis ya da hafif para cezalarıyla cezalandırılırlar. Ebelerin reçete yazmaları yasaktır.
 
@@ -91,6 +101,28 @@ Obstetric ultrasonography, or prenatal ultrasound, is the use of medical ultraso
 
 The International Society of Ultrasound in Obstetrics and Gynecology (ISUOG) recommends that pregnant women be offered routine obstetric ultrasounds between 18 weeks' and 24 weeks' gestational age (the anatomy scan) in order to confirm pregnancy dating, to measure the fetus so that growth abnormalities can be recognized quickly later in pregnancy, and to assess for congenital malformations and multiple pregnancies (twins, etc.). Additionally, the ISUOG recommends that pregnant patients who desire genetic testing have obstetric ultrasounds between 11 weeks' and 13 weeks 6 days' gestational age in countries with resources to perform them (the nuchal scan). Performing an ultrasound at this early stage of pregnancy can more accurately confirm the timing of the pregnancy, and can also assess for multiple fetuses and major congenital abnormalities at an earlier stage. Research shows that routine obstetric ultrasound before 24 weeks' gestational age can significantly reduce the risk of failing to recognize multiple gestations and can improve pregnancy dating to reduce the risk of labor induction for post-dates pregnancy. There is no difference, however, in perinatal death or poor outcomes for infants.
 
+### 🔎 Terminology
+
+Echogenic – giving rise to reflections (echoes) of ultrasound waves
+
+Hyperechoic – more echogenic (brighter) than normal
+
+Hypoechoic – less echogenic (darker) than normal
+
+Isoechoic – the same echogenicity as another tissue
+
+Transvaginal ultrasonography – Ultrasound is performed through the vagina
+
+Transabdominal ultrasonography – Ultrasound is performed across the abdominal wall or through the abdominal cavity
+
+In normal state, each body tissue type, such as liver, spleen or kidney, has a unique echogenicity. Fortunately, gestational sac, yolk sac and embryo are surrounded by hyperechoic (brighter) body tissues.
+
+### 🔎 Types
+
+Traditional obstetric sonograms are done by placing a transducer on the abdomen of the pregnant woman. One variant, transvaginal sonography, is done with a probe placed in the woman's vagina. Transvaginal scans usually provide clearer pictures during early pregnancy and in obese women. Also used is Doppler sonography which detects the heartbeat of the fetus. Doppler sonography can be used to evaluate the pulsations in the fetal heart and bloods vessels for signs of abnormalities.
+
+Modern 3D ultrasound images provide greater detail for prenatal diagnosis than the older 2D ultrasound technology. While 3D is popular with parents desiring a prenatal photograph as a keepsake, both 2D and 3D are discouraged by the FDA for non-medical use, but there are no definitive studies linking ultrasound to any adverse medical effects.
+
 **Maddenin ana başlıkları:** Terminology · Types · Medical uses · Safety issues · History · Society and culture · Mandatory ultrasounds laws
 
 **Komşu kavramlar:**
@@ -120,6 +152,16 @@ Ebeler ayrıca gebelik eğitimi, ebeveynliğe hazırlık ve cinsel sağlık ile 
 Dünya Sağlık Örgütü, uygun eğitim almış, mesleki düzenlemeye tabi ve yetkilendirilmiş ebelerin sunduğu bakımın sağlık hizmetlerinin niteliğinin iyileştirilmesine katkıda bulunduğunu belirtmektedir. Ebelik hizmetleri, gebelik öncesinden başlayarak gebelik, doğum, doğum sonrası dönem ve yenidoğan'ın yaşamının ilk haftalarına uzanan bir bakım sürekliliği içinde ele alınır.
 
 Türkiye'de ebelerin görev, yetki ve sorumlulukları, 3 Aralık 2024 tarihli ve 32741 sayılı Resmî Gazete'de yayımlanan Ebelik Yönetmeliği'nde düzenlenmiştir.
+
+### 🔎 Görev ve sorumlulukları
+
+Ebelerin görevleri arasında gebelik, doğum ve doğum sonrası dönemde bakım sağlamak; doğumları mesleki sorumlulukları kapsamında yürütmek ve yenidoğan'ın bakımını üstlenmek bulunur. Bu bakım, koruyucu uygulamaları, anne veya bebekte gelişen komplikasyonların tanınmasını, gerektiğinde hekim veya diğer uygun sağlık hizmetlerine başvurulmasını ve acil önlemlerin alınmasını kapsar.
+
+Ebeler ayrıca gebelik eğitimi, ebeveynliğe hazırlık ve cinsel sağlık ile üreme sağlığı konularında danışmanlık ve eğitim verebilir. Hizmetler evde, toplum içinde, hastanede, klinikte veya başka bir sağlık kuruluşunda sunulabilir.
+
+### 🔎 Sağlık hizmetlerindeki yeri
+
+Dünya Sağlık Örgütü, uygun eğitim almış, mesleki düzenlemeye tabi ve yetkilendirilmiş ebelerin sunduğu bakımın sağlık hizmetlerinin niteliğinin iyileştirilmesine katkıda bulunduğunu belirtmektedir. Ebelik hizmetleri, gebelik öncesinden başlayarak gebelik, doğum, doğum sonrası dönem ve yenidoğan'ın yaşamının ilk haftalarına uzanan bir bakım sürekliliği içinde ele alınır.
 
 **Maddenin ana başlıkları:** Görev ve sorumlulukları · Sağlık hizmetlerindeki yeri · Türkiye'de ebelik
 
@@ -157,4 +199,5 @@ Türkiye'de ebelerin görev, yetki ve sorumlulukları, 3 Aralık 2024 tarihli ve
 - [Lisansüstü ve Akademik Kariyer — Ebelik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Ebelik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

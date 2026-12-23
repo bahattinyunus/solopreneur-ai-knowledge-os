@@ -2,7 +2,7 @@
 
 # 🧩 Avcılık ve Yaban Hayatı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -45,6 +45,20 @@ Wildlife management is the management process influencing interactions among and
 Wildlife management aims to halt the loss in the Earth's biodiversity, by taking into consideration ecological principles such as carrying capacity, disturbance and succession, and environmental conditions such as physical geography, pedology and hydrology. Most wildlife biologists are concerned with the conservation and improvement of habitats; although rewilding is increasingly being undertaken. Techniques can include reforestation, pest control, nitrification and denitrification, irrigation, coppicing and hedge laying.
 
 Gamekeeping is the management or control of wildlife for the well-being of game and may include the killing of other animals which share the same niche or predators to maintain a high population of more profitable species, such as pheasants introduced into woodland. Aldo Leopold defined wildlife management in 1933 as the art of making land produce sustained annual crops of wild game for recreational use.
+
+### 🔎 History
+
+The history of wildlife management begins with the game laws, which regulated the right to kill fish and wildlife game.
+
+In Great Britain game laws developed out of the forest laws, which in the time of the Norman kings were very oppressive. Under William the Conqueror, it was as great a crime to kill one of the king's deer as to kill one of his subjects. A certain rank and standing were for a long time qualifications indispensably necessary to confer upon anyone the right of pursuing and killing game.
+
+The late 19th century saw the passage of the first pieces of wildlife conservation legislation and the establishment of the first nature conservation societies. The Sea Birds Preservation Act 1869 was passed in the United Kingdom as the first nature protection law in the world after extensive lobbying from the Association for the Protection of Sea-Birds.
+
+### 🔎 Types of wildlife management
+
+Custodial management is preventive or protective. The aim is to minimize external influences on the population and its habitat. It is appropriate in a national park where one of the stated goals is to protect ecological processes. It is also appropriate for conservation of a threatened species where the threat is of external origin rather than being intrinsic to the system. Feeding of animals by visitors is discouraged.
+
+Manipulative management acts on a population, either changing its numbers by direct means or influencing numbers by the indirect means of altering food supply, habitat, density of predators, or prevalence of disease. This is appropriate when a population is to be harvested, or when it slides to an unacceptably low density or increases to an unacceptably high level.
 
 **Maddenin ana başlıkları:** History · Types of wildlife management · Hunting limitations · Predator control · Impact on ecosystems · Opposition
 
@@ -91,6 +105,18 @@ Dünya Doğayı Koruma Vakfının bir raporuna göre, 1970 ve 2014 yılları ara
 Fotokapan, hareket sensörü veya kızılötesi sensör ile donatılmış veya tetikleyici olarak bir ışık demeti kullanan, uzaktan etkinleştirilmiş bir kameradır. Kamera yakalama, araştırmacılar yoksa vahşi hayvanları film üzerinde yakalamak için kullanılan bir yöntemdir ve onlarca yıldır ekolojik araştırmalarda kullanılmıştır. Avcılık ve yaban hayatı görüntüleme uygulamalarına ek olarak, araştırma uygulamaları arasında yuva ekolojisi, nadir türlerin tespiti, nüfus büyüklüğü ve tür zenginliğinin tahmin edilmesi yanı sıra insan yapımı yapıların yaşam alanı kullanımı ve işgali araştırmaları da yer almaktadır.
 
 Fotokapanlar, iz kamera olarak da bilinirler, mümkün olduğunca az insan karışımı ile yaban hayatı görüntülerini yakalamak için kullanılırlar. 1990'lı yılların başlarında ticari kızıl ötesi tetiklemeli kameraların kullanıma sunulmasından bu yana kullanımları arttı. Kamera ekipmanının kalitesindeki ilerlemelerle bu saha gözlem yöntemi, araştırmacılar arasında daha popüler hale geldi. Avcıların kamera tuzakları geliştirmelerinde avlanma önemli bir rol oynamıştır, çünkü avcılar oyunu avlamak için kullanıyorlar. Bu avcılar, zamanla pek çok yeniliğe yol açan cihazlar için bir ticari pazar açtılar.
+
+### 🔎 Uygulama
+
+Fotokapanların en büyük avantajı, fotoğraflanan hayvan olmadan çok doğru verileri kaydedebilmeleri. Bu veriler, diğer gözlemciler tarafından gözden geçirilebileceği için insan gözlemlerinden daha üstündür. Küçük oldukları için vahşi yaşamı rahatsız etmezler.
+
+Sürekli ve sessizce çalışırlar, bir alandaki türlerin varlığının kanıtı sağlarlar, ayak izleri ve skalaların hangi türe ait olduğunu gösterebilirler, yönetim ve politika kararları için kanıt sağlayabil uygun maliyetli izleme araçlarıdır. Kızılötesi flaşlı kameralar düşük rahatsızlık ve görüş açısına sahiptir. Koku ve akustik ipuçlarının yanı sıra kamera flaşı, hayvanları korkutarak fotokapanlardan uzaklaştırır. Ana alternatif ışık kaynağı, genellikle memeliler veya kuşlar tarafından saptanamayan kızılötesidir.
+
+### 🔎 Kamera türleri
+
+En eski modeller geleneksel film işlevlerini kullandılar. Bu kameralar, diğer standart kameralarda olduğu gibi toplanması ve geliştirilmesi gereken bir film içeriyordu. Günümüzde daha gelişmiş kameralar, doğrudan bir bilgisayara fotoğraf gönderen dijital fotoğrafçılık kullanmaktadır. Bu yöntem son derece yararlıdır ve bu araştırma yönteminin geleceği olabilir. Bazı kameralar, tetikleyici bir olaydan sonra birden fazla resim çekmek üzere bile programlanmıştır.
+
+Sürekli olarak çalışan veya belirli zaman aralıklarında resim çeken kameralar da vardır. Fakat hareketi algıladıktan sonra tetiklenen gelişmiş kameralar ve/veya kullanışlı bir görüntü yakalama şansını artırmak için ısı imzası kullanan kameralar daha yaygındır. Kamerayı tetiklemek için kızılötesi ışınlar da kullanılabilir.
 
 **Maddenin ana başlıkları:** Uygulama · Kamera türleri · Hava ve çevre etkileri · Yerleştirme teknikleri · İleri araştırma
 
@@ -153,4 +179,5 @@ Kızıl geyik Avrupa'nın çoğu kısmında, Kafkas Dağları bölgesinde ve Haz
 - [Lisansüstü ve Akademik Kariyer — Avcılık ve Yaban Hayatı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Avcılık ve Yaban Hayatı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

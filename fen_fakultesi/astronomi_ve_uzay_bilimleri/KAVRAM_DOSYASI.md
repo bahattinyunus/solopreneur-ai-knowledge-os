@@ -2,7 +2,7 @@
 
 # 🧩 Astronomi ve Uzay Bilimleri — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,18 @@ Astronomi, en eski doğa bilimlerinden biridir. Kayıtlı tarihteki ilk uygarlı
 
 Astronomi, amatörlerin aktif rol oynadığı ender bilim dallarından biridir. Bu durum, özellikle geçici astronomik olayların keşfinde ve gözlemlenmesinde geçerlidir. Amatör astronomlar, yeni kuyruklu yıldızların bulunması gibi birçok önemli keşfe katkı sağlamıştır.
 
+### 🔎 Etimoloji
+
+Astronomi terimi, Antik Yunancada "yıldız" anlamına gelen astron (ἄστρον) ile "yasa" veya "kural" anlamındaki nomos'tan (νόμος) türetilen -nomia (-νομία) ekinin birleşimiyle oluşmuş astronomia (ἀστρονομία) sözcüğüne dayanır ve "yıldızların yasası" anlamına gelir.
+
+Osmanlı Türkçesinde ve klasik İslam bilim geleneğinde bu alan için Arapça kökenli ilm-i heyet, ilm-i nücûm-ı hakiki, ilm-i felek ve felekiyyât terimleri kullanılmıştır. Bu adlandırmalardan heyet, Arapçadaki "sûret, şekil ve dış görünüş" anlamlarına dayanır. Felek sözcüğü ise Sümerce bala(g) (dönmek, yuvarlak olmak) kökünden türetilen Akkadca pilakku (kirmen, iğ) kelimesine dayanır. Kur'an'daki felek ifadesi (Enbiyâ 21/33 ve Yâsîn 36/40) gök cisimlerinin üzerinde döndüğü yer ya da yörüngeler olarak yorumlanmıştır.
+
+### 🔎 Tarihçe
+
+Astronomi, en eski bilim dallarından biri olarak kabul edilir. Fransa'daki Lascaux Mağarası'nda yer alan Paleolitik Çağ duvar resimlerindeki figüratif olmayan bazı nokta kümeleri ile figüratif çizimlerin içindeki noktaların Ülker kümesi, Boğa takımyıldızı, Yaz Üçgeni ve Ay'ın 29 günlük evre döngüsüyle ilişkili olduğu iddia edilmektedir. Bununla birlikte arkeolojik bulgular, Bronz Çağı (ve belki de Neolitik Çağ) uygarlıklarının astronomi bilgisine sahip olduğunu ortaya koymaktadır.
+
+Astronominin ilk dönemlerindeki gelişimi, tarım takvimlerinin düzenlenmesi gibi pratik ihtiyaçlar doğrultusunda şekillenmiştir. Yazılı tarih öncesine uzanan Stonehenge gibi arkeolojik alanlar, eski çağlarda gökyüzü gözlemlerine duyulan ilginin kanıtlarını sunar.
+
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · Gözlemsel astronomi · Ölçeğe göre alt dallar · Disiplinlerarası alt dallar · Amatör astronomi · Çözülmemiş problemler · Listeler
 
 **Komşu kavramlar:**
@@ -70,6 +82,12 @@ Uzay teleskopların yapımı ilk olarak 1923'te düşünüldü. HUT için 1970'l
 
 HUT, Dünya atmosferinin dışında konumlanması sayesinde, yeryüzündeki teleskoplara kıyasla pek çok avantaja sahip olabilmektedir: Atmosferin olumsuz etkilerinden (görüntüde bulanıklık ve havadaki partiküllerden yansıyan ışığın oluşturduğu arka-plan kirliliği gibi) bağımsız görüntü elde edilmesinin yanı sıra, ozon tabakası tarafından tutulan morötesi ışığın gözlemlenmesi ancak bu şekilde mümkün olabilmektedir.
 
+### 🔎 Düşünce, tasarım ve hedefler
+
+1923 yılında, Hermann Oberth— füzeciliğin babaları olarak düşünülen Robert H. Goddard ve Konstantin Tsiolkovski ile beraber bir füze yardımıyla dünya çevresinde bir teleskobun nasıl yörüngeye oturtulabileceğini anlattıkları (Almanca:Die Rakete zu den Planetenräumen, İngilizce:The Rocket into Planetary Space, Türkçe: Gezegenler Arası Uzaya Roket Yollamak) bir kitap yayınladı.
+
+Hubble Uzay Teleskobunun tarihçesi, gökbilimci Lyman Spitzer'ın 1946'da yazdığı "Dünya dışına konumlandırılmış bir teleskobun üstünlükleri" isimli yazıya kadar takip edilebilir. Bu çalışmasında uzayda kurulacak bir gözlemevinin dünyadaki bir gözlemevine göre iki temel üstünlüğünü tartıştı.
+
 **Maddenin ana başlıkları:** Düşünce, tasarım ve hedefler
 
 **Komşu kavramlar:**
@@ -93,6 +111,16 @@ Samanyolu (Samanyolu Galaksisi ya da eski adıyla Kehkeşan), Güneş Sistemi'ni
 Samanyolu, D25 izofot çapının 26,8 ± 1,1 kiloparsek (87.400 ± 3.600 ışık yılı) olduğu tahmin edilen bir çubuklu sarmal galaksidir. Galaksinin sarmal kollarındaki disk kalınlığı yaklaşık 1.000 ışık yılı civarındayken çubuk bölgesinde bu kalınlık artar. Son yapılan simülasyonlar, bazı görünür yıldızları da barındıran bir karanlık madde halesinin yaklaşık 2 milyon ışık yılı (613 kpc) çapa kadar uzanabileceğini göstermektedir. Samanyolu birçok uydu galaksiye sahiptir ve Yerel Grup adı verilen galaksi grubunun bir parçasıdır. Yerel Grup ise kendisi de Laniakea Süperkümesi'nin bir bileşeni olan Başak Süperkümesi sınırları içinde yer alır.
 
 Samanyolu'nun 100 ila 400 milyar arasında yıldıza ve en az bu sayıda gezegene ev sahipliği yaptığı tahmin edilmektedir. Güneş Sistemi, Galaktik Merkez'den yaklaşık 27.000 ışık yılı (8,3 kpc) uzaklıkta, sarmal yapıdaki gaz ve toz yoğunlaşmalarından biri olan Avcı Kolu'nun iç kenarında yer alır. Merkeze en yakın 10.000 ışık yılı içindeki yıldızlar bir merkezi şişkinlik ve bu şişkinlikten dışa doğru uzanan çubuk yapıları meydana getirir. Galaktik Merkez, 4,100 (± 0,034) milyon güneş kütlesine sahip bir süper kütleli kara delik içeren ve Sagittarius A\* olarak bilinen yoğun bir radyo kaynağıdır.
+
+### 🔎 Mitoloji
+
+Samanyolu, Babil yaratılış destanı Enūma Eliš'te kadim tuzlu su ejderhası Tiamat'ın kesik kuyruğu olarak tasvir edilir. Babil'in ulusal tanrısı Marduk, Tiamat'ı öldürdükten sonra onun kuyruğunu göğe yerleştirmiştir. Bu anlatının bir dönem Nippurlu Enlil'in canavarı öldürdüğü daha eski bir Sümer efsanesine dayandığı düşünülmüştü ancak günümüzde bu destanın eski bir efsaneye dayanmadığı, Marduk'u Sümer tanrılarından üstün göstermek amacıyla Babilli katipler tarafından oluşturulduğu düşünülmektedir.
+
+Yunan mitolojisinde Samanyolu, baş tanrıça Hera'nın sütüyle ilişkilendirilir. Yaygın bir anlatıya göre Zeus, ölümlü kadın Alkmene'den doğan oğlu Herakles'in ölümsüzlük kazanması amacıyla uyumakta olan Hera'nın göğsüne bebeği yerleştirir. Hera uykusundan uyanıp tanımadığı bir bebeği emzirdiğini fark edince onu aniden iter ve göğsünden fışkıran ilahi süt gökyüzüne yayılarak Samanyolu'nu oluşturur.
+
+### 🔎 Etimoloji
+
+Samanyolu için modern Batı kültüründe kullanılan yaygın ve astronomik adlandırmaların etimolojik kökeni Grekçeye dayanır. Grekçede "süt" anlamına gelen gála (γάλα, galakt-) sözcüğünden -ías (-ías) sıfat ekiyle türetilen galaxías (γαλαξίας), gökyüzündeki bu soluk ışık kuşağının süte benzeyen beyazımsı görünümünü nitelemek için kullanılmıştır. Antik Çağ gökbilimcileri, gök küresini tanımlamak için kullandıkları 11 astronomik çember (kýkloi) arasında çıplak gözle fiziksel olarak görülebilen tek örnek olan bu kuşağı "süt renginde (beyazımsı) çember" anlamına gelen galaxías kýklos (γαλαξίας κύκλος) olarak adlandırmışlardır. Bu ad, zamanla Helenistik Grekçede sadece galaxías adıyla kullanılmaya başlanmış ve Klasik Latinceye kelime anlamıyla "sütsü [süt gibi beyaz] yol" manasındaki via lactea ("Süt Yolu") olarak çevrilmiştir.
 
 **Maddenin ana başlıkları:** Mitoloji · Etimoloji · Görünüm · Gözlem tarihçesi · Astrografi · Genel özellikler · İçerdiği gök cisimleri ve ortam · Yapı
 
@@ -155,4 +183,5 @@ Osmanlı'da ilk gözlemevi Takiyüddin Mehmet tarafından 1577 yılında İstanb
 - [Lisansüstü ve Akademik Kariyer — Astronomi ve Uzay Bilimleri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Astronomi ve Uzay Bilimleri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 TON OS Ekosistemi — Kavram Dosyası
 
-> Bu dosya bölümün 1 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 1 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -27,6 +27,12 @@ flowchart LR
 ![Kripto para cüzdanı](../../assets/lessons/cryptocurrency_wallet.webp)
 
 Kripto para cüzdanı, internet üzerinde bir dijital para olarak kabul edilen Bitcoin ile hayatımızda yerini almıştır. Kripto para cüzdanları, halka açık ve özel anahtarları depolayan, kripto para transferine izin veren fiziksel, yazılım veya donanım araçlardır. Halka açık anahtar, tıpkı bankalar aracılığı ile verilen IBAN benzeri, kullanıcıların ödeme kabul etmek için kullanabileceği rakam ve sayılardan oluşan bir adrestir. Halka açık ve özel anahtarlar, blokzincir üzerinde bir kullanıcı hesap kimliğidir. Bu kimlik sayesinde kişiler P2P (Peer to Peer) eşler arası iletişim sağlayarak birbirlerine dijital varlık (para) olarak bilinen Bitcoin vb. diğer kripto para transferlerini gerçekleştirebilir. Özel anahtar, yazılım cüzdanlar ve donanım cüzdanlar gibi farklı kripto para cüzdanı türlerinde depolanır. Bu cüzdanlar kullanıcının özel anahtarı ile blok zincir üzerinde transfer işlemlerini gerçekleştirmesini sağlar. Bitcoin ağında onaylanan transferleri geri çevirmek mümkün değildir. Ancak henüz madenciler tarafından onaylanmamış transferler daha yüksek transfer ücreti ile çifte harcama yapılarak geri çevrilebilir.
+
+### 🔎 Sıcak ve soğuk cüzdan
+
+İnternete bağlı kripto para cüzdanlarına sıcak cüzdan adı verilir. Kağıt cüzdan ile Bitcoin adresine Bitcoin gönderilebilir ve harcamak istenilen özel anahtar, bir Bitcoin cüzdanına aktarılabilir. Kripto para saklamak için kullanabilecek birçok masaüstü ve mobil cüzdanlar bulunmaktadır. Bu cüzdanlar seçilirken güvenirlik, hacim, miktar gibi birçok şeylere dikkat edilmelidir.
+
+Bitcoin, Ripple, Litecoin, Ethereum ve Bitcoin Cash gibi önde gelen kripto varlık cüzdan anahtarlarının internete bağlı olmayan donanımsal bir cihaz içerisinde saklanması yöntemi ise soğuk cüzdan olarak adlandırılır. Soğuk cüzdanlar internet erişimi olmaması nedeniyle sıcak cüzdana göre daha güvenlidir. Soğuk cüzdan oluşturmak için herhangi bir kripto para biriminin cüzdan adresini oluşturmak ve bilgileri internet ortamından arındırılmış bir cihaz içerisinde saklamak gerekir.
 
 **Maddenin ana başlıkları:** Sıcak ve soğuk cüzdan
 
@@ -57,4 +63,5 @@ Kripto para cüzdanı, internet üzerinde bir dijital para olarak kabul edilen B
 - [Araştırma ve Bitirme — TON OS Ekosistemi: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
 - [Lisansüstü ve Akademik Kariyer — TON OS Ekosistemi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — TON OS Ekosistemi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

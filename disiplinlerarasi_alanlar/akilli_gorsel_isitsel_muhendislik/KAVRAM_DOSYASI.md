@@ -2,7 +2,7 @@
 
 # 🧩 Akıllı Görsel İşitsel Mühendislik — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,18 @@ Bilgisayarlı görünün bilimsel disiplini, görüntülerden bilgi çıkaran ya
 
 Bilgisayarlı görünün alt alanları nesne algılama, olay algılama, video izleme, nesne tanıma, 3D poz tahmini, öğrenme, indeksleme, hareket tahmini, otomatik görsel oluşturma, 3D sahne modelleme ve görüntü onarımı gibi alanlardır.
 
+### 🔎 Tanım
+
+Bilgisayarlı görü, bilgisayarların dijital görüntülerden veya videolardan nasıl bir anlam kazanabileceğiyle ilgilenen disiplinler arası bilimsel bir alandır. Mühendislik yöntemleriyle, insan görsel sisteminin yapabileceği görevleri anlamaya ve otomatikleştirmeye çalışmaktadır. "Bilgisayarlı görü, tek bir görüntüden veya bir dizi görüntüden yararlı bilgilerin otomatik olarak çıkarılması, analizi ve anlaşılmasıyla ilgilidir. Otomatik görsel anlayışa ulaşmak için teorik ve algoritmadan türetilen bir temelin geliştirilmesini içermektedir". Bilimsel bir disiplin olarak bilgisayarlı görü, görüntülerden bilgi çıkaran yapay sistemlerin arkasındaki teori ile ilgilenir. Görüntü verileri, video parçaları, birden çok kameradan gelen görüntüler veya bir tıbbi tarayıcıdan gelen çok boyutlu veriler gibi birçok biçimde olabilmektedir.
+
+### 🔎 Tarihçe
+
+1960'ların sonlarında, yapay zekaya öncülük eden üniversitelerden bilgisayarlı görü ile ilgili çalışmalar başlatıldı. Robotlara akıllı davranışlar kazandırmak için bir basamak olan insan görsel sistemini taklit ettirmek amaçlanıyordu. 1966'da bunun, bir bilgisayara bir kamera bağlatılarak ve "gördüklerini tarif etmesini" sağlatılarak bir ufak bir proje ile başarılabileceğine inanılıyordu.
+
+Bilgisayarlı görüyü o dönemde yaygın olan dijital görüntü işleme alanından ayıran şey, tarama yapılan alanı tam olarak anlamak amacıyla görüntülerden üç boyutlu yapı çıkarma arzusuydu.
+
+Son zamanlarda yapılan çalışmalar, makine öğrenimi teknikleri ve karmaşık optimizasyon çerçeveleri ile birlikte kullanılan özellik tabanlı yöntemlerin yeniden canlandığını gördü. Derin Öğrenme tekniklerinin ilerlemesi, bilgisayarlı görü alanına daha fazla yenilik getirdi.
+
 **Maddenin ana başlıkları:** Tanım · Tarihçe · İlgili alanlar · Uygulama alanları · Özgün görevleri · Sistem yöntemleri · Kullanılan araçlar · Donanım
 
 **Komşu kavramlar:**
@@ -67,6 +79,18 @@ Bilgisayarlı görünün alt alanları nesne algılama, olay algılama, video iz
 Mikrofon, ses dalgalarını elektriksel titreşimlere çeviren, elektroakustik bir cihazdır. Mikrofon ses dalgalarına göre sinyal gerilimi verdiğinden hoparlörü tamamlayan bir unsurdur. Bir ses dalgasındaki titreşimlerin elektriksel benzeri olan sinyali üretmeye yarayan birçok fiziksel prensip vardır. Bunlar, bağlantı direncinin değişimi, piezo elektrik, elektromanyetik ve manyetostriksiyon (mıknatıslandığı zaman bir cismin boyunda meydana gelen değişiklik) prensiplerini içine alır. Bütün bu prensipler ve diğerleri yıllarca denenmiş, ancak sonunda piezo-elektrik, elektromanyetik, elektrostatik ve kapasitif prensipleri uygulamaya konmuştur.
 
 Bütün mikrofonlar ses dalgalarına tepki gösteren çeşitli şekillerde yapılmış diyafram ya da benzeri bir elemana sahiptir. Mikrofona gelen ses dalgaları diyaframa çarpar ve ses basıncındaki değişikliklere göre diyafram içe veya dışa doğru hareket ederek mekanik titreşim yapar. Bu titreşimler sonucunda mikrofonun çıkış uçlarında bir gerilim meydana gelir. Çıkış uçlarında meydana gelen gerilim, hareket eden parçanın ya hızı ya da titreşimlerinin genliği ile orantılıdır.
+
+### 🔎 Karakteristikleri
+
+Mikrofon seçiminde dikkat edilecek faktörler, mikrofonun kullanıldığı yere ve amaca göre yedi kısma ayrılır. Bu faktörler;
+
+Equivalent Noise Rating (Mikrofonun kendi dip gürültü oranı)
+
+Direction İngilizce yön demektir. Directionality mikrofonun hangi yön veya yönlerden gelen seslere duyarlı olduğunu gösterir. Buna ses alma ya da duyma şekli anlamına gelen pick-up pattern denir.
+
+Pick-up pattern in grafiğine ise polar pattern denir.
+
+Mikrofonlarda üç farklı pickup pattern bulunur
 
 **Maddenin ana başlıkları:** Tipler · Karakteristikleri · Etimoloji
 
@@ -152,4 +176,5 @@ Ultra Compact: Bu amatör makinelerin en önemli özelliği şaşırtıcı derec
 - [Lisansüstü ve Akademik Kariyer — Akıllı Görsel İşitsel Mühendislik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Akıllı Görsel İşitsel Mühendislik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Fen Bilgisi Öğretmenliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -50,6 +50,20 @@ The British Association for the Advancement of Science (BAAS) published a report
 
 The initial development of science teaching was slowed by the lack of qualified teachers. One key development was the founding of the first London School Board in 1870, which discussed the school curriculum; another was the initiation of courses to supply the country with trained science teachers. In both cases the influence of Thomas Henry Huxley.
 
+### 🔎 Historical background
+
+The first person credited with being employed as a science teacher in a British public school was William Sharp, who left the job at Rugby School in 1850 after establishing science to the curriculum. Sharp is said to have established a model for science to be taught throughout the British public school system.
+
+The British Association for the Advancement of Science (BAAS) published a report in 1867 calling for the teaching of "pure science" and training of the "scientific habit of mind." The progressive education movement supported the ideology of mental training through the sciences. BAAS emphasized separate pre-professional training in secondary science education. In this way, future BAAS members could be prepared.
+
+### 🔎 Fields of science education
+
+Science is a universal subject that spans the branch of knowledge that examines the structure and behavior of the physical and natural world through observation and experiment. Science education is most commonly broken down into the following three fields: Biology, chemistry, and physics. Additionally, there is a large body of scientific literature that advocates the inclusion of teaching the Nature of Science, which is slowly being adopted into the national curricula.
+
+Physics education is characterized by the study of science that deals with matter and energy, and their interactions.
+
+Physics First, a program endorsed by the American Association of Physics Teachers, is a curriculum in which 9th grade students take an introductory physics course.
+
 **Maddenin ana başlıkları:** Historical background · Fields of science education · Pedagogy · Research · By country
 
 **Komşu kavramlar:**
@@ -77,6 +91,20 @@ Nitekim dünyanın güneş etrafında döndüğünü açıkladığı için, engi
 İnsan gözü doğal bir mikroskoptur. Uzaktaki cisimler ufak gözükürler. Cisimler yaklaştıkça teferruatı daha iyi seçilmeye başlanır. Göz, sonsuz bir uyum özelliğine sahip olsaydı mikroskoba ihtiyaç olmazdı.
 
 Genel olarak mikroskop iki büyük kısma ayrılarak incelenir: mekanik kısım ve optik kısım.
+
+### 🔎 Stereoskopik mikroskoplar
+
+Cisimlerin üç boyutlu görüntülerini temin etmek maksadıyla stereoskopik mikroskoplar yapılmıştır. İki mikroskop optik sisteminin bir dürbün şeklinde bir sehpa üstüne montesinden ibarettir. Bu mikroskoplar biyoloji laboratuvarları için elverişlidir. Objeyi inceleyebilme ve diseksiyon yapma imkânı verebilen, iki gözle bakılarak üç boyutlu görüntü sağlanan mikroskoplardır. Bir Carl-Zeiss stereomikroskopta bulunan x6,3 büyütmeli objektif ve x10 büyütmeli oküler ile örneği 63 kez büyüterek dıştan, total olarak incelemek mümkündür.
+
+Döner bir tabla ile iki nicol prizma veya iki polarıcı çuhayla donatılmış bir optik mikroskoptur. Tablanın altına yerleştirilen polarıcı nicol, cismin üzerine polarılmış ışık gönderir; analizleyici nicol ise, objektifin biraz üzerine yerleştirilmiştir.
+
+### 🔎 İnterferens mikroskobu
+
+Faz kontras mikroskobunun iyi bir versiyonudur. Aralarında bulunan tek fark ışık demetinin kullanımdan kaynaklanır. Bir ışık demeti örnekten geçerken diğeri ise ışıktan geçemeyen ışık demetidir, değişik bölgelerin farklı yoğunlukları sayesinde kırılma indisleri ile farklılıkları ortaya koyar ve renkli bir görüntü oluşumunu sağlar. Diferansiyel İnterferens mikroskop: Hücre yüzeyinin daha iyi gösterilmesini sağlar ve benzer bir mikroskoptur.
+
+Maden parçaları ışığı geçirmediği için mikroskoba kuvvetli bir ışık kaynağı ilave edilmiştir. Kaynaktan gelen ışık incelenecek cisme çarptırılarak objektife yansıyan ışıklardan inceleme yapılır.
+
+Elektron mikroskobu genel olarak cisimden saçılan elektronların görüntülenmesi üzerine kuruludur. Maddeyle etkileşen elektronların dalgaboyu bu görüntülemenin nanometre boyutlarında yapılmasına olanak sağlar.
 
 **Maddenin ana başlıkları:** Stereoskopik mikroskoplar · İnterferens mikroskobu · Mikroskobun kullanım talimatları[5] · Mikroskobun mekanik parçaları · Mikroskop resimleri galerisi
 
@@ -124,6 +152,22 @@ Güneş Sistemi; Güneş, dört karasal iç gezegen; küçük, kaya ve metal iç
 
 Güneş'ten olan uzaklıklarına göre gezegenler sırasıyla Merkür, Venüs, Dünya, Mars, Jüpiter, Satürn, Uranüs ve Neptün'dür. Bu sekiz gezegenin altısının çevresinde doğal uydular döner. Ayrıca dış gezegenlerin her birinin toz ve diğer parçacıklardan oluşan halkaları vardır. Dünya dışındaki tüm gezegenler adlarını Yunan ve Roma mitolojisinin tanrılarından alır. Beş cüce gezegen ise Kuiper Kuşağı'nda yer alan Plüton, Haumea, Makemake, asteroit kuşağındaki en büyük cisim olan Ceres ve dağınık diskte yer alan Eris'tir. Plüton bilinen en büyük cüce gezegendir.
 
+### 🔎 Terimler
+
+Güneş etrafındaki bir yörüngede dolanan cisimler genel olarak üçe ayrılır: Gezegenler, Cüce Gezegenler ve Küçük Güneş Sistemi Cisimleri.
+
+Güneş'in etrafında dolanan, kendine küresel bir biçim verecek kadar kütlesi olan ve yörüngesinin yakın çevresini (doğal uyduları dışında) temizlemiş gök cisimlerine gezegen denir. Bilinen sekiz gezegen vardır: Merkür, Venüs, Dünya, Mars, Jüpiter, Satürn, Uranüs ve Neptün.
+
+24 Ağustos 2006'da Uluslararası Astronomi Birliği (IAU), Plüton'u gezegen tanımı dışında bırakacak biçimde "gezegen" teriminin tanımlamasını değiştirmiştir. Plüton, Eris, Ceres, Haumea ve Makemake birer "cüce gezegen" olarak yeniden tanımlandı. Cüce gezegenler, kütleçekimleri dairesel bir şekle sahip olmalarına yeten fakat yörüngeleri etrafındaki diğer cisimleri temizlemeye yetmeyen gök cisimleridir.
+
+### 🔎 Yapısı
+
+Güneş Sistemi'nin asıl bileşeni sistemin bilinen kütlesinin %99,86'sını oluşturan ve çekim kuvveti ile sistemi bir arada tutan anakolda yer alan G2V tipi bir sarı cüce olan Güneş'tir. Sistemin kalan kütlesinin %90'ından fazlasını da Güneş'in etrafında dolanan en büyük iki gök cismi olan Jüpiter ve Satürn oluşturur.
+
+Güneş etrafında dolanan büyük gök cisimlerinin çoğu Dünya'nın yörüngesinin tutulum adı verilen düzleminde bulunur. Gezegenler tutuluma çok yakın bulunurken kuyruklu yıldızlar ve Kuiper kuşağı gök cisimleri tutulum çemberi ile büyük açılar yapar.
+
+Gezegenlerin hepsi ve diğer gök cisimlerinin çoğu, Güneş'in kuzey kutbunun üzerindeki bir noktasından bakıldığında, Güneş'in çevresindeki yörüngede saat yönünün tersinde dolanmaktadırlar. Ancak Halley kuyruklu yıldızı gibi istisnalar bulunur.
+
 **Maddenin ana başlıkları:** Terimler · Yapısı · Ölçek ve mesafe · Oluşumu ve evrimi · Tablolu Güneş Sistemi özeti · Güneş · İç Güneş Sistemi · Dış Güneş Sistemi
 
 **Komşu kavramlar:**
@@ -164,4 +208,5 @@ Güneş'ten olan uzaklıklarına göre gezegenler sırasıyla Merkür, Venüs, D
 - [Lisansüstü ve Akademik Kariyer — Fen Bilgisi Öğretmenliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Fen Bilgisi Öğretmenliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

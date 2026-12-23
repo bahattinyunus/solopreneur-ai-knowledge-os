@@ -2,7 +2,7 @@
 
 # 🧩 Sivil Hava Ulaştırma İşletmeciliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -50,6 +50,22 @@ Güvenlik kontrolü: Özellikle 11 Eylül Olayları'ndan sonra daha da sıkıla�
 
 Pasaport kontrolü: Uluslararası uçuşa gidecek olan yolcuların pasaportalrının ulusal polis tarafından kontrol edildiği yerler.
 
+### 🔎 İşleyiş yöntemi
+
+Uçuşa gidecek tipik yolcu, otomobil, taksi, otobüs veya tren ile havalimanına gelir ve terminal binasına girer. Terminal binasındaki yolcu eğer bileti hazır ise kontuar denilen yerlerde biletini vererek eğer var ise bagajını teslim eder ve uçağa binmek için gerekli olan biniş kartını alır. Sonrasında uçağa binmek üzere güvenlik bölgesine gelir, burada üst aramasındna geçtikten sonra eğer yurt dışı bir uçuş yapacak ise pasaport kontrolünden geçer, yurt içi bir uçuş ise direkt olarak uçağa bineceği ve boarding kartında yazılı olan kapıya gider. Bu kapıdan eğer uçak bu kapıya bağlı bir körüğe yanaşmış ise körükten geçerek ve eğer uçak kapıya yananaşmamış ve apronda park halinde ise bir havalimanı yolcu taşıma otobüsüne binerek uçağa gider ve boarding kartında yazan numaralı koltuğa oturur.
+
+### 🔎 İçerdiği bölümler
+
+Kontuarlar: Bunlar biletli yolcuların biletlerinin ve bagajlarının alınıp uçağa binmelerinin sağlandığı bir çeşit gişedirler.
+
+Güvenlik kontrolü: Özellikle 11 Eylül Olayları'ndan sonra daha da sıkılaştırılan ve bazı havalimanlarında terminalin girişinde dahi bulunan ve yolcunun uçağa binmeden önce üstünün ve bagajının arandığı bölümdür.
+
+Pasaport kontrolü: Uluslararası uçuşa gidecek olan yolcuların pasaportalrının ulusal polis tarafından kontrol edildiği yerler.
+
+Biniş kapıları: Uçağa binmeden önce yolcunun elindeki boarding kartın kontrol edildiği ve yolcunun uçağa alındığı kapı. Buradan geçen yolcu artık ya uçağın içindedir ya da limanın apron kısmına geçmiştir.
+
+Duty free: Uluslararası uçacak olan yolcuların faydalanması için bulunan ve gümrüksüz çeşitli elektronik eşya, parfüm ve yiyecek gibi malzemelerin satıldığı alışveriş mekanıdır.
+
 **Maddenin ana başlıkları:** İşleyiş yöntemi · İçerdiği bölümler
 
 **Komşu kavramlar:**
@@ -68,6 +84,20 @@ Pasaport kontrolü: Uluslararası uçuşa gidecek olan yolcuların pasaportalrı
 Havayolu ya da hava yolu, hava taşıtlarıyla (büyük oranda uçaklarla), insan ve yük taşımacılığı yapan ticari şirket. Hızlı bir taşıma türü olan havayolu taşımacılığı diğer ulaşım metotlarına göre daha masraflıdır. Havayolu taşımacılığının önemli bir kısmı ekspres ve kurye kargo taşımacılığıdır.
 
 Havayolu ulaşımı, I. Dünya Savaşı'ndan sonra hızla gelişti. İlk seferler 1919'da Fransa'da başladı. Atlantik seferleri 1930'da başladı. Havayolu ulaşımı uçak, yakıt, havaalanı, yol, vs. unsurlarını kapsar. Havaalanları büyük, küçük, hafif, basit uçakları kabul etmelerine göre sınıflandırılırlar.
+
+Hav yolu sektöründe başlıca dört farklı iş modeli bulunmaktadır:
+
+Hibrit (Network ve Düşük Maliyetli İş Modelinin Karışımı)
+
+Bununla birlikte, önümüzdeki yıllarda bu iş modellerinin farklılaşacağı ve charter tipi iş modelinin tamamen ortadan kalkarken, ultra düşükten, premium hizmete kadar beş farklı iş modelinin sektöre hâkim olacağı belirtilmektedir.
+
+Günümüzde, network taşıyıcılara örnek olarak Türk Hava Yolları, düşük maliyetli taşıyıcılara örnek olarak ise Ryanair gösterilebilir. Amerika Birleşik Devletleri'de jetBlue ve Avrupa'da airberlin ise, hibrit iş modelini takip eden havayolu şirketlerindendir.
+
+### 🔎 Tarihçe
+
+Havayolu ulaşımı, I. Dünya Savaşı'ndan sonra hızla gelişti. İlk seferler 1919'da Fransa'da başladı. Atlantik seferleri 1930'da başladı. Havayolu ulaşımı uçak, yakıt, havaalanı, yol, vs. unsurlarını kapsar. Havaalanları büyük, küçük, hafif, basit uçakları kabul etmelerine göre sınıflandırılırlar.
+
+### 🔎 İş Modelleri
 
 Hav yolu sektöründe başlıca dört farklı iş modeli bulunmaktadır:
 
@@ -99,6 +129,18 @@ Pistler ikişer haneli iki rakam grubu ile tanımlanırlar. İki rakam grubu ara
 
 Başta rüzgâr istikameti olmak üzere çeşitli etkenlere bakılarak pistin iniş ve kalkış istikametleri belirlenir. Her meydanda en az bir adet rüzgâr tulumu olmak zorundadır.
 
+### 🔎 Eğim
+
+Pist başı ile pist sonu arasındaki yükseklik farkına bağlı olarak pistler belirli bir istikamette eğimli olabilir. Kalkış yönündeki (yokuş yukarı) bir eğim uçağın kalkıştaki koşu mesafesini (ground run) azaltır. Yokuş aşağı bir eğim ise iniş mesafesini uzatır. Yokuş yukarı eğimin inişteki ve yokuş aşağı eğimin kalkıştaki faydası ise genellikle oldukça küçüktür ve uçucular tarafından bir faktörden ziyade sadece "bonus" olarak görülmelidir.
+
+Yüksek eğim nedeniyle -rüzgâra bakılmaksızın- sürekli olarak aynı yönde kalkış veya iniş yapılan pistler mevcuttur. Bazı pistlerde içbükey veya dışbükey şekilde bombeli kısımlar olabilir. AIP AD ve benzeri havacılık yayınlarındaki pist verilerini inceleyip gerekli tedbirleri almak uçucuların sorumluluğudur.
+
+### 🔎 Tanımlar
+
+Eşik (threshold), pistin kullanılabilir kısmının başında, piyana tuşları şeklindeki beyaz işaretler ile belirtilen bölge.
+
+RVR (runway visual range), pist orta hattındaki bir uçağın pilotunun pist yüzey işaretlerini ve ışıklarını görebildiği maksimum mesafe.
+
 **Maddenin ana başlıkları:** Eğim · Tanımlar · Beyan edilen mesafeler · İşaretler
 
 **Komşu kavramlar:**
@@ -126,6 +168,18 @@ Many airlines subcontract ground handling to an airport or a handling agent, or 
 Small airlines sometimes subcontract maintenance to a larger carrier, as it may be a better alternative to setting up an independent maintenance base. Some airlines may enter into a Maintenance and Ground Support Agreement (MAGSA) with each other, which is used by airlines to assess costs for maintenance and support to aircraft.
 
 Most ground services are not directly related to the actual flying of the aircraft, and instead involve other service tasks. Cabin services ensure passenger comfort and safety. They include such tasks as cleaning the passenger cabin and replenishment of on-board consumables or washable items such as soap, pillows, tissues, blankets, and magazines. Security checks are also made to make sure no threats have been left on the aircraft.
+
+### 🔎 Non-powered equipment
+
+Dollies are used for the transportation of loose baggages, oversized bags, mail bags, loose cargo carton boxes, etc. between the aircraft and the terminal or sorting facility. Dollies for loose baggage are fitted with a brake system which blocks the wheels from moving when the connecting rod is not attached to a tug. Most dollies for loose baggage are completely enclosed except for the sides which use plastic curtains to protect items from weather. In the US, these dollies are called Baggage Cart, but in Europe Baggage Cart means passenger baggage trolleys.
+
+Chocks are used to prevent an aircraft from moving while parked at the gate or in a hangar. Chocks are placed in the front ('fore') and back ('aft') of the wheels of landing gear. They are made out of hard wood or hard rubber.
+
+### 🔎 Powered equipment
+
+Aircraft refuelers can be either a self-contained fuel truck, or a hydrant truck/cart (this variant sometimes called servicer). Fuel trucks are self-contained, typically containing up to 57,000 litres (15,000 US gal; 13,000 imp gal) of fuel and have their own pumps, filters, hoses, and other equipment. A hydrant cart or truck hooks into a central pipeline network and provides fuel to the aircraft. There is a significant advantage with hydrant systems when compared to fuel trucks, as fuel trucks must be periodically replenished.
+
+The tugs and tractors at an airport have several purposes and represent the essential part of ground support services. They are used to move all equipment that can not move itself. This includes bag carts, mobile air conditioning units, air starters, and lavatory carts.
 
 **Maddenin ana başlıkları:** Non-powered equipment · Powered equipment
 
@@ -166,4 +220,5 @@ Most ground services are not directly related to the actual flying of the aircra
 - [Lisansüstü ve Akademik Kariyer — Sivil Hava Ulaştırma İşletmeciliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Sivil Hava Ulaştırma İşletmeciliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

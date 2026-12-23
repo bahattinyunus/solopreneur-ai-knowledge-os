@@ -2,7 +2,7 @@
 
 # 🧩 Kuantum İletişim ve Kriptografi — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -36,6 +36,18 @@ flowchart LR
 
 Kuantum kriptografi, kriptografik görevleri gerçekleştirmek için kuantum mekaniği özelliklerinden yararlanma bilimidir. Kuantum kriptografinin en iyi bilinen örneği anahtar değişimi sorununa bilgi teorik açıdan güvenli olan bir çözüm sunan "kuantum anahtar dağıtımı"dır. Kuantum kriptografinin avantajı, yalnızca klasik (yani kuantum olmayan) iletişim kullanılarak imkansız olduğu kanıtlanan veya varsayılan çeşitli kriptografik görevlerin tamamlanmasına izin vermesidir. Örneğin, bir kuantum durumu içinde kodlanmış kopyalanması imkansız veridir. Eğer biri kodlanmış veriyi okumaya çalışırsa, kuantum durumu dalga fonksiyonu çökmesi nedeniyle değişecektir (klonlama yok teoremi). Bu, kuantum anahtar dağıtımında (QKD) gizli dinlemeyi tespit etmek için kullanılabilir.
 
+### 🔎 Giriş
+
+Bundan 2000 yıl önce Sezar'ın mesaj şifreleme için kullandığı 3 harf kaydırmalı kripto tekniği kullanılan ilk şifreleme tekniği olmasa da günümüzde kullanılan şifreleme tekniklerine benzerliğiyle bir ilk sayılabilir. Her dönemde farklı şifreleme teknikleri kullanılsa da kriptografi alanındaki asıl gelişmeler süper bilgisayarların icat edildiği son dönemlere dayanmaktadır. Ama halen uygulanabilirliği kolay fakat çözülmesi imkânsız olan bir şifreleme tekniği geliştirilememiştir. 3DES, AES, RSA gibi popüler algoritmaların çözülmesi her ne kadar evrenin yaşı kadar yıl gerektiriyorsa da matematiksel olarak çözülebilir durumdadır. Kuantum kriptografisi şifrelemede kullanılan anahtar değişim protokolü ile ön plandadır.
+
+Kuantum kriptografi %100 güvenliği şimdilik sağlamaktadır. Yani alıcı ve verici arasındaki anahtar değişim kuralını güvenli hale getirir.
+
+### 🔎 Kuantum mekaniği
+
+Kuantum mekaniği, teorik fiziğin temel dallarından olup, atom ve atom altı seviyelerde klasik mekanik ve klasik elektromanyetizmanın yerini almıştır. Genel görelik kuramı ile birlikte modern fiziğin yapı taşlarındandır. Quantum (Latince: "ne kadar") terimi, teorinin belirli fiziksel nicelikler için kullandığı kesikli birimlere gönderme yapar. Kuantum mekaniğinin temelleri 20. yüzyılın ilk yarısında Max Planck, Albert Einstein, Niels Bohr, Werner Heisenberg, Erwin Schrödinger, Max Born, John von Neumann, Paul Dirac, Wolfgang Pauli gibi bilim insanlarınca atılmıştır. Bugün de halen teorinin bazı temel yönleri üzerinde çalışılmaktadır.
+
+Belki de beklentilerimizin körüklediği sabırsızlık nedeniyle ağır gibi görünen ilerleme, çok farklı iki dünyanın araçlarını birleştirmek gibi güç bir işi başarmak zorunda.
+
 **Maddenin ana başlıkları:** Giriş · Kuantum mekaniği · Kuantum bilgisayarlar · Foton telepatisi · Kuantum kriptografi · BB84 protokolü · Günümüzde kuantum şifreleme uygulamaları · Sonuç
 
 **Komşu kavramlar:**
@@ -57,6 +69,16 @@ Kuantum kriptografi, kriptografik görevleri gerçekleştirmek için kuantum mek
 Quantum key distribution (QKD) is a secure communication method that implements a cryptographic protocol based on the laws of quantum mechanics, specifically quantum entanglement, the measurement-disturbance principle, and the no-cloning theorem. The goal of QKD is to enable two parties to produce a shared random secret key known only to them, which then can be used to encrypt and decrypt messages. This means, when QKD is correctly implemented, one would need to violate fundamental physical principles to break a quantum protocol. The QKD process should not be confused with quantum cryptography in general.
 
 An important and unique property of QKD is the ability of the two communicating users to detect the presence of any third party trying to gain knowledge of the key. This results from a fundamental aspect of quantum mechanics: the process of measuring a quantum system in general disturbs the system. This means, a third party attempting to eavesdrop on the key must in some way measure it, thus introducing detectable anomalies, thereby revealing the presence of the eavesdropper. This unique property ensures that the distributed keys remain secure, as any attempt at interception will be immediately apparent and will invalidate the exchanged key. By using quantum superpositions or quantum entanglement and transmitting information in quantum states, a communication system can be implemented that detects eavesdropping. If the level of eavesdropping is below a certain threshold, a key can be produced that is guaranteed to be secure (i.e., the eavesdropper has no information about it). Otherwise no secure key is possible, and communication is aborted.
+
+### 🔎 Quantum key exchange
+
+Quantum communication involves encoding information in quantum states, or qubits, as opposed to classical communication's use of bits. Usually, photons are used for these quantum states. Quantum key distribution exploits certain properties of these quantum states to ensure its security. There are several different approaches to quantum key distribution, but they can be divided into two main categories depending on which property they exploit.
+
+A prepare-and-measure protocol is a fundamental technique used to establish a secure cryptographic key between two parties, commonly referred to as Alice and Bob. The parties exploit two communication channels: an insecure quantum channel and an authenticated classical channel. The quantum channel transmits signal states, which an eavesdropper usually has complete control over.
+
+### 🔎 Information reconciliation and privacy amplification
+
+The quantum key distribution protocols described above provide Alice and Bob with nearly identical shared keys, and also with an estimate of the discrepancy between the keys. These differences can be caused by eavesdropping, but also by imperfections in the transmission line and detectors. As it is impossible to distinguish between these two types of errors, guaranteed security requires the assumption that all errors are due to eavesdropping. Provided the error rate between the keys is lower than a certain threshold (27.6% as of 2002), two steps can be performed to first remove the erroneous bits and then reduce Eve's knowledge of the key to an arbitrary small value. These two steps are known as information reconciliation and privacy amplification respectively, and were first described in 1988.
 
 **Maddenin ana başlıkları:** Quantum key exchange · Information reconciliation and privacy amplification · Implementations · Attacks and security proofs · Quantum hacking · Counterfactual quantum key distribution · History · Challenges
 
@@ -81,6 +103,16 @@ Kuantum dolanıklığı, bir parçacık grubu oluşturulduğunda, etkileşime gi
 Dolanık parçacıklar üzerinde gerçekleştirilen konum, momentum, spin ve polarizasyon gibi fiziksel özelliklerin ölçümlerinin bazı durumlarda mükemmel bir şekilde korelasyonlu olduğu bulunabilir. Örneğin, bir çift dolaşık parçacık, toplam dönüşlerinin sıfır olduğu bilinecek şekilde üretilirse ve bir parçacığın birinci eksende saat yönünde dönüşe sahip olduğu bulunursa, o zaman diğer parçacığın aynı eksende ölçülen dönüşünün, saat yönünün tersine olduğu bulunur. Ancak, bu davranış görünüşte paradoksal etkilere yol açar: Bir parçacığın özelliklerinin herhangi bir ölçümü, o parçacığın belirgin ve geri döndürülemez bir dalga işlevinin çöküşü ile sonuçlanır ve orijinal kuantum durumunu değiştirir. Dolanık parçacıklar söz konusu olduğunda, bu tür ölçümler dolanık sistemi bir bütün olarak etkiler.
 
 Bu tür fenomenler, Albert Einstein, Boris Podolsky ve Nathan Rosen tarafından yazılan 1935 tarihli bir makalenin ve kısa bir süre sonra Erwin Schrödinger tarafından yazılan ve EPR paradoksu olarak bilinen şeyi açıklayan birkaç makalenin konusuydu.
+
+### 🔎 Geçmiş
+
+1935'te Albert Einstein, Boris Podolsky ve Nathan Rosen, kuantum mekaniğinin belirli bir şekilde birlikte hazırlanmış nesne çiftleri için yaptığı mantık dışı tahminler üzerine bir makale yayınladılar. Bu çalışmada, üçü, "fiziksel gerçekliğin dalga fonksiyonları tarafından verilen kuantum-mekaniksel açıklamasının tam olmadığını" göstermeye çalışan bir düşünce deneyi olan Einstein-Podolsky-Rosen paradoksunu (EPR paradoksu) formüle etti. Bununla birlikte, üç bilim adamı dolanıklık kelimesini icat etmediler ve dikkate aldıkları Kuantum durumunun özel özelliklerini genelleştirmediler. EPR makalesinin ardından Erwin Schrödinger, Einstein'a Almanca bir mektup yazdı ve burada Verschränkung kelimesini (kendisi tarafından dolanıklık olarak tercüme edildi) "EPR deneyinde olduğu gibi etkileşime giren ve sonra ayrılan iki parçacık arasındaki korelasyonları tanımlamak için" kullandı.
+
+### 🔎 Konsept
+
+Dolanık bir sistem, kuantum durumu, yerel bileşenlerinin durumlarının bir ürünü olarak çarpanlarına ayrılamayan bir sistem olarak tanımlanır; yani ayrı ayrı parçacıklar değil, ayrılmaz bir bütündürler. Dolanıklıkta, bir bileşen diğer(ler)i dikkate alınmadan tam olarak tanımlanamaz. Bileşik bir sistemin durumu her zaman yerel bileşenlerin durumlarının çarpımlarının toplamı veya süperpozisyonu olarak ifade edilebilir; bu toplam tek bir çarpım terimi olarak yazılamıyorsa dolanıktır.
+
+Kuantum sistemleri, çeşitli etkileşim türleri yoluyla dolanık hale gelebilir. Dolanıklığın deneysel amaçlarla elde edilebileceği bazı yollar için, aşağıdaki yöntemler bölümüne bakın. Dolanıklık, dolanık parçacıklar çevre ile etkileşim yoluyla kuantum dekoherans olduğunda bozulur; örneğin, bir ölçüm yapıldığında.
 
 **Maddenin ana başlıkları:** Geçmiş · Konsept · Yerel olmama ve dolanıklık · Kuantum mekanik çerçeve · Kuantum alan teorisi · Uygulamalar · Moleküler Kuantum Dolanıklığı · Doğal olarak dolanık sistemler
 
@@ -119,4 +151,5 @@ Bu tür fenomenler, Albert Einstein, Boris Podolsky ve Nathan Rosen tarafından 
 - [Lisansüstü ve Akademik Kariyer — Kuantum İletişim ve Kriptografi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Kuantum İletişim ve Kriptografi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

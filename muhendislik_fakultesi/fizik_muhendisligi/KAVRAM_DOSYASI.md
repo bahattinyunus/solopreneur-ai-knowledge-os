@@ -2,7 +2,7 @@
 
 # 🧩 Fizik Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -50,6 +50,16 @@ Enerji-enerji etkileşimi (Işık-ışık): Örnekleri girişim ölçer (interfe
 
 Fizik mühendisliği her şeye bu sistematik mekanizma ile bakar. Malzemenin nükleeraltı dünyasına kadar detaylı bilgisini ve enerjinin kuantum mertebesinde detaylı bilgisini fizikten aldıktan sonra bunlar üzerindeki kontrolünü kurabilir duruma gelir ve mühendisliğe uygulamak üzere makinelerini yapar. Fizik mühendisliği için enerji ile karşı karşıya bırakılacak olan malzemenin ne olduğunun çok fazla anlamı yoktur, malzeme canlı sistemlere (et, kemik gibi) ait olabileceği gibi demir ya da PVC de olabilirdir. Çünkü yukarıda vurgulanan sistematik mekanizma içinde malzemenin bu türlü farklılıkları parametre olamamaktadır.
 
+### 🔎 Eğitim
+
+Türkiye'de sadece beş üniversitede Fizik Mühendisliği eğitimi verilmektedir. İlki, Ankara Üniversitesi Fen Fakültesi altında 1954 yılında kurulmuştur (2001 yılı Nisan ayında Mühendislik Fakültesi kurulmasıyla çalışmaları burada devam etmektedir). Ayrıca, Hacettepe Üniversitesi, İstanbul Teknik Üniversitesi, İstanbul Medeniyet Üniversitesi, Gaziantep Üniversitesi ve Gümüşhane Üniversitesi'nde de Fizik mühendisliği bölümleri yer almaktadır. Gaziantep programının eğitim öğretim dili İngilizcedir. Gümüşhane Üniversitesi senatosunun aldığı karar ile birlikte Mühendislik Fakültesi bünyesindeki Fizik Mühendisliği bölümü 2012-2013 eğitim öğretim yılından itibaren Fizik Mühendisliği lisans programı olarak öğrenci alacaktır.
+
+### 🔎 Anabilim dalları
+
+İlgi alanlarının genel olarak ne oldukları ve ne olmadıkları konusunda sınırlayıcı-tarif edici tarafları anabilim dallarıdır. Tüm dünyada fizik mühendisliği için konvansiyonel olarak kabul edilmiş anabilim dalları ise şöyledir;
+
+Bilim ile mühendislik arasındaki köprü görevini üstlenmiş olmasının getirdiği diğer çoğu disipline makine, cihaz, sistem ve bilgi verme durumu, fizik mühendisliğinin bir disiplinler arası alan olduğu yanlış algılanmasını getirebilmektedir. Örneğin bir taraftan kimyaya spektroskopi verirken diğer taraftan da tıp dünyasına görüntüleme sistemleri vermektedir. Buradan hareketle bu her iki alan insanları, fizik mühendisliğinde hem elektronik hem kimya hem de canlı sistemlere ait eğitimlerin dış disiplinlerden alınarak verildiğini düşünebilmektedir.
+
 **Maddenin ana başlıkları:** Eğitim · Anabilim dalları · Çalışma alanları
 
 **Komşu kavramlar:**
@@ -73,6 +83,14 @@ Lazer (İngilizce: Laser) ışığın uyarılmış radyasyon ile yükseltilmesin
 Lazerler, fotonları uyumlu bir hüzme şeklinde oluşturur. Lazeri diğer ışık kaynaklarından ayıran ana özellik lazer ışınının "uyumlu" (coherent) olmasıdır: bu ışık hüzmesinin çok ufak bir bölgeye odaklanabilmesini ve tek renk ışık üretilebilmesini sağlar. Lazerler aynı zamanda femtosaniye darbeler ("ultra kısa darbe") üretebilmektedir.
 
 Lazerin ana çalışma prensibini oluşturan uyarılmış ışıma konsepti ilk olarak 1917 yılında Albert Einstein tarafından öne sürülmüştür. 1960 yılında Theodore Maiman yakut kristalinden lazer ışımasını elde etmiş ve lazerinin varlığını kanıtlamıştır. Günümüzde lazer ışını endüstriyel süreçlerde, mühendislik alanında, tıpta, bilimsel araştırmalarda, meteorolojide, fiber optik iletişim, holografide ve savunma donanımlarında kullanılmaktadır.
+
+### 🔎 Terminoloji
+
+Lazer kelimesi "ışığın uyarılmış ışıma ile yükseltilmesi" tamlamasının İngilizce bir akronimi olarak ortaya çıkmıştır. Bu kullanımdaki ışık kelimesi sadece görünür ışığı ima etmez; elektromanyetik spektrumun farklı bölgelerine tekabül eden frekanslar için lazerler üretilebilir. Bunlara kızılötesi lazerler, morötesi lazerleri, X ışını lazerleri ve varsayımsal gama ışını lazerleri örnek gösterilebilir. Lazerin mikrodalga ve radyo frekansı tayfında çalışan versiyonları daha önce üretildiğinden bu aygıtlar mikrodalga veya radyo lazerlerinden ziyade maser olarak bilinmektedir. Eski teknik literatürde lazerler "optik mazerler" olarak biliniyordu; bu terim günümüzde kullanılmamaktadır. Lazer teriminin kendisi fizikçi Gordon Gould tarafından bulunmuştur.
+
+### 🔎 Çalışma prensibi
+
+Lazerin temeli atom veya molekül enerji düzeyleri arasındaki elektron geçişleri ile oluşan ışık fotonlarına dayanır; bu temelde bir kuantum teorisidir. Bir atomun iki enerji düzeyi E2 ve E3 olsun ve E3>E2 farzedelim. Minimum enerji ilkesine göre atom veya moleküller düşük enerji seviyesinde olmak istediklerinden E3 seviyesindeki elektron kendiliğinden E2 seviyesine inecektir. Ama bu sırada enerjisi E3−E2=hν olan bir foton salar. Burada ν fotonun frekansıdır. Eğer elektron bu salınımı kendiliğinden yaparsa salınan fotonun yönü tamamen rastgeledir; bu fotonun yayılımına "kendiliğinden ışıma" (spontaneous emission) adı verilir. Ancak eğer E3 düzeyindeki elektron E3−E2 enerjisindeki başka bir fotonla etkileşerek E2 düzeyine inerse bu şekilde salınan fotonun yönü ve fazı geçişe etki eden fotonla aynı olacaktır.
 
 **Maddenin ana başlıkları:** Terminoloji · Çalışma prensibi · Tarihi · Lazer ışınının yönü · Kullanım alanları · Lazer türleri
 
@@ -98,6 +116,14 @@ Parçacık hızlandırıcı, yüklü parçacıkları yüksek hızlara çıkarmak
 
 İlk işlevsel doğrusal parçacık hızlandırıcı, betatron ve siklotronu ortaya atıp geliştiren Rolf Wideroe, Gustav Ising, Leo Szilard, Donald Kerst ve Ernest Lawrence bu alanın öncüleri kabul edilirler.
 
+### 🔎 Kullanım alanları
+
+Yüksek enerjili parçacık demetleri hem fen bilimlerindeki temel ve uygulamalı araştırmalarda, hem de temel araştırmayla ilgisi olmayan birçok teknik ve sinâî alanda yarar sağlamaktadır. Dünya çapında yaklaşık 26.000 hızlandırıcının var olduğu tahmin edilmekte olup bunların %44'ü radyoterapi, %41'i iyon yerleştirme, %9'u sinâî işlem ve araştırmalarda ve %4'ü biyomedikal ve diğer düşük enerji kullanımı gerektiren araştırmalarda kullanılırken yalnızca yaklaşık %1'lik bir kısmı 1 milyar elektronvoltun (GeV) üzerindeki araştırma makinelerini oluşturuyor. Yukarıdaki sütun grafiği, uygulamalarına göre endüstriyel hızlandırıcıların sayısının azalışını gösteriyor.
+
+### 🔎 Elektrostatik Parçacık Hızlandırıcıları
+
+Tarihsel olarak, ilk hızlandırıcılar yüklü parçacıkları hızlandırmak için tek statik yüksek voltajın basit teknolojisini kullandılar. Diğer tüm çeşitleri sayıca geride bırakan elektrostatik hızlandırıcılar bugün hala son derece popüler iken, 30 MV'lik pratik voltaj limitinden dolayı düşük enerji çalışmaları için daha uygunlar(hızlandırıcı yüksek voltaja müsaade eden sülfür, hekzafluorür gibi yüksek yalıtkan güce sahip bir gaza konur). Parçacıkların yükü terminalin içindeyken saklanabilirse, aynı yüksek voltaj tandem hızlandırıcıda 2 kez kullanılabilir, bu atom çekirdeklerinin; ilk olarak fazladan elektron eklenmesi veya eksi yüklü anyonik kimyasal bir bileşiğin şekillendirilmesi ve daha sonra ışığın terminali yürüten yüksek voltaj içindeki elektronları soymak için ince bir folyoya koyulup artı yükle yüklenmesi ile mümkündür.
+
 **Maddenin ana başlıkları:** Kullanım alanları · Elektrostatik Parçacık Hızlandırıcıları · Salınımlı Alan Parçacık Hızlandırıcıları · Doğrusal Parçacık Hızlandırıcılar
 
 **Komşu kavramlar:**
@@ -121,6 +147,28 @@ Süperiletkenlik, süperiletken adı verilen maddelerin karakteristik bir kritik
 Sıcaklığı düşürülen metal bir iletken sıcaklık düşüşüyle orantılı olarak elektriksel direncini kaybetmeye başlar. Bakır ve gümüş gibi sıradan iletkenlerde bu özellik saf olmama ve başka bozukluklar sebebiyle sınırlıdır, mutlak sıfıra yakınken bile bir miktar direnç gösterirler. Süperiletkenlerde ise, maddenin sıcaklığı kritik sıcaklığının altına indiğinde direnci sıfır olur. Süperiletken telden yapılmış bir halkadan geçen elektrik akımı, güç kaynağına ihtiyaç duymadan sürekli akıma devam edebilir.
 
 1986'da bazı cuprate (anyon bakır kompleksleri taşıyan bileşikler) ve perovskite (kalsiyum titanyum oksit bileşiğiyle aynı kristal yapıya sahip herhangi bir bileşik) seramiklerinin 90 Kelvin'den (-183 oC) yukarıda bir kritik sıcaklığa sahip olduğu keşfedildi. Teorik olarak, bilinen süperiletkenler (BCS teorisiyle bulunabilen süperiletkenler) için bu kadar yüksek bir değişim ısısı imkânsız olduğu için bunlara yüksek ısı süperiletkenleri denildi.
+
+### 🔎 Sınıflandırma
+
+Süperiletkenliğin sınıflandırılmasında kullanılan en yaygın kriterler:
+
+Bir süperiletken 1. Tip, yani bir adet kritik alana sahip olabilir; ya da 2. Tip, yani iki adet kritik alana sahip olabilir.
+
+BCS teorisiyle açıklanabiliyorsa bilinen bir süperiletken, açıklanamıyorsa bilinmeyen (alışık olunmayan) bir süperiletkendir.
+
+Eğer bir süperiletken kritik sıcaklığına erişmek için sıvı azotla soğutulabiliyorsa yüksek ısılı, daha etkili soğutma yöntemlerine ihtiyaç duyuyorsa düşük ısılı bir süperiletkendir.
+
+Süperiletken maddelerin arasında kimyasal elementler (ör: cıva veya kurşun), alaşımlar, seramikler (ör: magnezyum diborit), demir bazlı süperiletkenler ve organik süperiletkenler vardır.
+
+### 🔎 Süperiletkenlerin Genel Özellikleri
+
+Isı kapasitesi, kritik sıcaklık, kritik alan ve süperiletkenliğin yok edildiği kritik akım yoğunluğu gibi özellikler sayesinde çoğu süperiletkenin fiziksel özellikleri farklılık gösterir.
+
+Ancak yine de hepsinde ortak olarak bulunan bazı özellikler mevcuttur. Örneğin manyetik alanın bulunmadığı veya kritik bir noktayı aşmadığı hafif elektrik akımlarda hepsi sıfır direnç gösterir. Bu “evrensel” özelliklerin bulunması süperiletkenliğin termodinamik bir evre olduğunu ve mikroskobik detaylardan bağımsız olan belirleyici özelliklerinin bulunduğunu gösterir.
+
+Bir maddenin direnci R = V/I kuralıyla bulunur. Eğer voltaj sıfırsa, direnç de sıfırdır.
+
+Süperiletkenler de uygulanan bir voltaj olmadan elektrik akımı barındırabilir, bu özellik süperiletken elektromıktanıslar ile sağlanır.
 
 **Maddenin ana başlıkları:** Sınıflandırma · Süperiletkenlerin Genel Özellikleri · Süperiletkenliğin Tarihi · Yüksek Isılı Süperiletkenler · Kullanım Alanları · Süperiletkenlikte Nobel Ödülleri · Daha fazla bilgi · Cooper çifti
 
@@ -162,4 +210,5 @@ Sıcaklığı düşürülen metal bir iletken sıcaklık düşüşüyle orantıl
 - [Lisansüstü ve Akademik Kariyer — Fizik Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Fizik Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

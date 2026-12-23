@@ -2,7 +2,7 @@
 
 # 🧩 Karbon Nötr Bilimi ve Teknolojisi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -62,6 +62,24 @@ Karbon döngüsü; karbonun biyosfer, pedosfer, jeosfer, hidrosfer ve atmosfer a
 
 Karada genellikle kömür, petrol ve kireçtaşının yapısındadır.
 
+### 🔎 Ana bölümler
+
+Küresel karbon döngüsü artık genellikle değişim yolları ile birbirine bağlanan aşağıdaki büyük karbon rezervuarlarına bölünmüştür:
+
+Çözünmüş inorganik karbon ve canlı ve cansız deniz biyotası da dâhil olmak üzere okyanus
+
+Fosil yakıtlar, tatlı su sistemleri ve cansız organik maddeler dâhil olmak üzere çökeltiler.
+
+Dünyanın içi (manto ve kabuk). Bu karbon depoları jeolojik süreçler aracılığıyla diğer bölümlerle etkileşime girer.
+
+Rezervuarlar arasındaki karbon değişimleri çeşitli kimyasal, fiziksel, jeolojik ve biyolojik süreçlerin bir sonucu olarak ortaya çıkar. Okyanus, Dünya yüzeyinin yakınındaki en büyük aktif karbon havuzunu içerir. Atmosfer, okyanus, karasal ekosistemler ve çökeltiler arasındaki doğal karbon akışları oldukça dengelidir, böylece karbon seviyeleri insan etkisi olmadan kabaca sabit kalır.
+
+### 🔎 Derin karbon döngüsü
+
+Derin karbon döngüsü, hava küre (atmosfer), karasal biyosfer, okyanus ve jeosfer boyunca karbon hareketi kadar iyi anlaşılmasa da, yine de çok önemli bir süreçtir. Derin karbon döngüsü, Dünya'nın yüzeyindeki ve atmosferindeki karbonun hareketine yakından bağlıdır. Süreç olmasaydı, atmosferde karbon kalır ve uzun süre aşırı yüksek seviyelerde birikirdi. Bu nedenle, karbonun Dünya'ya dönmesine izin vererek, derin karbon döngüsü yaşamın var olması için gereken karasal koşulların korunmasında kritik bir rol oynar.
+
+Ayrıca, süreç aynı zamanda gezegenden taşıdığı büyük miktardaki karbon nedeniyle de önemlidir. Aslında, bazaltik magmanın bileşimini incelemek ve volkanlardan karbondioksit akışını ölçmek, mantodaki karbon miktarının aslında Dünya yüzeyinde bin faktörden daha fazla olduğunu ortaya koyuyor.
+
 **Maddenin ana başlıkları:** Ana bölümler · Derin karbon döngüsü · Karbon döngüsü genel anlatımı
 
 **Komşu kavramlar:**
@@ -88,6 +106,26 @@ Yenilenebilir teknolojilere yapılan dünya çapındaki yatırımlar 2015 yılı
 
 Dünyadaki en az 30 ülke halihazırda enerji arzlarının yüzde 20'sinden fazlasını sağlayan yenilenebilir enerjiye sahiptir.
 
+### 🔎 Çeşitleri
+
+Güneş enerjisi, ışıyan ışık ve güneşten gelen ısı, güneş enerjisiyle ısıtma, fotovoltaik, konsantre güneş enerjisi (CSP), yoğunlaştırıcı fotovoltaikler (CPV), güneş mimarisi ve yapay fotosentez gibi sürekli gelişen bir dizi teknoloji kullanılarak üretilir. Düzlemsel güneş kollektörleri, fotovoltaik (PV), konsantre güneş enerjisi (CSP), güneş mimarisi, yapay fotosentez teknolojilerinde yararlanılmaktadır.
+
+2015 yılı sonu itibarıyla, dünyada üretilen elektriğin % 1.2'si PV paneller ile üretilmiştir; yenilenebilir enerjideki payı % 5'tir.
+
+2019'un sonunda küresel kurulu güneş enerjisi kapasitesi 586 GW idi.
+
+### 🔎 % 100 yenilenebilir enerji
+
+Elektrik ve ulaşım için hatta tek başına birincil enerji kaynağı olarak % 100 yenilenilir enerjiyi kullanmaktaki teşvik küresel ısınma, diğer ekolojik ve ekonomik kaygılar tarafından motive edilmektedir.
+
+Portekiz, 7-11 Mayıs 2016 tarihleri arasında sadece güneş, rüzgâr ve hidroelektrik santrallerinde üretilen enerjiyi kullanarak 4 gün boyunca sıfır emisyon üretti.
+
+Danimarka, 2015'te alışılmışın dışında yüksek rüzgârlı bir günde kendi elektrik ihtiyacının % 140 fazlasını üretti ve Almanya, İsveç ve Norveç'e ciddi miktarda ihraç etti.
+
+Kaynaklar kömür, petrol ve doğal gaz gibi fosil yakıtlara bağımlılığın azaltılmasında en önemli rolü oynamaktadır.
+
+Enerji dönüşümü ile 42 milyon kişi istihdam edilebilir.
+
 **Maddenin ana başlıkları:** Çeşitleri · % 100 yenilenebilir enerji · Yenilenebilir Enerji Projeleri
 
 **Komşu kavramlar:**
@@ -113,6 +151,12 @@ Dünya, üzerine düşen güneş ışınlarından çok, dünyadan yansıyan gün
 Günümüzdeki tehlike, karbondioksit ve diğer sera gazlarının miktarındaki artışın bu doğal sera etkisini şiddetlendirmesinde yatmaktadır. Binlerce yıldır dünyamızdaki karbon kaynakları kararlı kalırken, şimdi modern insanoğlu aktiviteleri, fosil yakıtların kullanımı, ormanların yok oluşu, aşırı tarım yapılması, atmosfere büyük miktarlarda karbondioksit ve diğer sera gazlarının salınmasına sebep olmaktadır.
 
 Küresel ısınma, sera etkisiyle atmosferin periyodik olarak sıcaklığının artarak ısınması olup, doğal bir süreçtir. İnsanların aktiviteleri sonucunda atmosfere, özellikle gazların girdileri arttığından etki giderek fazlalaşmaktadır. 16.02.2001 tarihinde Cenevre'de açıklanan BM Çevre Raporu'na göre 21. Yüzyılda, ortalama hava sıcaklığının 1.4 °C ile 5.3 °C arasında artacağı, buzulların erimesiyle denizlerin 8–88 cm kadar yükseleceği, uzun vadede dünyanın fiziksel yapısında geri dönüşümü olmayan değişiklikler ortaya çıkacağı düşünülmektedir.
+
+### 🔎 Dünya üzerindeki sera etkisi
+
+Dünya, üzerine düşen güneş ışınlarından çok, dünyadan yansıyan güneş ışınlarıyla ısınır. Bu yansıyan ışınlar başta karbondioksit, metan ve su buharı gibi atmosferde bulunan gazlar tarafından tutulur, böylece dünya ısınır. Işınların bu gazlar tarafından tutulmasına sera etkisi denir. Atmosferde bu gazların miktarının artması Yerküre'de ısınmayı büyük oranda artırır.
+
+Günümüzdeki tehlike, karbondioksit ve diğer sera gazlarının miktarındaki artışın bu doğal sera etkisini şiddetlendirmesinde yatmaktadır. Binlerce yıldır dünyamızdaki karbon kaynakları kararlı kalırken, şimdi modern insanoğlu aktiviteleri, fosil yakıtların kullanımı, ormanların yok oluşu, aşırı tarım yapılması, atmosfere büyük miktarlarda karbondioksit ve diğer sera gazlarının salınmasına sebep olmaktadır.
 
 **Maddenin ana başlıkları:** Dünya üzerindeki sera etkisi
 
@@ -144,4 +188,5 @@ Küresel ısınma, sera etkisiyle atmosferin periyodik olarak sıcaklığının 
 - [Lisansüstü ve Akademik Kariyer — Karbon Nötr Bilimi ve Teknolojisi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Karbon Nötr Bilimi ve Teknolojisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

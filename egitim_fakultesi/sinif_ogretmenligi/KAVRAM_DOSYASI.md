@@ -2,7 +2,7 @@
 
 # 🧩 Sınıf Öğretmenliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -68,6 +68,16 @@ Bir sınıf, okul odası veya ders odası, hem çocukların hem de yetişkinleri
 
 İlkokullarda (Anaokulundan 5. sınıfa kadar), sınıflarda 18 ila 30 öğrenci (bazı durumlarda bu sayılar farklılık gösterebilir) ve bir, iki, hatta üç öğretmenden oluşan bir grup bulunabilir. Bir sınıfta iki öğretmen varsa biri baş öğretmen, diğeri de yardımcı öğretmendir. Ya da ikinci öğretmen özel eğitim öğretmeni olabilir. Arkada izleyen ve not alan üçüncü bir öğretmen olabilir. İlkokulda alt sınıflar üst sınıflara göre biraz farklı düzen bulunmaktadır. Bu sınıflarda sıra yerine masalar, tüm grup öğrenimi için akıllı tahtayla birlikyte bir halı, kütüphane, bilgisayarlar ve öğrenme merkezleri bulunmaktadır. Halı sınıfın odak noktasıdır ve diğer her şey stratejik olarak halının etrafına yerleştirilmiştir. Öğretmen sınıfta hızlı hareket edebilmelidir. Sınıfın en yüksek kalite seviyesini karşılayıp karşılamadığını belirlemek için ECERS (Early Childhood Environment Rating Scale, Erken Çocukluk Ortamı Derecelendirme Ölçeği) adı verilen bir derecelendirme ölçeği vardır. Bu kontrol listesinde 43 madde bulunmakta ve yedi farklı kategoride değerlendirilmekte: Alan ve Sıralar, Kişisel Bakım Rutinleri, Dil-Akıl Yürütme, Etkinlikler, Etkileşimler, Program Yapısı ve Ebeveynler ve Personel.
 
+### 🔎 Sınıf türleri
+
+İlkokullarda (Anaokulundan 5. sınıfa kadar), sınıflarda 18 ila 30 öğrenci (bazı durumlarda bu sayılar farklılık gösterebilir) ve bir, iki, hatta üç öğretmenden oluşan bir grup bulunabilir. Bir sınıfta iki öğretmen varsa biri baş öğretmen, diğeri de yardımcı öğretmendir. Ya da ikinci öğretmen özel eğitim öğretmeni olabilir. Arkada izleyen ve not alan üçüncü bir öğretmen olabilir. İlkokulda alt sınıflar üst sınıflara göre biraz farklı düzen bulunmaktadır. Bu sınıflarda sıra yerine masalar, tüm grup öğrenimi için akıllı tahtayla birlikyte bir halı, kütüphane, bilgisayarlar ve öğrenme merkezleri bulunmaktadır. Halı sınıfın odak noktasıdır ve diğer her şey stratejik olarak halının etrafına yerleştirilmiştir. Öğretmen sınıfta hızlı hareket edebilmelidir.
+
+### 🔎 Dekor ve tasarım
+
+Sınıfın düzeni, tasarımı ve dekoru, eğitim deneyiminin kalitesi üzerinde önemli bir etkiye sahiptir. Akustik ve renk şemasına dikkat edilmesi dikkat dağıtıcı unsurları azaltır ve konsantrasyona yardımcı olur. Aydınlatma ve sıralar da aynı şekilde öğrencinin dikkat süresi gibi faktörleri etkiler.
+
+Tarihsel olarak, sınıfların yapımında nispeten az sayıda öğrenci merkezli tasarım ilkesi kullanılmıştır. 19. yüzyıl Britanya'sında ortaya atılan düşüncelerden biri, yeni binaları sınıf pencereleri mümkün olduğunca kuzeye bakacak şekilde yönlendirmek ve Britanya'da kuzey ışığının daha az parlamaya neden olması nedeniyle batıya veya güneye bakan pencerelerden kaçınmaktı. Sıralar genellikle sütunlar ve sıralar halinde düzenlenirdi ve ön tarafta öğretmenin ayakta duracağı ve ders vereceği bir masa bulunurdu. Çocukların dikkatini dağıtmamak için çok az renk kullanılırdı.
+
 **Maddenin ana başlıkları:** Sınıf türleri · Dekor ve tasarım · Sınıftaki zorluklar · Daha çok ayrıntı
 
 **Komşu kavramlar:**
@@ -95,6 +105,12 @@ Tebeşirle yazılanlar kolayca nemli bir bezle, süngerle veya genellikle keçe 
 
 Beyaztahtalarla karşılaştırıldıklarında kara tahtaların bazı avantajları vardır:
 
+### 🔎 Tasarım
+
+Kara tahta, sadece mat koyu boyayla (genellikle siyah veya koyu yeşil) boyanmış bir tahta parçası olabilir. Kara tahtaların daha modern versiyonları, yazılanların daha uzun süre tahtada durabilmesi ve ek yazma alanı sağlaması için iki paralel makara arasında kaydırılabilir bir yapıya sahiptir. En kaliteli kara tahtalar, siyah, yeşil, mavi veya bazen de diğer renkli porselen emaye çeliğin kaba bir türünden yapılır. Porselen, çok zor aşınır ve bu türdeki porselenden üretilmiş kara tahtalar, yoğun kullanımda bile 10-20 yıl arasında kullanılabilir.
+
+Amfilerde ızgara düzeninde yerleştirilmiş bir dizi kara tahta olabilir. Öğretim görevlisi önce tahtaları yazmak için ulaşılabileceği şekilde hareket ettirir ve daha sonra da yazdığı materyallerin büyük bir kısmının aynı zamanda görüntülenebilmesi için önünü kapatmayacağı şekilde hareket ettirir.
+
 **Maddenin ana başlıkları:** Tasarım
 
 **Komşu kavramlar:**
@@ -114,6 +130,16 @@ Beyaztahtalarla karşılaştırıldıklarında kara tahtaların bazı avantajlar
 ![İlkokul](../../assets/lessons/primary_school.webp)
 
 İlkokul, çocukların okul öncesi eğitiminden sonra başlayacağı ilk öğretimi ifade eder. Erken çocukluk eğitimi ve çocuk bakımı'nda önemli yer tutar.
+
+Türkiye'de ilkokul; Anaokulu'ndan sonra,Ortaokul'dan öncedir. 4 yıllık eğitim verilir. 2024-2025 eğitim ve öğretim yılı itibarıyla 4. sınıflara ödül belgeleri kalkmıştır.
+
+1997 öncesinde zorunlu öğrenim çağındaki çocukların temel eğitim ve öğretimini sağlamak için devletçe açılan ya da açılmasına izin verilen beş yıllık okuldu.
+
+1997 yılında çıkartılan ve sekiz yıl zorunlu eğitimi öngören yasadan sonra ilkokul, ortaokulla birleştirilerek "ilköğretim okulu" adını almıştır.
+
+2012 yılında yapılan düzenlemelerden sonra; öğrencilerin öğrenim gördüğü birinci 4 yıl (1, 2, 3, 4. sınıflar) ilkokul, ikinci 4 yıl (5, 6, 7, 8. sınıflar) ortaokul ve üçüncü 4 yıl (9, 10, 11, 12. sınıflar) ise lise şeklinde isimlendirilmiştir.
+
+### 🔎 Türkiye'de ilkokul
 
 Türkiye'de ilkokul; Anaokulu'ndan sonra,Ortaokul'dan öncedir. 4 yıllık eğitim verilir. 2024-2025 eğitim ve öğretim yılı itibarıyla 4. sınıflara ödül belgeleri kalkmıştır.
 
@@ -163,4 +189,5 @@ Türkiye'de ilkokul; Anaokulu'ndan sonra,Ortaokul'dan öncedir. 4 yıllık eğit
 - [Lisansüstü ve Akademik Kariyer — Sınıf Öğretmenliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Sınıf Öğretmenliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

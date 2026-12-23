@@ -2,7 +2,7 @@
 
 # 🧩 Bilgisayar Programcılığı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,18 @@ Programlama ya da diğer adı ile yazılımlama (İngilizce: programming), bilgi
 Programlama, bir programlama dilinde yapılır. Bu programlama dili Java ve C# gibi yüksek seviyede bir dil olabileceği gibi C, assembly ve bazı durumlarda makine dili de olabilir. Yazılan kaynak kodu genellikle bir derleyici ve bağlayıcı yardımıyla belirli bir sistemde çalıştırılabilir hale getirilir. Ayrıca kaynak kodu, bir yorumlayıcı yardımıyla derlemeye gerek duyulmadan satır satır çalıştırılabilir. Derleyici, yazılan programları okuyup içerisinde mantıksal veya yazımsal hatalar olup olmadığını bulan, bulduğu hataları kullanıcıya göstererek programın düzeltilmesine yardım eden, hata yoksa programı çalıştırıp sonucunu gösteren, ayrıca çeşidine göre pek çok başka özelliği barındırabilen (bir değişkenin üzerine fare ile gelindiğinde değişkenin özelliklerini gösterme, fonksiyonun üzerine gelindiğinde kod içerisinde fonksiyonu bulup yazıldığı satıra gidebilme, kodların daha kolay okunabilmesi için etiketler yardımıyla kodları toparlayacak bölgeler oluşturabilme vb.) birer platformdur.
 
 Programcılar genelde programlamayı gerçek hayata benzetirler. Bir program yazmak veya bir problemi çözmek için öncelikle komutları unutmak ve çözümü gerçek hayatta yapıyormuş gibi düşünmek gerekir. Onlara göre komutlar sadece araçtır.
+
+### 🔎 Programlamanın Önemi
+
+Proglamlama veya yazılım günlük hayatta oldukça işlevseldir.Örneğin bilgisiyar,telefon ve diğer devre kart benzerilerin işlevselliği için programlanır, aynı zamanda bireyin işlerin kolaylaştırmasına ve hızlıca çözüme ulaşmasına katkıda bulunur.Genelde iş dünyasında üretkenliği ve çalışma performansını üst düzeye taşır.Birçok insan kendi PCB kartına sahip(baskı kartı) olan insanlar internetten açık kaynaklı kodlara erişerek(veya kendi yazar)kendi devre kartını yaparak birçok proje yapılabilir imkanı sağlar, örneğin birey kendi DIY (ing "Do İt Yourself") yani "kendin yap" adı altında bireyin kendi imkanlarıyla devre kart programlayabilir.
+
+### 🔎 Programlama dilleri Örnekleri
+
+python,yapısı gereği hızlı, basit, sade ve kullanıcı dostu olmasıyla hatırlanır.basit işlemler için idealdir.python'da nesneye yönelik programlama yani OOP bulunur ve bu da python'nun ünlenmesine yardımcı oldu, aynı zamanda python yorumlayıcı bir dildir.
+
+java yapısı gereği ortalama bir hızda olup aynı zamanda derleyici bir dildir, genelde java her yerde olunması ve yüksek seviyeli olmasıyla oldukça beğenilen bir programlama dilidir.genelde bazı bireyler için java zor olabilir, zor ve yüksek seviyeli bir dil olduğundan dolayı öğrenim açısından yazılımcılığa yeni başlayan bireylere önerilmez.
+
+C++ kullanıcıları zorlayan, anlaşılması zor olan ve derleyici olmasıyla bilinir,C programlama dilinin bir üst versiyonudur ve C de olamayan özellikler C++ da bulunur ancak arasında neredeyse çok bir fark yoktur.C++ en çok işletim sistemlerinde kullanılır.
 
 **Maddenin ana başlıkları:** Programlamanın Önemi · Programcılığın katkıları · Programlama dilleri Örnekleri
 
@@ -94,6 +106,14 @@ Genellikle donanım üzerinde çalışan programlama dilleri, yazılım ile yoru
 
 Cihaza komut göndermeyi sağlayan, verileri cihaza aktarma stilidir. Şu anda hemen hemen tüm yazılım dilleri İngilizcedir. Bazı uygulamaların dili ise İspanyolca olarak kullanılmaya başlanmıştır.
 
+### 🔎 Gerçeklenim
+
+Donanım ve yazılımın bir veya daha fazla yapılandırması o programı çalıştırmak için bir tür yol sağlar. Programlama dili gerçekleniminde (implementasyon) iki temel yaklaşım vardır: Derleme ve yorumlama. Herhangi birini tekniği kullanarak bir programlama dili gerçeklemek mümkündür.
+
+Genellikle donanım üzerinde çalışan programlama dilleri, yazılım ile yorumlananlardan daha hızlıdır. Yorumlanan programların performansını geliştirmek için anında derleme programları kullanılır. Derleyiciden gelen çıktı ya donanım tarafından ya da yorumlayıcı diye adlandırılan programlar tarafından çalıştırılır.
+
+Cihaza komut göndermeyi sağlayan, verileri cihaza aktarma stilidir. Şu anda hemen hemen tüm yazılım dilleri İngilizcedir. Bazı uygulamaların dili ise İspanyolca olarak kullanılmaya başlanmıştır.
+
 **Maddenin ana başlıkları:** Gerçeklenim
 
 **Komşu kavramlar:**
@@ -117,6 +137,14 @@ Augusta Ada King, Lovelace Kontesi (10 Aralık 1815, Londra - 27 Kasım 1852, Lo
 Lovelace, şair olan Lord Byron ve Anne Isabella Byron çiftinin meşru tek çocuğu olarak 10 Aralık 1815'te doğmuştur. Byron'un diğer bütün çocukları gayrimeşru doğmuştur. Ada doğduktan bir ay sonra Lord Byron eşinden ayrıldı ve dört ay sonra İngiltere'yi terk etti. Ada'nın babası Ada henüz 8 yaşındayken Yunan Bağımsızlık Savaşı'nda hastalıktan öldü. Ada'nın annesi Lord Byron'a kızgındı ve onda delilik olarak gördüğü davranışları Ada'nın da geliştirmemesi için kızının matematiğe ve mantığa ilgisini destekledi. Buna rağmen, Ada'nın babasına ilgisi devam etti ve isteği üzerine öldüğünde babasının yanına gömüldü.
 
 Ada, bilime şiirsel yaklaşımını ve kendisini analizci ve metafizikçi olarak tanımladı. Daha gençken, matematiksel yetenekleri, İngiliz matematikçi Charles Babbage ile süregelen bir iş ilişkisine ve arkadaşlığa, özellikle de Babbage'ın Analitik Motor üzerine çalışmalarına neden oldu.1842-1843 yılları arasında, İtalyan ordu mühendisi Luigi Menabrea'nın motor üzerine makalesini kendi ayrıntılı notlarıyla destekleyerek çevirdi. Bu notlar birçok insanın ilk bilgisayar programı olarak düşündüğü bir makine tarafından yapılması tasarlanan algoritmayı içerir.
+
+### 🔎 Biyografisi
+
+Şair George Gordon Byron ve Anne Isabella Byron çiftinin kızı Ada Lovelace 10 Aralık 1815'te doğdu. George Byron doğacak çocuğun erkek olmasını bekliyordu ve eşi bir kız çocuğu dünyaya getirdiğinde hayal kırıklığına uğradı. Ada'ya, Byron'ın üvey kız kardeşi Augusta Leigh'in ismi verildi ama Byron onu ‘Ada‘ adıyla andı. 16 Ocak 1816'da Isabella, George'un ısrarıyla, bir aylık Ada'yla beraber Kirkby Mallory'deki ailesinin evine gitti. İngiliz yasaları boşanma durumunda çocukların tüm vesayetini babaya verdiği halde, Byron kız kardeşinden Ada'nın durumu hakkında bilgilendirmesini istemek dışında hiçbir girişimde bulunmadı. İsteksiz olmasına rağmen 21 Nisan'da boşanma sözleşmesini imzaladı ve birkaç gün sonra da İngiltere'den ayrıldı. Bu acı ayrılığın yanı sıra, Isabella hayatı boyunca sürekli Byron'ın ahlaksız davranışlarıyla ilgili suçlamalarda bulundu.
+
+### 🔎 Çalışmaları
+
+Ada hayatı boyunca, mesmerizm ve frenoloji dahil olmak üzere bilimsel gelişmelere ve günün modasına güçlü bir ilgisi vardı. Babbage'le yaptığı ünlü çalışmasından sonra bile, diğer projelerde çalışmasını sürdürdü. Arkadaşı Woronzow Greig'e beynin nasıl düşünce ürettiğinin ve sinirlere duygularımızı nasıl aktardığının matematiksel bir modelini yaratmayı istediğini söyledi. Ne yazık ki bunu hiçbir zaman başaramadı. Ada'nın beyne olan ilgisi annesinden kalan uzun süredir kafasını meşgul eden deli olma ihtimalinden geliyordu. Bu proje üzerine araştırmasının bir parçası olarak, 1844'te elektrik mühendisi Andrew Crosse'yi elektrik deneylerini nasıl yaptığını öğrenmek için ziyaret etti. Aynı yıl, Karl Von Reichenbach'ın "Manyetizm Üzerine Araştırmalar" kitabı hakkında bir değerlendirme yazısı yazdı. Ama bu yazı ne yayınlandı ne de taslak geçmişin ilerlediği görüldü.
 
 **Maddenin ana başlıkları:** Biyografisi · Çalışmaları · İlk Bilgisayar Programı · Kavramsal  Sıçrama · Katkılarının boyutları üzerine tartışmalar · Popüler kültürde Ada Lovelace · Anmalar
 
@@ -158,4 +186,5 @@ Ada, bilime şiirsel yaklaşımını ve kendisini analizci ve metafizikçi olara
 - [Lisansüstü ve Akademik Kariyer — DGS ile Lisansa Geçiş, Yazılım Mühendisliği Literatürü ve Araştırma Yöntemleri](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Linux, Bulut ve Geliştirici Sertifikasyonları ile Profesyonel Kariyer Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

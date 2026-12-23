@@ -2,7 +2,7 @@
 
 # 🧩 Askeri Havacılık ve Uzay — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -60,6 +60,16 @@ Avcı uçağı veya av uçağı, öncelikli görevi diğer savaş uçaklarını 
 
 I. Dünya Savaşı sırasında uçakların ve diğer hava araçlarının kullanılmaya başlaması üzerine keşif ve havadan yere taarruzlar başlamıştır. İlk avcı uçakları çoğunlukla hafif makineli tüfek taşıyan çift kanatlı ahşap modellerdi. Hava savaşının gelişmesiyle gökyüzünün kontrol altına alınması da gelişmeye başladı. II. Dünya Savaşı sırasında avcı uçakları baskın bir şekilde metal tek kanatlı ve kanatlara monte edilmiş toplar bulunacak şekilde gelişimine devam etti. Savaşın sonrasında ise pistonlu motorları tepkili jet motoru aldı ve toplara ek olarak füzeler eklendi. Tarihsel gelişimi içinde jet uçakları nesillere ayrılarak sınıflandırıldı. Nesil terminolojisi Rus savunma deyimi sonucu ortaya çıktı ve "beşinci" nesil F-35 Lightning II'e ulaştı. Modern avcı jet uçakları genellikle bir veya iki turbofan motoruna sahiptir, ağırlıklı olarak füzeler ile (en az iki- Su-27 Flanker veya F-15 Eagle gibi bazı gündüz avcılarında görüldüğü gibi 8-10 da olabilir), destek olarak bir top (tipik 20 mm veya 30 mm kalibrede) ve hedef taraması için radar ile donatılmıştır.
 
+### 🔎 Pervaneli avcılar
+
+Uçaklar arasında çatışma I. Dünya Savaşının başlangıcına, keşif uçaklarının karşılaşmasına kadar dayanır. Başlangıçta keşif uçakları silahsız olduğu için, barışçıl pilotların birbirlerinin yanından geçerken mendil salladıkları, savaşçı pilotların ise kanca, tabanca, el bombası gibi silahlar kullandığı söylenir. Askeri otoritelerin balon ve uçak kullanarak keşif yapmanın önemini anladıkları zaman, silahlandırılmış uçakların karşı tarafın keşif araçlarına zarar vermenin de mümkün olduğunu fark ettiler. İlk çözümler arka koltuk için döner bir makineli tüfek veya üst kanatın orta arkasına pervaneyi kurtaracak şekilde yerleştirilmiş bir makineli tüfek şeklindeydi. Vickers F.B.5 Gunbus gibi 1915'lerin pervanenin kokpitin arka tarafında olduğu durumlarda makineli tüfek engellenmemiş bir açıya sahipti.
+
+### 🔎 Jet motorlu avcı uçakları
+
+Birinci nesil, çok yüksek hız sağlayan(pistonlu motorları olan modeller transsonik hızda dayanıklılığı düşürüyordu) turbojet motoru uygulamalarının ilk örneklerini sunar. ilk jetlerin birçoğu değişik yollarla, piston yataklı motorların parçalarının benzeriydi. Birçoğu toplarla silahlandırılmış "düz-kanatlıydı" ve radar özel gece avcıları hariç henüz genel kullanımda değildi.
+
+İlk jet uçakları II. Dünya Savaşı sırasında geliştirildi ve son yılında savaşta kullanıldı. Messerschmitt ilk kullanılan jet motorlu avcı uçağını Me 262'yi geliştirdi. piston motorlu uçaklarda fazlasıyla hızlıydı ve yetenekli bir pilotun elinde hemen hemen dokunulmazdı. Alman yakıt eksikliği nedeniyle çok az kullanıldı. Bununla birlikte piston motorlu uçakların demode olduğunu belirtti.
+
 **Maddenin ana başlıkları:** Pervaneli avcılar · Jet motorlu avcı uçakları
 
 **Komşu kavramlar:**
@@ -104,6 +114,26 @@ Paraşütle süzülerek yeryüzüne inen kapsüllerinden bilgilerin havada alın
 
 Kullanılabilir bilgilerin bir kısmı 1972'ye kadar ABD'nin var olan programları ile ilgiliydi. O dönem öncesi programların bazı bilgileri hala gizliliğe sahiptir ama küçük bir sızma ile daha sonraki görevleri hakkında bilgiler mevcuttur. Gizliliklerinin kaldırılmasıyla veya bilgilerin sızdırılması yoluyla keşif uydu görüntülerinden birkaçı hakkında Ağustos 1984'te Jane's Defence Weekly yayınından KH-11 uydusu fotoğrafları gibi bilgiler edinilmiştir.
 
+### 🔎 Kökeni
+
+16 Mart 1955'te ABD Hava Kuvvetleri olası bir düşmanın savaş yapma yeteneğinin durumunu belirlemek için ilgili birimlerden gelişmiş bir keşif uydusu sipariş etti. Ekim 1957'de Sovyetler Birliği dünya yörüngesine ilk yapay nesne olan Sputnik 1 peykinin yerleştirilmesinde başarılı oldu.
+
+Soğuk Savaş döneminde, 1950'li yıllarda, bir Sovyet bombardıman uçağı bir aldatmaca ile sahte Amerikan korkularına yol açmıştı. Amerika Birleşik Devletleri'nde uydu fotoğrafları kazanımından sonra kendi istihbarat örgütleri 1968'de "...geçen yıl SSCB yeni bir kıtalararası balistik füze üretim tesisi kurmuştur, bilgi elde etmede bununla başardık" demişlerdir.
+
+### 🔎 Türleri
+
+Keşif uydularının birkaç ana türü vardır.
+
+Balistik füze fırlatmalarını tespit ederek bir saldırıda uyarı sağlar. Bilinen en eski Füze Savunma Alarm Sistemi bulunmaktadır.
+
+Uzayda nükleer patlamaları nitelendirmekte ve tanımlamaktadır.
+
+Uzaydan yeryüzünün görüntülenmesini sağlar. Görüntüler bir araştırma ya da telefoto yakını görür olabilir. Corona (uydu) bilinen en erken görüntü gözetim uydusu olmaktadır.
+
+Sinyal istihbaratı, rastgele yakaladığı radyo dalgaları ile istihbarat yapar. Samos-F bilinen en erken elektronik-keşif uydusu olmaktadır.
+
+Çoğu uzay tabanlı radarlar yapay açıklıklı radar kullanır. Geceleri veya bulut örtüsü üzerinden de kullanılabilir. Bilinen en eskisi US-A serisidir.
+
 **Maddenin ana başlıkları:** Kökeni · Türleri · Popüler kurguya yansımaları
 
 **Komşu kavramlar:**
@@ -140,4 +170,5 @@ Kullanılabilir bilgilerin bir kısmı 1972'ye kadar ABD'nin var olan programlar
 - [Lisansüstü ve Akademik Kariyer — Askeri Havacılık ve Uzay: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Askeri Havacılık ve Uzay: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

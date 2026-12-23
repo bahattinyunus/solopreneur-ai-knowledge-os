@@ -2,7 +2,7 @@
 
 # 🧩 Sağlık Bilimi ve Teknolojisi — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,16 @@ Sektörün büyümesinin önemli bir faktör tıbbi teknolojinin'in tüketimidir
 
 2015 yılının sonuna kadar çalışan son beş yılda, girişim finansmanı %200 büyüdü ve alanın 30.000 üzerinde yatırımcıdan Sağlık Teknolojisi işlerine 11,7 milyar ABD doları girdi sağladı.
 
+### 🔎 Tıbbi teknoloji
+
+Tıbbi teknoloji, geniş bir sağlık ürünleri yelpazesini kapsar ve insanlara zarar veren hastalıkları veya tıbbi durumları teşhis etmek, izlemek veya tedavi etmek için kullanılır. Bu tür teknolojiler (tıp bilimi uygulamaları) daha erken teşhis, daha az invaziv tedavi seçenekleri ve hastanede kalış süreleri ve rehabilitasyon sürelerinde azalma ile sağlanan sağlık hizmetlerinin kalitesini iyileştirmeyi amaçlamaktadır.Tıbbi teknolojideki son gelişmeler maliyet azaltmaya da odaklanmıştır. Tıbbi teknoloji genel olarak tıbbi cihazlar, bilişim teknolojisi, biyoteknoloji ve sağlık hizmetleri içerebilir.
+
+Tıbbi teknolojinin etkileri, toplumsal ve etik meseleleri içerebilir. Örneğin, doktorlar sübjektif hasta öyküsünü dinlemek yerine objektif bilgiyi teknolojiden arayabilirler.
+
+### 🔎 Benzer meslekler
+
+Tıbbi teknoloji terimi, kamu ve özel sektörlerdeki çeşitli alanlarda klinik laboratuvar profesyonelleri tarafından yerine getirilen görevlere de işaret edebilir. Bu profesyonellerin çalışmaları, kimya, genetik, hematoloji, immünohematoloji (kan bankacılığı), immünoloji, mikrobiyoloji, seroloji, idrar tahlili ve muhtelif vücut sıvısı analizi gibi klinik uygulamaları kapsamaktadır. Yeri, eğitim seviyesi ve belgelendirme kuruluşuna bağlı olarak, bu profesyonel meslek mensuplarına Biyomedikal Bilim Adamları, Tıbbi Laboratuvar Bilim İnsanları (MLS), Tıbbi Teknologlar (MT), Tıbbi Laboratuvar Teknologları ve Tıbbi Laboratuvar Teknisyenleri denilebilir.
+
 **Maddenin ana başlıkları:** Tıbbi teknoloji · Benzer meslekler
 
 **Komşu kavramlar:**
@@ -74,6 +84,18 @@ Robotic surgery performed through remote access;
 
 Physical therapy conducted using digital monitoring instruments, live feed, and application combinations;
 
+### 🔎 Telehealth versus telemedicine
+
+Telehealth is sometimes discussed interchangeably with telemedicine, the latter being more common than the former. Telehealth has been described as a disruptive innovation in healthcare because it enables medical services to be delivered remotely using communication technologies. The Health Resources and Services Administration distinguishes telehealth from telemedicine in its scope, defining telemedicine only as describing remote clinical services, such as diagnosis and monitoring, while telehealth includes preventative, promotive, and curative care delivery. This includes the above-mentioned non-clinical applications, like administration and provider education.
+
+### 🔎 Methods and modalities
+
+Telehealth requires good Internet access by participants, usually in the form of a strong, reliable broadband connection, and broadband mobile communication technology of at least the fourth generation (4G) or long-term evolution (LTE) standard to overcome issues with video stability and bandwidth restrictions. As broadband infrastructure has improved, telehealth usage has become more widely feasible.
+
+Healthcare providers often begin telehealth with a needs assessment which assesses hardships that can be improved by telehealth such as travel time, costs or time off work. Collaborators such as technology companies can ease the transition.
+
+Delivery can come within four distinct domains: live video (synchronous), store-and-forward (asynchronous), remote patient monitoring, and mobile health.
+
 **Maddenin ana başlıkları:** Telehealth versus telemedicine · Methods and modalities · Categories · Major developments · Licensing · Major implications and impacts · Limitations and restrictions · Ethical issues
 
 **Komşu kavramlar:**
@@ -95,6 +117,18 @@ Giyilebilir teknoloji, insanlar tarafından giyilebilen teknolojik aletlerin gen
 Akıllı saat, akıllı gözlük, vücut sensörleri, elektronik giyim eşyaları, mücevher ve kişisel video kayıt cihazları giyilebilir teknoloji ürünleri arasında yer alır. Kullanıcıların her zaman yanlarında olan giyilebilir teknoloji ürünleri; sağlık hizmetleri, konum takibi, spor performansını izleme, daha düzenli olma, formda ve aktif kalma, kilo verme, etkinlik izleme için kullanılır. Eğlence, eğitim, sağlık, iş, bilgi alma, sosyalleşme, güvenlik gibi alanlarda hizmetler sunar.
 
 Giyilebilir teknoloji ürünleri genellikle, Wi-Fi, Bluetooth ve mobil internet bağlantısı yoluyla kablosuz olarak akıllı telefonla senkronize olur. Kullanıcılar giyilebilir cihazlara sensörler yardımıyla bağlanır. Elektronik, yazılım, sensörler ve bağlantı gibi "nesneler", cisimlerin internet üzerinden veri alışverişini (kalitesi dahil) sağlayan faktörler olduğundan, etkinlik izleyicileri gibi giyilebilir cihazlar nesnelerin internetine bir örnektir. İnsan müdahalesi gerektirmeden üretici, operatör veya diğer bağlı cihazlardır.
+
+### 🔎 Geçmiş
+
+Giyilebilir teknolojisinin geçmişi, insanların zamanı ölçmek ve anlamak için taktığı saatle başlar. 1500 yılında Alman mucit Peter Henlein kolye olarak takılan küçük saatler tasarladı. Bir asır sonra erkekler saatlerini ceplerinde taşımaya başladılar ve yelek modaya uygun bir ürün haline geldi. Bu da cep saatlerinin ortaya çıkmasına yol açtı. Kol saatleri de 1600'lerin sonlarında tasarlandı, ancak çoğunlukla kadınlar tarafından bilezik olarak takıldı. Zamanla saat küçülür ve daha hassas hale gelir. 1904'te havacı Alberto Santos-Dumont, pilotluk sırasında ellerinin boş kalması gerektiği için kol saatinin kullanımına öncülük etti. Bu durum insanları kol saatlerini kullanmaya başlamasına neden olan ve bileğin saat takmak için uygun bir yer olduğu kanıtlandı.
+
+### 🔎 Prototipler
+
+1991'den 1997'ye kadar, Rosalind Picard ve öğrencileri Steve Mann ve Jennifer Healey, MIT Medya Laboratuvarı'nda kullanıcının sürekli fizyolojik verilerini izleyen "Akıllı Giysiler"den veri toplama ve karar verme sürecini tasarladı, inşa etti ve gösterdi. Bu "akıllı giysiler", "akıllı iç çamaşırları", "akıllı ayakkabılar" ve "akıllı mücevherler", duygusal durumla ilgili verileri topladı ve fizyolojik sensörleri ve kameraları diğer cihazlar gibi çevresel sensörleri içerenleri kontrol etti.
+
+2009 yılında, Sony Ericsson, dijital kıyafet tasarımı yarışması için London College of Fashion (Londra Moda Koleji) ile işbirliği yaptı. Kazanan, bir çağrı alındığından aydınlatan Bluetooth teknolojisine sahip bir kokteyl elbisesiydi.
+
+MakerBot bir New York yaratıcısı Zach "Hoeken "Smith, kolektif bir "Moda Hacking" atölye sırasında klavye pantolon yaptı.
 
 **Maddenin ana başlıkları:** Geçmiş · Prototipler · Kullanım · Sağlık · Epidermal (cilt) elektronik · Eğlence · Moda · Askerî
 
@@ -133,4 +167,5 @@ Giyilebilir teknoloji ürünleri genellikle, Wi-Fi, Bluetooth ve mobil internet 
 - [Lisansüstü ve Akademik Kariyer — Sağlık Bilimi ve Teknolojisi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Sağlık Bilimi ve Teknolojisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

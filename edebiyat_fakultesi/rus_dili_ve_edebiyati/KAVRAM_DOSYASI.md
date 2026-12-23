@@ -2,7 +2,7 @@
 
 # 🧩 Rus Dili ve Edebiyatı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,14 @@ Aristokrat bir ailede doğan Tolstoy, yirmili yaşlarında, yarı otobiyografik 
 
 1870'lerde Tolstoy, derin bir ahlaki kriz yaşadı ve bunu, kendi ifadesiyle, aynı derecede derin bir ruhani uyanış izledi. Bu süreci, kurgusal olmayan eseri İtiraflarım (1882) adlı kitabında anlattı. İsa'nın etik öğretilerini, özellikle Dağdaki Vaaz'ı kelimesi kelimesine yorumlaması, onun ateşli bir Hristiyan anarşisti ve pasifist olmasına yol açtı. Tanrının Egemenliği İçinizdedir (1894) gibi eserlerinde dile getirdiği şiddet içermeyen direniş fikirleri, 20. yüzyılın önemli isimlerinden Mahatma Gandi, Martin Luther King Jr., James Bevel ve Ludwig Wittgenstein üzerinde derin bir etki bıraktı.
 
+### 🔎 Hayatı
+
+Tolstoy, zengin bir ailenin çocuğu olarak Rusya'nın Tula şehrindeki Yasnaya Polyana adlı bir konakta doğdu. Napolyon'un Rusya seferi gazisi Kont Nikolai Ilyich Tolstoy'un (1794-1837) ve Prenses Mariya Tolstaya'nın (doğumdaki soyadı Volkonskaya; 1790-1830) beş çocuğundan dördüncüsüydü. Kendisi iki yaşındayken annesi, dokuz yaşındayken de babası öldü. Tolstoy ve kardeşleri akrabalar tarafından büyütüldü. 1844'te Kazan Üniversitesi'nde hukuk ve doğu dilleri okumaya başladı ve burada öğretmenler onu "öğrenmekten aciz ve isteksiz" olarak tanımladılar. Tolstoy, eğitiminin ortasında üniversiteden ayrıldı, Yasnaya Polyana'ya dönen Tolstoy, yoksul köylülerin arasına katıldı. Ardından Moskova, Tula ve Saint Petersburg'da çok zaman geçirerek rahat bir yaşam tarzı sürdü.
+
+### 🔎 Felsefi görüşleri
+
+Lev Tolstoy, sadece edebi eserleriyle değil, aynı zamanda ahlaki ve felsefi düşünceleriyle de derin bir etki bırakmıştır. Tolstoy, hayatının ilerleyen dönemlerinde basit yaşam, şiddetsizlik ve insan sevgisi gibi konulara odaklanmış ve bu fikirlerini eserlerine yansıtmıştır. Hristiyan anarşizmi, pasifizm ve mülkiyetsiz yaşam gibi kavramları savunmuştur. Gandhi ve Martin Luther King Jr. gibi liderler, Tolstoy'un öğretilerinden ilham almışlardır.
+
 **Maddenin ana başlıkları:** Hayatı · Felsefi görüşleri · Eserlerinin etkisi · Kişisel yaşam · Romanları · Öyküleri · Masalları · Günlük ve mektupları
 
 **Komşu kavramlar:**
@@ -68,6 +76,18 @@ Fyodor Mihayloviç Dostoyevski (Rusça: Фёдор Миха́йлович Дос
 
 Sankt-Peterburg'a döndükten sonra Ezilenler (1861) ve Ölüler Evinden Anılar (1862) adlı eserlerini yazdı. Kardeşiyle birlikte iki dergi çıkardı. 1862'de, arzuladığı Avrupa seyahatini gerçekleştirdi. Sara nöbetleri ve kumar bağımlılığı yüzünden maddi açıdan darlığa düştü. Bu dönemde Yeraltından Notlar (1864), Suç ve Ceza (1866), Kumarbaz (1866), Budala (1868), Ebedi Koca (1870) ve Ecinniler (1872) gibi eserleri yazdı. Eşinin ölümünden sonra sekreteriyle evlendi.
 
+### 🔎 Yaşamı
+
+Dostoyevski, Mihail ve Mariya Dostoyevski'nin oğlu olarak 11 Kasım 1821 tarihinde Moskova'da doğdu. Altı çocuklu ailenin ikinci çocuğuydu. Babası Mihail, askeri cerrahlıktan emekli olduktan sonra Mariinskiy Hastanesi'nde yoksullara hizmet etmeye başladı. Hastane, Moskova'nın en kötü yerlerinden birinde bulunuyordu. Dostoyevski de bu hastanede doğdu. Mihail, alkole bağımlıydı ve evini sıkı disiplin ile yönetiyordu. Çok kolay sinirlenebiliyordu. Dostoyevski'nin annesi Mariya ise bir tüccar kızıydı.
+
+Dostoyevski, çocukluğunu çoğu zaman sarhoş bir baba ve hasta bir anne arasında geçirdi. Babasının çalıştığı huzurevi hastanelerinde bulunan hastalar ile vakit geçirmeyi ve onların hikâyelerini dinlemeyi çok seven Dostoyevski, ilköğrenimini Moskova'da yaptı. Annesi tüberküloz hastalığı yüzünden öldüğü zaman, sert disipliniyle tanınan Sankt-Peterburg Mühendis Okulu'na gönderildi.
+
+### 🔎 Temalar
+
+Fyodor Dostoyevski, beğeniyle karşılanan ilk romanı İnsancıklar'dan sonra yazdığı Öteki ve Ev Sahibesi ile olumsuz yorumlar aldı ve depresyona girdi. Ancak yazar, kendisini ruhsal çöküntüye götüren düşüncelerden uzaklaşmayı bildi. Dış dünyadan kopan zihninin parçalanışını kendi çözen yazarın eserlerindeki ruhbilimsel açıdan en zengin tema da çift kişilik temasıdır. Kendini ortadan kaldırmaya çalışan benzeriyle sürekli çatışma hali içerisinde bulunan bir memuru anlattığı Öteki adlı yapıtında daha sonra da işleyeceği bir tema olan çift kişilik temasını işlemişti.
+
+Ellili yaşlarında içine bazen bir karamsarlık ve ağırlık çöken Dostoyevski, bu durumu ikinci eşi Anna Grigoriyevna Snitkina'ya "Sanki bir suç işlemişim gibi bir çeşit sebepsiz hüzün ve keder içindeyim" diye açıklamıştı. Ecinniler'de Stavrogin'i bir çocuğa tecavüz ettirmiş olması yüzünden de kendini hep suçlamıştı.
+
 **Maddenin ana başlıkları:** Yaşamı · Temalar · Eserleri
 
 **Komşu kavramlar:**
@@ -89,6 +109,20 @@ Sankt-Peterburg'a döndükten sonra Ezilenler (1861) ve Ölüler Evinden Anılar
 Rus edebiyatı, Rusya’nın, Rus diasporası ve Rusça yazılmış edebiyatın tümünü kapsar. Rus edebiyatına katkıda bulunanlar, örneğin Kırgız romancı Cengiz Aytmatov gibi iki dilli yazarlar da dahil olmak üzere farklı etnik kökenlerden gelen yazarlardır. Ancak Rusça edebiyat, Rusya Federasyonu’nda yaşayan fakat eserlerini yalnızca yerli dillerinde yazan yazarları kapsamaz; bu nedenle ünlü Dağıstanlı şair Resul Hamzatov bu kapsama girmez.
 
 Rus edebiyatının kökleri, Eski Kilise Slavcasının litürjik dil olarak kullanılmaya başlandığı ve edebî dil hâline geldiği Erken Orta Çağ’a uzanır. Yerel Rus dili ise sözlü edebiyatta, fermanlarda, yasalar ve mesajlarda, kroniklerde, askerî hikâyelerde vb. kullanılmaya devam etti. Aydınlanma Çağı’na gelindiğinde edebiyat önem kazanmıştı ve 1830’lardan itibaren Rus edebiyatı şiir, nesir ve dramada şaşırtıcı bir “Altın Çağ” yaşamıştır. Romantik hareket, şair Vasily Jukovski ve öğrencisi Aleksandr Puşkin gibi isimlerle zirveye çıktı. Mihail Lermontov en önemli şair ve romancılardan biri oldu. Nikolay Gogol ve İvan Turgenyev ustalıkla öyküler ve romanlar yazdılar. Fyodor Dostoyevski ve Lev Tolstoy uluslararası şöhrete kavuştu. Diğer önemli isimler arasında İvan Gonçarov, Mihail Saltıkov-Şçedrin ve Nikolay Leskov vardı. Yüzyılın ikinci yarısında Anton Çehov öyküde ustalaştı ve önde gelen bir oyun yazarı oldu. 19. yüzyılın sonu ile 20. yüzyılın başı, bazen Rus şiirinin Gümüş Çağı olarak adlandırılır. Bu dönemin önde gelen şairleri Konstantin Balmont, Valeri Bryusov, Aleksandr Blok, Anna Ahmatova, Nikolay Gumilyov, Sergey Yesenin, Vladimir Mayakovski ve Marina Tsvetayeva idi.
+
+### 🔎 Orta Çağ ve erken modern dönem
+
+Bilim insanları genellikle I. Petro’nun reformlarına kadar olan dönemi tanımlamak için Eski Rus edebiyatı, ortaçağ Rus edebiyatı ve erken modern Rus edebiyatı terimlerini veya Petro öncesi edebiyat terimini kullanır. Bu terim, 11. yüzyıldan 17. yüzyıla kadar Eski Rusyada tüm edebî faaliyetleri ifade eder.
+
+Bu dönemdeki edebî eserler genellikle Rus Kilise Slavcası’nda, fakat aynı zamanda Doğu Slavca unsurlar içeren biçimde yazılmıştır. Yerel dil ise sadece sözlü edebiyat (örneğin destanlar – bylina – ve halk şarkıları) için değil, fermanlar, yasalar (ör. Ruska Pravda, 11–12. yüzyıl), mektuplar (özgün huş ağacı kabuğu yazmaları, 11–15. yüzyıllar, Eski Novgorod lehçesi), elçi mesajları gibi pratik yazışmalar için de kullanılıyordu.
+
+### 🔎 Aydınlanma Çağı, 18. yüzyıl
+
+17. yüzyıl sonunda tahta çıkan Büyük Petro’nun etkisi, 18. yüzyıl boyunca Rus kültüründe belirleyici oldu. Petro’nun reformları, Rus sanatçıları ve bilim insanlarını kendi alanlarında yenilik yapmaya teşvik etti. Bu dönemde Rus yazarlar dilin işlevi, ölçüsü ve edebiyatın gelişimi üzerine tartışarak ilerideki toplumsal ve politik açıdan daha keskin eserlerin temelini attılar.
+
+Antiokh Kantemir (1708–1744), Petro’nun reformlarını ve Avrupa’daki Aydınlanma Çağını öven ilk Rus yazarlardandı. Onun Petrida adlı destanı doğrudan Petro’ya adanmışken, genellikle satirik eleştirilerle Rusya’daki “yüzeysellik ve karanlığı” hicvetti.
+
+Vasily Trediakovski de Aydınlanma fikirlerine derinden bağlıydı. Fransız ve klasik eserleri çevirdi, ilk kez Kilise Slavcası yerine Rusça vernaküler kullanarak dünyevi edebiyatın önünü açtı.
 
 **Maddenin ana başlıkları:** Orta Çağ ve erken modern dönem · Aydınlanma Çağı, 18. yüzyıl · Altın Çağ · Gümüş Çağ · Sovyet dönemi · Bronz Çağı · Edebiyat dalında Rus Nobel Ödülü sahipleri
 
@@ -115,6 +149,42 @@ Aleksandr Sergeyeviç Puşkin, 6 Haziran 1799'da Moskova'da doğdu. Babası Serg
 Döneminin tanınmış şair ve yazarları, Puşkin'in evine gelip gidenler arasındaydı. Ancak hiçbiri geleneksel Rus masalları anlatan, Rus türküleri söyleyen dadısı kadar Puşkin'i etkilememiştir. Yaşlı dadısı Arina'nın anlattıklarının, Puşkin'in çocuk ruhunda önemli izler bıraktığı düşünülmektedir. İleride Rus halk şiiriyle, masallarla, konuşma dilinin deyimleriyle ve anlatım özellikleriyle tanışıklığını dadısına ve anneannesi Mariya Hannibal'a borçludur.
 
 Puşkin, on iki yaşına geldiğinde, aristokrat aile çocuklarına yönetime hazırlamak için Rus Çarı I. Aleksandr'ın Tsarskoye Selo'da (Çarın yazlık köyü) açtırdığı okula yazdırıldı ve bu okuldaki altı öğrenim yılı boyunca, tıpkı okulun diğer öğrencileri gibi, Petersburg'a gitme izni verilmeden dış dünyadan kopuk bir şekilde eğitim gördü.
+
+### 🔎 Yaşamı
+
+Aleksandr Sergeyeviç Puşkin, 6 Haziran 1799'da Moskova'da doğdu. Babası Sergey Lvoviç Puşkin, soylu bir ailenin ilk çocuğudur. Annesi Nadejda Osipovna Hannibal'in büyük dedesi Etiyopyalı Abraham Petroviç Hannibal, Rus Çarı I. Petro'nun vaftiz oğlu ve Çarlık ordusunda seçkin bir subaydı. Puşkin, soylu bir ailenin üyesiydi. Annesi ve babası eğitimli insanlardı. Puşkin, ilk bilgilerini Fransız mürebbiyelerden edindi. Henüz sekiz yaşındayken Fransızca ve Rusça öğrenmişti. 11 yaşına geldiğinde özgürlükçü ve hicivci yazarlarını beğendiği Fransız edebiyatından etkilenerek Fransızca şiirler ve güldürüler yazmaya başlamıştı.
+
+Döneminin tanınmış şair ve yazarları, Puşkin'in evine gelip gidenler arasındaydı. Ancak hiçbiri geleneksel Rus masalları anlatan, Rus türküleri söyleyen dadısı kadar Puşkin'i etkilememiştir.
+
+### 🔎 Eserleri
+
+Ruslan i Lyudmila – Ruslan ve Ludmila (1820) (şiir)
+
+Kavkazskiy Plennik – Kafkas Esiri (1822) (şiir)
+
+Bakhchisarayskiy Fontan – Bahçesaray Selsebili (1824) (şiir)
+
+Tsygany, – Çingeneler (öyküsel şiir) (1827)
+
+Arap Petra Velikogo – Büyük Petro'nun Arabı (tarihsel roman, bitirilmemiş) (1828)
+
+Papaz ve uşağı Balda'nın hikâyesi (1830) (şiir)
+
+Belkin Hikâyeleri (5 kısa hikâyeden oluşur: Atış, Tipi, Tabutçu, Menzil Bekçisi ve Köylü Genç Bayan) (1831) (düzyazı)
+
+Dubrovsky (1832-1833, yayınlandı 1841, roman)
+
+Pikovaya Dama – Maça Kızı (hikâye) (1833) daha sonra operaya uyarlanmıştır.
+
+Balıkçı ve Altın Balığın Hikayesi (1835, şiir)
+
+Yevgeni Onegin (1825-1832) (şiirsel roman)
+
+Mednyy Vsadnik – Bronz Süvari (1833, şiir)
+
+Yemelyan Pugachev isyanının Tarihi (1834, düz yazı)
+
+Kapitanskaya Dochka - Yüzbaşının Kızı (1836, düz yazı)
 
 **Maddenin ana başlıkları:** Yaşamı · Eserleri
 
@@ -156,4 +226,5 @@ Puşkin, on iki yaşına geldiğinde, aristokrat aile çocuklarına yönetime ha
 - [Lisansüstü ve Akademik Kariyer — Rus Dili ve Edebiyatı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Rus Dili ve Edebiyatı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Grafik Tasarımı — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -38,6 +38,16 @@ Grafik tasarım bir mesajı iletmek, bir görseli geliştirmek veya bir düşün
 
 Grafiker, Almanca Graphiker kelimesinin karşılığı, Grafik Tasarımcı ise İngilizce Graphic Designer kelimesinin karşılığı olup aynı manaya gelmektedir.
 
+### 🔎 Tarih
+
+Grafik tasarım tarihi, MÖ 14,000'lerde yapılmış mağara resimlerine ve İÖ 4. yüzyılda yazının başlamasına dayandırılabilir. Sonraları daha çok el yazması dini içerikli kitaplar ilk yayınlar olacaktır. Johann Gutenberg'in Avrupa'da 1450'lerde hareketli matbaayı icadı ile kitaplar yaygınlaşmaya başlamıştır. O dönemlerde entelektüel düşünce, din etrafında olduğundan ilk basılıp dağıtılmaya başlanan kitaplar dinsel kitaplardır. Basılı yayınlar için harf ve metin dizimi erken dönem grafik tasarım pratikleridir.
+
+Asıl çıkış noktası ise; sanayileşme ve modern yaşama geçiş ile, özellikle de fotoğrafın keşfi ile ortaya çıkan İzlenimcilik ve Post-İzlenimcilik akımlarının sonrasında başlamıştır. Çünkü resim sanatı farklı bir yöne ilerlemeye başlamış ve grafik, afiş, ürün katalogları vb. öne çıkmaya başlamıştır. Gazetenin ortaya çıkmasıyla reklam ve tanıtım öne çıkmıştır.
+
+### 🔎 Aletler
+
+1980'lerin ortalarında, masaüstü yayıncılık ve grafik sanatı yazılımı uygulamaları, daha önce manuel olarak yürütülen bilgisayar görüntüsü işleme ve oluşturma yeteneklerini tanıttı. Bilgisayarlar, tasarımcıların mizanpaj veya tipografik değişikliklerin etkilerini anında görmelerini ve geleneksel medyanın etkilerini simüle etmelerini sağladı. Kalemler gibi geleneksel araçlar, sonlandırma için bilgisayarlar kullanıldığında bile faydalı olabilir. Bir tasarımcı veya sanat yönetmeni, yaratıcı sürecin bir parçası olarak çok sayıda kavramın taslağını çizebilir. Stiluslar, el çizimlerini dijital olarak yakalamak için tablet bilgisayarlarla birlikte kullanılabilir.
+
 **Maddenin ana başlıkları:** Tarih · Aletler · Meslekler · Grafik tasarım ile ilgili alanlar · Grafik Tasarım ile ilişkili diğer disiplinler · Konular
 
 **Komşu kavramlar:**
@@ -64,6 +74,16 @@ Yazı desenleri tasarlayan sanat ve zanaata tip tasarımı denir. Yazı biçimle
 
 Her yazı tipi, her biri ayrı bir harf, sayı, noktalama işareti veya başka bir sembolü temsil eden bir glif koleksiyonudur. Aynı glif, farklı komut dosyalarından gelen karakterler için de kullanılabilir. Ör. Latin alfabesi A, Kiril alfabesi harfli büyük harf ve büyük harfli harflerle aynı görünüyor. Kartografya veya astroloji ve matematik gibi özel uygulamalara göre şekillendirilmiş yazı karakterleri vardır.
 
+### 🔎 Terminoloji
+
+Yazı tipi tasarımlarının aralığı arttıkça ve yayıncıların gereksinimleri yüzyıllar boyunca genişledikçe, belirli ağırlık (karanlık veya hafiflik) ve üslupsal değişiklikler (çoğunlukla düzenli veya roman tipi idi, italik tipi olmaktan ötürü yanı sıra yoğunlaştırılmıştır) yazı tipi ailelerine yol açtı. Yüzlerce stil içerebilen, yakından ilgili yazı karakteri tasarımlarının koleksiyonları bulunuyordu. Yazı tipi ailesi genellikle ağırlık, yönlendirme, genişlik vb. değişkenlik gösteren, ancak tasarımda farklılık gösteren bir gruptur. Örneğin, Times New Roman bir yazı tipi ailesi iken Times Roman, Times Italic ve Times Bold, Times ailesini oluşturan ayrı yazı tipleridir. Font aileleri genellikle çeşitli fontlar içerir, ancak Helvetica gibi bazıları düzinelerce yazı tipinden oluşabilir.
+
+### 🔎 Yazım Anatomisi
+
+Tipograflar, yazı karakterlerinin ve tipografinin birçok yönünü tanımlamak için kapsamlı bir sözcük geliştirdiler. Bazı kelime sadece tüm betiklerin bir alt kümesi için geçerlidir. Örneğin, serifler, Avrupa komut dosyalarında kullanılan yazı biçimlerinin tamamen dekoratif bir özelliğiyken, Arapça veya Doğu Asya metinlerinde kullanılan glifler, bazı açılardan benzer özelliklere sahip olur, ancak bazı açılardan benzerlik gösterebilir ve serif olarak adlandırılamazlar.
+
+Yazı biçimleri iki ana kategoriye ayrılabilir: serif ve sans-serif. Serifler harfler içindeki vuruşların sonunda küçük özellikleri içerir. Baskı endüstrisi, serifler olmaksızın, sans serif olarak ya da grotesk (ya da Almanca, grafiler) olarak yazılmış yazı biçimidir.
+
 **Maddenin ana başlıkları:** Terminoloji · Yazım Anatomisi
 
 **Komşu kavramlar:**
@@ -89,6 +109,14 @@ Afiş, reklam ya da propaganda yapmak, bir oyun, sergi, ürün ve benzerlerinin 
 Sanatsal anlamda posterin icadı Jules Chéret'e atfedilmektedir. Fransız hükûmeti Cheret'i, 1890 yılında Fransa'nın en büyük ulusal nişanı kabul edilen Légion d'honneur Nişanı ile ödüllendirmiştir. Bu ödül kendisine Ticaret ve endüstrinin ihtiyaçlarını karşılayan bir sanat formu yarattığı için verilmiştir.
 
 Manet, Gavarni, Daumier, Toulouse Lautrec gibi sanatçılar, afişin gelişmesine önemli katkılarda bulundular. Avrupa'nın çeşitli ülkelerinde ve Amerika'da afiş sanatına farklı bakış açıları doğdu. Cheret, William Bradley, Beggarstaff kardeşler gibi isimler, kendi yöntem ve bakış açılarını geliştirdiler. I. Dünya Savaşı süreciyle birlikte, Sovyetler Birliği'nde Ekim Devrimi'nin ardından El Lisitskiy gibi isimler, "soyut afiş" kavramını oluşturdular.
+
+### 🔎 Türkiye'de afiş
+
+Türkiye'de ilk örnekler Osmanlıların son dönemi ve Cumhuriyetin ilk yıllarında görülmeye başlandı. Ağırlığı metne dayanan tiyatro, sinema, yardım dernekleri ve Türkiye'de üretilmeyen ürünlerin reklamları afiş yapılıyordu. İlk dönem büyük çoğunluğu yurt dışından gelen afişler, yarı - kapalı ortamlarda (tiyatro girişi, dükkân vitrinleri vb.) sergilendi. İlk Türk afiş sanatçısı, yurt dışında eğitim görüp, 1925 yılında Türkiye'ye dönen İhap Hulusi Görey olmuştur. 1927'de Güzel Sanatlar Akademisi'nde ilk afiş atölyesi açıldı. Hulusi, Alman afiş sanatından etkilenmelerini yapıtlarına yansıttı. Aynı dönemin sanatçılarında Mithat Özar, Paris'te eğitim alarak Akademi'deki atölyenin başına getirildi.
+
+### 🔎 Propaganda Afişi
+
+Bir kampanyaya (alkollü içeceklerle mücadele, kara yolu kazalarını önleme) hizmet etmek ve siyasi mesajlar vermek için hazırlanan propaganda afişleri, ender olarak bilgi verici niteliktedir. Örnek işçilerin adlarını açıklayan Sovyet afişleri, emekçiler arasında rekabeti körükleme amacındaydı. Çin'de Mao Zedong'un Sovyetler birliği'nde Karl Marx ve Vladimir Lenin'in dev portreleri, bunların yüzlerinden çok ideolojilerini hatırlatıyordu. Bu ülkeler, piyasa ekonomisine açılınca ticari afişleri keşfetti. Çin'de bunların ilklerinden biri Coca Cola'yı övüyordu. Görüntünün genellikle ikinci planda kaldığı propaganda afişleri pek sanat eseri sayılmaz. Devrimin ilk yıllarına ait Sovyet afişleri veya çoğunlukla serigrafi yöntemiyle tek tek elle basılan Küba afişleri dikkat çekicidir. Nihayet afişler sık sık, graffiti biçiminde kendiliğinden bir propagandaya tabi olur.
 
 **Maddenin ana başlıkları:** Türkiye'de afiş · Propaganda Afişi
 
@@ -127,4 +155,5 @@ Manet, Gavarni, Daumier, Toulouse Lautrec gibi sanatçılar, afişin gelişmesin
 - [Lisansüstü ve Akademik Kariyer — Grafik Tasarımı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Grafik Tasarımı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

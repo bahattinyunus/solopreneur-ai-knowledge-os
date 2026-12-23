@@ -2,7 +2,7 @@
 
 # 🧩 Siber-Fiziksel Sistemler — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,20 @@ SFS, disiplinlerarası yaklaşımları, sibernetik, mekatronik, tasarım ve sür
 
 Siber-fiziksel sistemlerin öncü alanları; havacılık, otomotiv, kimyasal süreçler, sivil altyapı, enerji, sağlık, üretim, ulaşım, eğlence ve tüketici aletleri gibi çeşitli alanlardır.
 
+### 🔎 Genel bakış
+
+Daha geleneksel gömülü sistemlerin aksine, tam teşekküllü bir SFS tipik olarak bağımsız cihazlar yerine fiziksel giriş ve çıkışla etkileşen öğeler ağı olarak tasarlanmıştır. Bu kavram, hesaplama zekasına uygun bir yaklaşım sergiler. Dolayısıyla robotik ve sensör ağları arasındaki akıllı mekanizmalara yakından bağlıdır. Bilim ve mühendislikte devam eden ilerlemeler, akıllı mekanizmalarla hesaplama ve fiziksel öğeler arasındaki bağlantıyı geliştirerek siber-fiziksel sistemlerin uyumluluğunu, özerkliğini, verimliliğini, işlevselliğini, güvenilirliğini, güvenliğini ve kullanılabilirliğini artırır. Bu, siber-fiziksel sistemlerin potansiyelini çeşitli yönlerde genişletmektedir: müdahale (örn. Çarpışmadan kaçınma ); hassasiyet (örneğin, robotik cerrahi ve nano seviye imalat); tehlikeli veya erişilemeyen ortamlarda çalışma (ör.
+
+### 🔎 Mobil Siber-Fiziksel Sistemler
+
+Mobil siber-fiziksel sistemler, adından da anlaşılacağı üzere hareket edebilme yeteneğine sahiptir ve siber-fiziksel sistemlerin önemli bir alt kategorisidir. Mobil fiziksel sistemlere örnek olarak insanlar veya hayvanlar tarafından taşınan mobil robotik ve elektronikler verilebilir. Akıllı telefonların popülaritesindeki artış, mobil siber-fiziksel sistemler alanına olan ilgiyi artırmıştır. Akıllı telefon platformları, en ideal mobil siber-fiziksel sistemlerin başında gelmektedir. Bunun nedenini aşağıdaki gibi sıralayabiliriz:
+
+İşleme yeteneği, yerel depolama gibi önemli hesaplama kaynakları
+
+Dokunmatik ekranlar, kameralar, GPS çipleri, hoparlörler, mikrofon, ışık sensörleri, yakınlık sensörleri gibi çoklu duyusal giriş / çıkış cihazları
+
+Cihazları İnternet'e veya diğer cihazlara bağlamak için WiFi, 4G, EDGE, Bluetooth gibi çoklu iletişim mekanizmaları
+
 **Maddenin ana başlıkları:** Genel bakış · Mobil Siber-Fiziksel Sistemler · Örnekler · Tasarım · Konunun Önemi · Daha Fazla Bilgi
 
 **Komşu kavramlar:**
@@ -68,6 +82,24 @@ Birden çok teknolojinin, gerçek zamanlı analitiğin, makine öğreniminin, em
 Amerikan Federal Ticaret Komisyonu nesnelerin internetini "günlük kullanımımızda olan nesnelerin internete bağlanıp veri gönderip alması kabiliyeti" olarak tanımlamıştır.
 
 Nesnelerin interneti açısından, nesne kavramı oldukça geniş bir anlama sahiptir. Her türlü izleme cihazları, sensörler, biochipler veya erişim düzenekleri nesne olarak nitelendirilmektedir. Bir cihazın "akıllı" sayılabilmesi ve nesne olarak nitelendirilebilmesi için gerekli şartlar: Tekil bir isme sahip olması (unique id), bağlanılabilir olması ve bir sensörü olmasıdır. Bu sayede, akıllı nesne dünyanın herhangi bir yerinden erişilebilir ve kontrol edilebilir hale gelmektedir.
+
+### 🔎 Uygulama alanları
+
+Akıllı şehir uygulamaları; trafik, park yeri, ışıklandırma, atık yönetimi gibi konularda yerel yönetimlerin ve şehir sakinlerinin zamanı ve diğer kaynakları daha verimli kullanmalarını, işbirliği içerisinde çalışmalarını sağlayan sistemlerdir.
+
+Trafik sistemlerinde; anlık veya geleceğe dönük tahmini trafik yoğunluğu bilgilerinin oluşturulması ve dağıtılmasına yönelik uygulamalar bulunmaktadır.
+
+Araç park uygulamaları, gideceğiniz bölgedeki mevcut park yerlerini, park yerlerine ait doluluk oranlarını ve park yeri ücretini size sağlayabilmektedirler.
+
+Atık yönetimi uygulamaları, çöp konteynerlerinin doluluk oranlarının takip edilmesi ile çöp araçları ile yapılan toplama faaliyetlerinin optimizasyonu, konteyner noktalarının değiştirilmesi ve konteyner büyüklüklerinin değiştirilmesi konularında bilgi verebilmektedirler.
+
+### 🔎 Önemli kavramlar ve alt başlıklar
+
+Nesnelerin interneti projelerinde çıktının, şirketin iş katmanına bir kabiliyet veya katma değer eklemesi beklenmektedir. Fiziksel ortamlardan akarak gelen yüksek miktardaki sensör verilerinin (data), analizler ardından iş katmanına bilgi (information) olarak iletilmesi amacıyla gerekli olan analiz mimarisinin ve çözümlerinin bulunduğu analiz sistemleri geliştirilmektedir.
+
+Nesnelerin interneti projelerinde hangi sensörlerden nasıl veri toplanacağı, hangi geçit (gateway) üzerinden merkezi sunuculara veri iletileceği, veri iletişim protokolleri, karar mekanizmalarının planlanması faaliyetleri bu başlık altında gerçekleştirilmektedir.
+
+Sensörlerin enerji ihtiyaçlarının ve iletişim donanımı gereksinimlerinin en düşük düzeyde tutulması amacıyla, güvenli iletişim prensipleri de göz önünde tutularak özel veri iletişim mekanizmaları/protokolleri geliştirilmektedir.
 
 **Maddenin ana başlıkları:** Uygulama alanları · Önemli kavramlar ve alt başlıklar · Nesnelerin interneti şirketleri
 
@@ -96,6 +128,18 @@ A part of this phase of industrial change is the joining of technologies like ar
 Throughout this, fundamental shifts are taking place in how the global production and supply network operates through ongoing automation of traditional manufacturing and industrial practices, using modern smart technology, large-scale machine-to-machine communication (M2M), and the Internet of things (IoT). This integration results in increasing automation, improving communication and self-monitoring, and the use of smart machines that can analyse and diagnose issues without the need for human intervention.
 
 It also represents a social, political, and economic shift from the digital age of the late 1990s and early 2000s to an era of embedded connectivity distinguished by the ubiquity of technology in society that changes the ways humans experience and know the world around them. It posits that we have created and are entering an augmented social reality compared to just the natural senses and industrial ability of humans alone.
+
+### 🔎 History
+
+The phrase Fourth Industrial Revolution was first introduced by a team of scientists developing a high-tech strategy for the German government. Klaus Schwab, former executive chairman of the World Economic Forum (WEF), introduced the phrase to a wider audience in a 2015 article published by Foreign Affairs. "Mastering the Fourth Industrial Revolution" was the 2016 theme of the World Economic Forum Annual Meeting, in Davos-Klosters, Switzerland.
+
+On 10 October 2016, the Forum announced the opening of its Centre for the Fourth Industrial Revolution in San Francisco. This was also subject and title of Schwab's 2016 book. Schwab includes in this fourth era technologies that combine hardware, software, and biology (cyber-physical systems), and emphasizes advances in communication and connectivity.
+
+### 🔎 Characteristics
+
+In essence, the Fourth Industrial Revolution is the trend towards automation and data exchange in manufacturing technologies and processes which include cyber-physical systems (CPS), internet of things (IoT), cloud computing, cognitive computing, and artificial intelligence.
+
+Machines improve human efficiency in performing repetitive functions, and the combination of machine learning and computing power allows machines to carry out increasingly complex tasks.
 
 **Maddenin ana başlıkları:** History · Characteristics · Trends · Challenges · Country applications · Industry applications · Future
 
@@ -130,6 +174,24 @@ Dijital İkiz teknolojisi, çeşitli alanlarda kullanılabilir:
 Eğitim ve Simülasyon: Dijital İkizler, eğitim amacıyla kullanılarak, gerçek sistemler üzerinde çalışan personel için riskleri azaltır ve eğitimin kalitesini artırır.
 
 Dijital İkiz teknolojisi, Nesnelerin İnterneti (IoT) cihazları, sensörler ve ağlarla entegre edilerek, sürekli veri akışı sağlar. Yapay zeka (AI) ve makine öğrenimi (ML) algoritmaları kullanarak, bu veriler analiz edilir ve gerçek zamanlı olarak fiziksel nesnenin durumu hakkında bilgi sağlar.
+
+### 🔎 Tarihçe
+
+Dijital İkiz kavramı, 2000'li yılların başında Dr. Michael Grieves tarafından ortaya atılmıştır. İlk olarak NASA tarafından uzay araçlarının bakımı ve onarımı için kullanılmıştır. Günümüzde ise, dijital ikizler enerji, otomotiv, sağlık, imalat ve ulaştırma gibi birçok sektörde kullanılmaktadır.
+
+### 🔎 Uygulamalar
+
+Dijital İkiz teknolojisi, çeşitli alanlarda kullanılabilir:
+
+Ürün Tasarımı ve Geliştirme: Dijital İkizler, ürünlerin tasarım aşamasında, performans ve dayanıklılık testlerinin gerçekleştirilmesine olanak tanır.
+
+Üretim: Üretim süreçlerini optimize etmek ve bakım ihtiyaçlarını önceden tahmin etmek için kullanılır.
+
+İşletme ve Bakım: Dijital İkizler, tesislerin ve ekipmanların işletme ve bakım süreçlerini optimize ederek, enerji verimliliğini artırır ve bakım maliyetlerini azaltır.
+
+Eğitim ve Simülasyon: Dijital İkizler, eğitim amacıyla kullanılarak, gerçek sistemler üzerinde çalışan personel için riskleri azaltır ve eğitimin kalitesini artırır.
+
+Dijital İkiz teknolojisi, Nesnelerin İnterneti (IoT) cihazları, sensörler ve ağlarla entegre edilerek, sürekli veri akışı sağlar.
 
 **Maddenin ana başlıkları:** Tarihçe · Uygulamalar · İlgili Teknolojiler ve Kavramlar · Örnek Dijital İkiz Projeleri
 
@@ -167,4 +229,5 @@ Dijital İkiz teknolojisi, Nesnelerin İnterneti (IoT) cihazları, sensörler ve
 - [Lisansüstü ve Akademik Kariyer — Siber-Fiziksel Sistemler: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Siber-Fiziksel Sistemler: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

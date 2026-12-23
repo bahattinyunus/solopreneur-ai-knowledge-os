@@ -2,7 +2,7 @@
 
 # 🧩 Mekatronik Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -70,6 +70,14 @@ Günümüzde robotların en büyük kullanım alanı endüstriyel üretimdir. Ö
 
 Evlerde robot kullanımı giderek artmaktadır. Evlere giren ilk robotlar Furby, AIBO gibi oyuncaklardır. Başta ABD'de olmak üzere ev işlerine yardımcı olan robotların kullanımı da giderek yaygınlaşmaktadır. Yerleri kendi kendine süpüren robot elektrik süpürgeleri büyük talep görmektedir.
 
+### 🔎 Tanım
+
+Robot duyargaları (sensör) ile çevresini algılayan, algıladıklarını yorumlayan, bunun sonucunda karar alan (yapay zeka), karar sonucuna göre davranan, eylem olarak hareket organlarını çalıştıran veya durduran bir aygıttır. Bu tanıma göre bilgisayara paralel port ile bağlı ve klavyeden kontrol edilen bir araba robot değildir. Çünkü kendisi tek başına karar vermemekte, bizim klavyeden verdiğimiz talimatları uygulamaktadır. Ancak aynı araba duyargaları ile algıladıklarını yorumlamak üzere bilgisayarın mikroişlemcisini kullanıp, yorumlatıyor ve kendi karar alabiliyor, algılamalarına göre bizden bağımsız davranabiliyorsa o artık bir robottur.
+
+### 🔎 Etimoloji
+
+Robot kelimesi, ilk defa Karel Čapek'in 1920 yılında yazdığı R.U.R. - Rossum's Universal Robots adlı (ve Türkçeye Halid Fahri tarafından R.U.R. - Alemşumul Suni Adamlar Fabrikası adıyla çevrilip, Osmanlıca olarak 1927 yılında Devlet Matbaası tarafından da yayınlanan) eserinde yer almış ve daha sonra tüm dünyada kullanılmaya başlanmıştır. Karel Čapek'in R.U.R. adlı oyununda mekanik ve otonom, ama insanca duygulardan yoksun yaratıklar olarak kullanılan robot, daha sonra birçok bilimkurgu romanına konu olmuştur. Isaac Asimov ünlü robot serisiyle teknolojik açıdan tutarlı bir robot kavramı yaratır ve robotların amacının insana hizmet olduğunu, bir robotun kendi amaçlarını insanların amaçlarına hiçbir zaman tercih edemeyeceğini koyduğu 3 Robot Yasası'yla belirler. Bu robot yasaları şu anda insanla robot arasındaki ahlaksal ve hukuksal ilişkinin temelini oluşturmaktadır.
+
 **Maddenin ana başlıkları:** Tanım · Etimoloji · Modern robotlar · Asimov'un robot yasaları · Robotik · Robotik tarihi · Sinemalardaki robotlar · Robot türleri ve alt dalları
 
 **Komşu kavramlar:**
@@ -100,6 +108,12 @@ DC servo motorlar, genel olarak bir DC motoru olup, motora gerekli DC aşağıda
 
 DC servo motorlar çok küçük güçten çok büyük güce kadar imal edilirler (0,05 HP'den 1000 HP'ye kadar). Bu motorlar klasik DC motorlar gibi imal edilirler. Bu motorlar küçük yapılıdır ve endüvileri (yükseklik. uzunluk / Çap oranıyla) kutup atalet momentini minimum yapacak şekilde tasarlanırlar. Küçük çaplı ve genellikle içerisinde kompanzasyon sargısı olan, kuvvetli manyetik alanı boyu uzun doğru akım motorlarına da servo motor denir. DC servo motor çalışma prensibi açısından aslında, Statoru Daimi Mıknatıs bir DC motordur. Manyetik alan ile içinden akım geçirilen iletkenler arasındaki etkileşim nedeniyle bir döndürme momenti meydana gelir. Bu döndürme momenti manyetik alan vektörü ile sargı akım vektörü arasındaki açı 90° olduğunda maksimum değerini alır.
 
+### 🔎 Servomotor ve AC Servomotorun karşılaştırılması
+
+Fırçasız servo motorlar DC servo motorların bakım gereksinimlerini ortadan kaldırmak amacıyla geliştirilmiştir. Modern servo sistemlerde kullanılan fırçasız servo motorların en önemli üstünlüğü fırça ve komütatör elemanlarının bulunmamasıdır. Bu nedenle fırçaların bakımı diye bir olaydan bahsedilemez ve fırçalardan kaynaklanan birçok problem önlenmiş olur.
+
+Kolektörlü DC servo motorlarda oluşan problemler bazen çok açık bir şekilde belli olmaz. Bazen fırçalarda olan kirlenme bile problem oluşturabilir. Fırçaların performansı ve ömrü atmosferik şartlarla bile değiştiğinden, değişik ortam koşullarında değişik yapılı fırçalar kullanılabilmektedir. Fırçasız servo motorlarda verim, eş ölçüdeki bir DC servo motora oranla daha yüksektir ve fırçaların sürtünme etkisi olmadığından, sürtünme kuvveti verime katkıda bulunur. Kolektör ve fırça aksamının yokluğu motor boyunu düşürür.
+
 **Maddenin ana başlıkları:** Servomotor ve AC Servomotorun karşılaştırılması
 
 **Komşu kavramlar:**
@@ -125,6 +139,22 @@ Arduino Açık kaynak donanım'dır. Donanım referans tasarımları Creative Co
 Arduino kartları bir Atmel AVR mikrodenetleyici (Eski kartlarda ATmega8 veya ATmega168, yenilerinde ATmega328 ya da ATmega4809) ve programlama ve diğer devrelere bağlantı için gerekli yan elemanlardan oluşur. Her kartta en azından bir 5 voltluk lineer regülatör ve bir 16 MHz kristal osilator (bazılarında seramik rezonatör) bulunur. Mikrodenetleyiciye önceden bir bootloader programı yazılı olduğundan programlama için harici bir programlayıcıya ihtiyaç duyulmaz.
 
 Arduino mikrodenetleyicileri, programların çip üzerindeki flash belleğe yüklenmesini kolaylaştıran bir önyükleyici ile önceden programlanmıştır. Arduino Uno'nun varsayılan önyükleyicisi Optiboot önyükleyicisidir. Başka bir bilgisayara seri bağlantı yoluyla bağlanarak kartlara program kodu yüklenir. Bazı seri Arduino kartlarının RS-232 mantık seviyeleri ve transistör–transistör mantığı (TTL) seviye sinyalleri arasında dönüştürme için seviye değiştirici devreleri vardır.
+
+### 🔎 Donanım
+
+Arduino Açık kaynak donanım'dır. Donanım referans tasarımları Creative Commons Attribution Share-Alike 2.5 lisansı altında dağıtılır ve Arduino web sitesinde mevcuttur. Donanımın bazı sürümleri için düzen ve üretim dosyaları da mevcuttur.
+
+Arduino kartları bir Atmel AVR mikrodenetleyici (Eski kartlarda ATmega8 veya ATmega168, yenilerinde ATmega328 ya da ATmega4809) ve programlama ve diğer devrelere bağlantı için gerekli yan elemanlardan oluşur. Her kartta en azından bir 5 voltluk lineer regülatör ve bir 16 MHz kristal osilator (bazılarında seramik rezonatör) bulunur. Mikrodenetleyiciye önceden bir bootloader programı yazılı olduğundan programlama için harici bir programlayıcıya ihtiyaç duyulmaz.
+
+Arduino mikrodenetleyicileri, programların çip üzerindeki flash belleğe yüklenmesini kolaylaştıran bir önyükleyici ile önceden programlanmıştır.
+
+### 🔎 Arduino çeşitleri
+
+Arduino kartları yetenek ve bağlantı sayılarına göre farklı modeller olarak sunuluyor. Bu çeşitliliğin ardında ise Arduino'nun açık ve özgür bir platform olması yatar. Arduino tabanlı donanım kartlarını özellikleri ve hedef alanları bağlamında aşağıdaki gibi bir sınıflandırmaya ayırmak mümkün:
+
+Orijinal Arduino donanımı, İtalyan Smart Projects şirketi tarafından üretildi. Arduino markalı bazı kartlar, Amerikan şirketleri SparkFun Electronics ve Adafruit Industries tarafından tasarlandı. 2016 itibarıyla, Arduino donanımının 17 versiyonu ticari olarak üretilmiştir.
+
+Arduino ve Arduino uyumlu kartlar, normalde tedarik edilen Arduino pin başlıklarına takılan “shields” denilen baskılı devre genişletme kartlarını kullanır.
 
 **Maddenin ana başlıkları:** Donanım · Arduino çeşitleri · Yazılım · Özgür donanım ve açık kaynak kodu · Geliştirme takımı
 
@@ -165,4 +195,5 @@ Arduino mikrodenetleyicileri, programların çip üzerindeki flash belleğe yük
 - [Lisansüstü ve Akademik Kariyer — Mekatronik Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Mekatronik Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

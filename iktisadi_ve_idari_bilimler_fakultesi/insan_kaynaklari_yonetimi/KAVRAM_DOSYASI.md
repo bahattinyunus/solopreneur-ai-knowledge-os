@@ -2,7 +2,7 @@
 
 # 🧩 İnsan Kaynakları Yönetimi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -50,6 +50,22 @@ Bu açıdan baktığımızda insan kaynakları yönetiminin iki temel amacı old
 
 İnsan kaynakları yönetimi iş gücü ile ilgili çeşitli kriterleri kullanarak gerek çalışan bağlılığı ve verimlilik gerekse iş yaşamının niteliği üzerinde olumlu gelişmelerin elde edilmesini sağlar.
 
+### 🔎 Kapsam ve amaç
+
+İnsan kaynakları günümüzde organizasyonların üretim ve hizmet verme, kâr etme hedeflerine ulaşmak için kullanmak zorunda oldukları kaynağı yani insanı ifade eder. İnsan kaynakları yönetimi bir organizasyonda en tepe yöneticiden en alt kademedeki niteliksiz işçiye kadar tüm çalışanları kapsar. Bu terim organizasyon içinde bulunan iş gücü ile potansiyel olarak yararlanılabilecek iş gücünü de ifade etmektedir. Günümüzde, maddi kaynakları ne kadar sağlam olursa olsun, insan kaynakları yeterli etkenliğe sahip değilse başarı olasılığı düşük olacaktır. Tatminsiz, başarı güdüsü düşük bir iş gücü ile verimlilik ve iş kalitesi hedeflerine ulaşmak kolay değildir.
+
+Günümüzde, geleneksel bu kavramlar anlamını yitirmekte, yerini daha teoritik düşüncelere bırakmaktadır. Bazı ortamlarda endüstri ilişkileri ve çalışan (işgören) terimleri aynı anlamda bile kullanılmaktadır.
+
+### 🔎 İnsan kaynakları yönetimi sistemleri
+
+İnsan kaynakları yönetimi kapsamında yer alan maddeler çerçevesinde incelendiğinde fonksiyon bakımından İKY şu maddelere ayrılır. İş yaşantısında da İnsan Kaynakları Departmanları aşağıdaki fonksiyonlara göre birimlere ayrılırlar:
+
+İnsan Kaynakları Planlaması ve Çalışan Seçimi
+
+1900'lü yılların başlarında işletmelerde verimliliği artırmak amacıyla işler ilk kez bilimsel olarak ele alınmıştır. Bu ilkelere göre bölünebilen en basit parçalarına ayrılan işlerin, çalışanlar tarafından minimum öğrenme ile en kısa zamanda ve hatasız olarak gerçekleştirilebilmesi amaçlanmaktaydı.
+
+Ancak uygulamalar işlerin bu denli rutin, monoton ve basit hale getirilmesinin çalışanlar üzerinde olumsuz etkisini göstermiş ve bu konuda işlerin yapılarının çalışanlar için daha fazla tatmin sağlayıcı ve onları motive edici hale dönüştürülmesi için bazı teknik yaklaşımların geliştirilmesine neden olmuştur.
+
 **Maddenin ana başlıkları:** Kapsam ve amaç · İnsan kaynakları yönetimi sistemleri
 
 **Komşu kavramlar:**
@@ -72,6 +88,14 @@ Bu açıdan baktığımızda insan kaynakları yönetiminin iki temel amacı old
 İş başvurusu yapanlar genellikle tek tek değerlendirilirken; değerlendirme -işyeri veya kurumun büyüklüğüne ve ihtiyaçlarına bağlı olarak- bir veya daha fazla yetkili kimse tarafından gerçekleştirilebilir. İş görüşmesine gelirken diploma, sertifika gibi bazı belgelerin getirilmesi talep edilebilir. Görüşmenin önemli kısımları veya tamamı kayıt altına alınabilir, başvurucudan bazı formları doldurması veya bazı testleri tamamlaması talep edilebilir. İşyeri veya kurumun büyüklüğüne bağlı olarak iş görüşmesi farklı zamanlarda yapılan birkaç aşamadan oluşabilir.
 
 Mülâkatlar yapısal açıdan üç gruba ayrılır:
+
+### 🔎 Serbest mülâkat
+
+Bu tür görüşmelerde görüşmecinin adaya soracağı sorular sınırlandırılmamıştır. Görülmeci ihtiyaca göre uygun gördüğü soruları yöneltir.. Bu tür mülâkatların adayların eşit değerlendirilmemesi veya sınırlı şekilde (bazı konulara odaklanarak) değerlendirilmesi gibi dezavantajları vardır. Adayın görüşmeciyi bazı açılardan olumlu yönde etkilemesi ve bu durumun tüm görüşmeye yansımasına "hâle etkisi" denir. "İzlenim yönetimi" kavramından haberdar olan bir aday, görüşmeciye iltifatlar ederek veya kendisinin olumlu özelliklerine odaklanılmasını sağlayarak "hâle etkisi" yaratabilir.
+
+### 🔎 Durumsal mülâkat
+
+Durumsal mülâkatlarda adayın belirli şartlarda ne tür davranışlar sergileyeceği tespit edilmeye çalışılır ve sadece bu duruma uygun sorular sorulur. Örneğin bir senaryo belirlenir ve adayın bu senaryoda izlediği yola bakılarak bu göreve uygun olup olmadığı tespit edilmeye çalışılır.
 
 **Maddenin ana başlıkları:** Serbest mülâkat · Yapılandırılmış mülâkat · Durumsal mülâkat · Dipnot
 
@@ -100,6 +124,20 @@ A company's organizational chart typically illustrates relations between people 
 
 There is no accepted form for making organization charts other than putting the principal official, department or function first, or at the head of the sheet, and the others below, in the order of their rank. The titles of officials and sometimes their names are enclosed in boxes or circles. Lines are generally drawn from one box or circle to another to show the relation of one official or department to the others.
 
+### 🔎 Overview
+
+The organization chart is a diagram showing graphically the relation of one official to another, or others, of a company. It is also used to show the relation of one department to another, or others, or of one function of an organization to another, or others. This chart is valuable in that it enables one to visualize a complete organization, by means of the picture it presents.
+
+A company's organizational chart typically illustrates relations between people within an organization. Such relations might include managers to sub-workers, directors to managing directors, chief executive officer to various departments, and so forth. When an organization chart grows too large it can be split into smaller charts for separate departments within the organization. The different types of organization charts include:
+
+### 🔎 History
+
+The Scottish-American engineer Daniel McCallum (1815–1878) is credited for creating the first organizational charts of American business around 1854. This chart was drawn by George Holt Henshaw.
+
+The term "organization chart" came into use in the early twentieth century. In 1914 Brinton declared "organization charts are not nearly so widely used as they should be. As organization charts are an excellent example of the division of a total into its components, a number of examples are given here in the hope that the presentation of organization charts in convenient form will lead to their more widespread use." In those years industrial engineers promoted the use of organization charts.
+
+In the 1920s a survey revealed that organizational charts were still not common among ordinary business concerns, but they were beginning to find their way into administrative and business enterprises.
+
 **Maddenin ana başlıkları:** Overview · History · Limitations · Examples
 
 **Komşu kavramlar:**
@@ -116,6 +154,12 @@ There is no accepted form for making organization charts other than putting the 
 ![İşe alım](../../assets/lessons/recruitment.webp)
 
 İşe alım, bir organizasyondaki işler için (kalıcı veya geçici) uygun adayların belirlenmesi, cezbedilmesi, taranması, kısa listeye alınması ve mülakata alınmasına ilişkin genel süreci ifade eder. Yöneticiler, insan kaynakları uzmanları ve işe alma uzmanları işe alımları yürütmekle görevlendirilebilir, ancak bazı durumlarda kamu sektörü istihdam büroları, ticari işe alım ajansları veya uzman arama danışmanları sürecin bölümlerini üstlenmek için kullanılır. LinkedIn gibi sosyal ağlar ve İstihdam web siteleri, iş aramayla ilgili yardımcı hizmetler verir.
+
+Yeni işler veya önemli ölçüde değişen işler için iş analizi, iş için gerekli veya aranan bilgi, beceri, yetenek ve diğer özellikleri (KSAO'lar) belgelemek için bir iş analizi yapılabilir. Bunlardan ilgili bilgiler bir kişi spesifikasyonunda elde edilir.
+
+Kaynak bulma, adayları çekme veya tanımlama sürecidir.
+
+### 🔎 İşlem
 
 Yeni işler veya önemli ölçüde değişen işler için iş analizi, iş için gerekli veya aranan bilgi, beceri, yetenek ve diğer özellikleri (KSAO'lar) belgelemek için bir iş analizi yapılabilir. Bunlardan ilgili bilgiler bir kişi spesifikasyonunda elde edilir.
 
@@ -160,4 +204,5 @@ Kaynak bulma, adayları çekme veya tanımlama sürecidir.
 - [Lisansüstü ve Akademik Kariyer — İnsan Kaynakları Yönetimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — İnsan Kaynakları Yönetimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

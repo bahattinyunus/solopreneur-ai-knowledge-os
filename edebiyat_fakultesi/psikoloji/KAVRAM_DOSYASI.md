@@ -2,7 +2,7 @@
 
 # 🧩 Psikoloji — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -40,6 +40,34 @@ Freud, Avusturya İmparatorluğu'nun Moravya'ya bağlı Freiberg kasabasında A�
 
 Psikanaliz kuramını oluştururken Freud, serbest çağrışımın kullanılması ve çözümlemelerde aktarım sürecinin anahtar olarak ele alınması gibi tedavi yöntemleri geliştirdi. Cinselliği yeniden tanımlarken çocukluk süreçlerini de buna dâhil ettiği Oidipus kompleksi kavramını psikanalitiğin merkezine yerleştirdi. Rüyaları arzu tatmin yeri kabul ederek hastalarının semptom oluşumlarına ve bastırılmış duygularına dair bulguları rüyaları inceleyerek elde etti.
 
+### 🔎 Hayatı
+
+Sigmund Freud, 6 Mayıs 1856'da Moravya, Freiberg'de orta hâlli bir Yahudi yün tüccarının ikinci evliliğinden dünyaya geldi. Ekonomik bunalımdan dolayı ailesi Viyana'ya yerleşmek zorunda kaldığında, Freud üç buçuk yaşındaydı. 1938 yılına kadar burada yaşadı.
+
+Lisede Latince, Fransızca ve İngilizce öğrenirken kendi çabalarıyla İbranice, İspanyolca ve İtalyanca öğrendi. Başarılı bir öğrenciydi. Goethe'nin yapıtlarından etkilenerek, başlangıçta istemediği hâlde, tıp okumaya karar verdi.
+
+Üniversite yıllarında Yahudi düşmanlığıyla karşılaştı, okuldaki arkadaş çevresinden dışlandı. 1876 yılında fizyolojist Brücke'nin laboratuvarına girdi, burada anatomopatoloji ve insan sinir sistemi üzerine araştırmalar yaptı. 1881'de tıp öğrenimini bitirdi. 1883'te dönemin ünlü beyin anatomisi ve nöropatoloji uzmanı Dr. Theodor Meynert'in yönetiminde psikiyatri kliniğinde asistan olarak çalışmaya başladı.
+
+### 🔎 Eserleri
+
+Zur Psychopat­hologie des Alltagslebens (Günlük Yaşa­mın Psikopatolojisi)
+
+Über Psychoanaly­se (Psikanaliz Üzerine Beş Ders)
+
+Zur Einführung des Narzissmus (Narsisizmin İncelenmesine Giriş)
+
+Unbehagen in der Kultur (Uygarlı­ğın Huzursuzluğu)
+
+Jenseits des Lustprinzips Das Ich und das Es (Haz İlkesinin Ötesinde Ben ve İd)
+
+Der Mann Moses und die monotheistische Religion (Musa ve Tektanrıcılık)
+
+Cinsellik Kuramı Üzerine Üç Deneme, 1905
+
+Der Witz und seine Beziehung zum Unbewussten, Espriler ve Bilinçdışı İle İlişkileri, 1905
+
+Psychoanalytische Bemerkungen über einen autobiographisch beschriebenen Fall von Paranoia / Der Fall Daniel Paul Schreber, (Bir otobiyografik paranoya vakasında psikanalitik yorumlar/Dava Daniel Paul Schreber), 1910/11
+
 **Maddenin ana başlıkları:** Hayatı · Eserleri · Hayat kronolojisi
 
 **Komşu kavramlar:**
@@ -66,6 +94,20 @@ Beyin, serebrum, beyinsapı ve beyincikten oluşur. Vücudun çoğu aktivitesini
 
 İnsan beyninin en büyük kısmı olan serebrum, iki serebral yarım küreden oluşur. Her yarım kürenin beyaz maddeden oluşan bir iç çekirdeği ve boz maddeden oluşan bir dış yüzeyi (serebral korteks) vardır. Korteksin dış katmanı neokorteks ve iç allokortekstir. Neokorteks altı nöronal katmandan oluşurken, allokorteks üç veya dört katmandan oluşur. Her yarım küre dört loba ayrılır - frontal, temporal, parietal ve oksipital loblar. Frontal lob, özdenetim, planlama, muhakeme ve soyut düşünme gibi yönetici işlevlerle ilişkilendirilirken, oksipital lob görmeyle ilişkilendirilir. Her lobda, kortikal alanlar duyusal, motor ve ilişki bölgeleri gibi belirli işlevlerle ilişkilendirilir. Sol ve sağ yarım küreler şekil ve işlev olarak genel olarak benzer olsa da, bazı işlevler bir tarafla ilişkilendirilir, örneğin solda dil ve sağda görsel-mekansal yetenek gibi.
 
+### 🔎 Yapı
+
+Yetişkin insan beyni ortalama olarak yaklaşık 1,2-1,4 kg (2,6-3,1 lb) ağırlığındadır. Bu da toplam vücut ağırlığının yaklaşık %2'sine denk gelir ve erkeklerde yaklaşık 1260 cm3, kadınlarda ise 1130 cm3'lük hacmındadır. Önemli bireysel farklılıklar vardır, erkekler için standart referans aralığı 1.180-1.620 g (2,60-3,57 lb) ve kadınlar için 1.030-1.400 g (2,27-3,09 lb).'dır.
+
+Serebral yarım kürelerden oluşan serebrum, beynin en büyük kısmıdır ve diğer beyin yapılarını örter. Yarım kürelerin dış bölgesi olan serebral korteks, nöronların kortikal katmanlarından oluşan boz maddedir. Her yarım küre dört ana loba ayrılır - frontal lob, parietal lob, temporal lob ve oksipital lob. Bazı kaynaklara göre merkezi lob, limbik lob ve insular lob olmak üzere üç lob daha dahil edilmiştir.
+
+### 🔎 Metabolizma
+
+Beyin, insan vücudunun kullandığı enerjinin %20'sine kadarını tüketir; bu diğer tüm organlardan daha fazladır.
+
+İnsanlarda kan şekeri, çoğu hücre için birincil enerji kaynağıdır ve beyin de dahil olmak üzere birçok dokuda normal işlev için kritik önemi vardır. İnsan beyni, aç ve hareketsiz kişilerde kan şekerinin yaklaşık %60'ını tüketir. Beyin metabolizması normalde enerji kaynağı olarak kan şekerine dayanır; ancak az glikoz zamanlarında (oruç, dayanıklılık egzersizi veya sınırlı karbonhidrat alımı gibi) beyin, daha az glikoz ihtiyacıyla yakıt olarak keton cisimciklerini kullanır. Beyin egzersiz sırasında laktat da kullanabilir. Beyin, glikozu glikojen formunda depolar, ancak karaciğer veya iskelet kasındaki miktardan önemli ölçüde daha az miktarlardadır.
+
+Uzun zincirli yağ asitleri kan-beyin bariyerini geçemez, ancak karaciğer bunları parçalayarak keton cisimcikleri üretebilir.
+
 **Maddenin ana başlıkları:** Yapı · Metabolizma · İşlev · Evrim
 
 **Komşu kavramlar:**
@@ -87,6 +129,10 @@ Beyin, serebrum, beyinsapı ve beyincikten oluşur. Vücudun çoğu aktivitesini
 Klasik koşullanma ya da tepkisel koşullanma, organizmaların doğal uyarıcılara verdiği doğal tepkileri, yapay uyarıcılara da verip vermediğini denemek için yapılmış deneyler bütünüdür. Psikoloji tarihinde birçok yaklaşım vardır, bunlardan biri olan davranışçılar bu koşullanma türüyle ilgili ilk deneyleri yapmışlardır.
 
 Klasik koşullanma ile deney grubuna ödül veya ceza verilmez. Deney grubunda istenen veya istenmeyen davranışlar sonucunda ödül veya ceza verilmesi edimsel koşullanma ile alakalıdır. Psikoloji biliminde klasik koşullanma denince akla gelen ilk isim Rus fizyolog İvan Pavlov'dur. John B. Watson ile davranışçı yaklaşımın önde gelen isimlerden olan Pavlov, köpekler üzerinde bir takım deneyler yapmıştır.
+
+### 🔎 Ivan Pavlov'un deneyi
+
+Doğal uyarıcı, organizmaların doğal olarak ve refleksel bir biçimde tepki verdikleri öğretilmemiş ve kalıtımsal olan uyarıcı demektir. Doğal tepki ise organizmanın bir uyarıcıya karşı gösterdiği doğal bir tepkidir. Tüm köpekler kendileri için doğal bir uyarıcı olan ete karşı doğal bir tepki vermektedirler. Köpeklerin doğal tepkisi ise salyalarıdır. Klasik koşullanmada ilk olarak köpeğe doğal uyarıcı olarak et verilir. Bu doğal uyarıcı karşısında köpek doğal tepkisini yani salyasını vermektedir. Pavlov ikinci adımda ise köpeğe doğal uyarıcı olan et verirken bunun yanında da yapay uyarıcı olan zili çalmaya başlamıştır. Bu durum bir süre devam edince, köpek zil çalınca kendisini et verileceğini öğrenmiş, yani bu duruma koşullanmıştır. Pavlov bir süre sonra köpeğine et vermeyip sadece zil çalmıştır ve köpeği tekrar salya tepkisi vermiştir.
 
 **Maddenin ana başlıkları:** Ivan Pavlov'un deneyi
 
@@ -123,4 +169,5 @@ Klasik koşullanma ile deney grubuna ödül veya ceza verilmez. Deney grubunda i
 - [Lisansüstü ve Akademik Kariyer — Psikoloji: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Psikoloji: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

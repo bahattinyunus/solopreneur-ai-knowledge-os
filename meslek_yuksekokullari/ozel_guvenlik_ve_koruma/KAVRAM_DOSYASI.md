@@ -2,7 +2,7 @@
 
 # 🧩 Özel Güvenlik ve Koruma — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -48,6 +48,12 @@ Güvenlik görevlisi kartı 5 yıl geçerlidir ve yenilenmesi devam eğitimi yü
 
 Avustralya topraklarında güvenlikle ilgili bir iş yürüten veya çalışan herkesin bir lisansı olmalıdır. Avustralya'nın altı eyaletinde ve iki bölgesinde her birinde güvenlik faaliyetlerini kapsayan ayrı bir yasa vardır. Eyalet / bölge bazında lisans yönetimi değişir ve ya polis tarafından ya da Genel Savcılık Bakanlığı veya Adalet Bakanlığı veya Tüketici İşleri Departmanı tarafından yapılır.
 
+### 🔎 Dünya'daki bazı uygulamalar
+
+Kanada'da özel güvenlik on eyalet ve üç bölgenin yargı yetkisi altındadır. Kanada'nın on eyaleti ve onun bir bölgesi (Yukon) sözleşmeye dayalı güvenlik alanını düzenleyen mevzuata sahiptir. Bu on bir yetki alanı, güvenlik hizmeti sunan şirketlerin ve çalışanlarının lisans almasını gerektirir. Kanada'nın çoğu eyaleti, sözleşmeli güvenlik firmaları ve çalışanları tarafından kelepçe ve silahların (ateşli silahlar ve coplar gibi) kullanımını ya tamamen yasaklar ya da sadece belirli durumlarda izin verir.
+
+Fransa'da güvenlik görevlileri (agents de sécurité), İçişleri Bakanlığı tarafından verilen bir hizmet kimliği taşımalıdır. Kart, özel bir eğitimle tamamlanabilen 175 saatlik bir formasyondan sonra verilir (K9, ateşli silahlar, deniz güvenliği vb.). Eski kolluk kuvvetleri ve askerî personel kartın kısmen veya tamamen çıkartılmasını talep edebilir.
+
 **Maddenin ana başlıkları:** Dünya'daki bazı uygulamalar
 
 **Komşu kavramlar:**
@@ -69,6 +75,16 @@ Avustralya topraklarında güvenlikle ilgili bir iş yürüten veya çalışan h
 Kapalı devre televizyon (İngilizce: Closed-Circuit Television, CCTV), kameraların görüntü sinyallerini belirli bir konuma ilettikleri sistemdir. Televizyondan en önemli farkı sinyalin herkese açık bir biçimde taşınmamasıdır. Kısaca CCTV çalışmakta olduğu banka, şirket, havaalanı gibi tesislerin kullanımına mahsus bir televizyon sistemidir. Belirli bir alanın görüntüsünün belirli monitörlere verildiği görüntüleme sistemi olarak da düşünülebilir. CCTV'nin önceleri deneysel kullanım alanları bulunsa da günümüzde genellikle güvenlik amacıyla kurulur.
 
 Bir CCTV sistemi CCTV kameralar, lensler, dijital kayıt cihazı ve monitörlerden oluşur. CCTV sisteminin en büyük özelliği görüntülerin zamana doğru orantılı olarak kaydedilmesidir.
+
+### 🔎 Tarihçe
+
+İlk ticari CCTV sistemi Amerika Birleşik Devletleri'nde Vericon tarafından 1949 yılında duyurulmuştur. İlk kapalı devre televizyonların en büyük problemi video görüntülerinin kayıt edilebilme imkânının olmamasıydı. Bu da monitörlerin sürekli bir operatör tarafından izlenmesini gerektiriyordu. Video kaydı ancak 1970'lerde video kaset kaydediciler (VCR) çıktıktan sonra mümkün olabildi. 90'ların sonunda dijital kayıt cihazlarının duyurulmasıyla birlikte de artık video kasetler yerine sabit disklere (HDD) kayıt dönemi başlamış oldu. Günümüzde de CCTV kayıt cihazlarında sabit diskler kullanılmaktadır.
+
+### 🔎 Kullanım alanları
+
+CCTV günümüzde elektronik güvenlik endüstrisinin bir parçası hâline gelmiştir. Türkiye'de 2007'den beri kurulmaya başlanan MOBESE (MOBil Elektronik Sistem Entegrasyonu) ile İstanbul'da suç ve suçla mücadele amacıyla 1206 noktada toplam 4212 kameralı coğrafî açıdan geniş bir alana yayılan CCTV sistemi oluşturulmuştur. Günümüzde özel şirketlerin de hemen hepsi CCTV sistemine sahiptirler. Çok yaygın olmasa da ev kullanımına uygun CCTV sistemleri de yavaş yavaş bakıcı izleme, evcil hayvan kontrolü ve benzeri amaçlarla güvenlik için kullanılmaktadır.
+
+Gelişen teknoloji ile birlikte trafik kurallarını ihlal eden araçların tespit edilmesi amacına yönelik olarak İstanbul'da ve Türkiye'nin çeşitli illerinde EDS (Elektronik Denetleme Sistemi) adıyla bilinen CCTV sistemleri kurulmuştur.
 
 **Maddenin ana başlıkları:** Tarihçe · Kullanım alanları
 
@@ -160,4 +176,5 @@ Geçiş kontrol sistemleri, günümüzde çok yaygın olarak kullanılmaktadır.
 - [Lisansüstü ve Akademik Kariyer — Özel Güvenlik ve Koruma: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Özel Güvenlik ve Koruma: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

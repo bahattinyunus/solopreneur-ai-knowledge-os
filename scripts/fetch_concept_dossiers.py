@@ -3,7 +3,8 @@
 
 `assets/lessons/manifest.json` her bölüm için dört kavram sayar. Bu betik her
 kavramın Vikipedi maddesinden giriş paragraflarını, maddenin ana başlıklarını ve
-komşu kavramları (ve onların tek cümlelik tanımlarını) alır; sonucu `assets/concepts/dossier.json` dosyasına yazar.
+komşu kavramları (ve onların tek cümlelik tanımlarını), ayrıca maddenin ilk iki ana
+bölümünden birer "derinleşme" metni alır; sonucu `assets/concepts/dossier.json` dosyasına yazar.
 Daha önce derlenen kavramlar atlanır; `--refresh` hepsini yeniden derler.
 
     python scripts/fetch_concept_dossiers.py
@@ -123,6 +124,34 @@ def clean_related(links: list[dict], title: str, lang: str, intro: str, known: s
     return [[name, f"https://{lang}.wikipedia.org/wiki/" + urllib.parse.quote(name.replace(" ", "_"))] for _, _, name in ranked[:5]]
 
 
+def deep_sections(body: str, count: int = 2, limit: int = 900) -> list[list]:
+    """Madde gövdesinden ilk `count` ana bölüm: [başlık, paragraflar]. Kaynakça türü bölümler ve formül satırları atlanır."""
+    out: list[list] = []
+    name: str | None = None
+    lines: list[str] = []
+
+    def close() -> None:
+        if name and name.lower() not in SKIP_SECTIONS and len(out) < count:
+            paragraphs = clean_paragraphs("\n".join(lines), limit)
+            if sum(map(len, paragraphs)) >= 250:
+                out.append([name, paragraphs])
+
+    for line in body.split("\n"):
+        head = re.fullmatch(r"(=+)\s*(.*?)\s*=+\s*", line)
+        if head and len(head.group(1)) == 2:
+            close()
+            name, lines = head.group(2), []
+        elif not head and "displaystyle" not in line and "\t" not in line:
+            lines.append(line)
+    close()
+    return out
+
+
+def deepen(lang: str, title: str) -> list[list]:
+    full = api(lang, action="query", prop="extracts", explaintext="1", exsectionformat="wiki", redirects="1", titles=title)
+    return deep_sections((full.get("query", {}).get("pages") or [{}])[0].get("extract", ""))
+
+
 def intros(lang: str, titles: list[str]) -> dict[str, tuple[str, str]]:
     """İstenen ad -> (maddenin gerçek adı, giriş metni); 20'lik gruplarla sorulur."""
     out: dict[str, tuple[str, str]] = {}
@@ -209,6 +238,26 @@ def main() -> int:
             if i % 100 == 0:
                 save()
                 print(f"{i}/{len(found)}", flush=True)
+
+    # Derinleşme metinleri: "body" alanı olmayan her kavram için maddenin ilk iki ana bölümü.
+    shallow = [slug for slug in sorted(done) if "body" not in done[slug]]
+
+    def dig(slug: str) -> tuple[str, list[list] | None]:
+        try:
+            return slug, deepen(*page_ref(topics[slug]["page"]))
+        except Exception as err:
+            print(f"  ! {slug}: {err}", file=sys.stderr, flush=True)
+            return slug, None
+
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        for i, (slug, body) in enumerate(pool.map(dig, shallow), 1):
+            if body is not None:
+                done[slug]["body"] = body
+            if i % 100 == 0:
+                save()
+                print(f"derinleşme {i}/{len(shallow)}", flush=True)
+    if shallow:
+        save()
 
     # Komşu kavramların tek cümlelik tanımları: dil -> ad -> cümle.
     from weave_concept_dossiers import first_sentence

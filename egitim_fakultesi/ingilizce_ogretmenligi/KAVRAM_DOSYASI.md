@@ -2,7 +2,7 @@
 
 # 🧩 İngilizce Öğretmenliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -41,6 +41,20 @@ Yabancı dil olarak İngilizce eğitimi, anadili İngilizce olmayan kimselere, �
 
 20 ve 21. yüzyıldaki siyasi ve teknolojik gelişmelere bağlı olarak dünyada İngilizcenin öneminin giderek artması sonucu özellikle Anglosakson Batı dünyası ile siyasi, askerî ve ekonomik bağları kuvvetli olan ülkelerde İngilizce eğitimi gerek devlet tarafından gerekse özel sektör tarafından teşvik edilmeye başlandı. Akademik hayatta ve meslek hayatında avantajlar sağlaması nedeniyle pek çok insan yabancı dil olarak İngilizce eğitimine yöneldi.
 
+### 🔎 Eğitsel yaklaşım
+
+İngilizce öğretiminin yöntemi, öğrencinin yeterlik düzeyine ve öğrenme bağlamına göre değişir. Öğretim, okulda zorunlu dersler, kurslar, çevrim içi ve kendi kendine çalışma ya da bu yolların birlikte kullanıldığı karma öğrenme düzenleriyle yürütülebilir. Sınıf içi etkileşim, özellikle konuşma ve dinleme becerilerinin gelişiminde belirleyici kabul edilir ve etkileşime dayalı uygulamalar dil edinimini destekler.
+
+Program tasarımında girdi, etkileşim ve çıktı arasında denge kurmak esastır. Bazı programlar öğretim materyallerini öğrencinin anadiliyle birlikte kullanırken, bazıları yalnızca İngilizceyle çalışır ve sözcük dağarcığı ile dilbilgisi anlatımını anlaşılabilir hale getirmek için uyarlamalar yapar. Araştırmalar, iletişimsel etkinliklerin biçime dikkat çalışmalarıyla dengelendiğinde sınıf içi öğrenmenin daha etkili olduğunu göstermektedir.
+
+### 🔎 Türleri
+
+Öğrencinin İngilizceyi kullanma amacına göre (gündelik ihtiyaçlar, akademik vs.) eğitimin türü, süresi ve kapsamı değişebilir. Dünyada İngilizce eğitiminde kullanılan en yaygın metodolojileri şunlardır:
+
+EFL (English as a Foreign Language/Yabancı dil olarak İngilizce) anadili İngilizce olmayan ve okul veya iş gereğiyle ya da hobi olarak İngilizce öğrenen kimselere verilen eğitimdir. Bu kurslara katılan öğrencilerin kurs masrafları çoğunlukla kendileri, ebeveynleri veya bağlı bulundukları kurum tarafından karşılanır; eğitimlidirler ve iyi motive olmuşlardır. TEFL kavramı öğretmenin aldığı eğitimi belirtirken, EFL öğrencilerin aldığı kursu belirtir.
+
+EFL eğitimi oldukça güncel yöntemlerle, iletişime dayalı olarak ve öğrenci merkezli bir yaklaşımla eğitim verilir. Bu açılardan ana akım zorunlu eğitimdeki İngilizce derslerinden oldukça farklıdır.
+
 **Maddenin ana başlıkları:** Eğitsel yaklaşım · Türleri · Türkiye'de İngilizce eğitimi · Uluslararası seviye tespit sınavları
 
 **Komşu kavramlar:**
@@ -65,6 +79,18 @@ Yabancı dil olarak İngilizce eğitimi, anadili İngilizce olmayan kimselere, �
 Orta İngilizce döneminde yazım varyantları yaygındır. Kaynaklarda Englissh, Englysshe ve English biçimleri görülür. İskoçya'da 16. yüzyıldan itibaren yerel yazı dili için Scottis/Scots adlandırması yerleşmiştir. Böylece Inglis adı İngiltere'ye atıf yapan daha dar bir kapsama çekilmiştir. Güncel otoglotonim Englishtir. Başka dillerdeki karşılıklar çoğunlukla Latince–Fransızca çizgisi üzerinden türemiş biçimlerdir. Örnek olarak Fransızca anglais, İtalyanca inglese, İspanyolca inglés ve Türkçe İngilizce sayılabilir. Türkçedeki İngiliz etnonimi ve İngilizce dil adı, Osmanlı metinlerinde İngiliz/İngilizce biçimleriyle kullanılagelmiş ve modernleşme döneminde standartlaşmıştır.
 
 Adlandırmada iki ayrım öne çıkar. Birincisi, halk adı (English/İngiliz) ile dil adı (English/İngilizce) eş kökenlidir ancak kullanım bağlamları farklıdır.
+
+### 🔎 Etimoloji ve adlandırma
+
+İngilizce adı, Eski İngilizcedeki Englisc (yakl. [ˈeŋɡliʃ]) sözcüğünden gelir. Englisc, Britanya'ya yerleşen Germen topluluklarından Anglusların (Lat. Angli) adından türetilmiştir. Anglus adının kökeni çoğu kez Schleswig-Holstein'daki Angeln yarımadasıyla ilişkilendirilir. Ülke adı England, Eski İngilizcedeki Engla land "Anglusların ülkesi" bileşiminden evrilmiştir.
+
+Orta İngilizce döneminde yazım varyantları yaygındır. Kaynaklarda Englissh, Englysshe ve English biçimleri görülür. İskoçya'da 16. yüzyıldan itibaren yerel yazı dili için Scottis/Scots adlandırması yerleşmiştir. Böylece Inglis adı İngiltere'ye atıf yapan daha dar bir kapsama çekilmiştir. Güncel otoglotonim Englishtir. Başka dillerdeki karşılıklar çoğunlukla Latince–Fransızca çizgisi üzerinden türemiş biçimlerdir. Örnek olarak Fransızca anglais, İtalyanca inglese, İspanyolca inglés ve Türkçe İngilizce sayılabilir.
+
+### 🔎 Sınıflandırma
+
+İngilizce, Hint-Avrupa dil ailesinin Cermen dilleri alt ailesinin bir üyesidir. Diğer Cermen dillerinden Almanca ve Felemenkçe ile birlikte bu alt ailenin batı koluna mensup olan dil, bu grup içerisinde Friz dilleri ile beraber Anglo-Friz dilleri grubuna bağlıdır. Modern İngilizce ve tarihi İngilizce formları ile İngilizce ile çok yakın bir ilişkide olan Scots (Kelt İskoççası ile karıştırılmamalıdır) İngiliz dilleri alt grubunu oluşturmaktadır.
+
+İzlandaca ve Faroece dillerinde olduğu gibi İngilizcenin bir ada grubunda konuşulmasının yarattığı izolasyon, dilin Kıta Avrupası'ndaki diğer Cermen dillerinden etkilenmesini engellemiş ve farklılaşmasına neden olmuştur. Modern İngilizce, en yakın akrabası olduğu Friz dilleri de dahil olmak üzere hiçbir Anakara Cermen dili ile karşılıklı anlaşılabilirlik göstermemektedir.
 
 **Maddenin ana başlıkları:** Etimoloji ve adlandırma · Sınıflandırma · Tarihçe · Coğrafi dağılım · Fonoloji ve sesbilgisi · Lehçeler, aksanlar ve çeşitleri · Örnek yazı
 
@@ -108,6 +134,20 @@ Yabancı dil, bireyin yaşadığı toplumda günlük iletişim aracı olarak kul
 
 Yabancı dil eğitimi yalnızca dilsel becerilerin kazandırılmasıyla sınırlı değildir. Kültürlerarası iletişim, çokkültürlülük, eleştirel düşünme ve bireyler arası etkileşim gibi alanları da kapsar. Bu nedenle, yabancı dil öğretimi; uygulamalı dilbilim, eğitim bilimleri, psikodilbilim, sosyodilbilim ve kültürel çalışmalar gibi disiplinlerle yakından ilişkilidir.
 
+### 🔎 Tanımlar ve kavramsal çerçeve
+
+Yabancı dil, bireyin yaşadığı toplumda günlük iletişim aracı olarak kullanılmayan dillere verilen addır. Buna karşılık, bireyin yaşadığı çevrede konuşulan ancak kendisinin sonradan öğrendiği dillere İkinci dil denir. Örneğin Kanada'da İngilizce ve Fransızca, bazı bireyler için ikinci dil konumundayken, Türkçe konuşan bir birey için Japonca çoğunlukla yabancı dildir. Bu ayrım, yalnızca dilin statüsünü değil, öğretim yaklaşımını da etkiler. İkinci dil öğreniminde toplumsal entegrasyon, iletişimsel yeterlik ve dil içselleştirmesi daha ön plandayken; yabancı dil öğretiminde daha çok okuma, yazma, kelime bilgisi ve dilbilgisi odaklı yapılandırmalar görülür.
+
+Yabancı dil eğitimi yalnızca dilsel becerilerin kazandırılmasıyla sınırlı değildir. Kültürlerarası iletişim, çokkültürlülük, eleştirel düşünme ve bireyler arası etkileşim gibi alanları da kapsar.
+
+### 🔎 Tarihsel gelişim
+
+Yabancı dil eğitimi, insanlık tarihinde çok eski dönemlerden bu yana çeşitli amaçlarla uygulanmış, her toplum kendi ihtiyaçları doğrultusunda bu alanda farklı gelenekler geliştirmiştir. Antik uygarlıklardan günümüze uzanan bu süreçte, dil öğretimi önce dinî ve entelektüel elitlere yönelik sınırlı bir uğraş iken, zamanla geniş halk kitlelerine yayılan sistematik bir eğitim alanına dönüşmüştür. Öğretim yöntemleri, öğrenme ortamları ve öğretilen diller tarihsel dönemlere ve coğrafyalara göre değişiklik göstermiştir.
+
+Aşağıdaki alt başlıklarda farklı kültür ve dönemlerde yabancı dil öğretiminin nasıl şekillendiği ele alınmaktadır.
+
+İslam dünyasında yabancı dil eğitimi, özellikle Abbâsîler döneminden itibaren çok dillilik ve çeviri faaliyetleri üzerinden kurumsallaşmaya başlamıştır. 8.
+
 **Maddenin ana başlıkları:** Tanımlar ve kavramsal çerçeve · Tarihsel gelişim · Öğretim yöntemleri · Yöntemlerin karşılaştırılması · Ulusal örnekler · İstatistiksel veriler ve endeksler · Tartışmalar ve eleştiriler
 
 **Komşu kavramlar:**
@@ -143,4 +183,5 @@ Yabancı dil eğitimi yalnızca dilsel becerilerin kazandırılmasıyla sınırl
 - [Lisansüstü ve Akademik Kariyer — İngilizce Öğretmenliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — İngilizce Öğretmenliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

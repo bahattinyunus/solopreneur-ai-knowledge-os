@@ -2,7 +2,7 @@
 
 # 🧩 Uçak Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -41,6 +41,14 @@ Jet motoru veya diğer adıyla tepkili motor, atmosferden aldığı havayı sık
 
 Günümüzde birçok jet motoru çeşidi geliştirilmiştir. Bunlardan bazıları; turbojet, turbofan, turboprop, turboşaft ve ramjettir.
 
+### 🔎 Tarihçe
+
+Gaz tepkimesiyle çalışan ilk makine M.S. 250 yılında İskenderiyeli Heron tarafından buhar tepkisinden faydalanılarak gerçekleştirildi. Bu, içine gönderilen buharı iki tarafında bulunan kıvrık borulardan fışkırtarak dönen bir küresel kap şeklindeydi. Gaz tepkisiyle çalışan roketler, M.S. 1232'de Kaifeng Kuşatması'nda Çinliler tarafından silah olarak kullanıldı. Çinlilerin aynı prensibe göre çalışan havaî fişekleri kullanmaları M.Ö. 3000 yılına kadar dayanır. İnsan tarafından idâre edilen ilk taşıt aracının gaz tepkisiyle tahriki, İngiliz fizikçi Newton tarafından gerçekleştirildi. 1687'de Newton “Hareket Miktarı Teoremi” ile jet tepkisini fiziki olarak açıkladı. Bunun uygulaması olarak da buhar tepkisi kullanarak bir arabanın hareketini sağladı.
+
+### 🔎 Gelişimi ve çalışma prensibi
+
+Günümüzün jet motorlarının esası olan gaz türbini ilk defa 1791 yılında John Baber tarafından tasarlandı. İlk başarılı uygulama ise 1911'de Alfred Büchi tarafından tasarlanan türboşarjörlerin Brown-boveri firması tarafından üretimi ve 1916'da uçaklarda kullanılmaya başlanmasıyla gerçekleştirildi. Gaz türbininin bir uygulaması olan turboşarjör motordan çıkan sıcak egzoz gazlarının bir türbini, türbinin de motorun yanma odasına sıkıştırılmış basınçlı hava gönderen kompresörü tahrik etmesiyle çalışır. Basınçlı havanın içine yakıt püskürtülmesi ile yanma sonucu ısınarak âniden genişleyen hava egzoztan hızla çıkarken türbini de döndürür. Bu şekilde motorun gücü çok artar. Egzoz gazlarının jet tepkisinden uçakların tahrikinde faydalanmayı tasarlayarak ilk olarak gerçekleştiren kişi İngiliz Krallık Hava kuvvetleri pilotlarından Frank Whittle'dir.
+
 **Maddenin ana başlıkları:** Tarihçe · Gelişimi ve çalışma prensibi
 
 **Komşu kavramlar:**
@@ -68,6 +76,16 @@ Yolcu uçakları 20. yüzyılın başlarından bu yana genişleyen büyük bir s
 1933-1934 arasında, aerodinamik profilli gövdesi tümüyle metalden yapılmış hızlı ve rahat "Boeing 247 D"ler "Douglas DC-2"ler ve "DC-3"ler, "Lockheed 10"lar hizmete girdi. ABD'deki ve Avrupa'daki önde gelen havayolu şirketleri uzun yıllar hava filolarını bu uçaklardan oluşturdular.
 
 Kıtalar arası yolcu uçakları 20 yüzyılın başında deniz uçakları ile sürdürüldü. 1930'larda Lufthansa şirketi 12 motorlu dünyanın en büyük deniz yolcu uçağını hizmete soktu.
+
+### 🔎 Tarihçe
+
+Yolcu uçakları 20. yüzyılın başlarından bu yana genişleyen büyük bir sektör olan ticari havacılık sektöründe önemli rol oynar. İlk yolcu uçakları günümüzdeki modern yolcu uçaklarından çok farklıydı. Düzenli tarifeli ilk hava yolcu taşımacılığı 1912'de Graf Von Zeppelin'in "Delag" adlı hava gemisiyle başlamıştı. Bu hava gemisi ilk yolcu uçağı sayılabilirdi. Bu alandaki asıl etkinlikler I. Dünya Savaşı'ndan sonra başlatıldı. 1919'da Zeplinler yine düzenli seferlere başladı. Ama 1936'da hidrojen gazıyla havalanan 'Hindenburg' adlı hava gemisinin yanması hava taşımacılığında zeplinlerin yerini uçakların almasını hızlandırdı.
+
+1933-1934 arasında, aerodinamik profilli gövdesi tümüyle metalden yapılmış hızlı ve rahat "Boeing 247 D"ler "Douglas DC-2"ler ve "DC-3"ler, "Lockheed 10"lar hizmete girdi.
+
+### 🔎 Modern yolcu uçakları
+
+21 yüzyılda yolcu uçaklarında yolcu kapasitesini artırmaya yönelik geniş gövde şeklinde tasarlanmaktadır. Buna en güzel örnek "Airbus A380". "Airbus A380" 853 yolcu kapasiteli "Rolls-Royce Trent 900" gibi çok geliştirmiş motora sahip ve her türlü modern teknoloji donatılmış uçaklardır. Aynı prensibi Rus yapımı yolcu uçakları izlemektedir.
 
 **Maddenin ana başlıkları:** Tarihçe · Modern yolcu uçakları · Aktif üreticiler
 
@@ -97,6 +115,22 @@ Kanat, günlük hayatta farklı alanlarda kullanılan ve çeşitli anlamları ol
 
 Kanat ayrıca, hayvan anatomisinde kullanılan bir terimdir. Kuşlar, tavuklar, ördekler gibi kanatlı hayvanların uçmasını sağlayan ve hareketli parçalardan oluşan yapıya kanat denir.
 
+### 🔎 Etimolojisi ve kullanımı
+
+Kanat" kelimesinin kökeni Türkçedir ve eski Türkçede "kana+(d)" olarak kullanılıyordu. Bu kelime, Orta Asya'da (Moğol) kullanılan Türk lehçelerinde de aynı şekilde kullanılıyordu.
+
+"Kanat" kelimesi, Türkçeden diğer dillere de geçmiştir. Örneğin, Farsçada "kanat" kelimesi aynı şekilde kullanılırken, Arapçada "canaat" kelimesi olarak yer almaktadır.
+
+Köken olarak "kanat" kelimesi, Türkçedeki "kan" kelimesinden türemiştir. "Kan" kelimesi, bir şeyin yanlarına eklenen uzantıları ifade etmek için kullanılan bir kelimeydi. Bu nedenle, "kanad" kelimesi, bir şeyin yanlarında bulunan uzantılar anlamında kullanılmıştır ve zamanla "kanat" şekline dönüşmüştür.
+
+Kanat, günlük hayatta farklı alanlarda kullanılan ve çeşitli anlamları olan bir kelime olarak karşımıza çıkmaktadır. Örneğin, havacılıkta kanat, uçakların uçmasını sağlayan, yüzey alanı geniş ve genellikle aerodinamik olarak tasarlanmış yapılardır.
+
+### 🔎 Aerodinamik
+
+Kelime iki Yunanca kelimeden gelir: hava ile ilgili "aerios" ve kuvvet anlamına gelen "dynamis". Aerodinamik, kuvvetlerin ve bunun sonucunda nesnelerin havadaki hareketinin incelenmesidir.
+
+İki katı cisim bir mekanik süreçte etkileştiğinde, kuvvetler temas noktasında iletilir veya uygulanır. Ancak bir katı cisim bir akışkanla etkileştiğinde, akışkan şeklini değiştirebildiği için açıklamak daha zordur. Bir akışkan içindeki katı bir cisim için "temas noktası", cismin yüzeyindeki her noktadır. Akışkan, cisim etrafında akabilir ve tüm noktalarda fiziksel teması sürdürebilir. Katı bir cisim ile akışkan arasındaki mekanik kuvvetlerin iletimi veya uygulanması, cismin yüzeyindeki her noktada gerçekleşir. Ve iletim, akışkan basıncı aracılığıyla gerçekleşir.
+
 **Maddenin ana başlıkları:** Etimolojisi ve kullanımı · Aerodinamik · Biyomekanik &amp; mekanik
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kanat) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wing.two.arp.600pix.jpg)*
@@ -112,6 +146,10 @@ Kokpit, genellikle uçaklar için kullanılan herhangi bir aracın kontrol edild
 Bir uçağın kokpitinde gösterge paneli, uçuş aletleri ve pilotun uçağı uçurabilmesini sağlayan kontroller bulunur. Çoğu uçakta bir kapı, kokpiti uçak kabininden ayırır. 11 Eylül 2001 saldırılarından sonra tüm büyük havayolu şirketleri kokpit kapıları korsanların erişimine karşı güçlendirdiler.
 
 Kokpit kelimesi, 17. yüzyılda horoz dövüşüne atıfta bulunmadan, denizcilik terimi olarak bir geminin arka tarafındaki cockswain istasyonunun bulunduğu bölgeyi belirtmek amacıyla kullanılmış olduğu görülmektedir. Cockswain, bir gemiden başka bir gemiye binmek veya insanları karaya çıkarmak için gönderilen daha küçük bir "teknenin" pilotuna verilen isimdir. "cockswain" kelimesi, tekne hizmetçileri için eski İngilizce terimlerden türetilmiştir (coque yani kabuk Fransızca bir kelimedir; swain ise eski İngilizcede oğlan veya hizmetkar demektir). Denizciler tarafından savaş sırasında kokpitte rıhtım haline getirildi ve geminin cerrahı için operasyon istasyonu olarak hizmet etti. Böylece 18. yüzyılda, "kokpit" yaralıların alındığı bir savaş gemisinin arka alt güvertesinde yer alan bir yer olarak tanımlandı. Aynı terim daha sonra bir yelkenli geminin yönlendirildiği yeri belirlemek için kullanıldı, çünkü eski anlamlarında belirtildiği gibi arkada yer alıyor ve genellikle bir kuyu veya "çukurda" bulunuyordu.
+
+### 🔎 Etimoloji
+
+Kokpit kelimesi, 17. yüzyılda horoz dövüşüne atıfta bulunmadan, denizcilik terimi olarak bir geminin arka tarafındaki cockswain istasyonunun bulunduğu bölgeyi belirtmek amacıyla kullanılmış olduğu görülmektedir. Cockswain, bir gemiden başka bir gemiye binmek veya insanları karaya çıkarmak için gönderilen daha küçük bir "teknenin" pilotuna verilen isimdir. "cockswain" kelimesi, tekne hizmetçileri için eski İngilizce terimlerden türetilmiştir (coque yani kabuk Fransızca bir kelimedir; swain ise eski İngilizcede oğlan veya hizmetkar demektir). Denizciler tarafından savaş sırasında kokpitte rıhtım haline getirildi ve geminin cerrahı için operasyon istasyonu olarak hizmet etti. Böylece 18. yüzyılda, "kokpit" yaralıların alındığı bir savaş gemisinin arka alt güvertesinde yer alan bir yer olarak tanımlandı.
 
 **Maddenin ana başlıkları:** Etimoloji
 
@@ -148,4 +186,5 @@ Kokpit kelimesi, 17. yüzyılda horoz dövüşüne atıfta bulunmadan, denizcili
 - [Lisansüstü ve Akademik Kariyer — Uçak Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Uçak Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

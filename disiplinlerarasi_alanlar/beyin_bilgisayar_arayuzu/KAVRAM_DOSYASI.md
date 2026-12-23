@@ -2,7 +2,7 @@
 
 # 🧩 Beyin-Bilgisayar Arayüzü (BCI) — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -45,6 +45,20 @@ Beyin-bilgisayar arayüzü araştırmaları ilk kez 1970'li yıllarda Ulusal Bil
 Beynin kortikal plastisitesi nedeniyle, implante edilmiş protezlerden gelen sinyaller, adaptasyondan sonra, beyin tarafından doğal sensör veya efektör kanalları gibi kullanılabilir. Yıllarca süren hayvan deneylerinin ardından, insanlara implante edilen ilk nöroprotez cihazlar 1990'ların ortalarında ortaya çıktı.
 
 Günümüzde çok çeşitli beyin - bilgisayar arayüzü uygulamaları bulunmaktadır. Bu uygulamalar başlıca kelime işleyiciler, uyarlanmış web tarayıcıları, tekerlekli sandalye ve nöro protezlerin kullanımı olarak sayılabilir.
+
+### 🔎 TARİHÇE
+
+Beyin - bilgisayar arayüzlerinin (BBA) tarihi, Hans Berger'in insan beyninin elektriksel aktivitesini keşfi ve elektroensefalografi (EEG)'in geliştirilmesiyle başlar. Berger ilk kez 1924 yılında, EEG aracılığıyla insan beyninin faaliyetini kaydetmeyi başarmıştır. Yaptığı çalışmada EEG izlerini analiz ederek Berger dalgası veya alfa dalgası gibi osilatuar aktivitelerini tanımlamıştır. Ardından, 1964 yılında Dr. William Gray Walter, beyin - bilgisayar arayüzü alanındaki ikinci çalışmayı yürütmüştür. Bu çalışma kapsamında, hastanın beyin motor bölgesine doğrudan elektrot bağlanmış ve hastadan önündeki sunumu değiştirmesi için bir düğmeye basmasını istemiştir.
+
+Bu çalışma ile Dr. Walter, beyin aktivitesinin hastanın butona basmaya niyetlendiğinde ortaya çıktığını ve bu aktiviteden sonra gecikmeli olarak projektörün hareket ettiğini gözlemlemiştir.
+
+### 🔎 Beyindeki Elektrik ve Manyetik Alanlar
+
+Beyin, sinir sisteminin komuta merkezidir. Duyu organlarından aldığı bilgileri işler, birleştirerek koordine eder ve üretmiş olduğu talimatları kaslara ve organlara gönderir. Beyin, temelde üç ana bölümden oluşur: beyin (serebrum), beyin sapı ve beyincik (serebellum).
+
+Bir insanda serebral korteks, yaklaşık olarak 15-33 milyar nöron içerir; bunların her biri birkaç bin nöronla sinaptik olarak bağlantılıdır. Beyin veya vücudun uzak bölümlerinde yer alan nöronlar birbirleriyle iletişimi aksiyon potansiyelleri ile kurmaktadırlar. Bellek, algılama, dikkat, farkındalık, düşünme ve bilinç gibi konularda serebral korteks önemli bir rol oynamaktadır.
+
+Beyin yapısal olarak 4 bölümden oluşur: Frontal lob, parietal lob, oksipital lob ve temporal lob. Frontal lob akıl yürütme, planlama, konuşma ve problem çözme gibi işlevlerden sorumludur.
 
 **Maddenin ana başlıkları:** TARİHÇE · Beyindeki Elektrik ve Manyetik Alanlar · Beyin Bilgisayar Arayüzü Sınıflandırması · Hayvanlarda BBA Araştırmaları · İnsanlarda BBA Araştırmaları
 
@@ -97,6 +111,16 @@ Sinir hücresi ya da nöron sinir sisteminin temel fonksiyonel birimidir. Başl�
 
 Soma bölgesinde çekirdek (nucleus) ve hücrenin yaşamsal işlevlerini sağlayan mekanizma bulunur. Dendiritler ise isimlerini Yunanca bir sözcük olan dendrondan almışlardır. Bu şekilde isimlendirilmelerinin sebebi şekillerinin bir ağaca benzemesidir. Dendiritler nöral iletişimin önemli alıcılarıdır. Bir nörondan diğerine geçen mesajlar, mesajı yollayan hücrenin terminal butonlarıyla mesajı alan hücrenin dendirit membranı ya da soma (hücre gövdesi) bölümü arasındaki birleşme yerleri olan sinapslar aracılığıyla iletilir/transfer edilir. Sinapslar işlevlerinden yola çıkılarak isimlerini Yunancada "bir araya gelmek" anlamındaki sunaptein sözcüğünden almışlardır. Sinapstaki iletişim terminal butondan öteki hücrenin membranına kadar olmak üzere tek yönlü bir şekilde gerçekleşir. Nöronun bir diğer bölümü olan akson, çoğu kez miyelin kılıfı ile kaplı uzun ve ince bir tüp şeklindedir. Aksonun temel işlevi bilgiyi hücre gövdesinden terminal butonlara taşımaktır. Aksonun taşıdığı bu temel mesaj aksiyon potansiyeli olarak adlandırılır. Aksiyon potansiyeli, kısa bir nabız atışına benzeyen elektriksel/kimyasal bir olaydır. Bütün aksonlardaki aksiyon potansiyeli her zaman aynı ölçüde ve hızdadır.
 
+### 🔎 Nöronun İç Yapısı
+
+Çift katmanlı lipit moleküllerinden meydana gelen ve içinde özel fonksiyonlara sahip çeşitli protein molekülleri bulunan membran nöronun sınırını oluşturur. Membranda bulunan proteinler bilginin iletimi açısından önemlidir.
+
+Hücre, içinde özelleşmiş küçük yapıları barındıran jölemsi bir maddeyle doludur. Bu maddeye sitoplazma denir. Sitoplazmanın içindeki özelleşmiş küçük yapılardan olan mitokondri, glikoz gibi besinleri parçalar ve böylelikle hücrenin işlevlerini gerçekleştirmesi için gereken enerji sağlanmış olur. Mitokondri, adenozin trifosfat (ATP) denilen kimyasalı üretir. Hücrenin iç kısmında çekirdek (nucleus) bulunur. Adını Latincede "kabuklu yemiş" anlamına gelen nucleustan alan çekirdek, içinde kromozomları barındırır. Kromozomlar uzun DNA dizilerinden oluşur ve protein yapmak için gerekli reçeteleri içermek gibi çok önemli bir işleve sahiptirler.
+
+### 🔎 İşlevlerine Göre Nöron Çeşitleri
+
+Üçe ayrılırlar: Duyusal nöronlar, motor nöronlar ve internöronlar (ara nöronlar). Duyusal nöronlar denilen özelleşmiş hücreler çevreden koku, tat, dokunma ve ses vasıtasıyla aldıkları bilgiyi beyne iletir. Motor nöronlar kasların kasılmasını kontrol ederek hareketi sağlar. Tamamen sinir sistemi içinde bulunan internöronlar (ara nöronlar) ise yanlarındaki nöronların yanında circuit (döngü) oluşturur (circuit lokal internöronlar tarafından gerçekleştirilir). Nakilci internöronlar ise beynin bir bölgesinde bulunan lokal internöronun oluşturduğu döngüyü (circuit) başka bir yerdeki döngüye bağlar. Beyindeki nöron döngüleri bu bağlantılardan yararlanarak öğrenme, algı için gereken işlevleri gerçekleştirir.
+
 **Maddenin ana başlıkları:** Nöronun İç Yapısı · İşlevlerine Göre Nöron Çeşitleri
 
 **Komşu kavramlar:**
@@ -118,6 +142,16 @@ Soma bölgesinde çekirdek (nucleus) ve hücrenin yaşamsal işlevlerini sağlay
 > Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
 
 Electrocorticography (ECoG), a type of intracranial electroencephalography (iEEG), is a type of electrophysiological monitoring that uses electrodes placed directly on the exposed surface of the brain to record electrical activity from the cerebral cortex. In contrast, conventional electroencephalography (EEG) electrodes monitor this activity from outside the skull. ECoG may be performed either in the operating room during surgery (intraoperative ECoG) or outside of surgery (extraoperative ECoG). Because a craniotomy (a surgical incision into the skull) is required to implant the electrode grid, ECoG is an invasive procedure.
+
+### 🔎 History
+
+ECoG was pioneered in the early 1950s by Wilder Penfield and Herbert Jasper, neurosurgeons at the Montreal Neurological Institute. The two developed ECoG as part of their groundbreaking Montreal procedure, a surgical protocol used to treat patients with severe epilepsy. The cortical potentials recorded by ECoG were used to identify epileptogenic zones – regions of the cortex that generate epileptic seizures. These zones would then be surgically removed from the cortex during resectioning, thus destroying the brain tissue where epileptic seizures had originated. Penfield and Jasper also used electrical stimulation during ECoG recordings in patients undergoing epilepsy surgery under local anesthesia.
+
+A doctor named Robert Galbraith Heath was also an early researcher of the brain at the Tulane University School of Medicine.
+
+### 🔎 Electrophysiological basis
+
+ECoG signals are composed of synchronized postsynaptic potentials (local field potentials), recorded directly from the exposed surface of the cortex. The potentials occur primarily in cortical pyramidal cells, and thus must be conducted through several layers of the cerebral cortex, cerebrospinal fluid (CSF), pia mater, and arachnoid mater before reaching subdural recording electrodes placed just below the dura mater (outer cranial membrane). However, to reach the scalp electrodes of a conventional electroencephalogram (EEG), electrical signals must also be conducted through the skull, where potentials rapidly attenuate due to the low conductivity of bone. For this reason, the spatial resolution of ECoG is much higher than EEG, a critical imaging advantage for presurgical planning. ECoG offers a temporal resolution of approximately 5 ms and spatial resolution as low as 1-100 μm.
 
 **Maddenin ana başlıkları:** History · Electrophysiological basis · Procedure · DCES · Clinical applications · Research applications · Recent advances
 
@@ -159,4 +193,5 @@ Electrocorticography (ECoG), a type of intracranial electroencephalography (iEEG
 - [Lisansüstü ve Akademik Kariyer — Beyin-Bilgisayar Arayüzü (BCI): Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Beyin-Bilgisayar Arayüzü (BCI): Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

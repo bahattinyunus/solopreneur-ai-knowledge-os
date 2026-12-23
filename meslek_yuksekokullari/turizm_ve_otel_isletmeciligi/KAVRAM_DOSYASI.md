@@ -2,7 +2,7 @@
 
 # 🧩 Turizm ve Otel İşletmeciliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,18 @@ Otel, kısa süreli konaklama için ücret karşılığında hizmet veren bir te
 Küçük ve düşük bütçeli oteller genellikle yalnızca temel hizmetleri sunarken, büyük ve yüksek bütçeli oteller ek olarak yüzme havuzu, bilgisayar ve yazıcı gibi donanımlara sahip iş merkezi, çocuk bakım hizmeti, toplantı ve etkinlik alanları, tenis veya basketbol sahaları, spor salonu, restoranlar, spa ve sosyal etkinlik hizmetleri sağlamaktadır.
 
 Otellerde konukların odalarını tanıyabilmeleri için oda numaraları kullanılır. Bazı butik ve lüks otellerde odalar özel olarak dekore edilir. Bazı oteller, oda fiyatına yemek hizmetini de dahil eder. Japonya'da ise kapsül oteller yalnızca uyumak için tasarlanmış küçük odalar ve ortak banyolar sunar.
+
+### 🔎 Etimoloji
+
+Otel sözcüğü, Latince kimsesizler ve yolcular için barınak, misâfirhâne anlamına gelen "hospitale" sözcüğünden gelen Fransızca "hôtel" sözcüğünün Türkçeye geçmiş şeklidir. Fransızların 18. yüzyılda başladığı düşünülen otelcilik sektörüne öncülük yapmaları ve otelciliği ilk kez uluslararası platforma taşımaları nedeniye Türkçede otel kelimesi ve otelcilikle ilgili terimlerin büyük bir bölümü Fransızca kökenlidir.
+
+Osmanlı döneminde otel işlevini yerine getiren yerlere funduk, han ve mihmanhane gibi adlar verilmiştir.
+
+### 🔎 Geçmiş
+
+Seyahat eden insanların konaklama ihtiyaçlarını karşılamak üzere tarihin çeşitli dönelerinde çeşitli çözümler geliştirilmiştir. M.Ö 3000-1200 tarihleri arasında konaklama için özel olarak inşa edilmiş herhangi bir yapı türünün olmadığı bilinmektedir. Bu devirde insanlar yatak ve yeme-içme gereçleri de dahil olmak üzere seyahatleri sırasında gerekli olabilecek tüm eşyalarını yanlarında taşıyarak yolculuk yapar ve gittikleri yerde konaklayacak bir mekân bulamazlarsa yanlarında taşıdıkları malzemeleri kullanarak açık havada hazırladıkları yerlerde konaklarlardı.
+
+Genişleyen sınırları arasında seyahatin rahat olmasını sağlamak amacıyla Asur ve Pers uygarlıkları yeni yollar ve konaklama binaları inşa etti. M.Ö 500-300 yılları arasında bazı Eski Yunan yerleşimlerinde katagogion olarak adlandırılan konaklama yapıları ortaya çıkmaya başladı. Romalılar yaklaşık olarak M.Ö.
 
 **Maddenin ana başlıkları:** Etimoloji · Geçmiş · Otel  yönetimi · Türleri
 
@@ -150,4 +162,5 @@ Temizleme, yemek pişirme, rutin bakım, alışveriş, fatura ödeme, ev, gemi, 
 - [Lisansüstü ve Akademik Kariyer — Turizm ve Otel İşletmeciliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Turizm ve Otel İşletmeciliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

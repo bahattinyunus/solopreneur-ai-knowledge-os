@@ -2,7 +2,7 @@
 
 # 🧩 Fizyoterapi ve Rehabilitasyon — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,22 @@ Fizik tedavi veya fizyoterapi, yaralanma, hastalık, travma ya da yaşlılık gi
 İlgili tedavi merkezlerinde hekim ve fizyoterapist birlikte ekip içerisinde çalışmaktadır. Tıp dilinde "optimum nöromüsküloskeletal fonksiyonu edinme veya geri kazanmayı amaçlayan tedavi" olarak açıklanan fizyoterapinin uygulanması bazen uzun yıllar sürebilir.
 
 Fizyoterapide amaç, bireylerin yaşamsal faktörleri sağlıklı olarak yerine getirebilmesini sağlamaktır. Fizyoterapi, fiziksel uygulamanın dışında duygusallık ve sosyal ilişkiler gibi unsurları da kapsar. Tedavi uygulaması öncesinde birtakım laboratuvar bulguları ile muayeneye başvurulur. Fizyoterapi için özel bakım merkezleri -geriatri, nörolojik, fitness merkezleri ve spor eğitim tesisleri gibi alanlar- bulunmaktadır.
+
+### 🔎 Genel bakış
+
+Fizik tedavi, bir kişinin hareket kabiliyetini ve günlük yaşam aktivitelerini gerçekleştirme yeteneğini sınırlayan hastalıkları veya yaralanmaları ele alır. Fizik tedavi uzmanları, bir bireyin geçmişini ve fiziksel muayenesini kullanarak teşhis koyar, bir yönetim planı oluşturur ve gerektiğinde röntgen, BT taraması veya MR bulguları gibi laboratuvar ve görüntüleme çalışmalarının sonuçlarını dahil eder. Ayrıca, fizik tedavi uzmanları, yaygın kas-iskelet sistemi, sinir ve pulmoner durumları teşhis etmek ve yönetmek için ultrasonografi kullanabilir. Elektrodiagnostik testler (örneğin, elektromiyogramlar ve sinir iletim hızı testleri) de kullanılabilir.
+
+### 🔎 Tarihçe
+
+Fizyoterapinin geçmişi Hipokrat zamanına kadar gitmektedir. Hastalar o zamanlarda da masaj, manuel terapi yöntemleri ya da hidroterapiyle, yani suyun tedavi edici özellikleri kullanılarak tedavi edilmeye çalışılıyordu.
+
+Ancak profesyonel manada ilk fizyoterapi çalışmaları 17. yüzyılın başında Avrupa'da gerçekleşmiştir. İsveç'te 1813 yılında kurulan Royal Central Institute of Gymnastics (RCIG), fizyoterapinin de yapıldığı bilinen ilk kurumdur. Bu merkezde masaj, manipulasyon ve egzersiz yapılıyordu. İsveç, fizyoterapistlerine resmi sicillerini 1887'de İsveç Sağlık ve Sosyal Yardımlaşma Ulusal Heyeti aracılığıyla vermeye başladı.
+
+1894'te İngiltere'de dört hemşire tarafından kuruldu.
+
+1913'te Yeni Zelanda'da Otago Üniversitesi'nde Fizyoterapi Okulu açıldı.
+
+1921'de Amerika'da Mary McMillan tarafından ilk Fizyoterapi Derneği kuruldu. Günümüzdeki adı American Physical Therapy Association'dır (APTA).
 
 **Maddenin ana başlıkları:** Genel bakış · Tarihçe · Yöntemler · Uzmanlık alanları · Fizyoterapist-hasta işbirliği ilişkisi · Etkinlik · Telerehabilitasyon
 
@@ -128,6 +144,14 @@ Esneme: Kasların esnekliğini ve/veya eklemlerin hareket aralığını artırma
 
 Çin Sağlık Egzersizleri (Çigong,) gerilme, esneme egzersizlerini andıran ve kaslara herhangi bir artı direnç uygulanmaksızın ve kalp atım hızını yükseltmeksizin yapılan, ağırlıklı olarak Çin kökenli egzersiz biçimleridir. Salt esneme veya gerilme egzersizlerinden farkı nefes, imajinasyon, çi denilen enerji akışı ve bedendeki akupunktur meridyenlerinin kullanılmasıyla ayrılmaktadır.
 
+### 🔎 Egzersiz Çeşitleri
+
+Aerobik egzersiz: Aerobik egzersiz tipi kasların uzatılmış zaman aralıklarıyla orta düzeyli zorlanmasından başlayan ve yüksek kalp atım oranının korunduğu egzersizleri içermektedir.
+
+Anaerobik egzersiz: Anaerobik egzersiz, hücrenin enerji ihtiyacını oksijenden bağımsız olarak gördüğü egzersiz çeşitlerine işaret etmekte kullanılır. Anaerobik egzersizler kısa, yüksek yoğunlukta olurlar.
+
+Esneme: Kasların esnekliğini ve/veya eklemlerin hareket aralığını artırmak amacıyla kasların uzatılması eylemi olarak tanımlanmaktadır. Gerilme hem insanlar hem de diğer canlılar tarafından bilinçli olmadan yapılan gündelik, doğal bir eylemdir. Genellikle uykudan uyandıktan sonra yapılan esnemeler, gerinmeler bu gruba girer. Hatha Yoga'da uygulanan duruşlar bir tür gerilme egzersizleridir.
+
 **Maddenin ana başlıkları:** Egzersiz Çeşitleri
 
 **Komşu kavramlar:**
@@ -164,4 +188,5 @@ Esneme: Kasların esnekliğini ve/veya eklemlerin hareket aralığını artırma
 - [Lisansüstü ve Akademik Kariyer — Fizyoterapi ve Rehabilitasyon: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Fizyoterapi ve Rehabilitasyon: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

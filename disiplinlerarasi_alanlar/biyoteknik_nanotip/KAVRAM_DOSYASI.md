@@ -2,7 +2,7 @@
 
 # 🧩 Biyoteknik Nanotıp — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -108,6 +108,12 @@ Drug delivery involves various methods and technologies designed to transport ph
 
 Drug delivery is closely linked with dosage form and route of administration, the latter of which is sometimes considered to be part of the definition. Although the terms are often used interchangeably, they represent distinct concepts. The route of administration refers specifically to the path by which a drug enters the body, such as oral, parenteral, or transdermal. In contrast, the dosage form refers to the physical form in which the drug is manufactured and delivered, such as tablets, capsules, patches, inhalers or injectable solutions.
 
+### 🔎 Current efforts
+
+Current efforts in drug delivery are vast and include topics such as controlled-release formulations, targeted delivery, nanomedicine, drug carriers, 3D printing, and the delivery of biologic drugs.
+
+Nanotechnology is a broad field of research and development that deals with the manipulation of matter at the atomic or subatomic level. It is used in fields such as medicine, energy, aerospace engineering, and more. One of the applications of nanotechnology is in drug delivery. This is a process by which nanoparticles are used to carry and deliver drugs to a specific area in the body. There are several advantages of using nanotechnology for drug delivery, including precise targeting of specific cells, increased drug potency, and lowered toxicity to the cells that are targeted. Nanoparticles can also carry vaccines to cells that might be hard to reach with traditional delivery methods.
+
 **Maddenin ana başlıkları:** Current efforts
 
 **Komşu kavramlar:**
@@ -145,4 +151,5 @@ Drug delivery is closely linked with dosage form and route of administration, th
 - [Lisansüstü ve Akademik Kariyer — Biyoteknik Nanotıp: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Biyoteknik Nanotıp: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

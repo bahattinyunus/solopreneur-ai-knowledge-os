@@ -2,7 +2,7 @@
 
 # 🧩 Çevre Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -79,6 +79,18 @@ Herhangi atık su arıtma problemi için mevcut yer ve maliyet: İstenen arıtma
 
 1980'ler: Uluslararası kamuoyunda oluşan çevre koruma bilincinin Türkiye'ye yansımalarını 1980 sonrasında gözlemleyebilmekteyiz. Bu süreçte çevre ile ilgili yasal düzenlemeler yapılmış, bir takım resmi kurumlar ve sivil toplum kuruluşları kurulmuştur. Bu kurum ve kuruluşlar Türkiye'de çevre konusunda faaliyetlerde bulunmaya başlamış ve dünden bugüne birçok başarılı işlere imza atmışlardır. Türkiye Cumhuriyeti Anayasaları arasında ilk olarak 1982 Anayasası çevre ile ilgilenmiş ve 1983 yılında Türkiye'nin ilk çevre kanunu kabul edilmiştir. Çevre Kanunu, kirleten öder prensibini benimsemiş ve çevre ile ilgili bir takım tanımlamalar yapmıştır. 1980'lerde çevre mühendisliği, Türkiye'de daha da tanınmış ve gelişmiştir. Bu dönemde üniversitelerde çevre mühendisliği bölümleri açılmaya başlanmıştır.
 
+### 🔎 Çevre Mühendisi Kimdir?
+
+Çevre mühendisliği, doğal kaynakların kullanımı ve insan sağlığına uygun çevre koşullarının yaratılması ile ilgili mühendislik dalıdır. Diğer mühendislik dallarından farklı olarak, doğanın kaynaklarını tüketmeyi değil, doğaya sahip olduklarını geri vermeye çalışan bir mühendislik dalıdır.
+
+Çevre mühendislerinin başlıca çalışma alanları; su ve atık su arıtma, hava kirliliği kontrolü, katı atık bertarafı, toprak kirliliği, gürültü kirliliği vb. dir. Bir "mühendislik" dalı olan Çevre Mühendisliğinin başlıca faaliyet sahası su, hava ve toprak için birinci önceliği ve amacı, bu ortamların kirlenmemesi için yapılması gerekenleri belirlemek ve henüz kirlenmeden yapılması gerekenleri uygulamaya almaktır. İkinci olarak ise, eğer bu ortamlardan herhangi birisi herhangi bir şekilde kirlenmiş ise, bu ortamın doğal haline geri döndürülebilmesi için yapılacakları belirleyerek uygulamaya koymaktır.
+
+### 🔎 Çevreci ve Çevre Mühendisi arasındaki fark nedir?
+
+Çevreci, genel olarak çevrenin korunması ve doğal kaynakların sürdürülebilir kullanımı konularında duyarlı olan bir kişidir. Çevre sorunlarına dikkat çeker, bilinçlendirme yapar, çevre dostu davranışları teşvik eder ve çevre politikalarının iyileştirilmesi için çalışır. Çevreciler, farkındalık yaratma, eylem yapma, protesto gibi yöntemlerle toplumun çevre konularına olan ilgisini artırmaya çalışırlar. Çevresel sorunların çözülmesini isteyen ve bu yolda gönüllü çaba harcayan herhangi bir meslek grubuna dahil olan ya da olmayan herkes çevreci olarak tanımlanabilir. Çevreciler genel olarak çevreye hiçbir zarar gelmemesini savunurlar.
+
+Çevre mühendisi ise, çevre sorunlarının çözümüne teknik bir perspektiften yaklaşan bir mühendislik uzmanıdır. Çevre mühendisleri, çevresel sorunları analiz eder, projeler geliştirir ve uygular.
+
 **Maddenin ana başlıkları:** Çevre Mühendisi Kimdir? · Çevreci ve Çevre Mühendisi arasındaki fark nedir? · Çevre Mühendisleri Hangi Eğitimleri Alır?[1] · Çevre Mühendisleri Hangi Alanlarda Çalışabilir?[1]
 
 **Komşu kavramlar:**
@@ -98,6 +110,10 @@ Hava kirliliği, canlıların sağlığını olumsuz yönde etkileyen ve havadak
 Hava kirliliği; havada katı, sıvı ve gaz şeklindeki yabancı maddelerin insan sağlığına, canlı hayatına ve ekolojik dengeye zarar verecek miktar, yoğunluk ve uzun sürede atmosferde bulunmasıdır. İnsanların çeşitli faaliyetleri sonucu meydana gelen üretim ve tüketim aktiviteleri sırasında ortaya çıkan atıklarla hava tabakası kirlenerek, yeryüzündeki canlı hayatını olumsuz yönde etkilemektedir. Yazın güneş ışığından dolayı ozon dumanı üretir. Ağaçlar uçucu hidrokarbon yayar. Bununla birlikte volkanik patlamalar, çöl tozları ve orman yangınları gibi doğal olaylar da atmosfere yüksek miktarda partikül ve gaz salarak hava kalitesini geçici olarak düşürebilmektedir.
 
 Dünya Sağlık Örgütü (DSÖ) verilerine göre, dış ortam ve ev içi hava kirliliğinin birleşik etkileri nedeniyle dünya genelinde her yıl yaklaşık 6,7 ila 7 milyon kişi erken hayatını kaybetmektedir.Dünya Sağlık Örgütü (DSÖ) verilerine göre bu erken ölümlerin yaklaşık 4,2 milyonu doğrudan dış ortam hava kirliliğinden kaynaklanmakta olup, başlıca ölüm nedenleri arasında inme, kalp hastalıkları, kronik obstrüktif akciğer hastalığı (KOAH) ve akciğer kanseri yer almaktadır.
+
+### 🔎 Hava kirliliğinin sonuçları
+
+Kirli hava, insanlarda solunum yolu hastalıklarının artmasına sebep olmaktadır. Örneğin; kurşunun kan hücrelerinin gelişmesini ve olgunlaşmasını engellediği, kanda ve idrarda birikerek sağlığı olumsuz yönde etkilediği, karbon monoksit (CO)'in ise, kandaki hemoglobin ile birleşerek oksijen taşınmasını aksattığı bilinmektedir. Bununla birlikte kükürt dioksit (SO2)'in, üst solunum yollarında keskin, boğucu ve tahriş edici etkileri vardır. Özellikle duman akciğerden alveollere kadar girerek olumsuz etki yapmaktadır. Cilt hastalıkları, saç dökülmesi, akciğer hastalıkları ve kansere yol açtığı somut bir gerçektir. Ayrıca kükürt dioksit ve ozon bitkiler için zararlı olup; özellikle ozon, ürün kayıplarına sebep olmakta ve ormanlara zarar vermektedir. Kirli hava kilo yapar ve genleri etkiler. Azot dioksit(NO2) çocuklarda astım ve akciğer hastalıklarına yol açabiliyor.
 
 **Maddenin ana başlıkları:** Isınmadan kaynaklanan hava  kirliliği · Motorlu taşıtlardan kaynaklanan hava kirliliği · Sanayiden kaynaklanan hava kirliliği · Hava kirliliğinin sonuçları
 
@@ -156,4 +172,5 @@ Dünya Sağlık Örgütü (DSÖ) verilerine göre, dış ortam ve ev içi hava k
 - [Lisansüstü ve Akademik Kariyer — Çevre Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Çevre Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

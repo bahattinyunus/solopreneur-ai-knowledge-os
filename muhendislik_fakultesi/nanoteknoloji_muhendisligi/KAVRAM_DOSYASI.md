@@ -2,7 +2,7 @@
 
 # 🧩 Nanoteknoloji Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,18 @@ Nanoteknoloji, maddenin atomik, moleküler ayrıca supramoleküler seviyede kont
 Nanoteknolojinin bugün moleküler nanoteknoloji olarak bahsedilen en eski ve yaygın tanımı, tam olarak makroölçek ürünlerinin imalatı için atomların ve moleküllerin kontrolünün belirli bir amacını ifade etmektedir. Nanoteknolojinin daha genel tanımı sonradan National Nanotechnology Initiative tarafından yapılmıştır. National Nanotechnology Initiative, nanoteknolijiyi en az bir boyutunun büyüklüğü 1’den 100 nanometreye kadar olan maddenin kontrolü olarak tanımlar. Bu tanım şu gerçeği gösteriyor ki; kuantum mekaniği etkileri bu kuantum-alan ölçeğinde önemlidir. Bu yüzden tanım belirli bir teknolojik amaçtan çok, verilen büyüklük sınırının altında oluşan maddenin özel niteliklerini ele alan tüm teknoloji ve araştırma türlerini kapsayan bir araştırma kategorisine dönüştü. Bu yüzden "nanoteknolojileri"nin ve "nanoölçek teknolojileri"nin çoğul formunun ‘ortak özelliği büyüklük olan geniş bir dizi araştırma ve uygulamaları ifade ettiğine sıkça rastlanır. Potansiyel uygulamaların (endüstriyel ve askeri uygulamalar dahil) çeşitliliği yüzünden devletler nanoteknoloji araştırmaları için milyarlarca dolar yatırım yaptı. Ulusal Nanoteknoloji Girişimi (National Nanotechnology Initiative) dolayısıyla ABD 3,7 milyar dolar yatırım yaptı. Avrupa Birliği 1,2 milyar dolar ve Japonya 750 milyon dolar yatırım yaptı.
 
 Nanoteknoloji büyüklükle tanımlandığı için yer bilimi, organik kimya, moleküler biyoloji, yarı iletken fiziği, mikrofabrikasyon gibi bilim alanlarını içerir ve doğal olarak çok geniştir. İlgili araştırma ve uygulamalar da aynı şekilde çeşitlidirler.
+
+### 🔎 Tarihi
+
+Nanoteknolojiyi besleyen ilk kavramlar, ünlü fizikçi Richard Feynman tarafından atomların direkt kontrolü aracılığıyla bir sentezin olasılığından bahsettiği konuşması There's Plenty of Room at the Bottom sırasında tartışılmıştır. "Nanoteknoloji" terimi ilk kez 1974'te Norio Taniguchi tarafından kullanılmış olsa da yine de çok bilinmiyordu.
+
+Feynman'ın kavramlarından etkilenen K. Eric Drexler, "nanoteknoloji" terimini bağımsız olarak 1986'da kitabı Engines of Creation: The Coming Era of Nanotechnology'de kullanmıştır. Bu kitap, hem kendinin hem diğer kestirilmiş karmaşıklık maddelerinin atomik kontrol ile bir kopyasını oluşturabilecek nano-ölçek çevirici fikrini öne sürmüştür. Drexler ayrıca 1986'da nanoteknoloji kavramları ve sonuçları hakkında toplum bilinci oluşturmak için Öngörü Enstitüsü'nü (The Foresight Institute) kurmuştur.
+
+### 🔎 Temel kavramlar
+
+Nanoteknoloji, fonksiyonel sistemlerin moleküler ölçekte mühendisliğidir. Bu, güncel çalışmayı ve daha gelişmiş kavramları içerir. Orijinal anlamıyla nanoteknoloji, bugün tam ve yüksek performanslı ürünler yapmak için geliştirilen araçlar ve teknikleri kullanarak maddeleri aşağıdan yukarıya oluşturmada tahmini gücü ifade eder.
+
+Bir nanometre (nm), metrenin milyarda biri ya da 10-9 katıdır. Tipik karbon-karbon bağ uzunluğu ya da bir moleküldeki atomların arasındaki boşluk 0,12–0,15 nm arasında değişiklik gösterir ve bir DNA çift sarmalı yaklaşık 2 nm çapa sahiptir. Diğer yandan, en küçük hücresel yaşam formları, Mikoplazma familyasının bakterileri, yaklaşık 200 nm uzunluğundadır. Genel kabul ile, ABD'deki National Nanotechnology Initiative tarafından kullanılan tanımın ardınca nanoteknoloji 1'den 100'e ölçü aralığı olarak alınmaktadır.
 
 **Maddenin ana başlıkları:** Tarihi · Temel kavramlar · Güncel araştırma · Araçlar ve teknikler · Uygulamalar · Sonuçlar · Sağlık ve çevre endişeleri · Düzenleme
 
@@ -100,6 +112,22 @@ Grafen, karbon atomunun bal peteği örgülü yapılarından bir tanesine verile
 
 Karbonun grafit (kurşun kalem, katı yağlayıcılar vb.) ve elmas gibi gündelik hayattan çok iyi bilinen allotroplarının yanında nanotüp ve fulleren gibi yeni sentezlenen formları da mevcuttur. Özellikle karbon nanotüpler ve C60 (fulleren) molekülleri ilk sentezlendikleri yıllardan günümüze kadar katı hal fiziğini son derece aktif araştırma alanları arasına girmiştir. Bal peteği kristal yapısında, sp2 melezleşmesi yapan; grafitin, nanotübün ve C60'ın ana yapıtaşı olan grafen ise ancak 2004 yılında sentezlenebilmiştir. İngilizcede "Graphite" ve "ene" kelimelerinden türetilen "graphene" terimi Türkçede grafen olarak karşılık bulmuştur. 2010 Nobel Fizik Ödülü, "iki-boyutlu grafen malzemesine ilişkin çığır açan deneyleri için" Andre Geim ve Konstantin Novoselov'a verilmiştir.
 
+### 🔎 Tanım
+
+Karbonun bal peteği örgülü yapıları olan grafen, grafit, karbon nanotüp ve fulleren sp2 melezleşmesi nin ürünüyken elmas ise sp3 melezleşmesi ve dört-yüzlü ağ örgüsü ile öncekilerden farklı bir kategoride değerlendirilir. Grafen, iki boyutlu planar yapıların çok ender örneklerinden birisidir. Karbon atomları 1s ve 2p orbitallerinin birleşimi ile 120 derece açılı sp2 melezleşmesi yaparken boşta kalan pz orbitalleri de grafen malzemesine sıra dışı özellikler kazandırmaktadır.
+
+Grafen yapısında karbon-karbon bağ uzaklığı yaklaşık olarak 1.42 Angstrom iken grafen tabakalarının üst üste gelmesi ile meydana gelen grafitte iki grafen tabakası arasındaki mesafe yaklaşık 3,35 Angstrom'dur. Grafendeki güçlü karbon bağları ona yeryüzündeki bilinen en sağlam malzemelerden biri olma özelliğini kazandırmıştır. Bununla birlikte grafitteki grafen katmanlar arasındaki bağlar oldukça zayıftır.
+
+### 🔎 Sentezlenmesi
+
+2004 yılında şaşırtıcı bir şekilde bilimadamları iki boyutlu grafen kristallerini ayırmayı başardılar. Andre Geim, Kostya Novoselov ve proje arkadaşları sıradan bir yapışkan selobantı grafit üzerine tekrar tekrar yapıştırıp kaldırarak tekil grafen katmanını ayırmayı başardılar ve izole ettikleri grafen katmanını basit bir optik mikroskop ile gözlemlediler.
+
+Bu olay ilk başlarda pek dikkat çekmedi. Fakat daha sonraları grafende keşfedilen kütlesiz Dirac fermiyonları, anormal kuantum hall etkisi, oda sıcaklığında balistik taşınma, Klein paradoksu gibi yeni olgular grafende deneysel olarak gözlendi. Bunlar sonucunda grafene olan ilgi son derece arttı ve artmaya da devam etmekte.
+
+Grafen yaygın olarak şu yöntemler ile elde edilmekte:
+
+Katman Ayırma Yöntemi (Eksfoliasyon Yontemi)
+
 **Maddenin ana başlıkları:** Tanım · Sentezlenmesi · Atomik Yapısı · Elektronik Yapı · Grafen Nanoşeritler · Kullanım alanları · Özellikler
 
 **Komşu kavramlar:**
@@ -138,4 +166,5 @@ Karbonun grafit (kurşun kalem, katı yağlayıcılar vb.) ve elmas gibi gündel
 - [Lisansüstü ve Akademik Kariyer — Nanoteknoloji Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Nanoteknoloji Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

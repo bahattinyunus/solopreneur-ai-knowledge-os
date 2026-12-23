@@ -2,7 +2,7 @@
 
 # 🧩 Ergoterapi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -63,6 +63,18 @@ Yardımcı teknoloji, engellilerin daha önce başaramadıkları veya zorlandık
 
 Bu teknoloji, toplumsal katılımı artırabilir, güvenlik ve kontrolü artırabilir ve kurumsal maliyetleri azaltmadan hane harcamalarını önemli ölçüde artırma şansı sunabilir. Okullarda kullanıldığında, yardımcı teknoloji engelli öğrencilerin genel eğitim müfredatına erişimini kolaylaştırabilir. Örneğin, yazma veya klavye kullanma konusunda zorluk yaşayan öğrenciler, ses tanıma yazılımını kullanarak bu engelleri aşabilirler. Ayrıca, felç geçiren ve günlük görevlerini etkileyen yaralanmalara maruz kalan bireylere de yardımcı olabilir.
 
+### 🔎 Uyarlanabilir teknoloji
+
+Uyarlanabilir teknoloji ve yardımcı teknoloji arasında bir fark vardır. Yardımcı teknoloji, genel olarak engelli insanlara yardımcı olmak için kullanılan her türlü nesne veya sistemdir. Diğer yandan, uyarlanabilir teknoloji özellikle engelli bireyler için tasarlanmış ve genellikle engelli olmayan kişiler tarafından nadiren kullanılacak öğeleri içerir. Başka bir deyişle, yardımcı teknoloji genel bir kapsama sahipken, uyarlanabilir teknoloji engelli insanlar için özel olarak geliştirilmiştir. Bu bağlamda, uyarlanabilir teknoloji, özellikle elektronik ve bilgi teknolojisi erişimini içeren bir alt kümeyi temsil eder.
+
+### 🔎 İş terapisi
+
+Mesleki terapi (OT), yaşamları boyunca mesleki aktivitelerde bağımsızlık sorunları yaşayan bireylerin yaşam kalitesini koruma veya iyileştirme konusunda uzmanlaşmış bir sağlık mesleğidir.
+
+Ergoterapi Uygulama Çerçevesi: Etki Alanı ve Süreç (3. baskı; AOTA, 2014)'e göre meslekler, günlük yaşamın temel ve araçsal aktivitelerini (GYA'lar), dinlenme ve uyku, eğitim, çalışma, oyun, boş zaman ve sosyal katılımı içerir. Ergoterapistler, bireylerin mesleklere optimal, işlevsel katılımını geliştirmek ve sürdürmek için yardımcı teknolojiyi (AT) kullanma konusunda uzmanlaşmış becerilere sahiptir.
+
+AT'nin uygulanması, bir bireyin, çevresinin aksi takdirde zorlayıcı olabilecek yönlerini kullanıcıya uyarlamasını sağlayarak bu mesleklere işlevsel katılımı optimize etmek amacıyla yapılır.
+
 **Maddenin ana başlıkları:** Uyarlanabilir teknoloji · İş terapisi
 
 **Komşu kavramlar:**
@@ -106,6 +118,18 @@ Günlük yaşam aktiviteleri arasında yemek yeme, banyo yapma, giyinme, çalı�
 
 GYA'lar, bebeklikten başlayarak edinilen temel öz bakım becerileri ve ergenlik boyunca öğrenilen araçsal becereiler olarak sınıflandırılır. Temel GYA'ları gerçekleştiremeyen bir kişi, daha düşük yaşam kalitesine sahip olabilir ve mevcut yaşam koşullarında güvensiz olabilir; bu nedenle başka kişilerin veya mekanik cihazların yardımına ihtiyaç duyabilirler. GYA'lara yardımcı olacak araçlara örnek olarak elektrikli kaldırma koltukları, küvet ve rampa merdivenler örnek verilebilir.
 
+### 🔎 Temel
+
+Temel Günlük yaşam aktiviteleri, aşağıdaki kişisel bakım becerilerinden oluşur:
+
+Kişisel hijyen ve bakım (fırçalama/tarama/saç şekillendirme dahil)
+
+Tuvalet hijyeni (tuvalete gitme, kendini temizleme ve tekrar kalkma)
+
+Yürüme, yatağa girip çıkma ve bir sandalyeye oturup kalkma
+
+kendi kendine beslenme (pişirme çiğneme veya yutma dahil değil)
+
 **Maddenin ana başlıkları:** Temel
 
 **Komşu kavramlar:**
@@ -145,4 +169,5 @@ GYA'lar, bebeklikten başlayarak edinilen temel öz bakım becerileri ve ergenli
 - [Lisansüstü ve Akademik Kariyer — Ergoterapi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Ergoterapi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

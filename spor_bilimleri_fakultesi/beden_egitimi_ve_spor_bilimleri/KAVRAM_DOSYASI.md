@@ -2,7 +2,7 @@
 
 # 🧩 Beden Eğitimi ve Spor Bilimleri — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -66,6 +66,18 @@ Understanding the effect of exercise involves studying specific changes in muscu
 
 Exercise physiologists study the effect of exercise on pathology, and the mechanisms by which exercise can reduce or reverse disease progression.
 
+### 🔎 History
+
+British physiologist Archibald Hill introduced the concepts of maximal oxygen uptake and oxygen debt in 1922. Hill and German physician Otto Meyerhof shared the 1922 Nobel Prize in Physiology or Medicine for their independent work related to muscle energy metabolism. Building on this work, scientists began measuring oxygen consumption during exercise. Notable contributions were made by Henry Taylor at the University of Minnesota, Scandinavian scientists Per-Olof Åstrand and Bengt Saltin in the 1950s and 60s, the Harvard Fatigue Laboratory, German universities, and the Copenhagen Muscle Research Centre among others.
+
+U.S. Air Force Colonel Kenneth Cooper studied the effect of exercise in the late 1960s and popularized the term "training effect", although that term had been used before.
+
+### 🔎 Energy expenditure
+
+Humans have a high capacity to expend energy for many hours during sustained exertion. For example, one individual cycling at a speed of 26.4 km/h (16.4 mph) through 8,204 km (5,098 mi) over 50 consecutive days expended a total of 1,145 MJ (273,850 kcal; 273,850 dieter calories) with an average power output of 173.8 W.
+
+Skeletal muscle burns 90 mg (0.5 mmol) of glucose each minute during continuous activity (such as when repetitively extending the human knee), generating ≈24 W of mechanical energy, and since muscle energy conversion is only 22–26% efficient, ≈76 W of heat energy. Resting skeletal muscle has a basal metabolic rate (resting energy consumption) of 0.63 W/kg making a 160 fold difference between the energy consumption of inactive and active muscles.
+
 **Maddenin ana başlıkları:** History · Energy expenditure · Metabolic changes · Brain · Fatigue · Cardiac biomarkers · Human adaptations · Selective breeding experiments with rodents
 
 **Komşu kavramlar:**
@@ -110,6 +122,18 @@ Temelleri MÖ 8. yüzyılda Olimpiya'da gerçekleştirilen antik oyunlara dayans
 
 Olimpiyat Oyunları kapsamında, toplamda 13.000'in üzerinde sporcu 400'den fazla kategoride mücadele etmektedir. Gerçekleştirilen mücadeleler sonunda, belli bir kategoride en iyi sırayı elde eden sporcu altın madalya ile ödüllendirilirken, ikinci ve üçüncü sıradaki sporcular sırasıyla gümüş ve bronz madalyanın sahibi olur.
 
+### 🔎 Antik Olimpiyatlar
+
+Antik olimpiyat oyunlarının ilk olarak nerede ve ne zaman başladığına ilişkin kesin bir bilgi yoktur; ancak sayısız efsane vardır. Bunlardan birine göre oyunlar, Olimpia kralı ve Peloponnisos'a adını veren kahraman olan Pelops'a kurbanların sunulduğu süre boyunca doğmuştur. Hristiyan Yunan düşünürü Titus Flavius Clemens'e göre ise bu oyunlar Pelops'un ruhuna sunulan armağanlardan başka bir şey değildir.
+
+Bir başka söylenceye göre ise mitolojik kahraman Herakles'in Olimpiya'da bu tip bir oyuna katılarak kazanmasının sonucunda bu oyunların her dört yılda bir geleneksel olarak yinelenmesi istediği yönündedir. Bir başka efsane bunun Zeus tarafından Titan Kronos'a karşı aldığı yenilgi sonrasında koyulduğunu söyler. Değişik kaynaklarda bunun Elis Kralı İfitos'un MÖ 9.
+
+### 🔎 Modern Olimpiyatlar
+
+1892'de Paris Sorbonne Üniversitesi'ndeki bir konuşması sırasında Fransız Baron Pierre de Coubertin uluslararası spor organizasyonu fikrini öne sürdü. Coubertin, 1870-71 yıllarındaki Fransa-Almanya savaşında Fransa'nın yenilgi nedenini ülkede fiziksel eğitimin verilememesi olarak görüyordu. Spor eğitimini ve spor kurumlarını güçlendirerek ülkede sporu yaygınlaştırmak ve spordaki rekabetin ve iletişimin gerçek savaşları önleyebileceğini savunuyordu. 23 Haziran 1894'te Coubertin önderliğinde Uluslararası Olimpiyat Komitesi 13 ülke ve 79 temsilci ile ilk kez toplandı ve Olimpiyat Oyunlarının yeniden düzenlenmesine ve ilk olimpiyatların 1896'da Atina'da düzenlenmesine karar verdi.
+
+İlk modern olimpiyatlar Uluslararası Olimpiyat Komitesi himayesinde Atina'da 1896'da gerçekleştirildi. Bu olimpiyatlara 14 ülkeden 241 sporcu katıldı ve 43 yarışta mücadele ettiler.
+
 **Maddenin ana başlıkları:** Antik Olimpiyatlar · Modern Olimpiyatlar · Uluslararası Olimpiyat Komitesi · Olimpiyatların maliyeti · Semboller · Törenler · Olumsuzluklar · Olimpik sporlar
 
 **Komşu kavramlar:**
@@ -149,4 +173,5 @@ Olimpiyat Oyunları kapsamında, toplamda 13.000'in üzerinde sporcu 400'den faz
 - [Lisansüstü ve Akademik Kariyer — Beden Eğitimi ve Spor Bilimleri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Beden Eğitimi ve Spor Bilimleri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

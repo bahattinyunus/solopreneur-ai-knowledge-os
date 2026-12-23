@@ -2,7 +2,7 @@
 
 # 🧩 Yüksek Güçlü Yarıiletken Bilimi ve Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -45,6 +45,20 @@ A power semiconductor device is a semiconductor device used as a switch or recti
 A power semiconductor device is usually used in "commutation mode" (i.e., it is either on or off), and therefore has a design optimized for such usage; it should usually not be used in linear operation. Linear power circuits are widespread as voltage regulators, audio amplifiers, and radio frequency amplifiers.
 
 Power semiconductors are found in systems delivering as little as a few tens of milliwatts for a headphone amplifier, up to around a gigawatt in a high-voltage direct current transmission line.
+
+### 🔎 History
+
+The first electronic device used in power circuits was the electrolytic rectifier – an early version was described by a French experimenter, A. Nodon, in 1904. These were briefly popular with early radio experimenters as they could be improvised from aluminum sheets, and household chemicals. They had low withstand voltages and limited efficiency.
+
+The first solid-state power semiconductor devices were copper oxide rectifiers, used in early battery chargers and power supplies for radio equipment, announced in 1927 by L.O. Grundahl and P. H. Geiger.
+
+The first germanium power semiconductor device appeared in 1952 with the introduction of the power diode by R.N. Hall. It had a reverse voltage blocking capability of 200 V and a current rating of 35 A.
+
+### 🔎 Common devices
+
+Some common power devices are the power MOSFET, power diode, thyristor, and IGBT. The power diode and power MOSFET operate on similar principles to their low-power counterparts, but are able to carry a larger amount of current and are typically able to withstand a larger reverse-bias voltage in the off-state.
+
+Structural changes are often made in a power device in order to accommodate the higher current density, higher power dissipation, and/or higher reverse breakdown voltage. The vast majority of the discrete (i.e., non-integrated) power devices are built using a vertical structure, whereas small-signal devices employ a lateral structure. With the vertical structure, the current rating of the device is proportional to its area, and the voltage blocking capability is achieved in the height of the die.
 
 **Maddenin ana başlıkları:** History · Common devices · Solid-state devices · Classifications · Parameters · Research and development · Notes and references
 
@@ -109,6 +123,20 @@ Its sensitivity to ionizing radiation is low (like other group III nitrides), ma
 
 Because GaN transistors can operate at much higher temperatures and work at much higher voltages than gallium arsenide (GaAs) transistors, they make ideal power amplifiers at microwave frequencies. In addition, GaN offers promising characteristics for THz devices. Due to high power density and voltage breakdown limits GaN is also emerging as a promising candidate for 5G cellular base station applications. Since the early 2020s, GaN power transistors have come into increasing use in power supplies in electronic equipment, converting AC mains electricity to low-voltage DC, as well as higher-voltage applications such as electric vehicle traction inverters due to their small size, fast switching speed and high efficiency.
 
+### 🔎 Physical properties
+
+GaN is a very hard (Knoop hardness 14.21 GPa), mechanically stable wide-bandgap semiconductor material with high heat capacity and thermal conductivity. In its pure form it resists cracking and can be deposited in thin film on sapphire or silicon carbide, despite the mismatch in their lattice constants. GaN can be doped with silicon (Si) or with oxygen to n-type and with magnesium (Mg) to p-type. However, the Si and Mg atoms change the way the GaN crystals grow, introducing tensile stresses and making them brittle. Gallium nitride compounds also tend to have a high dislocation density, on the order of 108 to 1010 defects per square centimeter.
+
+The U.S. Army Research Laboratory (ARL) provided the first measurement of the high field electron velocity in GaN in 1999.
+
+### 🔎 Developments
+
+One of the earliest syntheses of gallium nitride was at the George Herbert Jones Laboratory in 1932. Another early synthesis of gallium nitride was by Robert Juza and Harry Hahn in 1938.
+
+GaN with a high crystalline quality can be obtained by depositing a buffer layer at low temperatures. Such high-quality GaN led to the discovery of p-type GaN, p–n junction blue/UV-LEDs and room-temperature stimulated emission (essential for laser action). This has led to the commercialization of high-performance blue LEDs and long-lifetime violet laser diodes, and to the development of nitride-based devices such as UV detectors and high-speed field-effect transistors.
+
+High-brightness GaN light-emitting diodes (LEDs) completed the range of primary colors, and made possible applications such as daylight-visible full-color LED displays, white LEDs and blue laser devices.
+
 **Maddenin ana başlıkları:** Physical properties · Developments · Applications · Synthesis · Safety
 
 **Komşu kavramlar:**
@@ -147,4 +175,5 @@ Because GaN transistors can operate at much higher temperatures and work at much
 - [Lisansüstü ve Akademik Kariyer — Yüksek Güçlü Yarıiletken Bilimi ve Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Yüksek Güçlü Yarıiletken Bilimi ve Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

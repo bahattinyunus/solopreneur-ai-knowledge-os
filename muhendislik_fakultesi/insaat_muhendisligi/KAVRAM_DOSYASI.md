@@ -2,7 +2,7 @@
 
 # 🧩 İnşaat Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -81,6 +81,10 @@ Betonarme, betonun çelik (donatı) kullanılarak güçlendirilmesiyle imal edil
 
 Yapıda kullanılan betonarme elemanlar (kolon, kiriş, döşeme vb.) birtakım gerilmelere maruz kalırlar. Bunlar genel olarak basınç, çekme, kesme ve burulma etkileridir. Davranış itibarıyla gevrek olan beton, sünek çelik ile güçlendirilerek kompozit bir yapı malzemesi olan betonarme elde edilir. Bu güçlendirme ile açıklıkların daha küçük kesitlerle geçilmesi olanaklı olmuştur. Elemana yerleştirilen çeliğe sonradan veya önceden gerilme verilerek öngerilmeli/ardçekmeli beton elde edilir. Betonarme yapı elemanında bulunan beton ve çelik birlikte bu gerilmelere karşı koyarlar. Bu esnada beton, daha çok basınç gerilmelerini karşılar, çelik ise daha çok çekme gerilmelerini karşılar.
 
+### 🔎 Paspayı
+
+Paspayı (beton örtü tabakası), betonarme elemanlarda donatının dış yüzeyi ile betonun en dış yüzeyi arasında kalan mesafedir. Paspayının temel görevi, demir donatıları dış ortam etkilerinden (nem, yağmur, kimyasallar) koruyarak korozyon oluşumunu engellemek ve yapının yangın dayanımını artırmaktır. Ayrıca beton ile çelik arasındaki aderansın (kenetlenme) sağlanması için de hayati öneme sahiptir. Gerekli minimum paspayı kalınlığı, yapının maruz kalacağı çevresel etki sınıfına göre TS 500 ve benzeri yönetmeliklerde belirtilir.
+
 **Maddenin ana başlıkları:** Tasarım Kuralları · Paspayı
 
 **Komşu kavramlar:**
@@ -112,6 +116,24 @@ Bir ülkenin enerji üretiminin en doğal ve en ucuz yoludur. Hidroelektrik ener
 Özellikle bol yağış alan yerlerde taşkın önleme amacıyla bağlamalar, barajlar ve göletler inşa edilmektedir.
 
 Tarımsal arazilerin sulanması için büyük önem taşırlar. Barajlardan arazilere açılan kanallarla su taşınır.
+
+### 🔎 Tarihi
+
+Dünyadaki ilk barajın MÖ 4000'li yıllarda Mısır'da Nil Nehri üzerinde yapıldığı değerlendirilmektedir. 12 m yükseklik, 110 m uzunluğa sahip barajdan içme ve sulama suyu temin edilmekteydi. MÖ 2950-2750 arasında Nil Üzerinde Sadd-el Kafara barajı yapılmıştır. MÖ 200 yıllarında Çin'de hâlen kullanılmakta olan Tu-Kiang barajı inşa edilmiştir. Seylan ve Hindistan'da 2000 yıl evvel yapılmış barajlar bulunur. İlk kâgir baraj Urartular'ın Van tepelerinde 2700 yıl önce yaptığı Turna (Keşiş–Rusa) Gölü'dür.
+
+### 🔎 Barajın bölümleri
+
+Baraj gövdesi: Vadiyi kapatarak baraj gölü oluşumunu sağlayan yapıdır. Beton, kaya, toprak
+
+Baraj gölü: Baraj gövdesinin gerisinde suların biriktiği kısımdır. Baraj gölünün boşaltılamayan bölümüne ölü hacim, kullanılabilen bölümüne faydalı hazne hacmi denilir.
+
+Su alma yapısı: Barajdaki suyu almaya yarayan yapıdır.
+
+Dip savak: Zorunlu olduğunda baraj gölünün tamamen boşaltılmasını sağlayan tesis.
+
+Dolu savak: Barajın alamayacağı fazla gelen suların boşaltılmasına yarayan kanallardır. Üstten aşmalı, yandan çevirmeli ve kuyu tipi dolu savaklar uygulanır. Monticello Barajı'nda kuyu tipi dolu savak kullanılmıştır.
+
+Çevirme (Derivasyon) tesisleri: Akarsu yatağı tabanında kuru zeminde çalışmayı sağlamak amaçlı, inşaat süresince akarsuyu yatağından uzaklaştıran açık veya kapalı iletim sistemleridir.
 
 **Maddenin ana başlıkları:** Tarihi · Barajların yapım amacı · Barajın bölümleri[1] · Baraj türleri[1] · Barajlarda elektrik üretimi · Barajların çevresel etkileri
 
@@ -153,4 +175,5 @@ Tarımsal arazilerin sulanması için büyük önem taşırlar. Barajlardan araz
 - [Lisansüstü ve Akademik Kariyer — İnşaat Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — İnşaat Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

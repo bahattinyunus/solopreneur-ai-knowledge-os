@@ -2,7 +2,7 @@
 
 # 🧩 Eczane Hizmetleri — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -41,6 +41,12 @@ flowchart LR
 Eczane, Türk Dil Kurumunun sözlüğünde ilaçların yapıldığı ve satıldığı yer olarak tanımlanmaktadır. Eczane kelimesi Arapça 'Ecza' ve Farsça 'hane' kelimelerinin birleşiminden oluşmuş ve zamanla evrimleşerek eczane olarak kısalmıştır. Eczanede bir eczacı, tıbbi reçetelerin yerine getirilmesini denetler, hastalara reçeteli ve reçetesiz ilaçlar, sağlık sorunları ve sağlıklı yaşam sorunları hakkında danışmanlık verir. Eczane tıbbın farmakoloji ve eczacılık bölümüne dahildir.
 
 Aynı şekilde, birçok eczane artık tasarım olarak daha çok süpermarkete benziyor. İlaçlara ve reçetelere ek olarak, çoğu eczaneler artık kozmetik, kişisel bakım ürünleri, şekerlemeler, besin takviyesi, elektronik ürünler, tıbbi cihazlar gibi çeşitli ek ürünler satıyor ve fotoğraf işleme hizmetleri sağlıyor.
+
+### 🔎 Türkiye'de
+
+Osmanlı döneminde Fenn-i saydalâni veya fenn-i ispençiyari denilmekteydi. Müslümanlar, tarihte ilk resmi eczaneleri daha 708'de, el-Mansur'un hükümdarlığı döneminde kurdular. 9. yüzyıldan itibaren, askeri, sağlık alanlarına ait olanları da dahil bütün eczaneler, resmi denetlemeye tabi tutuluyordu. Her şehirde (belde) yeni eczacıları imtihan eden ve onlara lisans veren, eczacıların bir şefi vardı. Bu eczaneler, bizzat sağlık zabıtası memurları tarafından muntazam şekilde sürekli denetlenirlerdi. Türkiye'de ise açılan ilk eczanelerden biri olan Eczane-i Hamdi Ahmet Hamdi Bey tarafından 1890 yılında açılmıştır.
+
+Modern eczaneler, 5 yıllık eczacılık fakülterinden mezun olarak eczacı unvanı almış kişilerce açılabilir. Eczanelerin ruhsatları sağlık müdürlüğü ve Sağlık Bakanlığının sorumluluğundadır. Bir eczanenin kullanım alanı 35 metrekareden küçük olamaz.
 
 **Maddenin ana başlıkları:** Türkiye'de
 
@@ -115,6 +121,26 @@ Elektronik reçete okunamayan reçete ihtiyacını azaltır. Bilgisayarlı sağl
 
 Doktorların kötü el yazısının özel bir durum olmadığı, bunun yerine herkes gibi el yazısında bir farklılık olduğu duruşunu savunan bazı kaynaklar da vardır.
 
+### 🔎 Reçete düzenlenmesi
+
+Hastanın adı, yaşı, cinsiyeti, düzenlenen hastane tarafından verilmiş protokol, tarih içerir.
+
+Reçetenin gövdesi genellikle alınız manasına gelen Rx, Rp kısaltmaları ile başlar. Esas kısmında ilaç adı veya majistral ilaç formülü bulunur. İlaçların kullanma sıklığı belirtilir. Çocuk hastalarda yaş ve/veya kilosu reçeteye yazılmalıdır. Yetişkin hastalarda cinsiyet belirtilmelidir.
+
+Reçetede mutlaka düzenleyen doktorun adı, soyadı, branşı, diploma veya sicil kayıt numarası ile ıslak imzası bulunmalıdır.
+
+### 🔎 El yazısı reçetelerinin okunabilirliği
+
+Doktor yazısı, sağlık mesleği ile uğraşanların okunaksız bir şekilde yazması olgusudur.
+
+Doktorların okunaksız yazılarını açıklayan birkaç teori var. Bazı kaynaklar, doktorların eğitim ve iş sırasında çok yazı yazdıklarını ve bunun kötü yazmaya yol açtığını belirtiyor. Bazı başka kaynaklar doktorların yazdıklarının kendilerince okunaklı olduğunu, hastaların okumasının amaçlanmadığını belirtiyor.
+
+Doktor yazısını otomatik olarak okumak için çok sayıda çalışma var.
+
+Elektronik reçete okunamayan reçete ihtiyacını azaltır. Bilgisayarlı sağlık bilgi sistemleri, doktorların birçok raporu elle yazma ihtiyacını ortadan kaldırır.
+
+Doktorların kötü el yazısının özel bir durum olmadığı, bunun yerine herkes gibi el yazısında bir farklılık olduğu duruşunu savunan bazı kaynaklar da vardır.
+
 **Maddenin ana başlıkları:** Reçete düzenlenmesi · Tarihçe · El yazısı reçetelerinin okunabilirliği
 
 **Komşu kavramlar:**
@@ -153,4 +179,5 @@ Doktorların kötü el yazısının özel bir durum olmadığı, bunun yerine he
 - [Lisansüstü ve Akademik Kariyer — Eczane Hizmetleri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Eczane Hizmetleri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Coğrafya — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -50,6 +50,24 @@ Sonuncusu, coğrafyanın haritalar ile bilgilerin ve düşüncelerin iletişimin
 Bu dört özellik birbiri ile çok çeşitli yollardan etkileşim içindedir. Bunlardan ilk üçü coğrafyanın dayanak ilkeleridir. Sonuncusu ise coğrafî araştırmalar sonucu elde edilen bilgilerin söylenişidir.
 
 Coğrafyanın bu değişik yönleri arasındaki etkileşim, onu tanımlama amaçlı olarak kesin çizgilerle bölünmesini zorlaştırır. Coğrafi beceriler, yerler, fizikî, beşerî ve çevre coğrafyası biçiminde bir bölümleme, bunlardan bir veya iki alanın coğrafya eğitiminin çeşitli basamaklarında yer alması; öğrencinin çeşitli alanlar arasındaki ilişkiyi anlamasının engellenmesi şeklinde bir sonuç doğurabilir.
+
+### 🔎 Coğrafi bilgi
+
+Coğrafi Bilgi, bir coğrafi varlık hakkındaki bilgidir. Yersel bilgi türüdür. Bu bağlamda Yer mekânsal bilgi olarak da adlandırılır. Coğrafi Bilgi, birbirleriyle bağlantılı üç ayrı bilgiden oluşur:
+
+Coğrafi Konum Bilgisi: Konumsal Bilgi türüdür. Bu bağlamda Yer konumsal Bilgi olarak da adlandırılır. Coğrafi varlığın yeryuvarına ilişkin belli bir datum (referans sistemi) ve projeksiyon (izdüşüm) düzenindeki konum (koordinat) bilgisidir.
+
+Öznitelik Bilgisi: Coğrafi varlığa ilişkin öznitelik ile öznitelik değeri bilgisidir.
+
+Topolojik Bilgi: Matematik (Sayıbilim) biliminin bir alt dalı olan Topoloji bilimi esasları çerçevesinde; bir coğrafi varlığın, diğer coğrafi varlıklara göre komşuluk ilişkileri (sağında, solunda, başında, sonunda vb.) hakkındaki bilgidir.
+
+### 🔎 Araştırma dalları
+
+Fiziki coğrafya ve Beşeri coğrafyadır. Fiziki coğrafya yeryüzünün fiziksel özellikleri (yer, su, hava ve canlılar) ile ilgilenirken beşeri coğrafya bu fiziksel özelliklere göre şekillenmiş insan yaşayışı, ekonomisi gibi toplumsal konularla ilgilenmektedir.
+
+Modern coğrafya mekâna bağlı tüm olayları kendi metot ve teknikleriyle araştırmaktadır. Coğrafyanın beş temel unsuru; Konum, Mekan (yer), Hareket, Bölge ile Beşeri ve Fiziki ortam ilişkisi, coğrafyayı diğer bilimlerden farklılaştırır.
+
+Konum: Her olay ve varlık yeryüzünde tanımlanabilir bir konuma sahiptir. Coğrafya bir olay ve varlığın neden orada yer aldığını, mekanla ilişkisini, insan hayatı üzerindeki etkisini konuma bağlı olarak inceler. Konum; Matematik konum ve Özel konum olarak iki türlü ifade edilir.
 
 **Maddenin ana başlıkları:** Coğrafyanın dalları · Coğrafi bilgi · Araştırma dalları · Coğrafyada temel paradigmalar · Coğrafyanın tarihsel gelişimi · Coğrafi yer şekilleri · Coğrafi olaylar · Yerleşim birimleri
 
@@ -118,6 +136,32 @@ Köppen iklim sınıflandırması, tüm dünyada en sık kullanılan iklim sın�
 
 Köppen iklim sınıflandırması, iklimleri beş ana gruba ayırmıştır. Bu gruplar; A (tropikal), B (kuru), C (ılıman), D (kıtasal) ve E (kutupsal) olmak üzere beş farklı gruplar oluşturmuştur. Her grup ve alt gruplar bir harfle temsil edilmektedir. E grubundakiler dışında tüm iklimlere bir mevsimsel yağış, alt gruba ise bir harf atanır. Örneğin, Af, tropikal yağmur ormanı yağmur iklimini gösterir.
 
+### 🔎 İklim ɓölgeleri
+
+Tropikal iklim bölgesi: Bu tür bir iklim yılın her ayı 18 °C veya daha yüksek sıcaklıkta önemli yağışlarla birlikte vardır.
+
+Af: Tropikal yağmur ormanı iklimi; Her ay ortalama yağış en az 60 mm'den gelmektedir. (Örneğin; Kongo)
+
+Am: Tropikal muson iklimi; 60 mm'den daha az yağış alan bir iklim türüdür. Güneydoğu taraflarında özellikle Vietnam, Çin ve Japonya gibi ülkelerde görülmektedir. (Örn. Batı Hindistan)
+
+Aw: Tropikal nemli iklim ve savan iklimi; En kurak iklim türüne sahip olan bir iklim türüdür. Genellikle arap yarımadasındaki ülkelerde sıkça görülmektedir. Yağış oranı yok denilecek kadar azdır. (Örn. Sudan)
+
+Kurak iklim bölgesi: Bu tür bir iklim, az yağış olarak da tanımlanabilir. Milimetre cinsinden eşik, Santigrat cinsinden ortalama yıllık sıcaklığın 20 ile çarpılması ve ardından eklenmesi ile belirlenmektedir. Sıcaklığı belirtmek için üçüncü bir harf eklenebilir.
+
+### 🔎 Grup B: Kuru (çöl ve yarı kurak ) İklimler
+
+Bu iklimler potansiyel evapotranspirasyona yaklaşan bir eşik değerin altındaki yıllık yağış miktarı ile karakterize edilir. Eşik değeri (mm cinsinden) aşağıdaki şekilde hesaplanmaktadır.
+
+Yıllık ortalama sıcaklığı °C cinsinden 20 ile çarpıp ardından ekliyoruz.
+
+A -): Toplam yağışın %70'i veya daha fazlası yılın yüksek güneş yarısında ise 280 (Kuzey Yarımküre' de Nisan'dan Eylül'e veya Güney Yarımküre'de Ekim'den Mart' a kadardır.)
+
+B -): Veyahut uygulanabilir dönemde toplam yağışın %30-%70'i alınırsa 140 veya 0 toplam yağışın %30'undan azı bu şekilde alınıp sonuç bulunur.
+
+Modern iklimbilimciler tarafından kullanılan değiştirilmiş Köppen sistemine göre, yılın yüksek güneşli günlerinde toplam yağış yerine yılın en sıcak altı ayındaki toplam yağış referans alınır.
+
+Yıllık yağış bu eşiğin %50'sinden azsa sınıflandırma BW'dir. (Kurak: çöl iklimi); %50-%100 aralığı içindeyse, sınıflandırma BS'dir.
+
 **Maddenin ana başlıkları:** İklim ɓölgeleri · Grup B: Kuru (çöl ve yarı kurak ) İklimler · GRUP C: Ilıman / mezotermal iklimler · Grup D: Kıtasal / Mikrotermal İklimler · Grup E: Kutupsal iklimler · Diğer Köppen iklim haritaları · İklim Kayıtları
 
 **Komşu kavramlar:**
@@ -152,4 +196,5 @@ Köppen iklim sınıflandırması, iklimleri beş ana gruba ayırmıştır. Bu g
 - [Lisansüstü ve Akademik Kariyer — Coğrafya: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Coğrafya: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

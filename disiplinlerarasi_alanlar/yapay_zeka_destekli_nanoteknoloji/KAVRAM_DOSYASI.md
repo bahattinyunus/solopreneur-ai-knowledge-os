@@ -2,7 +2,7 @@
 
 # 🧩 Yapay Zeka Destekli Nanoteknoloji — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,18 @@ Nanoteknolojinin bugün moleküler nanoteknoloji olarak bahsedilen en eski ve ya
 
 Nanoteknoloji büyüklükle tanımlandığı için yer bilimi, organik kimya, moleküler biyoloji, yarı iletken fiziği, mikrofabrikasyon gibi bilim alanlarını içerir ve doğal olarak çok geniştir. İlgili araştırma ve uygulamalar da aynı şekilde çeşitlidirler.
 
+### 🔎 Tarihi
+
+Nanoteknolojiyi besleyen ilk kavramlar, ünlü fizikçi Richard Feynman tarafından atomların direkt kontrolü aracılığıyla bir sentezin olasılığından bahsettiği konuşması There's Plenty of Room at the Bottom sırasında tartışılmıştır. "Nanoteknoloji" terimi ilk kez 1974'te Norio Taniguchi tarafından kullanılmış olsa da yine de çok bilinmiyordu.
+
+Feynman'ın kavramlarından etkilenen K. Eric Drexler, "nanoteknoloji" terimini bağımsız olarak 1986'da kitabı Engines of Creation: The Coming Era of Nanotechnology'de kullanmıştır. Bu kitap, hem kendinin hem diğer kestirilmiş karmaşıklık maddelerinin atomik kontrol ile bir kopyasını oluşturabilecek nano-ölçek çevirici fikrini öne sürmüştür. Drexler ayrıca 1986'da nanoteknoloji kavramları ve sonuçları hakkında toplum bilinci oluşturmak için Öngörü Enstitüsü'nü (The Foresight Institute) kurmuştur.
+
+### 🔎 Temel kavramlar
+
+Nanoteknoloji, fonksiyonel sistemlerin moleküler ölçekte mühendisliğidir. Bu, güncel çalışmayı ve daha gelişmiş kavramları içerir. Orijinal anlamıyla nanoteknoloji, bugün tam ve yüksek performanslı ürünler yapmak için geliştirilen araçlar ve teknikleri kullanarak maddeleri aşağıdan yukarıya oluşturmada tahmini gücü ifade eder.
+
+Bir nanometre (nm), metrenin milyarda biri ya da 10-9 katıdır. Tipik karbon-karbon bağ uzunluğu ya da bir moleküldeki atomların arasındaki boşluk 0,12–0,15 nm arasında değişiklik gösterir ve bir DNA çift sarmalı yaklaşık 2 nm çapa sahiptir. Diğer yandan, en küçük hücresel yaşam formları, Mikoplazma familyasının bakterileri, yaklaşık 200 nm uzunluğundadır. Genel kabul ile, ABD'deki National Nanotechnology Initiative tarafından kullanılan tanımın ardınca nanoteknoloji 1'den 100'e ölçü aralığı olarak alınmaktadır.
+
 **Maddenin ana başlıkları:** Tarihi · Temel kavramlar · Güncel araştırma · Araçlar ve teknikler · Uygulamalar · Sonuçlar · Sağlık ve çevre endişeleri · Düzenleme
 
 **Komşu kavramlar:**
@@ -73,6 +85,18 @@ In force measurement, AFMs can be used to measure the forces between the probe a
 
 For imaging, the reaction of the probe to the forces that the sample imposes on it can be used to form an image of the three-dimensional shape (topography) of a sample surface at a high resolution. This is achieved by raster scanning the position of the sample with respect to the tip and recording the height of the probe that corresponds to a constant probe-sample interaction (see § Topographic image for more). The surface topography is commonly displayed as a pseudocolor plot.
 
+### 🔎 Overview
+
+Atomic force microscopy (AFM) gathers information by "feeling" or "touching" the surface with a mechanical probe. Piezoelectric elements that facilitate tiny but accurate and precise movements on (electronic) command enable precise scanning. Despite the name, the atomic force microscope does not use the nuclear force.
+
+The AFM has three major abilities: force measurement, topographic imaging, and manipulation.
+
+In force measurement, AFMs can be used to measure the forces between the probe and the sample as a function of their mutual separation. This can be applied to perform force spectroscopy, to measure the mechanical properties of the sample, such as the sample's Young's modulus, a measure of stiffness.
+
+### 🔎 Principles
+
+The AFM consists of a cantilever with a sharp tip (probe) at its end that is used to scan the specimen surface. The cantilever is typically silicon or silicon nitride with a tip radius of curvature on the order of nanometers. When the tip is brought into proximity of a sample surface, forces between the tip and the sample lead to a deflection of the cantilever according to Hooke's law. Depending on the situation, forces that are measured in AFM include mechanical contact force, van der Waals forces, capillary forces, chemical bonding, electrostatic forces, magnetic forces (see magnetic force microscope, MFM), Casimir forces, solvation forces, etc. Along with force, additional quantities may simultaneously be measured through the use of specialized types of probes (see scanning thermal microscopy, scanning joule expansion microscopy, photothermal microspectroscopy, etc.).
+
 **Maddenin ana başlıkları:** Overview · Principles · Topographic image · Force spectroscopy · Identification of individual surface atoms · Probe · Forces as a function of tip geometry · AFM cantilever-deflection measurement
 
 **Komşu kavramlar:**
@@ -92,6 +116,14 @@ Moleküler dinamik (MD), atomların ve moleküllerin fiziksel hareketlerini ince
 Moleküler sistemler tipik olarak çok sayıda parçacıktan oluştuğundan, bu tür karmaşık sistemlerin özelliklerini analitik olarak belirlemek mümkün değildir; MD simülasyonu, sayısal yöntemleri kullanarak bu sorunu çözmektedir. Bununla birlikte, uzun MD simülasyonları matematiksel olarak kötü koşullandırılmıştırlar (yüksek koşul sayısına sahiptir), yani sayısal entegrasyonda uygun algoritma ve parametrelerin seçimi ile minimize edilebilecek, ancak tamamen ortadan kalkamayan kümülatif hatalar oluştururlar.
 
 Ergodik hipoteze uyan sistemler için, bir moleküler dinamik simülasyonunun evrimi, sistemin makroskopik termodinamik özelliklerini belirlemek için kullanılabilir: bir ergodik sistemin zaman ortalamaları, mikrokanonik topluluk ortalamalarına karşılık gelir.
+
+### 🔎 Tarih
+
+Monte Carlo simülasyonlarının önceki başarılarından sonra, yöntem ilk kez 1950'lerin ortalarında Fermi, Pasta, Ulam ve Tsingou tarafından geliştirilmiştir. 1957'de Alder ve Wainwright, sert küreler arasında mükemmel elastik çarpışmaları simüle etmek için bir IBM 704 bilgisayarı kullandı. 1960 yılında Gibson ve ark. yapışkan bir yüzey kuvveti ile birlikte Born-Mayer tipi itici etkileşimi kullanarak katı bakırın radyasyon hasarını simüle etti. 1964 yılında, Rahman, bir Lennard-Jones potansiyeli kullanan, sıvı argonun dönüm noktası simülasyonlarını yayınladı. Kendi kendine yayılma katsayısı gibi sistem özelliklerinin hesaplanması deneysel verilerle deneysel verilerle iyi karşılaştırıldı.
+
+### 🔎 Uygulama alanları
+
+İlk olarak teorik fizikte kullanılan MD yöntemi, malzeme biliminde kısa süre sonra popülerlik kazanmıştır ve 1970'lerden beri biyokimya ve biyofizikte de yaygındır. MD, X ışını kristalografisi veya NMR spektroskopisinden elde edilen deneysel kısıtlamalara dayanarak proteinlerin ve diğer makromoleküllerin 3 boyutlu yapılarını geliştirmek/daha iyi hale getirmek için sıklıkla kullanılır. Fizikte, MD, ince film büyümesi ve iyon alt ekimi gibi doğrudan gözlemlenemeyen atomik seviye fenomenlerin dinamiklerini incelemek ve ayrıca henüz yaratılmayan veya henüz yaratılamayan nanoteknolojik cihazların fiziksel özelliklerini incelemek için kullanılır. Biyofizik ve yapısal biyolojide, bu yöntem proteinler ve nükleik asitler gibi makromoleküllerin hareketlerini incelemek için sıkça uygulanır.
 
 **Maddenin ana başlıkları:** Tarih · Uygulama alanları · Uygulama örnekleri · Moleküler dinamik algoritmaları · MD simülasyonları için özel donanım · MD simülasyonları için bir donanım olarak grafik kartı
 
@@ -118,6 +150,22 @@ Fullerenler, sadece 1 nanometre çapındadırlar. 1 nanometrenin ise, 1 milimetr
 Ayrıca, yalnızca 1 Buckyball; 20 altıgen ve 12 beşgen şeklinde dizili 60 Karbondan oluşmaktadır (C60).
 
 "Küresel Fullerenes" olarak da adlandırılan Buckyballs'ın silindirik olanlarına Karbon nanotüpler veya buckytubeslar da denir. Buckyballs, dünyada çok nadir de olsa bulunuyor.
+
+Fullerenler üzerine ilk yayın Japon kimyager Eiji Osawa tarafından 1970 yılında yapıldı. Eiji Osawa teorik yöntemler ile Fullerenlerin kararlı olabileceklerini tahmin etti.
+
+Bu ve diğer yayınları Japon dilinde olduğu için, dünya çapında tanınmadı. 15 yıl sonra 14 Kasım 1985 Nature dergisinde Robert F. Curl, Jr (ABD), Sör Harold W. Kroto (İngiltere) ve Richard E. Smalley (ABD) araştırmacılar tarafından yayınlanan yayın dünya çapında ilgi görmüştür. Bunlar 1996 Nobel Kimya Ödülü'nü kazanırken, Osawa göz ardı edildi.
+
+2010 yılında fullerenlerin varlığı Hubble Uzay Teleskobu Spitzer ile gezegenimsi bulutsu Tc 1'de kızılötesi görüntüleri ile tespit edildi. Fullerenler böylece dünyadışı en büyük kanıtlanmış moleküllerdir.
+
+### 🔎 Genel bilgi
+
+Fullerenler, sadece 1 nanometre çapındadırlar. 1 nanometrenin ise, 1 milimetrenin milyonda biri olduğu düşünülürse, bu bir insan tırnağının her saniyede uzadığı miktar kadardır. Fulleren'ın kimyasal formülü C60'tır. Fulleren'ın asıl ismi ise, Buckminster Fullerene'dir. Daha sonra kimyacılar tarafından bu isim, "Buckyball" olarak kısaltılmıştır. "Bucky" ismi ise, bu buluşun sahibi Buckminster Fuller'den gelmektedir.
+
+Ayrıca, yalnızca 1 Buckyball; 20 altıgen ve 12 beşgen şeklinde dizili 60 Karbondan oluşmaktadır (C60).
+
+"Küresel Fullerenes" olarak da adlandırılan Buckyballs'ın silindirik olanlarına Karbon nanotüpler veya buckytubeslar da denir. Buckyballs, dünyada çok nadir de olsa bulunuyor.
+
+### 🔎 Tarihi
 
 Fullerenler üzerine ilk yayın Japon kimyager Eiji Osawa tarafından 1970 yılında yapıldı. Eiji Osawa teorik yöntemler ile Fullerenlerin kararlı olabileceklerini tahmin etti.
 
@@ -165,4 +213,5 @@ Bu ve diğer yayınları Japon dilinde olduğu için, dünya çapında tanınmad
 - [Lisansüstü ve Akademik Kariyer — Yapay Zeka Destekli Nanoteknoloji: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Yapay Zeka Destekli Nanoteknoloji: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

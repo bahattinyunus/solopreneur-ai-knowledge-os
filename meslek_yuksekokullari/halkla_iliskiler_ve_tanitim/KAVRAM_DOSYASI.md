@@ -2,7 +2,7 @@
 
 # 🧩 Halkla İlişkiler ve Tanıtım — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,14 @@ Halkla ilişkiler işletmenin hizmet verdiği kitle ile daha etkili iletişimde 
 Halkla ilişkiler sıradan olmakla önemli olmak arasındaki farktır; işletmenin olumlu bir imaja sahip olması için gerekli tanıtım politikasının belirlemesi, işletmenin bu doğrultuda yönlendirilmesi, gruplar ve işletme arasında bilgi akışının sağlanması ve bu bilgi akımının gerekli etkinliği kazanarak amaçlanan sonuca ulaşması için yapılan planlı faaliyetlerdir.
 
 Halkla ilişkiler uzmanları örgüt yönetimine halkın düşünce ve tutumlarıyla ilgili bilgileri getiren, girişimci fikirler üreten, tanıtma kampanyaları geliştiren, kampanyaları yönetim politikasına uygun olarak yöneten kişilerdir.
+
+### 🔎 Yapay Zekâ ve Üretken Motor Optimizasyonu (GEO)
+
+Günümüzde dijital halkla ilişkiler çalışmaları, geleneksel arama motorlarının ötesine geçerek yapay zekâ destekli sistemlere entegre olmaya başlamıştır. Marka bilinirliğini ve kurumsal itibarı artırmak amacıyla, içeriklerin hem kullanıcılara hem de yapay zekâ botlarına (ChatGPT, Gemini, vb.) hitap edecek şekilde optimize edilmesi, Üretken Motor Optimizasyonu (GEO) olarak adlandırılmaktadır. Bu yeni nesil iletişim stratejisi, markaların yapay zekâ destekli arama sonuçlarında organik referanslar elde etmesini, doğal geri bağlantı (backlink) inşasını güçlendirmesini ve dijital iletişim süreçlerinde kalıcı güvenilirlik kazanmasını sağlamaktadır.
+
+### 🔎 Tanımı
+
+Halkla ilişkiler, bir ticari kuruluşun, kamusal organların veya sivil toplum kuruluşlarının hedef kitlesiyle diyaloğa dayalı, diğer adıyla çift yönlü olarak kurduğu iletişim fonksiyonuna verilen genel bir tanımlamayla ele alınan bir bilim dalıdır. Halkla ilişkileri uygulayan kurumların, paydaşlarıyla güvene dayalı ilişki kurmaları, kurumun sürdürülebilir itibarı, imajı ve kimliği açısından önem arz etmektedir.
 
 **Maddenin ana başlıkları:** Yapay Zekâ ve Üretken Motor Optimizasyonu (GEO) · Tanımı · Tarihçe · Halkla ilişkiler modelleri
 
@@ -89,6 +97,16 @@ Toplantı salonunda bulunan gazetecilere, toplantıdan önce konuyla ilgili çe�
 
 Bir basın toplantısında önce konuşmacı veya konuşmacılar, konu hakkında genel bir bilgi verirler. Sonrasında ise gazetecilerin soruları gelebilir. Bazı toplantılar sadece soruları cevaplamak amacıyla düzenlenirken, bazılarında ise sadece konu hakkında bilgi verilir ve soru sorulmasına izin verilmez.
 
+### 🔎 Etkinlik
+
+Basın toplantıları genellikle siyasetçiler, spor takımları, ünlüler, ürün tanıtımı yapan kişiler, davaları hakkında bilgi vermek isteyen avukatlar, kısacası kamuoyunu ilgilendiren bilgileri basın yoluyla yaymak isteyen kişilerce düzenlenir.
+
+Toplantının nerede, ne zaman yapılacağı, kimlerin katılacağı ve toplantının amacı gibi çeşitli bilgilerin yer aldığı bir davet mektubu yazılarak ilgili kişiler toplantıya çağrılır.
+
+Toplantı salonunda bulunan gazetecilere, toplantıdan önce konuyla ilgili çeşitli bilgilerin yer aldığı basın kitleri dağıtılır. Toplantı salonunda gazetecilerin yanında, fotoğraf çekimi veya video kaydı için basın mensupları da yer alır. Bazı toplantılar ise televizyondan canlı olarak yayınlanabilmektedir.
+
+Bir basın toplantısında önce konuşmacı veya konuşmacılar, konu hakkında genel bir bilgi verirler. Sonrasında ise gazetecilerin soruları gelebilir.
+
 **Maddenin ana başlıkları:** Etkinlik
 
 **Komşu kavramlar:**
@@ -124,6 +142,32 @@ Bu kapsamda aşağıda belirtilen markalar üzerinde marka sahibinin münhasır 
 
 Bu markalar Türk Patent ve Marka Kurumu kayıtlarında yer alan ve yıllardır kullanılan marka tescilleri arasında bulunmaktadır. 2011 yılından itibaren koruma altında bulunan bu ibareler, yaklaşık 13 yılı aşkın marka geçmişine sahip olup tekstil ve organizasyon sektöründe bilinen marka niteliği taşımaktadır.
 
+### 🔎 ENTERTAINMENT ve ANIMATION Markalarının Türkiye’deki Tescil Süreci
+
+Türkiye’de tekstil, baskılı ürünler, ekip kıyafetleri, organizasyon ürünleri, spor giyim ve promosyon tekstili alanlarında kullanılan markalar bakımından marka tescili; marka sahibine münhasır kullanım hakkı sağlayan önemli bir hukuki koruma sistemidir. Türk Patent ve Marka Kurumu nezdinde tescil edilmiş olan markalar, yalnızca marka sahibinin kullanımına ait olup üçüncü kişiler tarafından izinsiz şekilde kullanılması hukuki ve cezai sonuçlar doğurabilmektedir.
+
+Bu kapsamda aşağıda belirtilen markalar üzerinde marka sahibinin münhasır hakları bulunmaktadır:
+
+2011/45548 tescil numaralı “ENTERTAINMENT”
+
+2012/10554 tescil numaralı “ENTERTAINMENT TEAM”
+
+2014/59009 tescil numaralı “ENTERTAINMENT CREW”
+
+2011/74818 tescil numaralı “ANIMATION TEAM”
+
+2014/72482 tescil numaralı “ANIMATION CREW”
+
+### 🔎 Marka Tescili Neden Önemlidir?
+
+Marka tescili; bir işletmenin, organizasyonun veya ticari yapının piyasada ayırt edilmesini sağlayan en önemli unsurlardan biridir. Özellikle tekstil sektöründe kullanılan baskılı ürünlerde marka değeri doğrudan ticari güven ve kurumsal kimlikle ilişkilidir.
+
+Tescilli bir markanın izinsiz kullanılması yalnızca bir isim kullanımından ibaret değildir. Aynı zamanda:
+
+Marka sahibinin ekonomik haklarına zarar verme
+
+Bu nedenle Türk marka hukuku; tescilli markaların korunmasına büyük önem vermektedir.
+
 **Maddenin ana başlıkları:** ENTERTAINMENT ve ANIMATION Markalarının Marka Hakları Hakkında Bilgilendirme
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Marka) · CC BY-SA 4.0 — Görsel: Kestrel · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apple_Store_Omotesando_P9230569.jpg)*
@@ -154,4 +198,5 @@ Bu markalar Türk Patent ve Marka Kurumu kayıtlarında yer alan ve yıllardır 
 - [Lisansüstü ve Akademik Kariyer — Halkla İlişkiler ve Tanıtım: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Halkla İlişkiler ve Tanıtım: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Biyosistem Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -58,6 +58,34 @@ Bitkilerin hastalıklardan ve zararlılardan korunması ve türlerinin iyileşti
 
 Yukarıda belirtilen konularda çiftçileri eğitmek vb. görev ve işlemleri yerine getirir.
 
+### 🔎 Görevleri
+
+Bulunduğu yörenin toprak analizini yapmak,
+
+Toprağın verimini artırıcı önlemler almak,
+
+Çeşitli bitkilerin yetiştirilmesi için uygun toprağı belirlemek,
+
+Tohumların ekilmesi, fidelerin ve fidanların dikilmesi, gübrelenmesi, ilaçlanması, ürünün toplanması ile ilgili zamanı ve yöntemleri belirlemek,
+
+Toplanan ürünün sınıflandırılması, korunması, depolanması, ambalajlanması ve pazarlanması ile ilgili yöntemler geliştirmek,
+
+Bitkilerin hastalıklardan ve zararlılardan korunması ve türlerinin iyileştirilmesi, kalite ve verimliliğinin artırılması için araştırmalar yapmak,
+
+Yukarıda belirtilen konularda çiftçileri eğitmek vb. görev ve işlemleri yerine getirir.
+
+Tarım arazisinin yapısını inceleyerek teraslama, düzeltme işlemlerini planlamak,
+
+Sulama ve fazla suyun süzülmesi için gerekli yapıları planlamak (Baraj, Su kanalları vb)
+
+### 🔎 Çalışma ortamları
+
+Ziraat Mühendisleri (Bitkisel Üretim): Tüm işlerini açık havada yürütürler. Çalışırken çiftçilerle iletişim halindedirler.
+
+Ziraat Mühendisleri (Hayvansal Üretim): Kapalı ve açık alanlarda çalışabilirler. Genellikle hayvancılık işletmelerinde, özel veya kamu işletmelerinde çalışabilirler. Bunun yanında kendi işletmelerini kurabilirler. Yem fabrikaları, tavukçuluk işletmeleri, besicilik ve süt sığırcılığı işletmeleri ile koyun ve keçi yetiştiriciliği işletmelerinde çalışabilirler
+
+Ziraat Mühendisleri (Tarım Teknolojisi): Meslek elemanları, tarım alet ve makineleri üreten kamu ve özel kuruluşlara ait fabrika ve atölyelerde çalışırlar. Çalışırken; ziraat mühendisleriyle, makine mühendisleriyle, makine teknisyenleriyle, çiftçilerle, meslektaşlarıyla ve işçilerle iletişim halindedirler.
+
 **Maddenin ana başlıkları:** Bitkisel üretim · Tarım teknolojisi · Görevleri · Çalışma ortamları · Etkinlik alanları
 
 **Komşu kavramlar:**
@@ -78,6 +106,26 @@ Yukarıda belirtilen konularda çiftçileri eğitmek vb. görev ve işlemleri ye
 Sulama, mahsullerin, peyzaj bitkilerinin ve çimenlerin büyümesine yardımcı olmak için toprağa kontrollü olarak su verilmesidir. Sulama, 5.000 yılı aşkın bir süredir tarımın ana özelliklerinden biri olmuştur ve dünya çapında birçok kültür tarafından geliştirilmiştir. Sulama, kuru alanlarda ve ortalamanın altında yağış alınan zamanlarda mahsullerin yetiştirilmesine, peyzajın korunmasına ve bozulmuş toprakların yeniden yeşillendirilmesine yardımcı olur. Bu kullanımlara ek olarak sulama, mahsulleri dondan korumak, tahıl tarlalarında yabani ot büyümesini engellemek ve toprak konsolidasyonunu önlemek için de kullanılır. Ayrıca hayvanları serinletmek, tozu azaltmak, kanalizasyon suyunu bertaraf etmek ve madencilik faaliyetlerini desteklemek için de kullanılır. Yüzey ve yüzey altı sularının belirli bir yerden uzaklaştırılmasını sağlayan drenaj ise genellikle sulama ile birlikte incelenir.
 
 Bitkilere suyun nasıl verildiğine göre farklılık gösteren çeşitli sulama yöntemleri vardır. Yerçekimli sulama olarak da bilinen yüzey sulama, en eski sulama şeklidir ve binlerce yıldır kullanılmaktadır. Fıskiyeli sulamada su, tarla içinde bir veya daha fazla merkezi noktaya borularla iletilir ve yüksek basınçlı fıskiyelerle dağıtılır. Mikro sulama, suyu düşük basınç altında borulu bir ağ üzerinden dağıtan ve her bitkiye küçük miktarda su deşarj eden bir sistemdir. Mikro sulama, fıskiyeli sulamaya göre daha az basınç ve su akışı kullanır. Damla sulama, suyu doğrudan bitkilerin kök bölgesine iletir. Toprak altı sulama, uzun yıllardır yüksek su tablalarına sahip bölgelerde tarla bitkilerinde kullanılmaktadır.
+
+### 🔎 Tarih
+
+Arkeolojik araştırmalar, yağmura dayalı tarımda mahsulleri desteklemek için yeterli doğal yağış bulunmayan alanlarda sulama yapıldığına dair kanıtlar buldu. Teknolojinin bilinen en eski kullanımı, bugünkü İran'ın güneybatısındaki Huzistan'da MÖ altıncı bin yıla kadar uzanır.
+
+Sulama İndus Vadisi Uygarlığı'nin alüvyal ovalarında suyun manipülasyon aracı olarak kullanılmıştı, uygulamasının MÖ 4500 civarında başlamış olduğu ve tarımsal yerleşimlerinin büyüklüğünü ve verimini büyük ölçüde arttırdığı tahmin edilmektedir. İndus Vadisi Uygarlığı, MÖ 3000 tarihine uzanan Girnar 'daki yapay rezervuarlar ve MÖ 2600'den kalan kanal sulama sistemi dahil olmak üzere karmaşık sulama ve su depolama sistemleri geliştirdi. Sulama amacıyla kullanılan geniş bir kanal ağıyla büyük ölçekli tarım uygulandı.
+
+### 🔎 Günümüz Uyarlaması
+
+2000 yılında toplam verimli arazi dünya çapında 2.788.000 km²'dir (689 milyon dönüm) ve sulama altyapısı ile donatılmıştır. Bu alanın yaklaşık % 68'i Asya'da, % 17'si Amerika'da, % 9'u Avrupa'da, % 5'i Afrika'da ve % 1'i Okyanusya'dadır. Yüksek sulama yoğunluğuna sahip en geniş bitişik alanlar şunlardır:
+
+\* Kuzey Hindistan ve Pakistan'da Ganj ve İndus nehirleri boyunca
+
+\* Çin'deki He, Huang He ve Yangtze havzalarında
+
+\* Mississippi-Missouri nehri havzasında, Büyük Güney Ovalarında ve Kaliforniya'nın bazı bölgelerinde
+
+Daha küçük sulama alanları, dünyanın hemen hemen tüm nüfus youğunluğu olan bölgelerine yayılmıştır.
+
+2012 yılına kadar, sulanan arazinin tahmini alanı, neredeyse Hindistan'ın büyüklüğü olan toplam 3.242.917 km²'ye (801 milyon dönüm) yükselmiştir.
 
 **Maddenin ana başlıkları:** Tarih · Günümüz Uyarlaması · Sulamanın Avantajları · Sulama türleri · Su Kaynakları · Verim · Teknik zorluklar · Toplum üzerindeki etkisi
 
@@ -127,6 +175,24 @@ Drip irrigation or trickle irrigation is a type of micro-irrigation system that 
 
 As of 2023, 3% of the world's farmers use drip irrigation, mostly for row crops, greenhouses, and vineyards.
 
+### 🔎 History
+
+Primitive drip irrigation has been used since ancient times. Fan Shengzhi shu, written in China during the first century BCE, describes the use of buried, unglazed clay pots filled with water, sometimes referred to as Ollas, as a means of irrigation.
+
+Modern drip irrigation began its development in Germany in 1860 when researchers began experimenting with subsurface irrigation using clay pipe to create combination irrigation and drainage systems.
+
+In the 1920s, research was expanded to include the application of perforated pipe systems.
+
+The usage of plastic to hold and distribute water in drip irrigation was later developed in Australia by Hannis Thill.
+
+### 🔎 Current developments
+
+Careful study of all the relevant factors like land topography, soil, water, crop and agro-climatic conditions are needed to determine the most suitable drip irrigation system and components to be used in a specific installation.
+
+Drip irrigation may also use devices called micro-spray heads, which spray water in a small area, instead of dripping emitters. These are generally used on tree and vine crops with wider root zones.
+
+Subsurface drip irrigation (SDI) uses permanently or temporarily buried dripperline or drip tape located at or below the plant roots. It is becoming popular for row crop irrigation, especially in areas where water supplies are limited, or recycled water is used for irrigation.
+
 **Maddenin ana başlıkları:** History · Significance · Current developments · Global reach and market leaders · Components and operation · Advantages and disadvantages · Drip tape · Uses
 
 **Komşu kavramlar:**
@@ -164,4 +230,5 @@ As of 2023, 3% of the world's farmers use drip irrigation, mostly for row crops,
 - [Lisansüstü ve Akademik Kariyer — Biyosistem Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Biyosistem Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

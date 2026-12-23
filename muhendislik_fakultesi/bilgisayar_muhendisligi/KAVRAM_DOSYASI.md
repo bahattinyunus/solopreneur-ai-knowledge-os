@@ -2,7 +2,7 @@
 
 # 🧩 Bilgisayar Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -40,6 +40,22 @@ Bilgisayar mühendisliği, bilgisayar sistemlerinin tasarımı, geliştirilmesi,
 
 Bilgisayar mühendisleri, programlama dilleri, yazılım tasarımı ve yazılım - donanım tümleştirmesi eğitimi alırlar. Yazılımların neyi yapabileceği neyi yapamayacağı (bk. Hesaplanabilirlik), yazılımların belirli bir görev üzerinde nasıl etkili bir verim gösterebilecekleri (bk. algoritma ve karmaşıklık), yazılımların saklanmış bir veriyi nasıl yazıp okuyabilecekleri (bk. veri yapıları ve veritabanları), yazılımların nasıl daha akıllı çalışabilecekleri (bk. Yapay zekâ), insan ve yazılımların birbirleriyle nasıl bir iletişim içerisinde olacakları (bk. insan bilgisayar etkileşimi ve kullanıcı arayüzleri) konuları üzerinde ve ASIC, FPGA, devre tasarımı ile donanım-yazılım entegrasyonu alanlarında çalışırlar.
 
+### 🔎 Eğitimi
+
+Bilgisayar mühendisliği eğitimi süresi ülkeden ülkeye farklılık göstermekle birlikte 3 ila 4 yıl arasında değişir.
+
+Bilgisayar mühendisliği eğitimi; matematik, fizik, programlama, algoritmalar, veri yapıları, veritabanı yönetimi, bilgisayar ağları, işletim sistemleri ve yazılım mühendisliği gibi konuları kapsar. Bu disiplinler, teorik bilgi ve uygulamalı becerilerin kazanılmasına yönelik olarak sunulmaktadır.
+
+Bilgisayar mühendisliği bölümü, bilgisayar donanımı ve yazılımı alanlarında çalışma imkânı sağlar. Mezunlar, donanım tasarımı, yapay zekâ, siber güvenlik, veri bilimi ve bilgisayar ağları gibi alanlarda uzmanlaşabilir.
+
+### 🔎 Tarihçe
+
+Bilgisayar Mühendisliği dalının doğuşu ve ilgili çalışmalar 20. yüzyılın çok öncelerine gitse de çağdaş makineler ve çağdaş bilgisayar mühendisliği 20. yüzyılda gelişmiştir. 1920'lerden itibaren bu alanda gelişmeler gösterildi. Özellikle Alan Turing bu dalın kurucularından sayılır.
+
+Amerika Birleşik Devletleri'ndeki ilk bilgisayar mühendisliği lisans programı 1971'de Cleveland, Ohio'daki Case Western Reserve Üniversitesinde kuruldu.
+
+Türkiye'deki bilgisayar mühendisliğinin kuruluşunun temelinde Elektronik Hesap Merkezleri yatmaktadır. Türkiye'de bir üniversitede ilk kez bilgisayar İstanbul Teknik Üniversitesinde kullanılmaya başlanmıştır. Hacettepe Enformatik Enstitüsü ve Orta Doğu Teknik Üniversitesi Elektronik Hesap Bilimleri bölümleri kurulduktan sonra üniversitelerindeki bilgisayar mühendisliği bölümlerinin çekirdeğini oluşturmuştur.
+
 **Maddenin ana başlıkları:** Eğitimi · Tarihçe · Alanları · İlgili dallar
 
 **Komşu kavramlar:**
@@ -64,6 +80,24 @@ Mikroişlemci (genellikle kısaltma olarak µP kullanılır), bir merkezî işle
 
 Mikroişlemcilerin performansı ve bileşen yoğunluğu, uzun yıllar boyunca Moore Yasası ile paralellik göstermiştir. Bu yasa, bir yonga üzerindeki transistör sayısının yaklaşık her iki yılda bir iki katına çıkacağını öngörmektedir. 1970'lerden günümüze mikroişlemciler, süper bilgisayarlardan küçük ev aletlerine kadar modern bilişim altyapısının temel yapı taşı haline gelmiştir.
 
+### 🔎 Tarihçe
+
+Mikroişlemcinin icadı sürecinde üç bağımsız proje öne çıkmıştır: Intel 4004, Texas Instruments TMS 1000 ve Garrett AiResearch'ün Central Air Data Computer (CADC) sistemi.
+
+1968'de Garrett AiResearch, ABD Donanması'nın F-14 Tomcat savaş uçağı için ana uçuş kontrol bilgisayarını geliştirmekle görevlendirildi. 1970 yılında tamamlanan tasarım, MOS tabanlı MP944 yonga setini kullanmaktaydı. Mekanik sistemlere göre daha küçük ve güvenilir olan bu yonga seti öncü F-14 modellerinde kullanılmış; ancak askeri gizlilik gerekçesiyle varlığı 1997 yılına kadar kamuoyuna açıklanmamıştır.
+
+Texas Instruments (TI), gömülü uygulamalar için tasarladığı 4-bitlik TMS 1000 modelini geliştirdi. 17 Eylül 1971'de duyurulan TMS1802NC varyantı, tek bir yonga üzerinde hesap makinesi işlevlerinin tamamını yerine getirebilmekteydi.
+
+### 🔎 Sınıflandırma
+
+Mikroişlemciler donanımsal yapılarına, işleme yöntemlerine ve hedeflenen kullanım alanlarına göre çeşitli ölçütlere dayanarak sınıflandırılır.
+
+Tek çevrimli (Single-cycle) işlemciler: Her makine komutunun tek bir saat çevriminde tamamlandığı en yalın işlemci tipidir. Sistemin saat frekansı, yürütülmesi en uzun süren komutun gecikmesine göre belirlenir.
+
+Çok çevrimli (Multi-cycle) işlemciler: Komutların iş mantığı alt adımlara bölünür. Her adım bir saat çevriminde yürütülür; böylece kısa süren komutlar daha az çevrimde tamamlanabilir.
+
+İş hattı kullanan (Pipeline) işlemciler: Bir komutun yürütülme aşamaları (komut getirme, kod çözme, yürütme, bellek erişimi ve geri yazma) bir montaj hattı gibi parçalanır. Her saat çevriminde hatta yeni bir komut girer; bu sayede birim zamanda yürütülen komut sayısı artar.
+
 **Maddenin ana başlıkları:** Tarihçe · Sınıflandırma
 
 **Komşu kavramlar:**
@@ -86,6 +120,16 @@ Anakart (İngilizce: mainboard, motherboard, baseboard, system board veya planar
 
 İşlemci, bellek modülleri, genişleme kartları ve depolama aygıtları anakarttaki yuvalara ve konnektörlere takılır; güç kaynağından gelen gerilimler de bileşenlere bu kart üzerinden dağıtılır. Kişisel bilgisayar anakartlarının boyutları, vida deliklerinin yerleri ve arka paneldeki kapıların konumu ATX gibi belirtimlerle standartlaştırılmıştır. Anakartın üstlendiği işler zamanla değişmiştir. Ses ve grafik gibi işlevler genişleme kartlarından anakartın üzerine taşınırken bellek denetleyicisi gibi işlevler yonga takımından işlemcinin içine geçmiştir.
 
+### 🔎 Tanım ve görev
+
+Bir anakart, bir arka düzlem gibi sistem bileşenleri arasındaki iletişimi sağlar. Arka düzlem (İngilizce backplane), anakart gibi bir baskılı devre kartıdır; ama üzerinde işlem ya da bellek öğesi yoktur, yalnız kendisine takılan kartları birbirine elektriksel olarak bağlayan bir konnektör görevi görür. Anakart ise arka düzlemden farklı olarak merkezî işlem birimini ve gerçek zamanlı saat ile bazı çevre birimi arabirimleri gibi öteki alt sistemleri de kendi üzerinde taşır.
+
+Tipik bir masaüstü bilgisayarda mikroişlemci, bellek ve öteki temel bileşenler anakart üzerinde bir arada durur. Sabit disk, ekran ve ses kartları ve öteki çevre birimleri ise anakarta genişleme kartları ya da kablolarla bağlanır. Çağdaş bilgisayarlarda bu çevre birimlerinin anakarta tümleşik olması giderek yaygınlaşmaktadır.
+
+### 🔎 Adlandırma
+
+İngilizcede kart en çok motherboard diye anılır; mainboard sözcüğü de kullanılır ve VIA, 2001'de tanımladığı Mini-ITX belirtimini bir mainboard belirtimi olarak sunmuştur. IBM, 1981 tarihli PC teknik başvuru kılavuzunda karta System Board der; kılavuzun dizini planar sözcüğünü bu karta gönderir. Intel'in ATX belirtiminin 1996 tarihli 1.1 sürümü karttan baseboard diye söz ederken 2.2 sürümü motherboard sözcüğünü kullanır.
+
 **Maddenin ana başlıkları:** Tanım ve görev · Adlandırma · Tarihçe · Bileşenler · Tasarım ve üretim · Sıcaklık, soğutma ve güvenilirlik · Kart türleri · Boyut standartları
 
 **Komşu kavramlar:**
@@ -107,6 +151,20 @@ Anakart (İngilizce: mainboard, motherboard, baseboard, system board veya planar
 Mantık kapısı (İngilizce: logic gate), girişlerindeki mantık değerlerine bir Boole işlemi uygulayıp sonucu çıkışında veren devredir; sayısal devrelerin temel yapı taşıdır. Kapının girişleri de çıkışı da iki değer alır. Devrede bu değerler gerilim aralıklarıyla gösterilir; iki aralığın arasında, 0 ile 1 durumlarının karışmaması için tanımsız bir bölge bırakılır.
 
 Temel kapılar VE, VEYA ve DEĞİL kapılarıdır. Bunların tümleyenleri olan VE DEĞİL ile VEYA DEĞİL kapıları ve girişlerinin eşitliğine bakan dışlayan VEYA ile dışlayan VEYA DEĞİL kapıları da yaygın olarak kullanılır. Kapılar tek başına değil, on binlercesi bir arada, tümleşik devrelerin içinde üretilir.
+
+### 🔎 Simgeleri
+
+Kapılar devre çizimlerinde iki ayrı simge ailesiyle gösterilir. Ayırt edici simgelerde her kapının kendine özgü bir gövdesi vardır; çıkışa konan küçük daire, kapının çıkışının tümlendiğini gösterir. Aynı daire girişe konduğunda o ucun alçak düzeyde etkin olduğunu anlatır.
+
+IEEE Std 91-1984 standardının dikdörtgen simgelerinde gövde bütün kapılarda aynıdır, işlevi kutunun içine yazılan niteleyici im belirtir: VE için "&", VEYA için "≥1", evirici için "1", dışlayan VEYA için "=1", 1 olan girişlerin sayısı çift olduğunda çıkışı etkin olan eşlik öğesi için "2k".
+
+Bir kapının çıkışındaki kabarcık girişlerine, girişlerindeki kabarcıklar çıkışına taşındığında gövde VE'den VEYA'ya ya da VEYA'dan VE'ye döner. De Morgan yasasının çizimdeki karşılığı olan bu işleme kabarcık kaydırma denir ve devrelerin okunmasını kolaylaştırır.
+
+### 🔎 Boole cebriyle ilişkisi
+
+Her kapı bir Boole işlecinin devredeki karşılığıdır; bir mantık devresinin yaptığı iş, girişlerinin Boole ifadesiyle yazılabilir. Tersi de geçerlidir: çarpımlar toplamı biçimine getirilmiş bir ifade, birinci katı VE, ikinci katı VEYA kapılarından oluşan iki katlı bir devreye doğrudan çevrilir; toplamlar çarpımı biçimi ise önce VEYA sonra VE katı verir.
+
+İki girişli kapılar daha çok girişe genişletilebilir. Çok girişli VE DEĞİL ile VEYA DEĞİL, iki girişlilerin ardışık uygulanmasıyla değil, çok girişli VE ile VEYA işlemlerinin tümleyeni olarak tanımlanır.
 
 **Maddenin ana başlıkları:** Genel bakış · Simgeleri · Boole cebriyle ilişkisi · Evrensellik · Gerçeklenmesi · Elektriksel özellikleri · Kapılardan kurulan devreler
 
@@ -139,4 +197,5 @@ Temel kapılar VE, VEYA ve DEĞİL kapılarıdır. Bunların tümleyenleri olan 
 - [Lisansüstü ve Akademik Kariyer — Lisansüstü Literatür, Sistem Araştırmaları ve Metodoloji](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Endüstriyel Standartlar, Sertifikasyonlar ve Üretim Mühendisliği](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

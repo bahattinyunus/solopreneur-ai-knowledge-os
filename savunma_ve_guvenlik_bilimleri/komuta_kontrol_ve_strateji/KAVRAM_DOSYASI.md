@@ -2,7 +2,7 @@
 
 # 🧩 Komuta Kontrol ve Strateji — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -64,6 +64,26 @@ A command center enables an organization to function as designed, to perform day
 
 Conceptually, a command center is a source of leadership and guidance to ensure that service and order is maintained, rather than an information center or help desk. Its tasks are achieved by monitoring the environment and reacting to events, from the relatively harmless to a major crisis, using predefined procedures.
 
+### 🔎 Types of command centers
+
+There are many types of command centers. They include:
+
+Oversees the central management and operating control for the computer systems that are essential most businesses, usually housed in data centers and large computer rooms.
+
+Ensures applications that are critical to customers and businesses are always available and working as designed.
+
+Oversees the central management and control of civil operational functions. Staff members in those centers monitor the metropolitan environment to ensure the safety of people and the proper operation of critical government services, adjusting services as required and ensuring proper constant movement.
+
+Directs people, resources, and information, and controls events to avert a crisis/emergency and minimize/avoid impacts should an incident occur.
+
+### 🔎 Military and government
+
+A command center is a central place for carrying out orders and for supervising tasks, also known as a headquarters, or HQ.
+
+Common to every command center are three general activities: inputs, processes, and outputs. The inbound aspect is communications (usually intelligence and other field reports). Inbound elements are "sitreps" (situation reports of what is happening) and "progreps" (progress reports relative to a goal that has been set) from the field back to the command element.
+
+The process aspect involves a command element that makes decisions about what should be done about the input data. In the US military, the command consists of a field – (Major to Colonel) or flag – (General) grade commissioned officer with one or more advisers. The outbound communications then delivers command decisions (i.e., operating orders) to the field elements.
+
 **Maddenin ana başlıkları:** Types of command centers · Military and government · In service businesses
 
 **Komşu kavramlar:**
@@ -82,6 +102,16 @@ Conceptually, a command center is a source of leadership and guidance to ensure 
 > Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
 
 The OODA loop (observe, orient, decide, act loop) is a decision-making model developed by United States Air Force Colonel John Boyd in the early 1970s. He applied the concept to the combat operations process, often at the operational level during military campaigns. The loop includes continuous collection of feedback and observations. This enables late commitment, which is an important element of agility. This is in contrast to the PDCA (plan–do–check–act) cycle which requires early commitment. It is often applied to understand commercial operations and learning processes. The approach explains how agility can overcome raw power in dealing with human opponents.
+
+### 🔎 Use in law and business
+
+The OODA loop has become an important concept in litigation, business, law enforcement, management education, military strategy and cyber security, and cyberwarfare. According to Boyd, decision-making occurs in an iterative cycle of "observe, orient, decide, act". An entity (whether an individual or an organization) that can process this cycle quickly, observing and reacting to unfolding events more rapidly and/or more effectively than an opponent, can thereby get inside the opponent's decision cycle and gain the advantage.
+
+Jamie Dimon, chairman and CEO of JPMorgan Chase, has said he uses the OODA loop in scenario evaluation.
+
+### 🔎 Criticism
+
+Some scholars are critical of the concept. Aviation historian Michael Hankins, for example, writes that "the OODA loop is vague enough that its defenders and attackers can each see what they want to see in it. For some, the OODA concept's flexibility is its strength, but for others it becomes so generalized as to lose its usefulness." He concludes that "The OODA loop is merely one way among a myriad of ways of describing intuitive processes of learning and decision making that most people experience daily. It is not incorrect, but neither is it unique or especially profound."
 
 **Maddenin ana başlıkları:** Use in law and business · Criticism
 
@@ -117,4 +147,5 @@ The OODA loop (observe, orient, decide, act loop) is a decision-making model dev
 - [Lisansüstü ve Akademik Kariyer — Komuta Kontrol ve Strateji: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Komuta Kontrol ve Strateji: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

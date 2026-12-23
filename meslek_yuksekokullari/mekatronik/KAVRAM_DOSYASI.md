@@ -2,7 +2,7 @@
 
 # 🧩 Mekatronik — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -67,6 +67,18 @@ A stepper motor, also known as step motor or stepping motor, is a brushless DC e
 
 Switched reluctance motors are very large stepping motors with a reduced pole count. They generally employ closed-loop commutators.
 
+### 🔎 Mechanism
+
+Brushed DC motors rotate continuously when DC voltage is applied to their terminals. The stepper motor is known for its property of converting a train of input pulses (typically square waves) into a precisely defined increment in the shaft’s rotational position. Each pulse rotates the shaft through a fixed angle.
+
+Stepper motors effectively have multiple "toothed" electromagnets arranged as a stator around a central rotor, a gear-shaped piece of iron. The electromagnets are energized by an external driver circuit or a micro controller. To make the motor shaft turn, one electromagnet is first given power, which magnetically attracts the gear's teeth. When the gear's teeth are aligned to the first electromagnet, they are slightly offset from the next electromagnet.
+
+### 🔎 Types
+
+There are three main types of stepper motors: permanent magnet, variable reluctance, and hybrid synchronous.
+
+Permanent magnet motors use a permanent magnet (PM) in the rotor and operate on the attraction or repulsion between the rotor magnet and the stator electromagnets. Pulses move the rotor clockwise or anticlockwise in discrete steps. If left powered at a final step, a strong detent remains at that shaft location. This detent has a predictable spring rate and specified torque limit; slippage occurs if the limit is exceeded. If current is removed, a lesser detent still remains, holding shaft position against spring or other torque influences. Stepping can then be resumed while reliably being synchronized with control electronics.
+
 **Maddenin ana başlıkları:** Mechanism · Types · Phases · Driver circuits · Phase current waveforms · Theory · Ratings and specifications · Applications
 
 **Komşu kavramlar:**
@@ -98,6 +110,28 @@ Mikro makine ve kullanımı kolay mikrodenetleyici platformlardaki gelişmelerle
 
 Malzemelerin, kırılma indisi ölçen optik sensörler, viskozite ölçümü için titreşim sensörleri ve sıvı pH'ını izlemek için elektro-kimyasal sensörler gibi kimyasal ve fiziksel özelliklerini ölçen çeşitli sensörler de vardır.
 
+### 🔎 Ölçüm hatalarının sınıflandırılması
+
+İyi bir sensör aşağıdaki kurallara uyar:
+
+Uygulamada karşılaşılması muhtemel diğer özelliklere karşı duyarsızdır ve
+
+Çoğu sensörün doğrusal bir transfer fonksiyonu vardır. Daha sonra hassasiyet, çıkış sinyali ile ölçülen özellik arasındaki oran olarak tanımlanır. Örneğin, eğer sensör sıcaklık ölçüyorsa ve voltaj çıkışlısa hassasiyet [V/K] birimleriyle sabittir. Duyarlılık transfer fonksiyonunun eğimidir. Sensörün elektrik çıkışını (örneğin V) ölçülen birimlere (örneğin K) dönüştürmek, elektrik çıkışının eğime bölünmesini (veya bunun tersi ile çarpılmasını) gerektirir. Ayrıca çoğu zaman bir ofset eklenir veya çıkarılır. Örneğin 0 V çıkışı −40 C girişine karşılık geliyorsa çıkışa −40 eklenmelidir.
+
+Analog sensör sinyalinin dijital ekipmanda işlenmesi veya kullanılması için analogdan dijitale dönüştürücü kullanılarak dijital sinyale dönüştürülmesi gerekir.
+
+### 🔎 Sensör tipleri
+
+Temelde iki tip sensör vardır, analog sensörler, dijital sensörler.
+
+Algıladıkları fiziksel büyüklüğe orantılı olarak değişen bir akım veya gerilim çıktısı verirler. Bu tipte sensörleri dijital çalışan kontrol kartlarımıza bağlayabilmek için analog-dijital çeviriciler (ADC) kullanılır.
+
+Örneğin: LM35 birçok projede kullanılan ısı sensörüdür.
+
+Genellikle I2C, SPI, OneWire vb bir haberleşme protokolü aracılığıyla mikroişlemci ile haberleşir. Bunun yanı sıra, çoğu analog sensör bir op-amp ile birlikte kullanılarak belirli bir seviyenin üzerinde lojik 1 (genellikle 5V veya 3.3V) çıkışı verecek şekilde kullanılabilir. Böylelikle analog çıkışlı sensörler, Raspberry Pi gibi ADC'ye sahip olmayan kontrolcüler ile kullanılabilir.
+
+Ayrıca sensörler aktif sensör ve pasif sensör olarak da ikiye ayrılırlar.
+
 **Maddenin ana başlıkları:** Ölçüm hatalarının sınıflandırılması · Sensör tipleri · Sensör çeşitleri
 
 **Komşu kavramlar:**
@@ -119,6 +153,18 @@ Malzemelerin, kırılma indisi ölçen optik sensörler, viskozite ölçümü i�
 Pnömatik, gaz basıncını mekanik harekete çevirme amaçlı eğitim ve uygulamaları içeren endüstriyel bir bilim dalıdır. Pratik olarak vakum ve pozitif hava basıncı ile çalışan sistemler ve kullanılan devre elemanları pnömatiğin kapsamı içerisinde değerlendirilir. Pnömatik sistemlerin en yaygın kullanım alanı imalat endüstrisidir.
 
 Farklı bir tanım olarak da "yararlı bir iş yapabilmek için sıkıştırılmış hava olarak depolanan enerjiyi kullanan sistemlere pnömatik sistemler denir." Pnömatik aygıtlar için gerekli hava, basınçlı bir kompresörden sağlanır. Kompresör havayı sıkıştırarak sağlam bir hava tankında depolar.
+
+### 🔎 Tarihçe
+
+Eski Yunan dilinde rüzgâr ya da nefes manasına gelen "pneuma" (bu kelime ayrıca "ruh" anlamına da gelir) kelimesinden gelen pnömatik, basınçlı hava ile çalışan mekanik sistemlerin hareket ve kontrolünü inceleyen bilim ve mühendislik dalıdır.
+
+Basınçlı hava, insanların kullandıklari ilk enerji türlerinden biridir. Havanın bilinçli şekilde algılanması, aynı zamanda bu araçla bilinçli çalışma yüzyıllar öncesine gitmektedir. Bilinen en eski uygulama MÖ 2500 yıllarında kullanılan hava körüğüdür. Pnömatiğin sistematik olarak güç uygulamalarında kullanılmaya başlaması 19. yüzyılın ortalarına dayanır. O dönemlerde özellikle basınçlı hava ile çalışan el aletleri, matkaplar, lokomotifler ve benzeri güç sistemleri pnömatiğin gelişimine ve hızla yaygınlaşmasına öncülük etmişti. Ancak günümüzde de çeşitli uygulamalarda yer alan modern kontrol elemanları ilk kez 20.
+
+### 🔎 Pnömatik Sistemlerde Kullanılan Gazlar
+
+Sabit ve hareketli uygulamaların çok büyük bir bölümünde basınçla sıkıştırılmış ortam havası kullanılır. Bunun en büyük iki sebebi kaynak temininin devamlılığı ve ortaya herhangi bir zararlı atığın çıkmıyor olmasıdır. Pnömatik sistemlerde kullanılan ortam havası, kullanıldıktan sonra genellikle ortama geri salınır.
+
+Bazı küçük, bağımsız ortamlarda çalışan sistemler, solunum sorunlarına yol açabilecek gazlarla çalışabilirler. Bunlardan en yaygın kullanılanları nitrojen ve karbondioksit gazlarıdır. Saf oksijen ortamda solunum açısından sıkıntı yaratmamakla birlikte çok yanıcı olduğundan pnömatik uygulamalarda kullanılmaz.
 
 **Maddenin ana başlıkları:** Tarihçe · Pnömatik Sistemlerde Kullanılan Gazlar · Hidrolik Sistemlerle Karşılaştırma
 
@@ -156,4 +202,5 @@ Farklı bir tanım olarak da "yararlı bir iş yapabilmek için sıkıştırılm
 - [Lisansüstü ve Akademik Kariyer — Mekatronik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Mekatronik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

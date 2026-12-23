@@ -2,7 +2,7 @@
 
 # 🧩 Gastronomi ve Mutfak Sanatları — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -39,6 +39,18 @@ flowchart LR
 
 Gastronomi, eski Yunanca γαστήρ -τρός "mide" ve -νομία "-kural" sözcüklerinden türetilen bileşik bir kelimedir. Yemek ve kültür arasındaki ilişkiyi, zengin veya hassas ve iştah açıcı yiyecekleri hazırlama ve sunma sanatı, belirli bölgelerin pişirme stilleri ve iyi yeme biliminin incelenmesidir. Gastronomide çok bilgili olan kişiye gastronom denir, gastronomist ise gastronomi çalışmasında teori ve pratiği birleştiren kişidir. Pratik gastronomi, dünyanın dört bir yanındaki ülkelerden çeşitli yiyecek ve içeceklerin hazırlanması, üretimi ve servisinin uygulanması ve çalışılmasıyla ilişkilidir. Teorik gastronomi, pratik gastronomiyi destekler. Tariflere, tekniklere ve yemek kitaplarına odaklanan bir sistem ve süreç yaklaşımı ile ilgilidir. Yemek gastronomisi, yiyecek ve içeceklerle ve bunların oluşumuyla bağlantılıdır. Teknik gastronomi, gastronomik konuların değerlendirilmesine titiz bir yaklaşım getirerek pratik gastronominin temelini oluşturur.
 
+### 🔎 Tarih
+
+Gastronomi, yemek hazırlama ve bir bütün olarak insan beslenmesinin duyusal niteliklerini keşfetmeyi, tatmayı, deneyimlemeyi, araştırmayı, anlamayı ve yazmayı içerir. Ayrıca beslenmenin daha geniş kültürle nasıl etkileşim kurduğunu da inceler. Yemek pişirmenin biyolojik ve kimyasal temeli Moleküler gastronomi olarak bilinirken, aslında gastronomi çok daha geniş, disiplinler arası bir zemini kapsıyor.
+
+Mutfak terimi ilk kez Joseph Berchoux'un 1801'de "Gastronomi" adlı şiirinde geçmiştir. Fransız tarihçi Pascal Ory, gastronomiyi yeme ve içme kurallarını kurulmasının, bir "masa sanatı" olarak tanımlar ve onu iyi yemek pişirmek (bonne mutfağı) ve çok iyi yemek pişirmek (haute mutfağı) diye ikiye ayırır.
+
+### 🔎 Gastronomi üzerine yazılar
+
+Dünyanın dört bir yanında gastronomi üzerine yazılmış birçok yazı, tarihinin bir döneminde bir kültürün mutfağının düşüncelerini ve estetiğini yansıtıyor. Bazı çalışmalar, kendi kültürlerinin çağdaş gastronomik düşüncesini ve mutfağını tanımlamaya veya etkilemeye devam ediyor.
+
+Latince: Apicius or Latince: De re Coquinaria (On the Subject of Cooking): A 1st-to-5th-century collection of ancient Roman recipes, often attributed (without clear evidence) to the gourmet Marcus Gavius Apicius, it contains instructions for preparing dishes enjoyed by the elite of the time. A new English translation was published in 2009 as Cookery and Dining in Imperial Rome.
+
 **Maddenin ana başlıkları:** Tarih · Gastronomi üzerine yazılar
 
 **Komşu kavramlar:**
@@ -58,6 +70,12 @@ Yükseköğretim kurumlarında lisans düzeyinde eğitim verilen bölümün adı
 Bu bölümde gastronomi bilimi ile ilgili konularda teorik ve mutfak ile ilgili konularda da uygulamalı ve sanatsal dersler verilmektedir. Bu süre zarfında kurumlar arasında farklılık arz edebilmekle beraber temel mutfak teknikleri, mutfak uygulamaları, beslenme, hijyen ve sanitasyon, menü planlaması, pastacılık, ekmek yapma teknikleri gibi dersler bulunmaktadır.
 
 Bölümü başarı ile tamamlayan bireyler yiyecek içecek profesyoneli olarak sektörde aşçı, menü planlamacısı, yemek yazarı, yemek stilisti, yemek fotoğrafçısı gibi farklı unvanlar ile çalışabilirler. Ayrıca hedefi akademik kariyer yapmak olanlar ise yüksek lisans ile akabinde doktora yapabilirler. Üniversitelerde çalışabilirler. Hedefi öğretmenlik olanlar ise gastronomi ve mutfak sanatları alanında öğretmen olarak atabilirler. Bunların dışında özel eğitim kurumlarında da eğitmen, eğitmen şef, usta öğreticilik yapabilirler.
+
+### 🔎 Tarihçe
+
+Tarihte ilk profesyonel aşçılık okulları 19. yüzyıl sonlarında açılmaya başlanmıştır. 1883 yılında Paris'te aşçılıkla ilgili eğitim vermeye başlayan Le Cordon Bleu formal aşçılıkta öncüler arasında gösterilen bir eğitim kurumudur. Gastronomi ve Mutfak Sanatları bölümü Türkiye'de lisans düzeyinde ilk olarak 2008 yılında Yeditepe Üniversitesi tarafından açılarak eğitim verilmeye başlamıştır.
+
+2023 yılı itibarıyla Türkiye'de lisans düzeyinde eğitimi verilen bölüm ayrıca KKTC'de bulunan Girne Üniversitesi, Doğu Akdeniz Üniversitesi, Bahçeşehir Üniversitesi ve Kıbrıs İlim Üniversitesi'nde de okutulmaktadır.
 
 **Maddenin ana başlıkları:** Tarihçe
 
@@ -81,6 +99,22 @@ Bölümü başarı ile tamamlayan bireyler yiyecek içecek profesyoneli olarak s
 
 Başlık olarak şef kelimesini kullanan ve belirli yemek hazırlama alanlarıyla ilgilenen farklı terimler vardır. Örnek olarak, bir mutfakta ikinci lider olarak hareket eden bir yardımcı şef, belirli bir üretim alanını yöneten bir şef garson sayılabilir. Mutfaktaki sistem, birçoğu unvanlarında "şef" kelimesini kullanan, kapsamlı personel çalıştıran restoran ve otellerde bulunan bir hiyerarşidir. Şeflerin komutası altında mutfak asistanları yer alır. Bir şefin standart üniforması bir şapka (toque denir), fular, kruvaze ceket, önlük ve sağlam ayakkabılar (çelik veya plastik burunlu olabilir) içerir.
 
+### 🔎 Unvanlar
+
+Profesyonel bir mutfakta çalışanlara aşağıda ayrıntıları verilen çeşitli unvanlar verilmiştir ve her biri bir tür şef için bir unvan olarak kabul edilir. Unvanların çoğu, Auguste Escoffier tarafından belgelenen mutfak hiyerarşisine dayanırken, diğerleri mutfağa bağlı olarak daha genel bir anlama sahiptir.
+
+Diğer anlamları arasında yönetici şef, şef müdür, baş şef ve usta şef olarak bilinir. Bu kişi, genellikle menü oluşturma, mutfak personelinin yönetimi, erzak siparişi ve satın alma, ham madde maliyetlerini kontrol etme ve kaplama tasarımını içeren mutfakla ilgili tüm faaliyetlerden sorumludur. Chef de cuisine, İngilizce şef kelimesinin türetildiği geleneksel bir Fransızca terimdir.
+
+Yönetici şef unvanı Birleşik Krallık'ta aynı otelde birden fazla satış noktası bulunan oteller için geçerlidir. Fakat Birleşik Krallık'taki diğer kuruluşlar "baş aşçı" unvanını kullanmaktadır.
+
+### 🔎 Mutfak asistanı
+
+Mutfak yardımcıları iki tiptedir: mutfak eli ve görevli / mutfak kapıcısı. Mutfak elleri, şefin yönlendirmesi altında temel yemek hazırlama görevlerine yardımcı olur. Patates soymak ve salata yıkamak gibi nispeten vasıfsız görevleri yerine getirirler. Mutfak görevlileri bulaşıkhane, bulaşık yıkama ve genel temizlik işleriyle ilgilenir.
+
+Vardiya sırasında personel için yemek hazırlamaktan bir komünard sorumludur. Bulaşıkçılar, bulaşıklardan sorumludur ve mutfağı temiz tutar. Bazı modern mutfaklarda bu rol için yaygın bir mizahi unvan "şef de plonge" veya "bulaşık makinesi" olarak bilinir.
+
+Mutfakta çalışan şeflerin unvanları ve açıklamaları şu şekildedir:
+
 **Maddenin ana başlıkları:** Etimoloji · Unvanlar · Mutfak asistanı
 
 **Komşu kavramlar:**
@@ -102,6 +136,22 @@ Başlık olarak şef kelimesini kullanan ve belirli yemek hazırlama alanlarıyl
 Türk mutfağı, Türkiye'nin ulusal mutfağıdır. Orta Asya, Selçuklu ve Beylikler ile Osmanlı kültürünün mirasçısı olan Cumhuriyet Dönemi Türk Mutfağı hem Balkan ve Orta Doğu mutfaklarını etkilemiş hem de bu mutfaklardan etkilenmiştir. Ayrıca Türk mutfağı yörelere göre de farklılıklar gösterir. Karadeniz mutfağı, Güneydoğu mutfağı, Orta Anadolu mutfağı gibi birçok yöreler kendilerine ait zengin bir yemek haznesine sahiptirler.
 
 Yöreden yöreye farklılaşan lezzetleri barındıran yeme-içme biçimleri, özel gün, kutlama ve törenlerde ayrı bir anlam hatta kutsallık taşır. Türk Mutfağı, çeşit zenginliği ve damak tadına uygunluk yönünden olduğu kadar birçok yemek ve yiyecek türü ile sağlıklı ve dengeli beslenmeye ve vejetaryen mutfağına kaynaklık edebilecek örnekleri barındırmaktadır.
+
+### 🔎 Çorbalar
+
+Çorba özellikle kış aylarında Türk mutfağının vazgeçilmez bir parçasıdır. Mercimek çorbası, ezogelin çorbası, yoğurt çorbası ve tarhana çorbası en çok tercih edilen çorbalardır. Ancak Türk mutfağı bunların yanı sıra sayısız miktarda çorbalar içerir. Etler, sebzeler ve baklagiller genellikle çorbaların ana malzemeleridir. Et suyu, un, yoğurt ve şehriye bu malzemeleri çorba haline getirmek için kullanılır.
+
+İşkembe çorbasının alkollü içkilerin neden olduğu baş ağrısına iyi geldiği inancı yaygındır. Özellikle şehirlerde yer alan işkembeci lokantaları geç saatlere kadar açık kalarak müşterilere işkembe çorbası servisi yaparlar.
+
+### 🔎 Et yemekleri
+
+Türk mutfağındaki et yemeklerinin çoğu kebaplar, köfteler ve tencere yemekleri sınıfındaki yemeklerdir.
+
+Türk mutfağında kebap, et, lahmacun kebap yemeği anlamı içerir. Genelde kebaplar lokantalarda yenen ve ızgara yöntemiyle hazırlanan yemeklerdir. Kebaplar arasında döner kebap en sevilen kebaplar arasındadır. Ayrıca Cağ kebabı, Bursa kebabı, Adana kebabı, Urfa kebabı, Tokat kebabı ve pirzola da çok yaygındır.
+
+Köfteler kıymanın ekmek içi, soğan ve çeşitli baharatlarla yoğrularak, şekillendirilip pişirilmesi yoluyla yapılan yemeklerdir. Izgara, fırınlama, kızartma veya sulu yemek olarak yapılabilir. Akçaabat Köftesi, İnegöl Köftesi, Tekirdağ köftesi yurt çapında en çok sevilen köfteler arasındadır.
+
+Sulu et yemekleri arasında Güveç, Kağıt Kebabı ve çeşitli Türlü ve Yahniler sayılabilir. Ayrıca Türk mutfağında çok sayıda balık, tavuk ve sakatat yemekleri mevcuttur.
 
 **Maddenin ana başlıkları:** Çorbalar · Et yemekleri · Sebze yemekleri · Hamur işleri · İçecekler · Tatlılar · Bayram Sofrası · Türk yöresel mutfakları
 
@@ -142,4 +192,5 @@ Yöreden yöreye farklılaşan lezzetleri barındıran yeme-içme biçimleri, ö
 - [Lisansüstü ve Akademik Kariyer — Lisansüstü Gastronomi Bilimi, Gıda Kültürü ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — ISO 22000, HACCP, WSET ve Profesyonel Mutfak Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Rekreasyon — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -65,6 +65,10 @@ Doğa yürüyüşüne çıkmadan önce uygun ekipman seçimi ve hazırlık önem
 
 Türkiye, zengin doğal güzellikleriyle doğa yürüyüşü için birçok rotaya sahiptir. Örneğin, Likya Yolu, Fethiye ile Antalya arasında uzanan 520 kilometrelik bir parkurdur ve yürüyüş tutkunlarının ilgisini çeker.
 
+### 🔎 Ekipman ve hazırlık
+
+Doğa yürüyüşüne çıkmadan önce uygun ekipman seçimi ve hazırlık önemlidir. Su geçirmez ve nefes alabilen ayakkabılar, hava koşullarına uygun giysiler, yeterli su ve enerji verici yiyecekler temel ihtiyaçlardır. Ayrıca, yürüyüş yapılacak bölgenin araştırılması ve rotanın planlanması güvenli bir deneyim için gereklidir.
+
 **Maddenin ana başlıkları:** Tarihçesi · Yararları · Ekipman ve hazırlık · Türkiye'de doğa yürüyüşü
 
 **Komşu kavramlar:**
@@ -88,6 +92,24 @@ Kampçılık, eğlence etkinliği olarak 20. yüzyılın başlarında elitler ar
 Kampçılık, izcilik gibi dünyadaki birçok gençlik örgütünün hem öz güveni hem de takım çalışmasını öğretmek için kullandığı önemli bir parçasıdır. Okul kamp gezilerinin de sayısız faydası vardır ve öğrencilerin kişisel gelişiminde ve büyümesinde önemli rol oynar.
 
 Kampı, sırt çantasıyla yürüyüş, sırt çantasıyla seyahat, doğa yürüyüşü yapanlar sık sık kullanır. Kano sporu, tırmanma, balıkçılık ve avcılık, fastpacking ve koşu yapanlar da kullanabilir.
+
+### 🔎 Tarihçe
+
+Rekreasyonel kampın tarihi genellikle İngiliz gezgin terzi Thomas Hiram Holding'e kadar uzanır, ancak ilk olarak İngiltere'de Thames Nehri'nde popüler olmuştur. 1880'lere gelindiğinde, çok sayıda ziyaretçi, Viktorya döneminin sonlarındaki keyif amaçlı tekne gezisi çılgınlığıyla bağlantılı olan bu eğlenceye katılıyordu.
+
+Thomas Hiram Holding, İngiltere'de modern kampın babası olarak görülse de, yirminci yüzyılın başlarında farklı bir kamp türünü de sevdirmişti. Bu etkinliği, ailesiyle birlikte Amerikan çayırlarında seyahat ederek geçirdiği gençliğinde deneyimledi. Daha sonra İrlanda'da bazı arkadaşlarıyla bisiklet ve kamp turuna çıktı. İrlanda deneyimiyle ilgili kitabı Connemara'da Bisiklet ve Kamp, 1901'de ilk kamp grubu olan Bisiklet Kampçıları Derneği'nin kurulmasına yol açtı, daha sonra Kamp ve Karavan Kulübü oldu.
+
+### 🔎 Kamp şekilleri
+
+Kampın farklı türleri ulaşım biçimlerine göre örneğin kano kampı, araba kampı, karavan ve sırt çantalı geziler gibi isimlendirilebilir.
+
+Yaygın kamp türleri arasında kano kampı, hamak kamp, izci kampı, askerî kamp, yaz kampı, kampçı minibüsü, piyoner kampı, araba kampı, seyahat aracı bulunur.
+
+Kamp yapmak aynı zamanda yaşam tarzına göre de etiketlenir: Glamping (göz alıcı kamp) kamp yapmayı bir evin veya otelin lüksü ve olanaklarıyla birleştirir ve kökenleri 1900'lerin başında Afrika'da yapılan Avrupa ve Amerika safarilerine dayanır.
+
+Workamping, kampçıların emeklerini çeşitli şekillerde takas etmelerine olanak tanır ve kamp yeri ücretlerinde, kamp yeri hizmetlerinde ve hatta bir miktar ücrette indirimler sağlar.
+
+Göçmen kampları eğlence amaçlı değil, geçici bir konaklama düzenlemesi olarak oluşturulur.
 
 **Maddenin ana başlıkları:** Tarihçe · Kamp şekilleri · Teçhizat · Ek okuma
 
@@ -125,6 +147,22 @@ Türkiye'de millî parkların yasal temeli, 1956 tarihli 6831 sayılı Orman Kan
 
 1983'te kabul edilen 2873 sayılı Millî Parklar Kanunu ile millî parklar, tabiat parkları, tabiat anıtları ve tabiatı koruma alanlarına ilişkin ayrı bir yasal çerçeve oluşturuldu.
 
+### 🔎 Koruma ve kullanım amaçları
+
+IUCN'nin II. kategori yaklaşımında doğal veya doğala yakın alanların, bu alanlara özgü türlerin ve ekolojik süreçlerin korunması temel amaçtır. Bilimsel araştırma, çevre eğitimi ve ziyaretçi faaliyetlerinin alanın doğal ve kültürel özellikleriyle uyumlu biçimde yürütülmesi öngörülür.
+
+IUCN kategorileri, korunan alanların temel yönetim
+
+amaçlarına göre belirlenir. Bu nedenle bir alanın
+
+ulusal mevzuattaki adı, tek başına uluslararası
+
+### 🔎 Tarihçe
+
+Yellowstone Millî Parkı, 1 Mart 1872'de Amerika Birleşik Devletleri Başkanı Ulysses S. Grant'in imzaladığı yasayla kuruldu. Dünyanın ilk millî parkı olarak kabul edilen Yellowstone'un kuruluş yasası, alanı yerleşim ve satıştan ayırarak halkın yararlanmasına yönelik bir park olarak belirledi.
+
+Yellowstone'un kurulması, daha sonra dünya çapında yaygınlaşan millî park hareketinin başlangıcı oldu.
+
 **Maddenin ana başlıkları:** Koruma ve kullanım amaçları · Tarihçe · Türkiye'de millî parklar
 
 **Komşu kavramlar:**
@@ -161,4 +199,5 @@ Türkiye'de millî parkların yasal temeli, 1956 tarihli 6831 sayılı Orman Kan
 - [Lisansüstü ve Akademik Kariyer — Rekreasyon: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Rekreasyon: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

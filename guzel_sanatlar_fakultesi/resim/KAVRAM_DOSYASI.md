@@ -2,7 +2,7 @@
 
 # 🧩 Resim — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,16 @@ Resim, çizim, görüntü, kompozisyon, jest, anlatım ve soyutlama gibi unsurla
 
 Hem Doğu hem de Batı sanatında resim tarihinin önemli bir bölümü dini sanat tarafından domine edilmiştir. Bu tür resimlerin örnekleri, çömlekler üzerindeki mitolojik figürleri tasvir eden eserlerden, Sistine Şapeli tavanındaki İncil sahnelerine, Buda'nın yaşamından sahnelere (veya Doğu dini kökenli diğer imgelere) kadar uzanır.
 
+### 🔎 Tarihçe
+
+Tarihte keşfedilen ilk resimler; kesin bir bilgi içermemekle birlikte, ortalama 30 bin yıllık oldukları varsayılan, 1994 yılında, Fransa'nın Vallon-Pont-d'Arc bölgesinde yer alan ve adını, mağarayı keşfeden Jean-Marie Chauvet'ten alan, Chauvet Mağarası'nda keşfedilmişlerdir. Tarih öncesi resimler, kimileri açıkta yer alan, pek çoğu ise mağaralarda olmak üzere, kaya duvarlarına çizilmiş hayvan, av sahneleri ve boyalı ellerle oluşturulmuş izlerden meydana gelirler. Bu resimler, tarihi önemleri dışında, insanoğlunun soyut düşünme yeteneğinin o dönemlerde de gelişmiş olduğunu kanıtlamaları bakımından ayrıca değer taşırlar.
+
+Resim yapmakta kullanılan teknikler; malzemelerin gelişimini de etkilemiş, örneğin, bitki kökü gibi doğal yollarla elde edilen boyaların yerini, endüstriyel, sağlığa daha az zararlı, kalıcı ve kullanımı daha kolay boyalar almıştır.
+
+### 🔎 Teknikler
+
+Geleneksel yağlı boya resim tekniği genellikle sanatçının karakalem veya inceltilmiş boya ile konuyu tuvale çizmesiyle başlar. Yağlı boya, boyayı daha ince, daha çabuk veya daha yavaş kuruması için genellikle keten tohumu yağı, ressam beyaz ispirtosu veya diğer çözücülerle karıştırılır. Çözücüler boyadaki yağı incelttikleri için boya fırçalarını temizlemek için de kullanılır. Yağlı boya uygulamasının temel bir kuralı 'fat over lean' (Türkçe: 'yağsız') dır yani her ek boya tabakası daha çok kurumaya imkan vermek için alttaki tabakadan daha çok yağ içermelidir. Her ilave kat daha az yağ içeriyorsa son kat boya çatlar ve soyulur. Bu kural kalıcılığı sağlamaz; güçlü ve sabit boya eden olan yağın kalitesi ve türüdür.
+
 **Maddenin ana başlıkları:** Tarihçe · Teknikler · Malzemeler · Resim yapmakta kullanılan malzemeler · Resim sanatı akımları · Resim yapma kavramı içinde kullanılan ortak deyimler · Resim oluşturmakta kullanılan teknikler · Ünlü eserlere örnekler
 
 **Komşu kavramlar:**
@@ -69,6 +79,10 @@ Yağlıboya, resim sanatında yaygın olarak kullanılan boyama tekniği. Bağla
 Yağlıboya her ne kadar ilk kez Hint ve Çinli ressamlar tarafından Batı Afganistan'da, beşinci ve onuncu yüzyıllar arasında Budist resimlerinde kullanılmış olsa da, 15. yüzyıla kadar popülerlik kazanmamıştır. Orta Çağ boyunca batıda da kullanımı yaygınlaşmıştır. Yağlıboyanın avantajları geniş ölçüde bilinir hâle geldikçe, sanat eserleri yapımında kullanılan temel malzeme hâline geldi.
 
 Son yıllarda, suyla karışabilen sentetik yağlıboyalar üretiliyor. Suda çözünen bu boyalar organik incelticiler yerine su ile inceltilmeye izin veriyor. Ayrıca, yeterince inceltildiğinde, geleneksel yağlara (1-3 hafta) kıyasla çok hızlı kuruma sürelerine (1–3 gün) sahiptir.
+
+### 🔎 Kullanımı
+
+Yaygın olarak kullanılan yağlar arasında keten yağı, haşhaş tohumu yağı, ceviz yağı ve aspir yağı bulunur. Yağ seçimi, boyaya sararma, kuruma süresi ve dayanıklılık gibi bir dizi özellik kazandırır. Yağa bağlı olarak boyaların parlaklığında da farklılıklar görülebilir. Bir ressam, istenen etkilere bağlı olarak aynı resimde birkaç farklı yağ kullanabilir. Boyalar kendileri de ortama bağlı olarak belirli bir tutarlılık geliştirir. Aynı zamanda yağ, tabloya uzun süreli bir parlaklık veren vernik hazırlamak için, çam reçinesi veya terebentin gibi bir reçine ile kaynatılabilir. Vernikler, temizlik ve onarım sebebiyle, yağlıboyaya zarar vermeden çıkarılabilir. Bazı çağdaş sanatçılar çalışmalarını verniklememeyi tercih ediyor. Yağlıboya, diğer birçok sanat malzemesinden daha geç kuruduğu için sanatçının çalışmanın rengini, dokusunu veya şeklini değiştirmesini sağlar.
 
 **Maddenin ana başlıkları:** Kullanımı · Yağlıboya örnekleri
 
@@ -112,6 +126,10 @@ Sanatevlerinde genelde ağır ve büyük çizim sehpaları bulunur. Dışarıda 
 
 İzlenim: Gün Doğumu'nda, sabah saatlerinde, üzerinde güneş doğan mavi-yeşil tonlarında bir deniz limanı tasvir edilmiştir. Bu Le Havre limanıdır. Güneşin turuncu ışıkları denize yansıyor. Tablodaki güneş küçüktür ve bu izleyiciye mesafenin uzak olduğu hissini verir. Limanda iki küçük tekne gözüküyor. Resmin sol tarafındaki arka planda uzun direkleri ile gemiler ortada ise, balıkçı tekneleri var.
 
+### 🔎 İçeriği
+
+İzlenim: Gün Doğumu'nda, sabah saatlerinde, üzerinde güneş doğan mavi-yeşil tonlarında bir deniz limanı tasvir edilmiştir. Bu Le Havre limanıdır. Güneşin turuncu ışıkları denize yansıyor. Tablodaki güneş küçüktür ve bu izleyiciye mesafenin uzak olduğu hissini verir. Limanda iki küçük tekne gözüküyor. Resmin sol tarafındaki arka planda uzun direkleri ile gemiler ortada ise, balıkçı tekneleri var.
+
 **Maddenin ana başlıkları:** İçeriği
 
 **Komşu kavramlar:**
@@ -149,4 +167,5 @@ Sanatevlerinde genelde ağır ve büyük çizim sehpaları bulunur. Dışarıda 
 - [Lisansüstü ve Akademik Kariyer — Resim: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Resim: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

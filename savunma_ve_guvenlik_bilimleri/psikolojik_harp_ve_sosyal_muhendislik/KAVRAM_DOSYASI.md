@@ -2,7 +2,7 @@
 
 # 🧩 Psikolojik Harp ve Sosyal Mühendislik — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -62,6 +62,16 @@ Propaganda ya da yaymaca, çok sayıda insanın düşünce ve davranışlarını
 
 Bilginin benzer bir manipülasyonu örneğin reklamda kullanılır ama buna genellikle propaganda denilmez. Propaganda sözcüğü reklamın tersine kuvvetli bir olumsuz anlam taşır.
 
+### 🔎 Propaganda ve halkla ilişkiler
+
+Propaganda ve halkla ilişkiler, her ikisi de ikna etmeye yönelik çalışmalar yürüten disiplinler olması ve bunun yanında benzer kitle iletişim araçlarını kullanması nedeniyle gerek toplum gerekse bazı uzmanlar tarafından karıştırılan disiplinlerdendir. Oysa amaç ve ilkeler yönünden ayrışırlar. Halkla ilişkiler gerçeği abartarak farklılaştırarak doğru olmayanı yaymak değildir. Abartı ve gerçeği saklama propaganda teknikleri içinde yer alır, hatta etki bırakmak için oldukça fazla kullanılır. Propaganda ikna yoluyla kitleleri etkilemeye çalışırken, halkla ilişkiler açıklama yapıp doğruları söyler. Propaganda tek yönlü, halkla ilişkiler ise çift yönlü bir iletişim uygular.
+
+### 🔎 Propaganda çeşitleri
+
+Propaganda reklamla birçok benzer tekniği kullanır. Reklama, bir ticari ürün için yapılan propaganda denilebilir. Ancak, propaganda genellikle tüm tayftan politik, ideolojik veya örgütsel aidiyet temaları içerir. Propaganda broşürler, posterler, TV, gazete veya radyo yayınları ve bunların dışındaki her türlü bilgi taşıyan medya aracılığıyla yapılır.
+
+Sözcüğün daha dar ve sık kullanılan anlamıyla propaganda politik bir amacı veya iktidarın çıkarlarını destekleyen bilerek çarpıtılmış veya saptırılmış bilgiye denir. Propagandacılar bir grubun istekleri yönünde halkın bir konu veya olayla ilgili görüşlerini değiştirmeyi amaçlarlar. Bu anlamda propaganda, aynı amacın insanlara istenen bilgilerin verilmesi yerine, istenmeyen bilgilerin kısıtlanmasını amaçlayan sansürün tersidir.
+
 **Maddenin ana başlıkları:** Propaganda ve halkla ilişkiler · Propaganda çeşitleri · Propagandanın tarihçesi · Propaganda oluşturma teknikleri
 
 **Komşu kavramlar:**
@@ -85,6 +95,28 @@ Airborne leaflet dropping is a type of propaganda where leaflets (flyers) are sc
 Military forces have used aircraft to drop leaflets to attempt to alter the behavior of combatants and non-combatants in enemy-controlled territory, sometimes in conjunction with air strikes. Humanitarian air missions, in cooperation with leaflet propaganda, can turn the populace against their leadership while preparing them for the arrival of enemy combatants.
 
 Leaflet droppings have also been used to limit civilian casualties by alerting civilians of imminent danger allowing time to evacuate targeted areas.
+
+### 🔎 Objectives
+
+Warn enemy combatants and non-combatants that their area will be targeted. This has the dual purpose of reducing collateral damage and encouraging enemy combatants and non-combatants (who may be engaged in wartime production) to abandon their duties, reducing the target's military effectiveness.
+
+Explain to prospective deserters how to surrender.
+
+Rewards could be offered to encourage individuals to provide assistance, or to encourage defection.
+
+Advise radio listeners about frequencies/times of propaganda broadcasts and methods for circumventing radio jamming.
+
+Create a friendly atmosphere for the enemy by promoting the leaflets dropper's ideologies or to convince the enemy of "noble intentions"
+
+Inform people where to find airdropped food, how to open and consume it, and when it comes.
+
+### 🔎 History
+
+Airborne leaflets have been used for military propaganda purposes at least since the 19th century. One early example is from the Franco-Prussian War when, in October 1870 during the Siege of Paris, a French balloon coming from the city dropped government proclamations over North German Confederation troops that stated the following (in German):
+
+Paris defies the enemy. The whole of France rallies. Death to the invaders. Foolish people, shall we always throttle one another for the pleasure and proudness of Kings? Glory and conquest are crimes; defeat brings hate and desire for vengeance. Only one war is just and holy; that of independence.
+
+Leaflet propaganda has been delivered by airplanes since the Italo-Turkish War of 1911–1912.
 
 **Maddenin ana başlıkları:** Objectives · History · Means of delivery · Use by revolutionary groups
 
@@ -115,6 +147,18 @@ Andersson ve Reimers (2014), çalışanların kendilerini genellikle organizasyo
 Stratejik Planlama: Daha iyi bir farkındalık programı oluşturmak için net hedefler belirlemek.
 
 Operatif Planlama: İç iletişim, yönetimin katılımı, güvenlik bilinci ve eğitim programına dayalı iyi bir güvenlik kültürü oluşturmak.
+
+### 🔎 Bilgi güvenliği kültürü
+
+Çalışan davranışının bilgi güvenliği üzerinde büyük etkisi vardır. "Örgüt Kültürü ve Bilgi Güvenliği Kültürü Arasındaki İlişkiyi Keşfetmek", bilgi güvenliği kültürünün şu tanımını sağlar: "ISC, her türden bilginin korunmasına katkıda bulunan bir kuruluştaki davranış kalıplarının toplamıdır."
+
+Andersson ve Reimers (2014), çalışanların kendilerini genellikle organizasyonun Bilgi Güvenliği "çabasının" bir parçası olarak görmediklerini ve genellikle organizasyonel bilgi güvenliğinin çıkarlarını göz ardı eden eylemler gerçekleştirdiklerini bulmuştur. Araştırmalar, Bilgi güvenliği kültürünün sürekli olarak geliştirilmesi gerektiğini gösteriyor. Bilgi güvenliği kültürünü yönetmek için beş adım atılması gerektiğini öne sürülür: Ön değerlendirme, stratejik planlama, operasyonel planlama, uygulama ve son değerlendirme.
+
+### 🔎 Teknikler ve terimler
+
+Tüm sosyal mühendislik teknikleri, bilişsel önyargılar olarak bilinen insan karar verme sürecinin belirli özelliklerine dayanır. Bazen bu önyargılar, bazıları aşağıda listelenmiş olan saldırı tekniklerini oluşturmak için çeşitli şekillerde kullanılır. Sosyal mühendislikte kullanılan saldırılar, çalışanların gizli bilgilerini çalmak için kullanılabilir. En yaygın sosyal mühendislik türü telefonla gerçekleşir. Sosyal mühendislik saldırılarına diğer bir örnek, şirket sırlarını çalarken fark edilmeyen görevliler olabilir.
+
+Sosyal mühendisliğin bir örneği, şirket bültenine yardım masası numarasının değiştiğini söyleyen resmi görünümlü bir duyuru gönderen kişidir. Bu duyuruyu gören çalışanlar yardım istediğinde, birey onlardan şifrelerini ve kimliklerini sorar ve böylece şirketin özel bilgilerine erişme şansı kazanır.
 
 **Maddenin ana başlıkları:** Bilgi güvenliği kültürü · Teknikler ve terimler · Sosyal mühendisliğin yaşam döngüsü · Önleyici tedbirler · Popüler kültürde
 
@@ -153,4 +197,5 @@ Operatif Planlama: İç iletişim, yönetimin katılımı, güvenlik bilinci ve 
 - [Lisansüstü ve Akademik Kariyer — Psikolojik Harp ve Sosyal Mühendislik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Psikolojik Harp ve Sosyal Mühendislik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

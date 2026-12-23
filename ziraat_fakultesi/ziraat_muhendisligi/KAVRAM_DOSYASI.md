@@ -2,7 +2,7 @@
 
 # 🧩 Ziraat Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,18 @@ Bu bilim dalı bilimsel bilginin yanı sıra özel yetenek ve önsezi gerektirir
 
 Tarım, iki temel üretim dalından oluşur. Bunlar bitkisel üretim ve hayvansal üretimdir. Bu iki temel tarım üretimi dalı ve hatta tanımları arasındaki tek ayrım, kullandıkları materyalin birinde bitki ötekinde ise hayvan materyali oluşudur
 
+### 🔎 Uygulamalar
+
+Günümüz dünyasında, tarım iki farklı temel amaç için kullanılmaktadır. Bunlardan ilki, sadece ailesini besleyebilmek için üretim yapan insanlardan oluşan grup, ikincisi ise ticari amaçla tarım yapan insanlardan ve kurumlardan oluşan gruptur. Endüstriyel tarımda, amaç ticaret olduğundan para sahası geniştir ve gübreleme, tohumlama, bakım, sulama gibi olanaklar geniştir. Aynı şekilde endüstriyel tarımda geniş tarım alanları mevcuttur. 20. yüzyılda özellikle tarım kimyasındaki gelişmeler, üretimi katladığı gibi, insan gücü oranını da düşürmüştür. Ancak bu, hem sağlıksız gıda üretimine, hem de işsizliğe neden olmaktadır.
+
+Tarımda görülen haşaratlara karşı kullanılan ilaçlar, bu haşaratların zararlarını büyük ölçüde engellese de, buna karşılık bu ilaçlar doğal dengeyi bozmakta ve çevreye zarar vermektedir.
+
+### 🔎 Tarihi
+
+Tarımın tarihi günümüzden 10.000 yıl öncesine dayanmaktadır. İlk tarım örneklerinin ardından, zamanla birçok toplumun arasındaki etkileşimin bir sonucu olarak tüm dünyada yaygınlaştı. Tarım sayesinde insanlık toplu yaşama geçti ve günümüzdeki devletler oluştu. Gübreleme, ekme-biçme gibi tarım yöntemleri her ne kadar eski olsa da, son yüzyılda büyük bir ivme gösterdi.
+
+Antik çağlarda, Bereketli Hilal ve çevresinde ilk örneklerine rastlanan tarım, öncesinde toplayıcılık ve avcılık ile geçinen toplumları yerleşik yaşama geçirdi. Aynı dönemlerde Çin ve diğer Asya ülkelerinde de başka yöntemlerle uygulanmaya başlayan tarım, zamanla Nil Nehri ve çevresinde yoğun olarak uygulanmaya başlandı. Tarihte, en eski tarım verileri, Anadolu'da Abu Hureyra adlı yerleşimde M.Ö. 13500 yılından kalma tarım aletlerinden edildi.
+
 **Maddenin ana başlıkları:** Uygulamalar · Tarihi · Üretim · Hayvancılık · Çevresel etki · Tarım ve petrol · Tarım türleri
 
 **Komşu kavramlar:**
@@ -83,6 +95,26 @@ Birincil ürünlerin son tüketim ürünlerine dönüşümü (ör., Süt ürünl
 Olumsuz çevresel etkilerin önlenmesi ve düzeltilmesi (örn., Toprak bozulması, atık yönetimi,biyolojik giderme)
 
 Mahsul üretim modellemesiyle ilgili teorik üretim ekolojisi
+
+### 🔎 Tarım, tarımsal bilim ve tarım alanı
+
+Üç terim ile sık sık karışıtırılır ancak aralarındaki fark şöyledir:
+
+Tarım, çevreyi insan kullanımı için hayvan ve bitki üretimi için dönüştüren faaliyetler dizisidir. Tarım, tarımsal araştırma uygulaması da dahil olmak üzere teknikleri ilgilendirmektedir.
+
+Tarımsal araştırma, bitki esaslı bitkilerin incelenmesi ve geliştirilmesi ile ilgili araştırma ve geliştirmedir.
+
+Tarım bilimleri aşağıdaki alanlarda araştırma ve geliştirme içerir:
+
+Üretim teknikleri (Örnek: Sulama yönetimi, önerilen azot girdileri vb.)
+
+Miktar ve kalite yönünden tarımsal verimliliğin artırılması (örn., Kuraklığa dayanıklı bitki ve hayvanların seçimi, yeni pestisitlerin geliştirilmesi vb.)
+
+Zararlı madde ve canlılarn (yabani otların, böceklerin, patojenler, nematodların) ürün veya hayvansal üretim sistemleri üzerindeki etkilerinin en aza indirilmesi.
+
+### 🔎 Gübre
+
+En yaygın verim düşürücü maddelerden biri de, geçiş dönemi boyunca gübrenin daha yüksek miktarlarda uygulanmaması, toprağın agregalarını ve organik maddeleri yeniden inşa etmesi için geçen zamandır. Mahsulün Karbon ve Azot oranı ve yerel çevreye bağlı olarak bozulması birkaç ay ila birkaç yıl sürebilen azot, bitki kalıntılarını hareketsiz hale getirdiğinden verim geçici olarak düşecektir
 
 **Maddenin ana başlıkları:** Tarım, tarımsal bilim ve tarım alanı · Gübre · Yerel bir bilim · Tarım bilimleri tarihi · Önemli tarım bilimcileri · Tarımsal bilim ve tarım krizi · Daha Fazla Bilgi
 
@@ -162,4 +194,5 @@ Wikimedia Commons'ta Teras (tarım) ile ilgili çoklu ortam belgeleri bulunur.
 - [Lisansüstü ve Akademik Kariyer — Ziraat Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Ziraat Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

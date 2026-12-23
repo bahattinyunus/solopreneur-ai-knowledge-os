@@ -2,7 +2,7 @@
 
 # 🧩 Sanat Tarihi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -45,6 +45,20 @@ Sanat tarihi sadece resimlerin ve tarihlerinin formel bir şekilde gösterilmesi
 
 Mimari, resim, heykel ve süsleme sanatlarının doğuşundan günümüze değin, birçok farklı ülke ve toplumda ne şekilde, ne tür yapıtlar vererek oluştuğunu inceler. Aynı zamanda sanat yapıtlarının ve onları yapan sanatçıların tarzlarını, sanat anlayışlarını belirleyip değerlendirmeyi, bir yapıdan başka bir yapıya geçerken yitip gideni ve kazanılanı bütün özellikleriyle görüp anlamayı ve değerlendirmeyi amaçlar. Sanat tarihçisi belirli şartların getirdiği durumların madde üzerindeki etkisini anlamak ister.
 
+### 🔎 Tanım
+
+Konusu, çok çeşitli duygu birikimlerinin yaşandığı insan eserleri olan sanat tarihini açıklarken “sanatın tarihidir” gibi kestirme ve kapalı bir tanımlama ile yetinmek doğru olmaz. Bunun nedeni sanat tarihinin eseri tanımlamakla kalmayıp, eserin üretildiği çağ içindeki toplumsal, fiziki ve psikolojik koşulları da göz önünde bulundurarak bu etkenler ile birlikte anlamaya çalışmasıdır. Sanatın tanımına dair fikirler tarih boyunca sürekli değişmesine rağmen, sanat tarihi, sanattaki değişimlere bir sistem çerçevesinde bakarak bunları sınıflandırmayı, yaratıcılık yoluyla şekillendirilmelerini anlamayı ve yorumlamayı amaç edinir.
+
+Sanat tarihi sadece resimlerin ve tarihlerinin formel bir şekilde gösterilmesi ya da öğrenilmesiyle değil, analizlerinin yapılması, eser analizinin daha ön plana çıkmasıyla bugünkü çağdaş sanatlarla ilişkiye geçmektedir.
+
+### 🔎 Metodoloji
+
+Sanat tarihi, bir sanat eserinin görsel görünümüne katkıda bulunan çeşitli faktörleri (kültürel, politik, dini, ekonomik veya sanatsal) analiz eden disiplinler arası bir çalışmadır.
+
+Sanat tarihçileri, nesnelerin ontolojisi ve tarihine ilişkin araştırmalarında bir sürü farklı yöntem kullanırlar.
+
+Sanat tarihçileri genellikle eseri kendi zamanının bağlamında inceler. İnceleme yaparken mümkün olabildiğince eserin yaratıcısının motivasyonlarına ve zorunluluklarına saygı duyacak şekilde yapılmasına dikkat edilir. Buna patronlarının ve sponsorlarının arzu ve önyargılarını göz önünde bulundurmak da dahildir. Ek olarak eserin yaratıcısının meslektaşları ve hocalarının tema ve yaklaşımlarının karşılaştırmalı bir analizi de yapılmalıdır. İkonografi ve sembolizm de ayrıca dikkate alınmalıdır. Kısacası bu yaklaşım, sanat eserini içinde yaratıldığı dünya bağlamında inceler.
+
 **Maddenin ana başlıkları:** Tanım · Metodoloji · Yardımcı bilim dalları
 
 **Komşu kavramlar:**
@@ -60,6 +74,14 @@ Mimari, resim, heykel ve süsleme sanatlarının doğuşundan günümüze değin
 ![Mona Lisa](../../assets/lessons/mona_lisa.webp)
 
 Mona Lisa, İtalya'nın Floransa şehrindeki Rönesans sırasında Leonardo da Vinci tarafından kavak bir pano üzerine Sfumato tekniği ile resmedilmiş 16. yüzyıl yağlı boya portresidir. Resim hâlen Paris'teki Louvre Müzesi'nde Francesco del Giocondo'nun karısı, Lisa Gherardini Portresi başlığı altında sergilenmektedir. Tabloda oturmuş bir kadın resmedilmiştir, kadının yüzünün kime ait olduğu hala gizemini korumaktadır. Yüz ifadesindeki belirsizlik, kompozisyonundaki anıtsallık, atmosferdeki ilginçlikler, tablo hakkındaki çalışmaları devam ettirmektedir. Bu tablo, geniş ölçüde tanındı; karikatürleri yapıldı, araştırıldı ve Louvre Müzesi'nin en önemli eserlerinden olarak tarihe geçti.
+
+### 🔎 Geçmişi
+
+Leonardo da Vinci, bu tabloya 1503 veya 1504 tarihinde, İtalya'nın Floransa kentinde başladı. Da Vinci'nin çağdaşı, sanat tarihçisi Giorgio Vasari, "... Tablo üzerinde dört yıl oyalandı ve tabloyu bitirmedi..." demiştir. Bu, Leonardo için alışagelmiş bir davranıştı ve hiçbir çalışmayı tamamen bitiremediği düşüncesi üzerine pişman olmuştu. Sonra, Fransa'ya yolculuğun ardından 3 yıl süreyle tablo üzerine devam etmeyi tekrar düşündü ve bunu gerçekleştirdi. Da Vinci Fransa'ya gitmişti ve tablo üzerine çalışmalar devam ediyordu, Kral I. François tarafından, yakınındaki kaleye davet edildi. Bu, Leonardo'nun mirasçılarından olacak asistanı Salai ile doğrudan ilgiliydi, sonra dönemin kralı, tabloyu 4.000 écus ile satın aldı ve Fontainebleau Sarayı'nda XIV. Louis himayesinde asıldı. Daha sonra tablo, Versay Sarayı'na taşınacaktı. Fransız İhtilali'nin ardından, tablo Louvre Sarayı'na taşındı.
+
+### 🔎 Konusu
+
+Mona Lisa'da Lisa del Giocondo resmedilmiştir; Gherardini ailesine mensup birisiydi ve tüccar Francesco del Giocondo'nun karısıydı. Giocondo'nun ikinci oğlu Andrea'nın doğumu anısına tablonun yapıldığı tahmin edilmektedir. Tabloda oturan kadının kimliği, 2005 yılında, Heidelberg Üniversitesi'nin kütüphanesinde bulunan Agostino Vespucci'ye ait bir not ile tespit edilmiştir. Fakat başka uzmanlar tarafından, tablodaki kadın için üç farklı şahsiyet de öne sürülmüştür. Da Vinci'nin annesi Caterina Buti del Vacca de öne sürüldüyse de, çoğu uzman tarafından düşük ihtimal olarak değerlendirilmiştir. Milano düşesi Isabella of Aragon, Cecilia Gallerani, düşes Costanza d'Avalos (La Gioconda olduğu söylenir) öne sürülen diğer şahsiyetlerdendir. Tablodaki kadının da Vinci tarafından adlandırıldığı da öne sürülmüştür.
 
 **Maddenin ana başlıkları:** Geçmişi · Konusu · Estetik
 
@@ -84,6 +106,18 @@ Ayasofya, resmî adıyla Ayasofya-i Kebîr Câmi-i Şerîfi, İstanbul'un Fatih 
 Ayasofya, mimari bakımdan merkezî planı birleştiren kubbeli bazilika tipinde bir yapı olup kubbe geçişi ve taşıyıcı sistem özellikleriyle mimarlık tarihinde önemli bir dönüm noktası olarak ele alınır. Hristiyanlar için hem sembolik hem de eksen olma anlamının yanında, turistik ve ruhsal bir çekim merkezidir.
 
 Ayasofya adındaki "Aya" sözcüğü "kutsal" anlamına gelir. "Sofya" sözcüğü ise Grekçede "bilgelik" anlamındaki sophos sözcüğünden gelir. Dolayısıyla "Aya Sofya" adı, Nasıralı İsa'ya atfen "Kutsal Bilgelik" ya da "İlahî Bilgelik" anlamına gelmekte olup Hristiyan ilahiyatında Tanrı'nın üç niteliğinden biri sayılır. Miletli İsidoros ve Trallesli Antemius'un yönettiği Ayasofya'nın inşaatında yaklaşık 10.000 işçinin çalıştığı ve İmparator I. Justinianus'un bu iş için büyük bir servet harcadığı belirtilir.
+
+### 🔎 Tarihçe
+
+Ayasofya Kilisesi'nin inşaatı Hristiyanlığı imparatorluğun resmî dini ilan eden Roma imparatoru I. Konstantin tarafından başlattırılmıştır. 337 ile 361 yılları arasında tahtta olan Büyük Konstantin'in oğlu II. Constantius tarafından tamamlanmış ve Ayasofya Kilisesi'nin açılışı 15 Şubat 360'ta II. Constantius tarafından gerçekleştirilmiştir. Socrates Scholasticus'un kayıtlarından gümüş kaplı perdelerle süslü ilk Ayasofya'nın Artemis Tapınağı üzerine inşa edilmiş olduğu öğrenilir.
+
+Adı "Büyük Kilise" anlamına gelen ilk Ayasofya Kilisesi'nin adı Latincede Magna Ecclesia ve Grekçede Megálē Ekklēsíā (Μεγάλη Ἐκκλησία) idi. Eski bir tapınak üzerine inşa edildiği belirtilen bu yapıdan günümüze ulaşan bir kalıntı yoktur.
+
+### 🔎 Mimarisi
+
+Ayasofya, mimari bakımdan bazilika plânı ile merkezî plânı birleştiren, kubbeli bazilika tipinde bir yapı olup kubbe geçişi ve taşıyıcı sistem özellikleriyle mimarlık tarihinde önemli bir dönüm noktası olarak ele alınır.
+
+Yapıldığı dönemin dünyasında hiçbir bazilika planlı yapı Ayasofya'nın kubbesinin boyutundaki bir kubbe ile örtülebilmiş ve böylesine büyük bir iç mekâna sahip değildi. Ayasofya'nın kubbesi Roma'daki Pantheon'un kubbesinden küçük olmakla birlikte Ayasofya'da uygulanan yarım kubbe, kemer ve tonozlardan oluşan karmaşık ve sofistike sistem, kubbenin çok daha geniş bir mekânı örtebilmesini sağlayarak kubbeyi daha etkileyici kılar. Taşıyıcı olarak beden duvarlarına oturtulmuş önceki yapıların kubbeleriyle kıyaslandığında sadece dört payeye oturtulmuş bu denli büyük bir kubbe, mimarlık tarihinde gerek teknik, gerek estetik bakımdan bir devrim sayılır.
 
 **Maddenin ana başlıkları:** Tarihçe · Mimarisi
 
@@ -110,6 +144,14 @@ Tablo, 1941 yılından beri New York'taki Museum of Modern Art müzesinin kalıc
 Van Gogh, hayal gücünden yola çıkarak bir tuval boyamak arzusundaydı, bunun esere daha fazla değer katacağına inandı ve “gerçekliğe tek bir bakışla görebileceğimizden daha heyecan verici ve rahatlatıcı bir doğa yaratmayı başarabiliriz” dedi. Sanatçı, kardeşi Theo'ya yazdığı mektupta, temanın bu olmasını istediğini açıkça belirtti. Yıldızlı Gece, Van Gogh'un hafızadan resim yapma arzusunun gerçekleşmesiydi ve bu, eserin o sırada ürettiği diğerlerine kıyasla daha büyük duygusal etkisini açıklayabilir.
 
 Theo'ya şöyle yazdı: "Bu sabah penceremden, gün doğumundan çok önce, çok büyük görünen sabahyıldızından başka hiçbir şey olmadan kırsalı gördüm." Ressam, gözlem yoluyla çalışmayı tercih etse de, odasında resim yapmasına izin verilmedi. Bu nedenle stüdyosunda gördüğü yıldızı referans için görüş olmadan boyamaya başladı, görüntünün ikonik görüntüsünü oluşturmak için doğrudan tüplerden tuvale boya uygulayarak resim yapmaya başladı. Kalın çizgiler ve yoğun renkler bundan kaynaklı.
+
+Daha sonra Van Gogh mektubunda bir kez daha Yıldızlı Gece'ye atıfta bulunur;
+
+### 🔎 Hikayesi
+
+Van Gogh, hayal gücünden yola çıkarak bir tuval boyamak arzusundaydı, bunun esere daha fazla değer katacağına inandı ve “gerçekliğe tek bir bakışla görebileceğimizden daha heyecan verici ve rahatlatıcı bir doğa yaratmayı başarabiliriz” dedi. Sanatçı, kardeşi Theo'ya yazdığı mektupta, temanın bu olmasını istediğini açıkça belirtti. Yıldızlı Gece, Van Gogh'un hafızadan resim yapma arzusunun gerçekleşmesiydi ve bu, eserin o sırada ürettiği diğerlerine kıyasla daha büyük duygusal etkisini açıklayabilir.
+
+Theo'ya şöyle yazdı: "Bu sabah penceremden, gün doğumundan çok önce, çok büyük görünen sabahyıldızından başka hiçbir şey olmadan kırsalı gördüm." Ressam, gözlem yoluyla çalışmayı tercih etse de, odasında resim yapmasına izin verilmedi.
 
 Daha sonra Van Gogh mektubunda bir kez daha Yıldızlı Gece'ye atıfta bulunur;
 
@@ -153,4 +195,5 @@ Daha sonra Van Gogh mektubunda bir kez daha Yıldızlı Gece'ye atıfta bulunur;
 - [Lisansüstü ve Akademik Kariyer — Sanat Tarihi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Sanat Tarihi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

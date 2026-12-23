@@ -2,7 +2,7 @@
 
 # 🧩 Kore Dili ve Edebiyatı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,10 @@ Koreliler, 15. yüzyıla kadar Çin yazı sistemini kullanıyorlardı fakat bu s
 
 Kore alfabesi temelde 14 ünsüz, 10 ünlüden oluşur. Ayrıca 11 tane yarı ünlü (diftong) harf bulunur. 5 tane de çift ünsüz bulunur ama bunlar alfabede yer almaz. Hangıl'ın ilham kaynağı üç temel noktadır. Birincisi insanı temsil eden dikey çizgiler "ㅣ", ikincisi dünyayı temsil eden yatay çizgiler "ㅡ", üçüncüsü ise cenneti temsil eden yuvarlak çizgiler, noktalardır "ㅇ", ayrıca Hangıl diğer Moğol, Phags Pa (Phags-pa script) ve Çin yazı sistemlerinden faydalanılarak oluşturulmuştur.
 
+### 🔎 Hangıl'ın yazımı
+
+Kore alfabesi, diğer yazı sistemlerinden oldukça farklı olarak yan yana dizilen harflerden meydana gelmez. Daha önce Çin yazı sisteminin kullanılması, Hangıl'ı tasarlayan bilim insanlarını etki altında bırakmıştır. Bu doğrultuda her hece Çin karakterinde olduğu gibi bir kare şeklini oluşturacak şekilde oluşmuştur. Yan yana bitişen harfler yerine ikili, üçlü hatta dörtlü değişimler kullanarak heceler oluşturulmuştur.
+
 **Maddenin ana başlıkları:** Yazışma çizelgesi · Hangıl'ın yazımı
 
 **Komşu kavramlar:**
@@ -70,6 +74,22 @@ Kore'nin Konfüçyüsçü ve Neokonfüçyüsçü politikalarını güçlendirdi 
 
 1439'dan itibaren hastalığı zaman içinde ilerleme gösterdi, bu nedenle en büyük oğlu Veliaht Prens Yi Hyang, yönetimi naip olarak devraldı. Sejong, 1450 yılının Mart ayında hayatını kaybetti.
 
+### 🔎 Tahta geçişi
+
+Büyük Sejong (Sejong The Great) (6 Mayıs 1397 – 18 Mayıs 1450 ) Joseon Hanedanlığı'nın 4. kralıdır.
+
+Kore yazı sistemi olan Hangıl onun emri üzerine 1444 yılında hazırlatılmış ve 1446 yılında Hunmin Congim (Halka Doğruları Öğreten Ses) adlı kitapla halka sunulmuştur. Bunun öncesinde ise dilin zorluğundan dolayı nüfusun çok azı Çin harflerini (karakterlerini) öğrenebiliyordu. Bir Korece yazma sistemi oluşturma çabası içindeki Kral Sejong ve dil bilgeleri, bu oluşumu sağlamlaştırmak için Çin, Uygur, Moğol dil ve harflerini incelemişlerdir.
+
+Sejong, "Büyük" unvanına layık görülen iki yöneticiden biridir. Ölümünden sonra bu unvan ile şereflendirilmiştir. Bu unvanı alan diğer yönetici de Goguryeo Kralı Gwanggaeto'dur.
+
+### 🔎 Reformlar
+
+Kral Sejong döneminde takvimler, su saatleri ve en önemli iyi şey olan Hangıl yazı sistemi ile Hunmin Congımı halka sunmuştur. Kral Sejong döneminde babasının öğütleri ve yol göstericiliği doğrultusunda ve General Kim Jong-Seo'nun yardımlarıyla askeri alanda da güçlenmiştir ve diğer ülkelerle de ilişkilerini geliştirmiştir. Genç yaşta ölümü üzere gerçekleştirmek istediklerini gerçekleştirememiştir.
+
+Kral Sejong, iyi bir askeri planlamacıydı. Hatta eski bir Kore roketi olan Hwacha'lar ilk olarak 1407'de Kral Sejong'un askeri bir programı için yapıldı. Kral Sejong birçok askerî harekâtta üstün başarılar göstermiştir.
+
+Sejong, hükümdarlığı sırasında teknolojik ilerlemelere de çok önem vermiştir. Hatta tarihçi Yung Sik Kim, Sejong'un, kendi özel teknik bilimsel bilgisi olduğuna dikkat çeker.
+
 **Maddenin ana başlıkları:** Tahta geçişi · Reformlar · Ailesi
 
 **Komşu kavramlar:**
@@ -95,6 +115,16 @@ Dünyada eski SSCB, Avustralya, ABD, Kanada, Brezilya, Japonya ve Filipinlerdeki
 Korece, Jeju'da konuşulan Jejuca (veya Jeju lehçesi) ile birlikte Kore dilleri içerisinde yer alır. Kore dillerini herhangi bir başka dil ailesi içerisine yerleştiren bir teori yaygınca kabul görmemektedir ve izole dil olarak sınıflandırılır. Buna karşın, tarihi olarak dil, Ural-Altay dil ailesi ve sonrasında Altay dilleri (makro) içerisinde sınıflandırılmış, ancak 20. yüzyılın ortasından itibaren bu savlar akademide geçersiz kabul edilmeye başlanmıştır.
 
 Korecenin, söz varlığı ve gramer özellikleri nedeniyle Japon dilleriyle akraba olabileceği de düşünülmüştür. Genetik olarak birbirleriyle akraba olmak yerine Eski Korecenin Batı Eski Japonca ile dil birliği içinde olmuş olduğu ve yoğun ödünçlemeler aldığı tahmin edilmektedir. Dravid dilleri ile akraba olması da öne sürülmüş bir diğer savdır.
+
+Koreliler tarih boyunca Hanja adını verdikleri Çince yazı karakterlerini kullanmıştır. Günümüzde ise ağzın ve dilin aldığı şekle göre karakterize edilen Kore alfabesi Hangul kullanılmaktadır. Güney Kore'de çocuklara hâlen 1800 adet Çince karakter öğretilmektedir.
+
+### 🔎 Sınıflandırma
+
+Korece, Jeju'da konuşulan Jejuca (veya Jeju lehçesi) ile birlikte Kore dilleri içerisinde yer alır. Kore dillerini herhangi bir başka dil ailesi içerisine yerleştiren bir teori yaygınca kabul görmemektedir ve izole dil olarak sınıflandırılır. Buna karşın, tarihi olarak dil, Ural-Altay dil ailesi ve sonrasında Altay dilleri (makro) içerisinde sınıflandırılmış, ancak 20. yüzyılın ortasından itibaren bu savlar akademide geçersiz kabul edilmeye başlanmıştır.
+
+Korecenin, söz varlığı ve gramer özellikleri nedeniyle Japon dilleriyle akraba olabileceği de düşünülmüştür. Genetik olarak birbirleriyle akraba olmak yerine Eski Korecenin Batı Eski Japonca ile dil birliği içinde olmuş olduğu ve yoğun ödünçlemeler aldığı tahmin edilmektedir. Dravid dilleri ile akraba olması da öne sürülmüş bir diğer savdır.
+
+### 🔎 Yazı sistemi
 
 Koreliler tarih boyunca Hanja adını verdikleri Çince yazı karakterlerini kullanmıştır. Günümüzde ise ağzın ve dilin aldığı şekle göre karakterize edilen Kore alfabesi Hangul kullanılmaktadır. Güney Kore'de çocuklara hâlen 1800 adet Çince karakter öğretilmektedir.
 
@@ -155,4 +185,5 @@ Halen 9 Ekim Güney Kore'de Hangıl Günü olarak kutlanmaktadır.
 - [Araştırma ve Bitirme — Kore Dili ve Edebiyatı: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
 - [Lisansüstü ve Akademik Kariyer — Kore Dili ve Edebiyatı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Kore Dili ve Edebiyatı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

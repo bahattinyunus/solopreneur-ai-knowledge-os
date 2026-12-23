@@ -2,7 +2,7 @@
 
 # 🧩 Çizgi Film ve Animasyon — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,10 @@ Geleneksel animasyonda görüntüler, fotoğraflanacak ve filmde sergilenecek ş
 
 Günümüzde bilgisayar teknolojisi hem vektör hem de piksel tabanlı animasyonlar yapılmasına olanak sağlamaktadır. 2D animasyon tekniğinde saniyede 12 kare çizilir. Kısıtlı (limited) animasyon tekniğinde ise daha az kare çizilir. Bir animasyon filminin hazırlık sürecinde, klasik film yapım süreçlerine ek olarak karakter tasarımları, storyboard, pilot ses kayıtları ve en son layout yapılmaktadır. Profesyonel hedefleri olan bir animasyon filmine bu aşamalar tamamlanmadan başlanamaz. Animasyon film yapımı teknolojinin gelişmesine birebir bağımlıdır. Gelişen teknoloji, bilgisayarlarda daha az zamanda daha kaliteli içerik oluşturmayı mümkün kılmaktadır. Animasyon filmleri 3D, 2D, stop motion, cut-out (kâğıt kuklalar) gibi sık kullanılan tekniklere kategorize edilebilir.
 
+### 🔎 Teknikler
+
+3D animasyon, bilgisayar teknolojisi kullanılarak, özel yazılımlar ile 3 boyutlu vektörler kullanılarak oluşturulan görüntülerdir. Bu işlemleri yapan kişilere genel olarak animatör denmektedir. Süreç içerisinde, animatör ilk olarak 3 boyutlu vektörel çizgiler kullanarak bir 3 boyutlu model oluşturur. Bu işlem bir heykeltıraşın heykel yapmasına benzemektedir ve modelleme olarak adlandırılmaktadır. Daha sonra bu modele renk bilgisi işlenir ki buna dokulandırma denmektedir. Bir sonraki aşama hareketlendirilecek olan nesneye düzenek kurulmasıdır. Canlılarla ilgili 3D animasyonların yapımında genel olarak bu aşamada sanal bir iskelet sistemi oluşturulur. Bu yapı vektörlerin animatörün istediği biçimde yeniden konumlandırılmasını sağlamaktadır. Bu sayede sanal 3 boyutlu nesnelere hareket verilir.
+
 **Maddenin ana başlıkları:** Teknikler · Animasyon türleri
 
 **Komşu kavramlar:**
@@ -83,6 +87,10 @@ Hikâye çizimi, bir grafik çizim türüdür. Bir illüstrasyon, animasyon, har
 Stop motion veya Duraklı çekim, durağan 3 boyutlu objeleri hareket edermiş gibi gösteren bir animasyon türüdür. Kuklalar veya oyun hamuru ile yapılmış modeller kullanılır. Stop motion tekniği; kamerayı objeye karşı ayarlayıp tek kare çekip sonra objeyi biraz hareket ettirip yeni bir kare çekmek ve bunu tekrarlayarak animasyonu tamamlamaktır. Çekilen tek kare resimleri ardı ardına dizip (her saniye için 15-24 kare) oynatılması ile hareket elde edilir. Sahneler montajlanarak film tamamlanır. Bu işlemlerin çoğu çizgi film tekniği ile aynıdır.
 
 Tim Burton ve Will Vinton gibi yönetmenler bu tekniği kullanmışlardır.
+
+### 🔎 Tarihçe
+
+1800'lü yılların başlangıcından sonlarına kadar geçen zaman diliminde sinemanın bulunuşuyla birlikte çizgi film ve stop motion teknikleri kullanılarak film yapma çalışmaları da ortaya çıkmaya başlamıştır. Model animasyonu veya 3 boyutlu animasyon olarak da anılan stop motion, Amerika'da ortaya çıkıp gelişen çizgi filmin aksine, gölge oyunları ve kukla geleneğine sahip Orta ve Güney Avrupa'da daha fazla kullanılmış ve geliştirilmiştir. Uzak Doğuda, özellikle Japonya'da çok kullanılmaktadır.
 
 **Maddenin ana başlıkları:** Tarihçe · Stop motion filmler · Stop motion dizileri
 
@@ -140,4 +148,5 @@ Yanlarında küçük delikler bulunan bir silindirden oluşur. İç kısmı resi
 - [Lisansüstü ve Akademik Kariyer — Çizgi Film ve Animasyon: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Çizgi Film ve Animasyon: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

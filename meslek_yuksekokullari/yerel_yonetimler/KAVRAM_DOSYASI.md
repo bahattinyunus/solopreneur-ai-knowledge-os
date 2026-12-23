@@ -2,7 +2,7 @@
 
 # 🧩 Yerel Yönetimler — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -63,6 +63,20 @@ Yerel yönetim, binayı toplumun yaşam kalitesini artırmak ve geliştirmek iç
 
 Yerel yönetimin sembolleri olarak, şehir ve kasaba belediye binaları kendilerine özgü bir mimariye sahip olabilir ve binalar büyük tarihi öneme sahip olabilir - örneğin Londra'daki Guildhall.
 
+### 🔎 Terim
+
+İngiliz Milletler Topluluğu ülkelerinde belediye binası" terimi, hatta bir şehirde bile kullanılabilir. Bu genellikle Birleşik Krallık'ta (Manchester Belediye Binası ve Liverpool Belediye Binası gibi örnekler), Avustralya'da (Sydney Belediye Binası), Yeni Zelanda'da ve diğer yerlerde görülür.
+
+Bazı bölgelerde insanlar, "şehir binası" terimini bir şehir statüsündeki bir belediyenin konsey ofislerini belirtmek için kullanır. Bu, Kuzey Amerika'da şehir belediyeleri ile kasaba belediyeleri arasında bir ayrım yapıldığı durumdur. Bu terim, İngiliz Milletler Topluluğu ülkelerinde bazen (ancak daha nadiren) bir isim olarak da kullanılır: örneğin, Avustralya'daki Brisbane Şehir Belediyesi ve Birleşik Krallık'taki Cardiff, Norwich ve Bristol Şehir Belediyeleri için örnekler verilebilir. İrlanda'daki Dublin Şehir Belediyesi de başka bir örnektir.
+
+### 🔎 Tarihçe
+
+Antik Roma'da, adaletin yürütüldüğü, toplantıların yapıldığı ve ticaretin gerçekleştiği büyük salonlara "bazilika" denirdi.
+
+Orta Çağ'da, feodal bir lordun evinin ana ve bazen tek odası olan büyük salon, lordun ailesi ve hizmetkarlarıyla birlikte yaşadığı, yemek yediği, uyuduğu ve yönetim ve adaleti sağladığı yerdi. Salon faaliyetleri, feodal malikanenin, toplumun yönetim birimi olan malikane evlerine, kalelere ve saraylara dönüşmesinde önemli bir rol oynardı.
+
+Orta Çağ'ın son döneminde, birçok Avrupa kasabası, sokak seviyesinde bir pazar yeri olarak işlev gören kapalı bir alandan ve üzerinde kamu veya sivil amaçlarla kullanılan bir veya daha fazla odadan oluşan ortak pazar salonları inşa etti. Bu binalar genellikle ayrılmış şehir meydanları için öncüllerdi.
+
 **Maddenin ana başlıkları:** Terim · Tarihçe · Dil · Daha fazlası için
 
 **Komşu kavramlar:**
@@ -84,6 +98,10 @@ Yerel yönetimin sembolleri olarak, şehir ve kasaba belediye binaları kendiler
 Belediye, kurumsal bir yapısı ile bölgesel ya da ulusal kanunlar tarafından kendisini yönetme hakkı tanınan idari bölünüştür. Belediye ifadesi aynı zamanda; bir şehir veya ilçenin temizlik, veterinerlik, itfaiye, aydınlatma, su ve elektrik gibi ortak ihtiyaçlarını ve hizmetlerini gören örgüt anlamında da kullanılır.
 
 Belediyeler köy, kasaba, ilçe, büyük şehirlerde bulunur. Kamu hizmetleri ve temel kamu hizmetleri verir.
+
+Belediyelerin yetkileri sanal özerklikten devlete tamamen bağlı olmaya kadar değişmektedir. Belediyeler bireyleri ve şirketleri gelir vergisi, emlak vergisi ve kurumlar vergisi ile vergilendirme hakkına sahip olabilir, ancak aynı zamanda devletten önemli miktarda fon da alabilir. Almanya gibi bazı Avrupa ülkelerinde belediyeler, kamu hizmetlerini belediyeye ait kamu hizmeti şirketleri aracılığıyla sağlama konusunda anayasal haklara sahiptir.
+
+### 🔎 Siyasi güçler
 
 Belediyelerin yetkileri sanal özerklikten devlete tamamen bağlı olmaya kadar değişmektedir. Belediyeler bireyleri ve şirketleri gelir vergisi, emlak vergisi ve kurumlar vergisi ile vergilendirme hakkına sahip olabilir, ancak aynı zamanda devletten önemli miktarda fon da alabilir. Almanya gibi bazı Avrupa ülkelerinde belediyeler, kamu hizmetlerini belediyeye ait kamu hizmeti şirketleri aracılığıyla sağlama konusunda anayasal haklara sahiptir.
 
@@ -110,6 +128,18 @@ Toplu ulaşım veya kamu ulaşımı, bir ülkede her kullanıcı için erişileb
 Şahsî taşıt kullanılmadan yapılan tüm ulaşım sistemlerine verilen genel addır. Bazı özel insanlar için ücretsiz toplu ulaşım hizmeti mevcuttur. Genellikle toplu ulaşımda bir tarifeye göre düzenlenen, belirli güzergahlarda işletilen ve her yolculuk için ilan edilen bir ücret vardır. Bu ulaşım sisteminde birden fazla yolcu taşınmakla, enerji tasarrufu yapılır. Toplu ulaşım, şehir içi ve şehirlerarası olabilir ve kavram genel olarak tren, otobüs, tramvay, troleybüs, metro gibi taşıt ve sistemler için kullanılsa da, havayolları, feribotlar ve dolmuşları da kapsayabilmekte, insanların bir yerden bir yere ulaşımını sağlamayı amaçlamaktadır.
 
 İnsanlar toplu ulaşım araçlarını daha çok kullanmalıdır, çünkü şu anda etkisini gösteren küresel ısınmanın nedenlerinden biri de araçlardan çıkan egzoz dumanlarıdır. Toplu taşıma araçlarında daha çok insan taşındığı için kişi başına egzoz gazı üretimi azalacak ve egzoz gazı kaynaklı kirliliğin azalması sağlanacaktır. Toplu taşıma araçları kullanımları esnasında uyulması gereken kurallar, yukarıda da belirtildiği gibi küresel ısınma faktörünü azaltacak, kişi başına düşen egzoz emisyonunu minimum seviye ye indirecektir. 21. yüzyılda sürdürülebilir ulaşımın yaygın olması amaçlanmaktadır.
+
+### 🔎 Özellikleri
+
+Toplu ulaşımın en önemli özellikleri şunlardır:
+
+Her kullanıcı için genel erişilebilirlik (taşıt trafiğinde taşıma yükümlülüğü veya nakliye yükümlülüğü),
+
+Özel imtiyazlı ulaşım şirketleri tarafından (örneğin demiryolu, havacılık, teleferikler, denizyolu ulaşımı, asansör tesisleri) veya imtiyazlı hatlar veya güzergahlarda veya imtiyazlı hizmet sağlayıcılar tarafından gerçekleştirilmesi
+
+Taşıt trafiğinde, belirli bir tarife gibi şeffaf ve yasalarla güvence altına alınmış norm ve kurallarla ulaşım koşullarının, kurallarının ve fiyatların belirlenmesi.
+
+Burada, kamu ulaşımı temel hizmetlerin veya kamu hizmetlerinin bir parçası olarak, sübvanse edilmiş veya uygun tarifelerle karayolu, demiryolu ve feribot ulaşım araçları, bunlardan ilki genel kullanımda “kamu ulaşım araçları” olarak adlandırılır.
 
 **Maddenin ana başlıkları:** Özellikleri
 
@@ -150,4 +180,5 @@ Toplu ulaşım veya kamu ulaşımı, bir ülkede her kullanıcı için erişileb
 - [Lisansüstü ve Akademik Kariyer — Yerel Yönetimler: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Yerel Yönetimler: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

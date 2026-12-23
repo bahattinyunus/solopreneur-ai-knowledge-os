@@ -2,7 +2,7 @@
 
 # 🧩 Yenilik Yönetimi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,14 @@ Bir diğer tanımıyla, gözle görülür açık ihtiyaçların çözümüne yö
 
 "İnovasyon, yeni veya önemli ölçüde değiştirilmiş ürün (ürün veya hizmet) veya sürecin; yeni bir pazarlama yönteminin veya iş uygulamalarında, iş yeri organizasyonunda veya dış ilişkilerde yeni bir organizasyonel yöntemin uygulanmasıdır."
 
+### 🔎 Döngüsü
+
+İnovasyon, yeni fikirleri (ürün, metot veya hizmet gibi) değer yaratan çıktılara dönüştürme sürecidir. Bu süreç iki temel basamaktan oluşur. İnovasyon sürecini başlatması bakımından önem arz eden ilk basamak, yeni ve yaratıcı fikirlerin ortaya çıkmasıdır. Emek ve yatırım gerektiren ikinci basamak ise ortaya çıkartılan yeni ve yaratıcı fikirlerin ticarileştirilmesi, başka bir deyişle katma değer yaratan ürün, metot veya hizmetlere dönüştürülmesidir.
+
+### 🔎 Sistemi
+
+İnovasyon, bir ülke için sürdürülebilir büyüme, toplumsal gönenç ve artan iş olanakları anlamına geldiğinden, inovasyon için gereken ortamın oluşturulması devletler için birinci öncelik olarak kabul edilir. Bu da başarıyla çalışan bir sistemin kurulmasını ve etkin politikaların tasarlanıp uygulanmasını gerektirir. İnovasyonda sistem yaklaşımı, hem bilginin üretilmesi hem de yayılarak uygulanması süreçlerini kapsadığından politikanın odağı, kurumlar arasındaki etkileşime dayanır. ‘Ulusal inovasyon sistemi’ bu kurumlar bütününü ve aralarındaki bilgi, finansman ve regülasyon akışını tanımlayan dinamik bir sistemi ifade eder.
+
 **Maddenin ana başlıkları:** Döngüsü · Sistemi · Yönetimi
 
 **Komşu kavramlar:**
@@ -67,6 +75,28 @@ Diffusion of innovations is a theory that seeks to explain how, why, and at what
 Rogers proposes that five main elements influence the spread of a new idea: the innovation itself, adopters, communication channels, time, and a social system. This process relies heavily on social capital. The innovation must be widely adopted in order to self-sustain. Within the rate of adoption, there is a point at which an innovation reaches critical mass. In 1989, management consultants working at the consulting firm Regis McKenna, Inc. theorized that this point lies at the boundary between the early adopters and the early majority. This gap between niche appeal and mass (self-sustained) adoption was originally labeled "the marketing chasm".
 
 The categories of adopters are innovators, early adopters, early majority, late majority, and laggards. Diffusion manifests itself in different ways and is highly subject to the type of adopters and innovation-decision process. The criterion for the adopter categorization is innovativeness, defined as the degree to which an individual adopts a new idea.
+
+### 🔎 History
+
+The concept of diffusion was first studied by the French sociologist Gabriel Tarde in late 19th century and by German and Austrian anthropologists and geographers such as Friedrich Ratzel and Leo Frobenius. The study of diffusion of innovations took off in the subfield of rural sociology in the midwestern United States in the 1920s and 1930s. Agriculture technology was advancing rapidly, and researchers started to examine how independent farmers were adopting hybrid seeds, equipment, and techniques. A study of the adoption of hybrid corn seed in Iowa by Ryan and Gross (1943) solidified the prior work on diffusion into a distinct paradigm that would be cited consistently in the future.
+
+In 1962, Everett Rogers, a professor of rural sociology at Ohio State University, published his seminal work: Diffusion of Innovations.
+
+### 🔎 Elements
+
+The key elements in diffusion research are:
+
+Studies have explored many characteristics of innovations. Meta-reviews have identified several characteristics that are common among most studies. These are in line with the characteristics that Rogers initially cited in his reviews.
+
+Rogers describes five characteristics that potential adopters evaluate when deciding whether to adopt an innovation (his 'ACCORD' model):
+
+Advantage: In what way is this innovation better than the alternatives?
+
+Compatibility: How well does this innovation fit with existing values, patterns of behavior, or tools?
+
+Complexity / Simplicity: The easier it is to learn or grasp, the faster it diffuses.
+
+Observability: Are its benefits noticeable? If someone else is using the innovation, can I see it being used?
 
 **Maddenin ana başlıkları:** History · Elements · Process · Decisions · Rate of adoption · Adopter categories · Failed diffusion · Heterophily and communication channels
 
@@ -122,6 +152,24 @@ laggards – very conservative, had small farms and capital, oldest and least ed
 
 The model has subsequently been adapted for many areas of technology adoption in the late 20th century, for example in the spread of policy innovations among U.S. states.
 
+### 🔎 Adaptations of the model
+
+The model has spawned a range of adaptations that extend the concept or apply it to specific domains of interest.
+
+In his book Crossing the Chasm, Geoffrey Moore proposes a variation of the original lifecycle. He suggests that for discontinuous innovations, which may result in a Foster disruption based on an s-curve, there is a gap or chasm between the first two adopter groups (innovators/early adopters), and the vertical markets.
+
+Disruption as it is used today are of the Clayton M. Christensen variety. These disruptions are not s-curve based.
+
+In educational technology, Lindy McKeown has provided a similar model (a pencil metaphor) describing the Information and Communications Technology uptake in education.
+
+In medical sociology, Carl May has proposed normalization process theory that shows how technologies become embedded and integrated in health care and other kinds of organization.
+
+### 🔎 Examples
+
+One way to model product adoption is to understand that people's behaviors are influenced by their peers and how widespread they think a particular action is. For many format-dependent technologies, people have a non-zero payoff for adopting the same technology as their closest friends or colleagues. If two users both adopt product A, they might get a payoff a > 0; if they adopt product B, they get b > 0. But if one adopts A and the other adopts B, they both get a payoff of 0.
+
+A threshold can be set for each user to adopt a product. Say that a node v in a graph has d neighbors: then v will adopt product A if a fraction p of its neighbors is greater than or equal to some threshold. For example, if v's threshold is 2/3, and only one of its two neighbors adopts product A, then v will not adopt A. Using this model, we can deterministically model product adoption on sample networks.
+
 **Maddenin ana başlıkları:** Adaptations of the model · Examples · History
 
 **Komşu kavramlar:**
@@ -161,4 +209,5 @@ The model has subsequently been adapted for many areas of technology adoption in
 - [Lisansüstü ve Akademik Kariyer — Yenilik Yönetimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Yenilik Yönetimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

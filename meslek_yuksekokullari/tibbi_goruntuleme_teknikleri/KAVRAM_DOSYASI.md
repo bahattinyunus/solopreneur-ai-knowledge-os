@@ -2,7 +2,7 @@
 
 # 🧩 Tıbbi Görüntüleme Teknikleri — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -48,6 +48,22 @@ Esas olarak ölçüm ve görüntü üretmek için tasarlanmamış, elektroensefa
 
 2010 itibarıyla, 5 milyar tıbbi görüntüleme içeren işlem dünya çapında gerçekleştirilmiştir. 2006 yılında tıbbi görüntüleme sonucu radyasyona maruz kalma, Amerika Birleşik Devletleri'ndeki toplam iyonlaştırıcı radyasyona maruz kalmanın yaklaşık %50'sini oluşturmuştur.
 
+### 🔎 Hamilelikte Görüntüleme
+
+Gebelik komplikasyonları, önceden var olan bir hastalık veya gebelikte edinilmiş bir hastalık ya da rutin doğum öncesi bakım nedeniyle gebelikte tıbbi görüntüleme gerekebilir.
+
+MRI kontrast maddeleri olmadan yapılan manyetik rezonans görüntüleme (MRG) ve obstetrik ultrasonografi, anne veya fetüs için herhangi bir risk oluşturmaz ve hamile kadınlar için tercih edilen görüntüleme teknikleridir.
+
+Projeksiyonel radyografi, BT taraması ve nükleer tıp görüntüleme, bir dereceye kadar iyonlaştırıcı radyasyona maruz kalmaya neden olur, ancak birkaç istisna dışında, fetal zararla ilişkili olandan çok daha düşük emilen dozlara sahiptir.
+
+Daha yüksek dozlarda, etkiler düşük, doğum kusurları ve zihinsel engelliliği içerebilir.
+
+### 🔎 Riskler ve güvenlik sorunları
+
+Tıbbi görüntüleme, iyonlaştırıcı radyasyona, iyotlu kontrasta, manyetik alanlara ve diğer tehlikelere maruz kalma yoluyla hasta ve sağlık hizmeti sağlayıcısına zarar verebilir.
+
+Kurşun, saçılan X ışınlarına karşı radyografik kalkanlamada kullanılan başlıca malzemedir. Manyetik rezonans görüntülemede, görüntü kalitesinin dışarıdan bozulmasını önlemek için manyetik korumanın yanı sıra MRI RF koruması da vardır.
+
 **Maddenin ana başlıkları:** Hamilelikte Görüntüleme · Riskler ve güvenlik sorunları · Tıbbi görüntüleme yöntemleri · Okuma listesi
 
 **Komşu kavramlar:**
@@ -71,6 +87,16 @@ X ışınları veya Röntgen ışınları, 0,125 ile 125 keV enerji aralığınd
 Röntgen ışınları ışığa benzeyen fakat gözle görülmeyen, oldukça delici özellikli bir salınımdır. X ışını tabirini (Almanca: X Strahlung, günümüzde Röntgenstrahlung) ilk olarak bu ışınları keşfeden fakat özelliklerini tam bulamayan Wilhelm Conrad Röntgen, “bilinmeyen” anlamında kullanmıştır. Röntgen ışınlarının elektromanyetik radyasyon spektrumunun bir kısmı olduğu, bugün artık bilinmektedir. Bu ışınların dalga boyu 10−9 ile 10−11 cm arasındadır. Dalga boyu gözle görülen ışığınkinden kısadır.
 
 X ışınları elektromanyetik dalga kimliğinde oldukları ve kutuplanma özelliği taşıdığı ilk olarak Charles Glover Barkla (1906) tarafından kanıtlanmıştır. X-ışınları demeti; karbon, alüminyum ve kükürt bloklarından oluşan bir saçıcı ortama gönderilmektedir.
+
+### 🔎 Tarihçe
+
+8 Kasım 1895'te Alman fizik profesörü Wilhelm Röntgen, Lenard tüpleri ve Crookes tüplerini denerken röntgen ışınlarına tökezledi ve bunları incelemeye başladı. İlk raporunu "Yeni bir ışın türünde: Bir ön iletişim" başlığı altında yazdı ve 28 Aralık 1895'te Würzburg Fiziksel-Tıp Derneği dergisine sundu. Bu, röntgen filmleri üzerine yazılmış ilk makaleydi. Röntgen, radyasyondan bilinmeyen bir radyasyon türü olduğunu belirtmek için "X" olarak bahsetmiştir. İsim sıkışmış olsa da (Röntgen'in büyük itirazları üzerine) birçok meslektaşı onlara Röntgen ışınları demeyi önerdi. Almanca, Macarca, Danca, Lehçe, Bulgarca, İsveççe, Fince, Estonca, Rusça, Japonca, Felemenkçe, Gürcüce, İbranice ve Norveççe de dahil olmak üzere birçok dilde hâlâ bu ışıklardan Röntgen olarak bahsedilmektedir. Röntgen, keşfi için kendisinin ilk Nobel Fizik Ödülü'nü aldı.
+
+### 🔎 Özellikleri
+
+X-ışını fotonları atomları iyonize edebilecek ve molekuler bağları kırabilecek enerjiye sahiptir. Bu da X-ışınlarını, canlı dokuya zararlı olan iyonlaştırıcı radyasyon sınıfına sokar. Kısa sürelerde maruz kalınan yüksek dozda X-ışını, radyasyon hastalığına sebep olurken, düşük dozlarda uzun süreler maruz kalınan X-ışınları kanser riskini arttırır. Fakat tıbbi X-ışını görüntülemesinde, faydalar potansiyel zararlara üstün gelir. Ayrıca kullanılan dozlar dikkatlice kontrol edilir.
+
+X-ışınlarını genel olarak yumuşak, gevrek ve sert X-ışınları olarak üç sınıfa ayırmak mümkündür. Yumuşak X-ışınları yaklaşık 100 ile 2000 eV arasında enerjilere sahipken, gevrek X-ışınları 2-8 keV ve sert X-ışınları 8 keV ve yukarısında enerjilere sahiptir (gevrek (ing. tender) X-ışınları terimi bazı kaynaklarda kullanılırken bazı kaynaklarda kullanılmaz.
 
 **Maddenin ana başlıkları:** Tarihçe · Özellikleri · X-ışınlarının Madde ile Etkileşimi · X-ışınlarının Oluşumu ve Üretimi · Kullanım Alanları
 
@@ -159,4 +185,5 @@ Uçaklarda metal yaşlanmasını tespit için de aynı teknik kullanılır.
 - [Lisansüstü ve Akademik Kariyer — Tıbbi Görüntüleme Teknikleri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Tıbbi Görüntüleme Teknikleri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Bilişim Sistemleri Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -40,6 +40,18 @@ Veri merkezi (İngilizce: data center), bilgisayar sistemleri ile telekomünikas
 
 Veri merkezlerinde işlenen ve saklanan verinin önem derecesine göre elektrik, mekanik, güvenlik sistemleri değişmektedir. Genel olarak düşünüldüğünde veri merkezleri; yedek güç kaynakları, yedek veri iletişim bağlantıları, merkez içerisinde bulunan sistemlerin soğutulması için kullanılan iklimlendirme sistemleri, yangın söndürme sistemleri ve dış ortamdan gelebilecek tehlikelere karşı verinin güvenlik derecesine göre güvenlik sistemlerini bulundururlar.
 
+### 🔎 Tarihçe
+
+Veri merkezinin geçmişi bilgisayar endüstrisinin ilk çağlarındaki büyük bilgisayar odalarına dayanmaktadır. Veri Merkezleri gibi ilk bilgisayar sistemlerinin işletimi ve bakımı oldukça zordu ve çalışması için özel bir ortam gerekiyordu. İlk bilgisayarlar birçok ekipmanın çok sayıda kablo ile birbirine bağlanması ile oluşmuştu. Çok sayıda ekipmanın birbirine bağlanması çeşitli prosedür ve yöntemleri mecbur kıldı. Örneğin veri merkezlerinde de kullanılan ekipmanların monte edildiği standart raflar, yükseltilmiş zemin, kablo tavaları ilk bilgisayar sistemlerinde de kullanılıyordu. Tek bir ana bilgisayar çok büyük miktarda güce gereksinim duyardı ve aşırı ısınmaması için soğutulması gerekirdi. Güvenlik çok önemliydi çünkü oldukça pahalı olan bu bilgisayarlar askeri amaçlı kullanılmaktaydı.
+
+### 🔎 Veri Merkezi için Gereklilikler
+
+Akredite olmuş profesyonel kuruluşlardan bir tanesi olan Telecommunucations Industry Association18 Ekim 2012 tarihinde Wayback Machine sitesinde arşivlendi. yayınladığı standartlar ile veri merkezi tasarımı için gereklilikleri belirlemiştir.
+
+Veri merkezleri; kritik bilgi işleme kaynaklarının kontrol altında tutulan bir ortamda yönetmeyi sağlar. Günümüzün iş dünyasında süreklilik, yerel veritabanlarını merkezi veritabanında birleştirme ve kaynakların merkezi yönetimi büyük önem taşımaktadır. Bu özellikleri haiz veri merkezleri, günümüz iş dünyası için vazgeçilmez bir ihtiyaçtır.
+
+Telecommunucations Industry Association yayınladığı TIA-942 Telecommunications Infrastructure Standard for Data Centers16 Mayıs 2012 tarihinde Wayback Machine sitesinde arşivlendi., veri merkezlerinin telekomünikasyon altyapısı ve sunucu odaları için minumum gereksinimleri belirlemiştir.
+
 **Maddenin ana başlıkları:** Tarihçe · Veri Merkezi için Gereklilikler · Ağ Bağımsız Veri Merkezleri · Veri Merkezi Kullanılabilirlik Seviyeleri · Tasarımda Değerlendirilmesi Gereken Konular · Enerji Kullanımı · Ağ Altyapısı · Veri Merkezi Altyapı Yönetimi
 
 **Komşu kavramlar:**
@@ -66,6 +78,16 @@ Bilgi, verilerden elde edilen öznel bakıştır. Buradaki öznellik, genellikle
 
 Bilgi sistemleri, planlama, kontrol, analiz ve karar verme için bilgi toplama, muhafaza ve yayma amacıyla birlikte çalışan ve birbiriyle ilişkili unsurlar grubu olarak tanımlanır.Bir bilgi sisteminin işlevi, planlama kontrol ve karar desteği için veri ve bilgileri toplamak, islemek, kaydetmek, dönüştürmek ve yaymaktır. Bilgi sistemlerinin amacı, güvenilir bilgiyi gereken yer ve zamanda teslim edebilmesidir. Bilgi sistemleri, organizasyonlar tarafından üretilen, dış çevreden sağladıkları bilgiyi yöneten sistemlerdir. Sistem, birbiriyle bağlantılı öğelerin çevreden alınan girdiyi işleyip hedeflenen çıktılara dönüştürme sürecini ifade eder. Bu bakımdan bilgi sistemleri de dışarıdan ve içeriden girdi olarak bilgi ve veri sağlar.
 
+### 🔎 Bilginin tanımı
+
+Türk dilinde bilginin tanımı öğrenme, gözlem ve araştırma yoluyla elde edilen gerçek ve insan zihninin gelişmesi sonucunda ortaya çıkan zihni ürün anlamında kullanılmaktadır. Bir başka tanıma göre bilgi; verilerin karar alma sürecine destek verecek şekilde anlamlı bir biçime getirilmek üzere analiz edilerek işlenmesiyle ulaşılan sonuçlar olarak da tanımlanabilir Bilgi kavramı; Latince “informatio” kökünden gelen, biçim verme eylemi, şekillendirme ve haber verme eylemi olarak tanımlanmaktadır. Çeşitli yazarlara göre bilgi;Biçim verme eylemi, biçimlendirme ve bilgi-haber eylemi olarak adlandırılır.
+
+Bilgi, verilerden elde edilen öznel bakıştır. Buradaki öznellik, genellikle mantıksal sorgulamalar sonucu oluşturulan kalıplara göre karşılaştırılarak oluşturulur.
+
+### 🔎 Bilgi sistemi
+
+Bilgi sistemleri, planlama, kontrol, analiz ve karar verme için bilgi toplama, muhafaza ve yayma amacıyla birlikte çalışan ve birbiriyle ilişkili unsurlar grubu olarak tanımlanır.Bir bilgi sisteminin işlevi, planlama kontrol ve karar desteği için veri ve bilgileri toplamak, islemek, kaydetmek, dönüştürmek ve yaymaktır. Bilgi sistemlerinin amacı, güvenilir bilgiyi gereken yer ve zamanda teslim edebilmesidir. Bilgi sistemleri, organizasyonlar tarafından üretilen, dış çevreden sağladıkları bilgiyi yöneten sistemlerdir. Sistem, birbiriyle bağlantılı öğelerin çevreden alınan girdiyi işleyip hedeflenen çıktılara dönüştürme sürecini ifade eder. Bu bakımdan bilgi sistemleri de dışarıdan ve içeriden girdi olarak bilgi ve veri sağlar. Bilgi sistemleri, bilgi ve veriyi işlem sürecinden geçirerek, anlamlı çıktılara dönüştürürler.
+
 **Maddenin ana başlıkları:** Bilginin tanımı · Bilgi sistemi · Bilgi sistemleri amaçları · Bilgi sistemleri unsurları
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bilgi_sistemi) · CC BY-SA 4.0 — Görsel: Dbmesser · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IS-Relationships-Chart.jpg)*
@@ -77,6 +99,16 @@ Bilgi sistemleri, planlama, kontrol, analiz ve karar verme için bilgi toplama, 
 ![Sunucu](../../assets/lessons/server_computing.webp)
 
 Sunucu (İngilizce: server), bilişim alanında "istemci" denilen diğer program ve cihazlara çeşitli işlevler sunan bilgisayar donanımları veya yazılımlarıdır. Bu mimariye istemci-sunucu modeli denir. Sunucular, istemciler arasında veri veya kaynak paylaşımı, bir istemci için hesaplama yapma gibi çeşitli işlevleri yerine getirebilirler. Bu işlevlere genellikle "servis" veya "hizmet" denir. Tek bir sunucu çok sayıda istemciye hizmet verebilir, tek bir istemci de çok sayıda sunucudan hizmet alabilir. İstemci ve sunucu aynı cihaz üzerinde çalışabileceği gibi, istemci ağ üzerinden farklı bir cihazdaki sunucuya da bağlanabilir. Tipik sunucular arasında veritabanı sunucuları, dosya sunucuları, e-posta sunucuları, yazdırma sunucuları, web sunucuları, oyun sunucuları ve uygulama sunucuları sayılabilir.
+
+### 🔎 İşletim sistemleri
+
+Windows firması tarafından Windows NT ile başlayan sunucu işletim sistemlerine, zamanla Windows 2000 Server, Windows 2003 Server, Windows 2008 Server, Windows 2012 Server ve Windows 2016 Server eklenmiştir. Kullanıcılar Windows işletim sistemine sahip bir sunucudan faydalanmak istediklerinde, Microsoft Windows firmasına lisans ücreti ödemeleri de gerekmektedir. Bu ücretler genellikle sunucu hizmetini sağlayan firma tarafından karşılanarak, son kullanıcının aylık ödeyeceği masrafa dahil edilmektedir. Windows tabanlı sunucular, özellikle ASP gibi Windows işletim sistemine özgü programlama dilleriyle geliştirilen uygulamalar için kullanılmaktadır.
+
+### 🔎 Donanım
+
+Sunucular için donanım gereksinimleri, sunucunun amacına ve yazılımına bağlı olarak büyük ölçüde değişir. Sunucular genellikle onlara bağlanan istemcilerden daha güçlü ve pahalıdır. Sunuculara genellikle bir ağ üzerinden erişildiğinden, birçoğu bilgisayar monitörü veya giriş cihazı, ses donanımı ve USB arabirimleri olmadan gözetimsiz çalışır. Birçok sunucuda grafik kullanıcı arabirimi (GUI) yoktur. Uzaktan yapılandırılır ve yönetilirler. Uzaktan yönetim, Microsoft Yönetim Konsolu (MMC), PowerShell, SSH, Dell DRAC veya HP'nin iLo'su gibi tarayıcı tabanlı bant dışı yönetim sistemleri dahil olmak üzere çeşitli yöntemlerle gerçekleştirilebilir.
+
+Büyük geleneksel tek sunucuların kesintisiz olarak uzun süre çalıştırılması gerekir. Kullanılabilirliğin çok yüksek olması gerekir, bu da donanım güvenilirliğini ve dayanıklılığını son derece önemli hale getirir.
 
 **Maddenin ana başlıkları:** İşletim sistemleri · Donanım · Sunucu kontrol panelleri · Sunucuların enerji tüketimi · Sunucu türleri
 
@@ -99,6 +131,20 @@ Sunucu (İngilizce: server), bilişim alanında "istemci" denilen diğer program
 Bilgisayar ağı, küçük bir alan içerisindeki veya uzak mesafelerdeki bilgisayarların ve/veya iletişim cihazını iletişim hatları aracılığıyla birbirine bağlandığı, dolayısıyla bilgi ve sistem kaynaklarının farklı kullanıcılar tarafından paylaşıldığı, bir yerden başka bir yere veri aktarımının mümkün olduğu iletişim sistemidir. En az iki bilgisayarı birbirine bağlayarak bir ağ oluşturulur. 1980'li yıllarla birlikte, Ethernet ve LAN teknolojisinin gelişmesiyle, kişisel bilgisayarlar ve ofisler bilgisayar ağlarına kavuşmuştur. En bilinen ve en büyük bilgisayar ağı, İnternettir.
 
 İlk bilgisayar ağı, İleri Araştırma Projeleri Ajansı'nın Amerikan Savunma Bakanlığı için geliştirdiği İleri Araştırma Projeleri Ajansı Bilgisayar Ağı yani ARPANET (Advanced Research Projects Agency Network)'tir.
+
+### 🔎 Tarihçe
+
+1960'lı yılların sonla. Çoklu erişim, aynı kabloya birden fazla bilgisayarın bağlanabileceğini belirtir. Çarpışmanın tespiti ise hattaki verilerin çarpışmasını engellemek için alınmış bir güvenlik önlemidir. Bu eski ağ tasarımı bugünkü ethernetin temelidir.
+
+1972 yılında XEROX firması deneysel amaçlı ilk ethernet kartını üretti ve 1975 yılında ilk ethernet ürününü piyasaya sürdü. Bu ürünün orijinal versiyonu 2.95 Mbps hızında 1 km kablo ile 100'den fazla bilgisayarı birbirine bağlamak üzere tasarlanmıştı. XEROX ethernet kartı çok başarılı oldu. Intel, Xerox ve Digital 10 Mbps ethernet konusunda yeni bir standart getirdiler. Oluşturulan bu standart bugün kabul gören IEEE 802.3 standardı ile büyük benzerlikler göstermektedir.
+
+Ethernet yerel iletişim ağı altında sistemleri birbirine bağlayan bir tür kablolama ve sinyalleşme biçimidir. Bilgisayar haberleşmesinin temelinde OSI modeli geçerlidir.
+
+### 🔎 Kablosuz Teknoloji
+
+Karasal mikrodalgalar dünya tabanlı alıcı ve vericiler kullanır. Bu ekipmanlar çanak antenlere benzerler.
+
+Karasal mikrodalga hattı düşük gigahertz aralığı kullanır. Mikrodalga antenler genellikle binalar, kuleler, tepeler ve dağ zirveleri üstüne yerleştirilir.
 
 **Maddenin ana başlıkları:** Tarihçe · Kablosuz Teknoloji · Amaçları · Ağ Paketi · Ağ Topolojileri · Bilgisayar Ağı Türleri · Ağ katmanı (OSI Modeli'nde katman 3)
 
@@ -139,4 +185,5 @@ Bilgisayar ağı, küçük bir alan içerisindeki veya uzak mesafelerdeki bilgis
 - [Lisansüstü ve Akademik Kariyer — Bilişim Sistemleri Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Bilişim Sistemleri Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

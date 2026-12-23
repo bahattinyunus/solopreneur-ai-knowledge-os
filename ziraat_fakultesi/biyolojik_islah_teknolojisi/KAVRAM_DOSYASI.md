@@ -2,7 +2,7 @@
 
 # 🧩 Biyolojik Islah Teknolojisi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,14 @@ Tohum ıslahının arkasında bir sürü neden yatmaktadır. Değişen iklim ko�
 
 Tohum ıslahının yapımı çeşitli aşamalardan geçer. İlk olarak erkek bitki, 10 dakika sonra da dişi bitki toprağa ekilir. Melezleme yaparken açmamış çiçeklerin taç yapraklarına ihtiyaç duyulduğundan bu yapraklar özenle seçilerek elle toplanır. Bu olayın adı tarım literatüründe “emaskülasyon” olarak geçer. Bu aşamadan sonra içinde polen barındıran erkek organlar dişi organlara zarar vermeyecek bir şekilde alınır. Emaskülasyon aşamasından 1 gün sonra erkek organlardaki polenler dişi organa yapıştırılır ve böylece tohumun ıslahı gerçekleşir. Bütün bu işlemler bitkide tozlaşma olmaması için serada gerçekleşir ve bitkilerin güvenliği bu şekilde sağlanır.
 
+### 🔎 Tohum Islahı
+
+Tohum ıslahı, bir tohumu en yüksek kaliteye çıkartmak ve ondan en yüksek verimi almak için insanın tohum üzerinde melezleme yapması anlamına gelir. Tohum ıslahı, introdüksiyon, seleksiyon ve melezleme yöntemlerini kapsar.
+
+Tohum ıslahının arkasında bir sürü neden yatmaktadır. Değişen iklim koşulları, tohumun taşıyabileceği potansiyel hastalıklar, tohumun zararlı olma ihtimali ve tohumun kalite veya verim bakımından düşük olması tohumun ıslah edilmesine zemin hazırlar. Tohumlar da; insanlara kaliteli ve verimli bitkiler sunmak, sağlıklı bitkiler üretmek, tüketicinin güvenini kazanmak ve tarım sektöründe gelişimler göstermek gibi amaçlarla ıslah edilir.
+
+Tohum ıslahının yapımı çeşitli aşamalardan geçer. İlk olarak erkek bitki, 10 dakika sonra da dişi bitki toprağa ekilir. Melezleme yaparken açmamış çiçeklerin taç yapraklarına ihtiyaç duyulduğundan bu yapraklar özenle seçilerek elle toplanır.
+
 **Maddenin ana başlıkları:** Tohum Islahı
 
 **Komşu kavramlar:**
@@ -66,6 +74,14 @@ Gregor Johann Mendel OSA 20 Temmuz 1822 – 6 Ocak 1884) Avusturyalı-Çek, biyo
 Kalıtım bilimin öncüsüdür. Mendel, bahçesinde yetiştirdiği bezelyelerin, ebeveynlerine benzediğini fark etmiştir. Bunun üzerine deneyler yapmıştır. Bezelye bitkilerinin yedi özelliği ile çalıştı: bitki boyu, tohum zarının şekli ve rengi, tohum şekli, rengi ve çiçeğin konumu ve rengi. Örnek olarak tohum rengini alan Mendel, gerçek üreyen sarı bezelye ve gerçek üreyen yeşil bezelye çapraz yetiştirildiğinde yavrularının her zaman sarı tohumlar ürettiğini gösterdi. Bununla birlikte, bir sonraki nesilde, yeşil bezelye 1 yeşil ile 3 sarı oranında yeniden ortaya çıktı. Bu fenomeni açıklamak için Mendel "çekinik" ve "baskın" terimlerini kullandı. Önceki örnekte, ilk evlatta nesilde yok olmuş gibi görünen yeşil özellik çekiniktir ve sarı baskındır. 1866'da çalışmalarını yayımladı ve şimdi genler olarak adlandırılan görünmez "faktörlerin" eylemlerinin, bir organizmanın özelliklerini öngörülebilir bir şekilde belirlediğini gösterdi.
 
 Mendel'in çalışmalarının derin önemi, yasalarının yeniden keşfedilmesiyle 20. yüzyılın başına (otuz yıldan fazla bir süre sonra) kadar tanınmadı. Erich von Tschermak, Hugo de Vries, Carl Correns ve William Jasper Spillman, Mendel'in deneysel bulgularının birçoğunu bağımsız olarak doğruladı ve modern genetik çağını başlattı. Mendel'in öne sürdüğü ilkeler, 20.
+
+### 🔎 Erken dönemi ve eğitimi
+
+Mendel, Avusturya İmparatorluğu'nun Silezya bölgesinde (halen Çek Cumhuriyeti'ndeki Hynčice'dir) Heinzendorf bei Odrau'da, Almanca konuşulan bir ailede dünyaya geldi. Anton ve Rosine (Schwirtlich) Mendel'in oğluydu ve Veronika adında bir ablası ve Theresia adında bir küçük kız kardeşi vardı. En az 130 yıldır Mendel ailesine ait olan bir çiftlikte yaşıyor ve çalışıyorlardı (Mendel'in doğduğu ev artık Mendel'e adanmış bir müzedir). Mendel, çocukluğu boyunca bahçıvan olarak çalıştı ve arıcılık eğitimi aldı. Genç bir adam olarak Troppau'daki (Çekçe: Opava) lise'ye gitti. Lise eğitimi sırasında hastalık nedeniyle dört ay ara vermek zorunda kaldı. 1840'tan 1843'e kadar Olomouc Üniversitesi Felsefe Enstitüsü'nde uygulamalı ve teorik felsefe ve fizik okudu ve hastalık nedeniyle bir yıl daha izin aldı.
+
+### 🔎 Akademik kariyer
+
+Mendel Felsefe Fakültesi'ne girdiğinde Doğa Tarihi ve Tarım Bölümü'nün başında bitki ve hayvanların, özellikle de koyunların kalıtsal özellikleri üzerine kapsamlı araştırmalar yürüten Johann Karl Nestler vardı. Fizik öğretmeni Friedrich Franz'ın tavsiyesi üzerine Mendel, Brno'daki Augustinian dönemi St Thomas Manastırı'na girdi ve rahip olarak eğitimine başladı. Mendel yedek lise öğretmeni olarak çalıştı. 1850 yılında, sertifikalı lise öğretmeni olmak için girdiği sınavların üç bölümünün sonuncusu olan sözlü bölümünde başarısız oldu. 1851 yılında daha resmi eğitim alabilmesi için Başrahip Cyril František Napp'ın sponsorluğunda okumak üzere Viyana Üniversitesi'ne gönderildi. Viyana'daki fizik profesörü Christian Doppler'di. Mendel, 1853'te, esas olarak fizik öğretmeni olarak manastırına döndü. 1854'te Brno'da araştırmasını teşvik eden Aleksander Zawadzki ile tanıştı.
 
 **Maddenin ana başlıkları:** Erken dönemi ve eğitimi · Akademik kariyer
 
@@ -90,6 +106,20 @@ Yapay seçilim, insanların bilinçli ve amaçlı olarak bir organizmanın belli
 Yapay seçilimin bilinçli kullanımı, yeni ilaçların keşfinde ve geliştirilmesinde olduğu gibi, deneysel biyolojide çok yaygın hale gelmiştir.
 
 Yapay seçilim bilinçsiz bir şekilde meydana gelebilir; yabani bitkilerin ilk insanlar tarafından evcilleştirilmesi ve tarıma uygun hale getirilmesinin büyük ölçüde bilinçsiz bir süreç olduğu düşünülmektedir.
+
+### 🔎 Tarihçe
+
+Yapay seçilime örnek olarak avcı-toplayıcı insanların vahşi kurtları yanına alıp beslemesi, diğerlerini uzaklaştırması ve bu şekilde köpeklerin evrimini değiştirmesi örnek verilebilir.
+
+Yapay seçilim yöntemleri Romalılar tarafından biliniyor ve uygulanıyordu. 2000 yıl öncesine ait dönemden kalma bilimsel eserler, farklı amaçlar için hayvanların nasıl seçileceğine dair öğüt ve bilgiler vermenin yanı sıra bu antik eserler, Kartacalı Mago gibi kendisinden daha önceki bilimsel kaynak ve mercilerden alıntı da yapmaktadır. Yapay seçilim fikri, daha sonra İranlı İslam bilgini El-Birûni tarafından 11. yüzyılda ifade edilmiştir. Hindistan adlı eserinde bu fikri dikkate alıp çeşitli örnekler vermiştir.
+
+Tarımcı, ihtiyacı olduğu kadar yetiştirip arta kalanları söküp atmak suretiyle istediği tahılları seçer. Orman korucusu, kusursuz gördüğü dalları bırakırken diğerlerini keserek atar.
+
+### 🔎 Doğal seçilimle karşılaştırma
+
+Doğal seçilim ile yapay seçilimin altında yatan genetik süreçler arasında gerçek bir fark olmayıp yapay seçilim kavramı, Charles Darwin tarafından daha geniş bir doğal seçilim sürecinin bir göstergesi olarak kullanılmıştır. Bu seçilim süreci, insanların tercihleri veya etkinlikleri belirli bir popülasyonun veya türün evrimini büyük ölçüde etkilediğinde "yapay" olarak adlandırılır. Gerçekten de, birçok evrimsel biyolog, evcilleştirmeyi, insan kontrolü altındaki canlılarda görülen adaptif değişikliklerin ve insan eliyle yapılan doğal seçilimin bir türü olarak bakarlar.
+
+Ancak, çevrenin değiştirilmesi ile bilinçsiz olarak oluşan yapay seçilim ile laboratuvarda DNA dizilerinin bilinçli olarak değiştirilmesi ile yapılan yapay seçilim arasında ayrım yapmak yararlı olabilir.
 
 **Maddenin ana başlıkları:** Tarihçe · Doğal seçilimle karşılaştırma · Laboratuvarda kullanımı
 
@@ -149,4 +179,5 @@ Aynı cinsin iki türün arasında oluşan bir melez için (x) işareti türleri
 - [Lisansüstü ve Akademik Kariyer — Lisansüstü Bitki Islahı Literatürü, Biyoetik ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Tohumculuk Standartları, UPOV Çeşit Koruma ve ISTA Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

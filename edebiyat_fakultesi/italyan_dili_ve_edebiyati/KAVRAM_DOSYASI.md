@@ -2,7 +2,7 @@
 
 # 🧩 İtalyan Dili ve Edebiyatı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -54,6 +54,32 @@ Dante’nin doğumuyla ilgili en yaygın anlatılardan biri, Giovanni Boccaccio 
 
 Dante doğduğu sıralarda yönetim Ghibellinolar'daydı ve Ghibellinolar Guelfoları sürgün ederek şehirden uzaklaştırmışlardı. Dante'nin babası II.
 
+### 🔎 Yaşamı
+
+Dante’nin kesin doğum tarihi bilinmemektedir. Bununla birlikte araştırmacılar, onun 1265 yılının Mayıs sonu ile Haziran başı arasında doğduğunu kabul etmektedir.
+
+Bu tarihlendirme büyük ölçüde Dante’nin İlahi Komedya adlı eserindeki bazı otobiyografik göndermelere dayanmaktadır. Cehennem bölümünde şair, İkizler burcunda doğduğunu belirtir:
+
+Bu dizeler nedeniyle Dante’nin doğumunun Güneş’in İkizler burcunda bulunduğu dönem olan yaklaşık 21 Mayıs - 21 Haziran tarihleri arasında gerçekleştiği düşünülmektedir.
+
+Dante’nin doğumuyla ilgili en yaygın anlatılardan biri, Giovanni Boccaccio tarafından aktarılan efsanevi hikâyedir. Boccaccio’ya göre Dante’nin annesi, hamileyken bir defne ağacının altında bir pınarın yanında doğum yaptığını gördüğü sembolik bir rüya görmüştür. Çocuk daha sonra bir çoban olur, defne yapraklarıyla beslenir ve sonunda büyük bir şaire dönüşür.
+
+### 🔎 Eserleri
+
+Dante'nin eserlerini sınıflandırmanın pek çok yolu vardır. Her ne kadar eserlerin sıralanmasında genelde kronolojiye dikkat edilse de Dante'de öne çıkan sıralama özelliklerinden birisi de eserlerin yazıldığı dildir. Dante eserlerinin bir kısmını Latince, bir kısmını ise halk dili olan İtalyanca ile kaleme almıştır. Birçok eser kaleme almıştır ama şaheseri hiç kuşkusuz İlahi Komedya'dır (La divina commedia).
+
+De vulgari eloquentia (Halkdilinde Belagat)
+
+Quaestio de aqua et terra (Su ve Toprak Sorunu)
+
+Yeni Hayat, çev. Işıl Saatçıoğlu (İstanbul: YKY, 1995).
+
+Rime / Şiirler, çev. Kemal Atakay, iki dilli basım (İstanbul: YKY, 2001).
+
+La Divina Commedia (İlahi Komedya) Inferno (Cehennem), Purgatorio (Araf) ve Paradiso (Cennet)
+
+İlahi Komedya, çev. Hamdi Varoğlu (İstanbul: Hilmi Kitabevi, 1938).
+
 **Maddenin ana başlıkları:** Yaşamı · Eserleri
 
 **Komşu kavramlar:**
@@ -75,6 +101,20 @@ Dante doğduğu sıralarda yönetim Ghibellinolar'daydı ve Ghibellinolar Guelfo
 İlahi Komedya (İtalyanca: Divina Commedia), Dante Alighieri tarafından yazılan, yaklaşık 1308'de başlanıp yazarın ölümünden kısa süre önce, yaklaşık 1321'de tamamlanan İtalyanca bir anlatı şiiridir. İtalyan edebiyatının en önemli eseri ve Batı edebiyatının en büyük yapıtlarından biri olarak kabul edilir. Şiirdeki öteki dünya tasviri, 14. yüzyılda Batı Kilisesi'nde hâkim olan Orta Çağ dünya görüşünü yansıtır. Eser, yazıldığı Toskana dilinin standart İtalyanca'nın temelini oluşturan dil hâline gelmesine de katkıda bulundu. İlahi Komedya üç bölümden oluşur: Cehennem (Inferno), Araf (Purgatorio) ve Cennet (Paradiso).
 
 Şiir, ölümden sonra ruhun durumunu ele alır ve insanların eylemlerine göre uygun ceza veya ödüle layık görüldüğü ilahi adalet anlayışını tasvir eder. Dante'nin Cehennem, Araf ve Cennet'teki yolculuğunu anlatır. Alegorik açıdan eser, ruhun Tanrı'ya doğru yolculuğunu temsil eder; bu yolculuk günahın farkına varılması ve reddedilmesiyle (Cehennem), ardından tövbekâr Hristiyan yaşamıyla (Araf) ve son olarak ruhun Tanrı'ya yükselişiyle (Cennet) ilerler. Dante, Orta Çağ Katolik teolojisi ve felsefesinden, özellikle Thomas Aquinas'ın Summa Theologica adlı eserinden türeyen Thomist felsefeden yararlandı. Şiirde Dante'ye üç rehber eşlik eder. İnsan aklını temsil eden Vergilius, Cehennem boyunca ve Araf'ın büyük bölümünde Dante'ye rehberlik eder. Teolojinin yanı sıra ilahi vahyi, lütfu ve imanı temsil eden Beatrice, Araf'ın sonundan itibaren Dante'ye eşlik eder. Mistik tefekkürü ve Meryem'e bağlılığı temsil eden Clairvauxlu Aziz Bernard ise Cennet'in son kantolarında Dante'ye rehberlik eder.
+
+### 🔎 Arka planı ve yapısı
+
+Dante, İlahi Komedya'yı İtalya'nın Orta Çağ ile Rönesans arasındaki geçiş döneminde yazdı. Komedya'da bu durum açıkça yansıtılır: Hem Orta Çağ hem de klasik temalar kuvvetle ifade edilir. Dante'nin çalışması Hristiyanlıkla ilgilidir ve yaşam sonrası kurgusal seyahatleri içerir.
+
+Dönemin Kuzey İtalya'sının Guelfo ve Ghibellinolar arasındaki siyasi mücadele ortamında Dante, Kutsal Roma İmparatoru karşısında Papalığı destekleyen Guelfler arasında yer alır. Floransalı Guelfler 1300 yıllarında iki hizbe bölünmüşlerdi: Papa VIII. Bonifacius tarafından yürütülen laik idareye muhalif ve Floransa'nın bağımsızlığını savunan Beyaz Guelfler ve Floransa'da Papanın egemen olmasını savunan Siyah Guelfler. Dante 1302 yılında, Siyahlar ile ittifak halinde olan Papa VIII.
+
+Dante muhtemelen Komedya'sını sürgünde olduğu ve hiç geri dönemediği 1308 yılları ile öldüğü 1321 yılı arasında yazmıştı.
+
+### 🔎 İçeriği
+
+Dante okuyucuyu ölüm sonrası bir seyahat macerasına davet eder. Seyahatin öyküsü 1300 yılının Paskalya haftasında geçer. İlk sahnede arzın derinliklerindeki cehenneme (Inferno) doğru yol alır. Bu esnada mitolojik karakterler ile ve Toskano'nun tanınmış eski güçlü insanları ile karşılaşır. Sonra Araf'a (Purgatorio) tırmanırken eski ileri gelen kişilerle konuşur. Bu kişiler cennete (Paradiso) girmeden önce Araf'ta beklemektedirler.
+
+Şiir birinci şahsın ağzından yazılmıştır ve Dante'nin ölümün üç krallığında Hristiyanlıkça Paskalyanın üç kutsal gününde (Easter Triduum) 1300 yılının ilkbaharında geçer. 1300 yılının 7 Nisan gecesi başlayan seyahat bir hafta sürer. İmparator Augustus döneminde yaşamış, Romalı şair Vergilius ona Cehennemde ve Arafta rehberlik ederken Arafın tepesinde Vergilius bu görevini Dante'nin idealindeki kadın Beatrice'e bırakır.
 
 **Maddenin ana başlıkları:** Arka planı ve yapısı · İçeriği · I. Bölüm: Inferno (Cehennem) · Kral Minos · Segui il tuo corso, e lascia dir le genti · Video oyunu uyarlaması
 
@@ -100,6 +140,16 @@ Aynı dönemde Fransa'daki Provence yöresinde yazılan lirik şiirler İtalya'd
 
 Assisili Francesco'nun ölçülü düzyazıyla Umbria lehçesinde kaleme aldığı Cantico di frate sole, İtalyan şiirinin en eski örneklerinden biridir.
 
+### 🔎 14. yüzyıl
+
+Bu dönemde ortaya koyulan İtalyan edebiyatı örnekleri birkaç yüzyıl boyunca Avrupa'yı etkiledi ve Rönesansın başlangıcı sayıldı. Dante, Petrarca ve Boccaccio adlı üç büyük yazarın yaşadıkları dönemde kazandıkları ün günümüze kadar sürdü.
+
+Dante'nin Toskana lehçesiyle kaleme aldığı ve cennet ile cehenneme yapılan bir yolculuğu anlattığı uzun şiiri La divina commedia, içerdiği karmaşık imgeler, şiirsel zenginlik ve anlam yoğunluğuyla bir başyapıt sayılmaktadır. Felsefeden çok edebiyata ilgi duyan ve aynı zamanda bir Hümanist olan Petrarca ise Orta Çağ felsefesine karşı çıktı ve yapıtlarında klasik Latin yazarlarını örnek aldı. Boccaccio ise büyük bir edebi değer taşıyan düzyazı yapıtlarında yetkin bir üslup kullandı ve Decameron Hikâyeleri adlı 100 öykü içeren yapıtıyla Rönesans edebiyatını etkiledi.
+
+### 🔎 Rönesans
+
+15. yüzyılda edebiyat bir önceki yüzyılın coşkunluğunu yitirirken, klasik elyazmalarının bulunması sonucunda, Platon başta olmak üzere Eski Yunan felsefesine büyük bir ilgi doğdu. İnsanın evrendeki konumu yeniden değerlendirilerek insanı temel alan yeni bir dünya görüşü benimsemeye başlandı. 15. yüzyılın ilk yarısında, yerel dili küçümseyerek Latince ve Yunanca yazmaya özen gösteren birtakım yazarlar klasik metinlerden örnek alarak çok sayıda ama değersiz yapıtlar ortaya koydu. Oysa yüzyılın ortalarında doğru edebiyat dili olarak İtalyanca Latincenin yerini almaya başladı. Toskana lehçesinin Latince kadar önemli olduğunu savunan hümanist Leon Battista Alberti, Floransa'nın kültürel önderliğini sürdürmesine katkıda bulunurken, Venedikli Pietro Bembo da İtalyancadaki ilk dilbilgisi kitaplarından birini yazdı.
+
 **Maddenin ana başlıkları:** 14. yüzyıl · Rönesans · 17. ve 18. yüzyıllar · 19. yüzyıl · Çağdaş Dönem
 
 **Komşu kavramlar:**
@@ -121,6 +171,26 @@ Assisili Francesco'nun ölçülü düzyazıyla Umbria lehçesinde kaleme aldığ
 Francesco Petrarca (d. 20 Temmuz 1304, Arezzo - ö. 19 Temmuz 1374, Arquà Petrarca), İtalyan hümanist ve şair.
 
 Petrarca, 20 Temmuz 1304'te, Arezzo'da dünyaya gelir. Babası Noter Petracco di Parenzo, annesi Eletta Canigiani'dir. Beyaz Guelfolar hizbinden olan Petracco, 1302'de Floransa'dan sürülmüş, Arezzo'ya sığınmıştır. Petrarca'nın babası, papalığın yeni merkezi Avignon'a taşınır; ailesi ise Carpentras'a yerleşir. Petrarca, dönemin seçkin hocalarından Convenevole da Prato'dan dilbilgisi dersleri alır. Bu arada erkek kardeşi Gherardo dünyaya gelmiştir (1307). Petrarca, 1316'da Montpellier Üniversitesi'nde hukuk öğrenimine başlar ama klasik kültüre olan ilgisi çok daha yoğundur. Hukuk öğrenimini tamamlamak için 1320'de gittiği Bologna'dan, babasının 1326'da ölümü üzerine, bir daha dönmemek üzere ayrılıp Avignon'a gider. Kardinal Giovanni Colonna'nın özel din görevlisi olarak çalışmaya başlar (1330); bu görevi 1347-1348 yılına dek sürmüş olsa gerektir. 1333'te Fransa, Flandre, Brabant ve Rheinland'ı kapsayan bir Kuzey Avrupa yolculuğuna çıkar. Aralık 1336'da Colonna ailesinin konuğu olarak Roma'ya ilk yolculuğunu yapar. 1337'de Vaucluse'de, Sorgue Irmağı kıyısında küçük bir ev satın alır. Gene aynı yıl, evlilik dışı bir ilişkiden ilk oğlu Giovanni dünyaya gelir. De Viris Illustribus'u (Ünlü Erkekler) yazmaya başlar. 1338-1339 yıllarında Africa adlı epik şiirine başlar. Triumphi'yi (Utku Şiirleri) yazma fikri bu dönemde oluşur ve yapıtın "Aşkın Utkusu" bölümünü yazmaya başlar.
+
+### 🔎 Yaşamı
+
+Petrarca, 20 Temmuz 1304'te, Arezzo'da dünyaya gelir. Babası Noter Petracco di Parenzo, annesi Eletta Canigiani'dir. Beyaz Guelfolar hizbinden olan Petracco, 1302'de Floransa'dan sürülmüş, Arezzo'ya sığınmıştır. Petrarca'nın babası, papalığın yeni merkezi Avignon'a taşınır; ailesi ise Carpentras'a yerleşir. Petrarca, dönemin seçkin hocalarından Convenevole da Prato'dan dilbilgisi dersleri alır. Bu arada erkek kardeşi Gherardo dünyaya gelmiştir (1307). Petrarca, 1316'da Montpellier Üniversitesi'nde hukuk öğrenimine başlar ama klasik kültüre olan ilgisi çok daha yoğundur. Hukuk öğrenimini tamamlamak için 1320'de gittiği Bologna'dan, babasının 1326'da ölümü üzerine, bir daha dönmemek üzere ayrılıp Avignon'a gider. Kardinal Giovanni Colonna'nın özel din görevlisi olarak çalışmaya başlar (1330); bu görevi 1347-1348 yılına dek sürmüş olsa gerektir.
+
+### 🔎 Başlıca Latince yapıtları
+
+De Viris Illustribus (Ünlü Kişiler Üzerine)
+
+Rerum Memorandarum Libri (Unutulmaz Şeyler)
+
+Itinerarium ad Sepulcrum Domini (İsa'nın Mezarına Yolculuk)
+
+De Remediis Utriusque Fortune (İyi ve Kötü Talihe Karşı Çareler)
+
+De Sui Ipsius et Multorum Ignorantia (Kendisinin ve Başkalarının Bilgisizliği Üzerine)
+
+Rerum Familiarium Libri (Bildik Olaylara İlişkin Mektuplar)
+
+Rerum Senilium Libri (Yaşlılık Mektupları)
 
 **Maddenin ana başlıkları:** Yaşamı · İtalyanca yapıtları · Başlıca Latince yapıtları · Türkçede Petrarca · Kaynakça}
 
@@ -162,4 +232,5 @@ Petrarca, 20 Temmuz 1304'te, Arezzo'da dünyaya gelir. Babası Noter Petracco di
 - [Lisansüstü ve Akademik Kariyer — İtalyan Dili ve Edebiyatı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — İtalyan Dili ve Edebiyatı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 İş ve Uğraşı Terapisi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -60,6 +60,14 @@ El, şempanze, maki ve insan gibi primatlarda birden fazla parmağı barındıra
 
 Baş parmağa sahip olmayan hayvanların elleri genellikle pati veya pençe olarak adlandırılır. Primatlar dışında, başparmağa sahip ellere koalalar da sahiptir. Rakunların her ne kadar gelişmiş patileri olsa da, bu organları başparmaksız olduğundan el olarak sınıflandırılmamaktadır.
 
+### 🔎 Anatomi
+
+Her türlü hareketi rahatlıkla yapabilmek için, elde irili ufaklı yirmi yedi tane kemik vardır. Bilekte, dörder kemiğin düzensiz gibi görülen bir şekilde iki sıra teşkil etmesiyle sekiz kemik bulunur ki, bunlara el bileği kemikleri denir. Avuçta da beş tane metakarpal denen el tarak kemikleri vardır. Parmaklarda ise on dört tane falanks kemikleri de denen el parmak kemikleri bulunup, başparmakta iki falanks, diğer parmaklarda ise üçer falanks bulunur. Önkol (dirsek ile bilek arasındaki kısım) kaslarından uzanan on iki kiriş (tendon) bileğin ön yüzündeki bir bağın (ligamentin) altından geçip, bir kılıf içinde parmaklara varır ve parmaklarda içe doğru bükülmeyi (flexion) sağlar. Bileğin arkasında ise dışa doğru bükülmeyi (extension) sağlar. Avucun aşağı dönmesine pranosyan, yukarı dönmesine supinasyon denir ki, supinasyon hareketi en fazla insanda gelişmiştir.
+
+### 🔎 Tıbbi önem
+
+Tıp açısından, elin ve parmakların şekli, büyüklüğü çok önemlidir. Birçok hastalığın belirtilerini elde görmek mümkündür. Mesela akromegali (ve gigantizm) denilen devlik hastalığında, hastanın elleri fazla büyüktür. Ulnar sinirin felcinde pençe eli, tetanide, paralysis agitans ve diğer sinir sistemi hastalıklarında ebe eli (başparmakla diğer parmakların bir arada bir koni teşkil etmesi), müzmin kalp ve akciğer hastalıklarında parmak uçlarının şişkinliği, nekris hastalığında el yumrular, romatoid artrit denen bir çeşit romatizmada şişmiş eklemler tipiktir. Bunlardan başka alkoliklerdeki tipik tremor (elin ince ince titremesi) ki bunlarda bazen bilek düşüklüğü de vardır.
+
 **Maddenin ana başlıkları:** Anatomi · Tıbbi önem · Ek resimler
 
 **Komşu kavramlar:**
@@ -82,6 +90,28 @@ Baş parmağa sahip olmayan hayvanların elleri genellikle pati veya pençe olar
 
 A splint is defined as "a rigid or flexible device that maintains in position a displaced or movable part; also used to keep in place and protect an injured part" or as "a rigid or flexible material used to protect, immobilize, or restrict motion in a part". Splints can be used for injuries that are not severe enough to immobilize the entire injured structure of the body. For instance, a splint can be used for certain fractures, soft tissue sprains, tendon injuries, or injuries awaiting orthopedic treatment. A splint may be static, not allowing motion, or dynamic, allowing controlled motion. Splints can also be used to relieve pain in damaged joints. Splints are quick and easy to apply and do not require a plastering technique. Splints are often made out of some kind of flexible material and a firm pole-like structure for stability. They often buckle or Velcro together.
 
+### 🔎 Uses
+
+By the emergency medical services or by volunteer first responders, to temporarily immobilize a fractured limb before transportation;
+
+By allied health professionals such as occupational therapists, physiotherapists and orthotists, to immobilize an articulation (e.g. the knee) that can be freed while not standing (e.g. during sleep);
+
+By athletic trainers to immobilize an injured bone or joint to facilitate safer transportation of the injured person; or
+
+By emergency department (ED) physicians to stabilize fractures or sprains until follow-up appointment with an orthopedist.
+
+### 🔎 Types
+
+Finger splints – Used for the fingers. A "mallet" or baseball finger is a rupture of the extensor tendon and sometimes including a fracture. While surgery may be necessary such an injury may heal if placed in a finger splint.
+
+Sugar tong – Used for the forearm or wrist. They are named "sugar-tong" due to their long, U-shaped characteristics, similar to a type of utensil used to pick up sugar cubes.
+
+Ulnar gutter – Used for the forearm to the palm.
+
+Volar wrist splint – Used for the wrist.
+
+Wrist/arm splint – Used for the wrist or arm.
+
 **Maddenin ana başlıkları:** Uses · Types · History
 
 **Komşu kavramlar:**
@@ -103,6 +133,10 @@ Bu süreçte terapi gören, sanat yoluyla kendini ifade eder. Bu, terapinin baş
 Hastaların iç dünyalarının yanı sıra dış dünyadaki algılamaları da burada belirleyici bir rol almaktadır. Hastalar yaratıcılık becerilerini ortaya çıkarıp geliştirirken, art terapisti bu yolla onlarin sezgisel algılamalarını takip ederek gördükleri psikolojik terapinin yanı sıra sanat terapisiyle hastaların daha sağlıklı bir duruma kavuşmalarına rehberlik eder.
 
 Sanat terapisinde, sanatsal metotlar ve araçlar kullanılarak, dışavurumcu bir terapi yöntemi uygulanır.
+
+### 🔎 Uygulama yöntemi
+
+Bu süreçte terapi gören, sanat yoluyla kendini ifade eder. Bu, terapinin başlangıcında terapi görenin durumunu tanımlamayı sağlar. Ya da durumu tanımlanmış terapi görenin terapi sürecinde kendini dışavurması için sanat kullanılır. Her iki durumda da terapistin yönlendirmesiyle sanat terapi aracı olarak kullanılır. Sanat terapisindeki başlıca alan resim olmakla birlikte plastik sanatlar da kullanılmaktadır. Plastik ve heykel tasarımları veya fotoğraf, kolajlar v.s ana araçlar arasında sayılabilir. Art terapisindeki en merkezi olan ise, hastaların kendi iç dünyalarını sanatsal araçlarla ortaya çıkarmalarıdır.
 
 **Maddenin ana başlıkları:** Uygulama yöntemi
 
@@ -141,4 +175,5 @@ Sanat terapisinde, sanatsal metotlar ve araçlar kullanılarak, dışavurumcu bi
 - [Lisansüstü ve Akademik Kariyer — İş ve Uğraşı Terapisi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — İş ve Uğraşı Terapisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

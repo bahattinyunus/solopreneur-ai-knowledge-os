@@ -2,7 +2,7 @@
 
 # 🧩 Sümeroloji — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,16 @@ Sümer Devleti'nin, Sami olmayan izole bir topluluk tarafından kurulmuş olduğ
 
 Mezopotamya'da yaşayan birçok farklı kavimden ilk öne çıkan ve daha sonraki medeni, devletli, sınıflı toplumların temelini atan Sümerlerdir. Gerek yazı, dil, tıp, astronomi, matematik; gerekse de din, fal, büyü, mitoloji gibi alanlarda ilk öne çıkan ve bilinen toplum Sümerlerdir. "Yaratılış" ve "Tufan"a, "Emeş ve Enten"e ilk kez Sümerlerde rastlanır. Yılbaşı ağacı süsleme, evlilik yüzüğü, nazar boncuğu da ilk olarak Sümerlerde görülmüştür. Sümerler döneminde 21'i küçük olan yaklaşık 35 şehir ve kasaba vardı. Bunlar arasında Kiş, Nippur, Zabalam, Umma, Lagaş, Eridu, Uruk ve Ur sayılabilir.
 
+### 🔎 İsim
+
+"Sümer" (Sümerce: 𒅴𒄀 eme-gi veya 𒅴𒂠 eme-g̃ir, Akadca: 𒋗𒈨𒊒 šumeru) terimi, Güney Mezopotamya'nın Semitik olmayan eski sakinleri olan "Sümerler" tarafından konuşulan dile, onların halefleri olan Doğu Semitik dilli Akadlar tarafından verilen isimdir. Sümerlerin ülkesi, çivi yazısındaki yazıtlarda "Soylu Lordların Ülkesi" anlamına gelen "k-en-gi(-r)" ifadesi de yer almaktadır.
+
+Sümerlerin kökeni bilinmemektedir, ancak Sümer halkı kendilerini "Siyah Başlı Olanlar" veya "Siyah Başlı İnsanlar" (𒊕 𒈪, sag̃-gíg, lit. 'baş' + 'siyah' veya 𒊕 𒈪 𒂵, sag̃-gíg-ga fonetik olarak /saŋ ɡi ɡa/, lit. olarak adlandırmışlardır. Örneğin Sümer kralı Şulgi kendisini "dört mahallenin kralı, kara kafalı insanların lideri" olarak tanımlamıştır. Akadlar da Sümerlere "kara kafalı insanlar" ya da Sami Akad dilinde ṣalmat-qaqqadi diyorlardı.
+
+### 🔎 Kökeni
+
+Çoğu tarihçi, Sümer'in ilk olarak MÖ 5500 - 3300 yılları arasında, Sami ve Hint-Avrupa kökenli olmayan eklemeli izole bir dil olan Sümer dilini konuşan Batı Asyalı bir halk tarafından kalıcı olarak yerleşildiğini öne sürmektedir (kanıt olarak şehirlerin, nehirlerin, temel mesleklerin vb. isimlerine işaret edilmektedir). Bazıları ise Sümerlerin Yeşil Sahra'dan Orta Doğu'ya göç eden ve tarımın Orta Doğu'da yayılmasından sorumlu olan Kuzey Afrikalı bir halk olduğunu öne sürmüştür. Ancak, ilk çiftçilerin Bereketli Hilal'den geldiğini güçlü bir şekilde gösteren kanıtlarla birlikte, bu öneri genellikle göz ardı edilmektedir.
+
 **Maddenin ana başlıkları:** İsim · Kökeni · Şehir devletleri · Tarihçe · Sümer Kralları · Kültür · Türk edebiyatında Sümerler
 
 **Komşu kavramlar:**
@@ -70,6 +80,16 @@ Mezopotamya'da yaşayan birçok farklı kavimden ilk öne çıkan ve daha sonrak
 
 Sonra bunu gören kişilerin resimsel özelliklerine aldanıp, "Dağın suyu içilir" gibi, yanlış şekilde algılamalarını önlemek için de, sözcüğün başına, bunların ses değerleri ile okunması gerektiğini gösteren bir uyarı işareti koyulurdu. Determinatif (belirtici) adı verilen bu işaretler, daha sonra çivi yazısının ilerleyen evrelerinde, kadın, erkek, nehir, ülke, şehir vb. özel isimlerinin başına, bazen de sonuna konarak, yaygın bir şekilde kullanılmaya başlandı. İşte bu gelişmeye, yani sözcüklerin içerdikleri ses değerleri ile okunmaya başlanmasına, "fonetizasyon aşaması" veya "sesleşme evresi" denir. Bu aşama, Uruk III b evresine, yani yaklaşık MÖ 3. bin yılın başlarına rastlar.
 
+### 🔎 Genel bakış
+
+İlk zamanlarda muhtemelen kaçınılmaz bir zorunluluk sonucunda ortaya çıkan, resimlerin içerdikleri ses değerlerinin kullanılmaya başlanması ile, çok daha kesin mesajlar verilebileceği çabuk kavranmıştır. Bu dönemde ortaya çıkan bir diğer önemli özellik de, anlamı göz önünde bulundurulmaksızın, sözcüklerin yalnızca ses değerlerindeki benzerlik veya eşitlik nedeniyle, başka sözcüklerin yazımında da kullanılmaya başlanmasıdır. Örneğin, Sümerce "ok" anlamına gelen Tl işareti, aynı ses değerine sahip olduğu için, "yaşam" sözcüğüne de, aynı işaretle yazım olanağı sağlamıştır. Elbette Sümerce okumayı bilen biri, bu iki sözcük arasındaki "eş değerlilik"ten haberdar olduğu için, "ok" işareti ile gösterilmiş bir logogramın, metnin içeriğine göre, "hayat" olarak okunması gerektiğini fark edecektir. Bu Türkçede birden fazla anlamı olan sözcüklerle ("at", "yüz", "alay" vb. gibi) karşılaştırılabilir.
+
+### 🔎 Diğer erken dönem buluntu merkezleri
+
+Yazının başlangıcına dair ilk belgelerin Uruk IV ve bunu izleyen Uruk III yapı katlarından geldiğinden daha önce bahsetmiştik. Kuzeyde bir yerleşme merkezi olan Cemdet Nasr ve Susa'da bulunmuş Proto-Elam tabletleri ise Uruk III tabletleriyle çağdaş diğer yazılı belge gruplarını oluştururlar. Uruk IV-III katları yaklaşık MÖ 3300-2900 yılları arasına tarihlenir. Aralarında hem benzerlikler, hem de farklılıklar bulunan bu üçlü tablet grubundan Uruk ve Cemdet Nasr tabletlerinin Sümerce yazıldığı kabul edilirken, Susa tabletleri, hakkında hâlen çok az şey bilinen, Elam dilinin ilk örnekleri olarak görülmektedir.
+
+Uruk, Cemdet Nasr ve Ur şehirlerinden gelen tabletler, herhangi bir tarihi belge içermezler. Tarihi belgelere ilk örnek, Erhanedan Dönemi IHII'e, yani yaklaşık MÖ 2600'lere tarihlenir. Bu dönemle aşağı yukarı çağdaş olan belgeler ise, Şuruppak'tan (Fara) gelmektedir.
+
 **Maddenin ana başlıkları:** Genel bakış · Diğer erken dönem buluntu merkezleri · İletişim araçları ve fikir yazıları · Örnek
 
 **Komşu kavramlar:**
@@ -92,6 +112,20 @@ Ur Zigguratı ya da Ur'un Büyük Zigguratı (Sümerce: 𒂍𒋼𒅎𒅍; é-tem
 
 Kalıntıları 1920'lerde ve 1930'larda Leonard Woolley tarafından kazıldı. 1980'lerde Saddam Hüseyin döneminde, cephenin ve anıtsal merdivenlerin kısmen yeniden inşası eski görünümü sağlanmaya çalışılmıştır. Ur Zigguratı, Dur Untaaşı (Çoğa Zenbil) zigguratının yanı sıra İran ve Irak'ta bilinenlerin en iyi korunmuş olanıdır. Neo-Sümer şehri Ur'un, Kraliyet Mozolesi ve Ur-Nammu Sarayı (E-hursag) ile birlikte iyi korunmuş üç yapısından biridir.
 
+### 🔎 Sümer zigguratı
+
+Ziggurat, Üçüncü Ur Hanedanlığı döneminde yaklaşık olarak MÖ 21. yüzyılda (kısa kronoloji) Nanna/Sîn adına Kral Ur-Nammu tarafından yaptırılmıştır. Devasa basamak piramidin uzunluğu 64 m (210 ft), genişliği 45 m (148 ft) ve yüksekliği 30 m (98 ft) idi. Sadece Sümer zigguratının temelleri ayakta kaldığı için yükseklik şüphelidir.
+
+Ziggurat, şehrin idari merkezi olarak hizmet veren ve Ur'un koruyucu tanrısı ay tanrısı Nanna'nın türbesi olan bir tapınak kompleksinin bir parçasıydı.
+
+Zigguratın inşası MÖ 21. yüzyılda şehirlerin bağlılığını kazanmak için kendisini bir tanrı ilan eden Kral Şulgi tarafından tamamlandı. 48 yıllık hükümdarlığı sırasında Ur şehri Mezopotamya'nın çoğunu kontrol eden bir devletin başkenti haline geldi. Pek çok ziggurat, kerpiç tuğlaları üst üste yığılarak ve bunların birbirine yapıştırılması için çamur kullanılarak yapıldı.
+
+### 🔎 Kazı ve koruma
+
+Zigguratın kalıntıları 1850'de William Loftus tarafından yeniden keşfedildi. Alandaki ilk kazılar, 1850'lerde John George Taylor (yanlışlıkla "J. E. Taylor" olarak anılır) tarafından yapıldı ve sitenin Ur olarak tanımlanmasını sağladı. Birinci Dünya Savaşı'ndan sonra, ön kazılar Reginald Campbell Thompson ve Henry Hall tarafından yapıldı. Alan 1920'lerde, 1922-1934 döneminde Pennsylvania Üniversitesi'nin Üniversite Müzesi ve British Museum tarafından görevlendirilen Sör Leonard Woolley tarafından kapsamlı bir şekilde kazıldı.
+
+Zigguratın kalıntıları, bitümle kaplanmış yanmış tuğlalarla kaplı üç katmanlı bir kerpiç kütlesinden oluşur. En alttaki katman Ur-Nammu'nun orijinal yapısına karşılık gelirken üstteki iki katman Yeni Babil restorasyonlarının bir parçasıdır. En alt katın cephesi ve anıtsal merdiven Saddam Hüseyin'in emriyle yeniden inşa edildi.
+
 **Maddenin ana başlıkları:** Sümer zigguratı · Yeni Babil restorasyonu · Kazı ve koruma
 
 **Komşu kavramlar:**
@@ -113,6 +147,16 @@ Kalıntıları 1920'lerde ve 1930'larda Leonard Woolley tarafından kazıldı. 1
 Gılgamış Destanı, antik Mezopotamya'dan günümüze ulaşan en eski edebiyat eseri ve Piramit metinlerinden sonra en eski ikinci dini metin olarak kabul edilen destansı bir şiirdir. Gılgamış'ın yazınsal tarihi, Üçüncü Ur Hanedanlığı'ndan (y. MÖ 2100) kalma Uruk Kralı Bilgamış ("Gılgamış" için kullanılan Sümerce ad) hakkında yazılan beş Sümer şiiriyle başlar. Bu bağımsız hikâyeler, daha sonra Akadcada birleşik bir destan için kaynak olarak kullanılmıştır. "Eski Babilce" yorumu olarak bilinen bu birleşik destanın günümüze ulaşan ilk yorumu, MÖ 18. yüzyıla dayanır ve adını açılışından (Shūtur eli sharrī: "Diğer Tüm Krallardan Üstün") almıştır. Destanın sadece birkaç tableti günümüze ulaşmıştır. Sîn-lēqi-unninni tarafından derlenen daha sonraki Standart Babilce yorumu, MÖ 13. yüzyıldan 10. yüzyıla kadar uzanır ve Sha naqba īmuru ("Sonsuz Derinliği Gören", çağdaş terimlerle: "Bilinmeyeni Gören") açılışına dayanır. Bunun yaklaşık üçte ikisi daha uzundur ve on iki tabletlik yorum kurtarılmıştır. En iyi kopyalardan bazıları, MÖ 7. yüzyılda yaşamış olan Asur Kralı Asurbanipal'in kütüphane kalıntılarında keşfedilmiştir.
 
 Hikâyenin ilk yarısında Uruk'un kralı Gılgamış ile tanrılar tarafından Gılgamış'ın Uruk halkına baskı yapmasını önlemek için yaratılan vahşi bir adam olan Enkidu anlatılır. Enkidu, bir tapınak fahişesi olan Şamhat ile cinsel ilişkiye girerek uygar hale geldikten sonra Gılgamış'ı bir güç sınavına davet ettiği Uruk'a gider. Tapınak fahişeleri, o dönemde tapınakların maddi ihtiyaçlarının karşılanması için kutsal bir görev yaptıklarına inanılan kişilerdir.
+
+### 🔎 Geçmişi
+
+2000 yılı aşkın bir zaman diliminden farklı kaynaklar mevcuttur. En eski Sümer şiirleri artık tek bir destanın parçaları olmaktan çok, genel olarak ayrı öyküler olarak kabul edilmektedir. Bu şiirler, Üçüncü Ur Hanedanı (y. MÖ 2100) dönemine kadar gitmektedir. Eski Babilce tabletler, tek bir Gılgamış Destanı anlatısı için günümüze ulaşan en eski tabletlerdir. Daha eski Eski Babilce tabletler ve daha sonraki Akadca yorumu, daha sonraki metinlerdeki boşlukları doldurmak için kullanılan önceki metinler ile çağdaş çeviriler için önemli kaynaklardır. Yeni keşiflere dayanan birkaç yenilenmiş yorum yayımlanmış olsa da destan eksik kalmıştır. Eski Babilce metninin çözümlenmesi, destanın olası erken biçimlerini yeniden oluşturmak için kullanılmıştır.
+
+### 🔎 Yorumları
+
+Bulunan çeşitli kaynaklardan destanın iki ana yorumu kısmen yeniden bir araya getirildi: Standart Babilce yorumu yani "Derinleri gören kişi" ile Eski Babilce yorumu yani "Diğer tüm kralları aşan". Gılgamış hakkında daha önce yazılan beş Sümer şiiri kısmen kurtarılmış iken bu şiirlerden bazıları Babil yorumundaki belirli bölümlerin ilkel yorumlarını, diğerleri ise ilgisiz hikâyeler içermektedir.
+
+Destanın standart Babilce yorumu, Hormuzd Rassam tarafından 1853'te Ninova'daki Asurbanipal Kütüphanesi'nde keşfedildi. "Standart Babilce" edebi amaçlar için kullanılan bir edebi tarzı ifade eder. Bu yorum Sin-liqe-unninni tarafından MÖ 1300 ile 1000 yılları arasında önceki metinlerden derlenmiştir. Standart Babilce yorumu, eski yorumdan ayrı açılış sözcüklerine sahiptir.
 
 **Maddenin ana başlıkları:** Geçmişi · Yorumları
 
@@ -154,4 +198,5 @@ Hikâyenin ilk yarısında Uruk'un kralı Gılgamış ile tanrılar tarafından 
 - [Lisansüstü ve Akademik Kariyer — Sümeroloji: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Sümeroloji: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

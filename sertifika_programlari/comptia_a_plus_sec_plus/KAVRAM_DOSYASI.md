@@ -2,7 +2,7 @@
 
 # 🧩 CompTIA A+ & Security+ — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,16 @@ Kişisel bilgisayarlardaki yazılım uygulamaları; metin işlemeyi, tablolama p
 
 Kişisel bilgisayarlarda en yaygın olarak kullanılan mikroişlemciler x64-uyumlu CPU'lardır. Önceki yıllarda x86-uyumlu CPU'lar yaygın olarak kullanılmıştır ve yakın gelecekte x64 CPU'lar, x86 CPU'ların yerini tamamen alacaktır. Çünkü x86-uyumlu işlemciler yeni programların ihtiyaç duyduğu gücü sağlamakta yetersiz kalmakta, yeni nesil işlemciler ise hem daha ucuza mal edilebilmekte hem de performansı daha iyi sağlamaktadır.
 
+### 🔎 Tarihçe
+
+Tarihteki ilk kişisel bilgisayar olarak genellikle 1975 yılında piyasaya sürülen Altair 8800 kabul edilir. Günümüzdeki kişisel bilgisayar ekosistemi ise büyük ölçüde bu temel üzerinden gelişerek farklı platformlara ayrılmıştır.
+
+Donanım ve yazılım dünyasında genel tablo şu şekildedir:
+
+IBM Uyumlu Bilgisayarlar (PC): Tarihsel olarak IBM mimarisini temel alan bu makineler günümüzde geniş bir donanım yelpazesine sahiptir. Bu sistemler varsayılan olarak Windows ile gelirken, kullanıcı tercihine bağlı olarak GNU/Linux dağıtımlarıyla da sorunsuz bir şekilde kullanılabilmektedir.
+
+Macintosh: Apple'ın kendi donanım ve yazılım entegrasyonuyla ürettiği, günümüzde macOS işletim sistemini kullanan cihazlardır.
+
 **Maddenin ana başlıkları:** Tarihçe
 
 **Komşu kavramlar:**
@@ -65,6 +75,16 @@ Kişisel bilgisayarlarda en yaygın olarak kullanılan mikroişlemciler x64-uyum
 Bilgisayar donanımı, bir bilgisayar sistemini oluşturan, elle tutulabilen fiziksel parçaların tümüne verilen addır. Anakart, merkezî işlem birimi (CPU), bellek, depolama aygıtları, grafik kartı, güç kaynağı, giriş ile çıkış aygıtları ve bunları içine alan kasa başlıca donanım bileşenleridir. Donanım, elle tutulamayan yazılımın karşıtıdır: yazılım, donanıma ne yapacağını söyleyen buyruklardan ve programlardan oluşur; kullanılabilir bir bilişim sistemi ikisinin birlikteliğinden doğar.
 
 Yazılım donanımla buyruk kümesi mimarisi adı verilen bir söz dağarcığı üzerinden konuşur; bilgisayar mimarlarının çoğu yeni bir buyruk kümesi tasarlamaz, var olan bir buyruk kümesini dönemin tümleşik devre teknolojisiyle gerçekleştirir. Onlarca yıl boyunca donanımın gelişimini, bir yongaya sığan transistör sayısının düzenli artışı sürükledi. Bu artış yavaşlayıp transistör başına harcanan güç eskisi gibi düşmez olunca tasarımcılar önce çok çekirdekli işlemcilere, ardından belirli bir iş alanına özelleşmiş hızlandırıcılara yöneldi. Donanım, kişisel bilgisayarlardan akıllı telefonlara, veri merkezlerini dolduran sunuculardan süper bilgisayarlara ve başka aygıtların içine yerleştirilmiş gömülü sistemlere kadar çok farklı ölçekte karşımıza çıkar. Güç tüketimi ve ısının uzaklaştırılması, güvenilirlik ile güvenlik ve ömrünü dolduran aygıtların yarattığı elektronik atık, donanım tasarımını ve kullanımını belirleyen başlıca konular arasındadır.
+
+### 🔎 Tarihçe
+
+Bilgisayar donanımının kökleri mekanik hesap aygıtlarına dayanır. Blaise Pascal 1640'larda vergi toplayıcısı olan babası için toplama yapabilen bir makine geliştirdi ve bu makineden yaklaşık elli tane yaptı. Charles Babbage 1821'de çok terimli fonksiyonların değerlerini hesaplayıp çizelge olarak basacak bir fark makinesi tasarlamaya başladı. 1834'te tasarladığı analitik makine ise delikli kartlarla programlanan, sayıların tutulduğu bir bellek bölümü ile aritmetik işlemlerin yapıldığı ayrı bir işlem bölümü içeren genel amaçlı bir makineydi. Ada Lovelace 1843'te Luigi Menabrea'nın bu makine üzerine yazdığı makaleyi İngilizceye çevirip kendi uzun notlarını ekledi; notların sonunda makinenin Bernoulli sayılarını adım adım nasıl hesaplayacağını gösterdi.
+
+### 🔎 Donanım ve yazılım
+
+Bir bilişim sistemi, fiziksel donanım ile onun üzerinde çalışan yazılımdan oluşur. Donanım hesaplama ve veri saklama yeteneğini sağlayan fiziksel temeldir; yazılım ise donanıma ne yapacağını söyleyen, kolayca değiştirilebilen buyruk dizileridir. Bir donanımın hangi buyrukları anladığını tanımlayan buyruk kümesi mimarisi, donanım ile yazılım arasındaki arayüzdür; IBM, 1964'te tanıttığı System/360 ailesinde aynı buyruk kümesini veriyolu genişliği sekiz kata, başarımı elli kata varan ölçüde farklı modellerde sunabilmek için buyrukları belleğe yazılmış küçük programlarla yorumlayan mikroprogramlamaya dayandı. Çağdaş karmaşık buyruk kümeli işlemciler de sahada onarılabilen mikrokod düzenekleri taşır.
+
+Donanımla yazılım arasındaki köprüyü birkaç katman kurar. Platformun donanım yazılımı, işletim sistemi yüklenmeden önce çalışır ve işletim sisteminin önyüklenmesi için gereken ortamı hazırlar.
 
 **Maddenin ana başlıkları:** Tarihçe · Donanım ve yazılım · Mimari düzeyler · Temel bileşenler · Hızlandırıcılar · Bilgisayar türleri · Güç, enerji ve ölçekleme sınırları · Güvenilirlik ve donanım güvenliği
 
@@ -89,6 +109,14 @@ Rastgele erişimli bellek (İngilizce: random-access memory, RAM), adres konumla
 Çağdaş bilgisayarlarda iki RAM türü yan yana kullanılır. Ana bellek, her biti tek bir transistör ve tek bir sığaçta saklayan devingen RAM (DRAM) yongalarından kurulur; işlemcinin önbellekleri ise her biti altı transistörlü bir devrede tutan, daha hızlı ama birim bit başına çok daha pahalı durağan RAM (SRAM) ile yapılır. İki tür de kalıcı değildir, başka bir deyişle güç kesildiğinde içeriklerini kaybeder. Bunun yanında, bilgiyi manyetik, ferroelektrik ya da direnç değişimine dayalı yollarla saklayan ve güç kesildiğinde de koruyan kalıcı RAM türleri geliştirilmiştir.
 
 Bilgisayarların ilk yıllarında ana bellek olarak gecikme hatları, katot ışınlı tüpler ve dönen manyetik tamburlar kullanıldı. 1953'te Massachusetts Teknoloji Enstitüsü'nün (MIT) Whirlwind bilgisayarıyla başlayan manyetik çekirdek bellek dönemi 1970'lere dek sürdü.
+
+### 🔎 Tarihçe
+
+İkinci Dünya Savaşı'ndaki radar çalışmaları, beklenmedik bir yan ürün olarak bilgisayar belleğinde kullanılan gecikme hatlarını doğurdu. Gecikme hattı belleği (İngilizce: delay-line memory) veri bitlerini ses dalgalarına çevirir, onları bir ortamın içinden geçirir ve öbür uçta yeniden elektrik sinyaline dönüştürür; bitler bilgisayar onları değiştirene dek bu döngüde dolaşır. Cıva doldurulmuş tüplerin iki ucunda bitleri üreten ve alan dönüştürücüler vardı. Manyetostriktif gecikme hatlarında ise bir elektromıknatıs uzun bir teli bir yöne ya da öbür yöne burarak birleri ve sıfırları temsil ediyordu. Maurice Wilkes'in tasarladığı ve programı bellekte saklayan ilk bilgisayarlardan biri olan EDSAC, cıvalı gecikme hattı belleği kullanıyordu. UNIVAC I'in gecikme hattı belleğindeki her cıva tüpü doldurulduğunda 360 kilograma yakın ağırlıktaydı.
+
+### 🔎 Bellek hücresi ve dizi yapısı
+
+Durağan RAM hücresinin çekirdeği, birbirine çapraz bağlı iki evirici oluşturan dört transistördür. Bu devrenin 0'ı ve 1'i temsil eden iki kararlı durumu vardır ve besleme gerilimi sürdükçe durum korunur. Hücreye erişmek için sözcük hattı (İngilizce: word line) etkinleştirilir; bu durumda hücrenin durumu, birbirinin tümleyeni olan iki bit hattında (İngilizce: bit line) hemen okunabilir hâle gelir. Hücreye yazarken önce bit hatları istenen değerlere getirilir, sonra sözcük hattı etkinleştirilir; dışarıdaki sürücüler hücrenin dört transistöründen güçlü olduğundan eski durumun üzerine yazılır. Böylece bir hücre altı transistör gerektirir, durumunu korumak için sürekli güç ister, okunduğu anda veriyi verir ve yenileme çevrimine gereksinim duymaz. Dört transistörlü türleri de yapılmıştır, ancak bunların başka sakıncaları vardır.
 
 **Maddenin ana başlıkları:** Tarihçe · Bellek hücresi ve dizi yapısı · RAM türleri · Bellek hiyerarşisindeki yeri · Bellek modülleri · Güvenilirlik · Bellek duvarı · Güvenlik
 
@@ -134,6 +162,40 @@ NIST'in dijital kimlik doğrulama rehberi, kullanıcıların parolalarını yaln
 
 Bilgisayar teknolojilerinde yer alan bilgisayar güvenliğinin amacı ise: "Kişi ve kurumların bu teknolojilerini kullanırken karşılaşabilecekleri tehdit ve tehlikelerin incelemelerinin yapılarak gerekli önlemlerin önceden alınmasıdır". Bilgi ve bilgisayar güvenliği daha genel anlamda, güvenlik konularını detaylı olarak ele alan "güvenlik mühendisliği"nin bir alt alanı olarak görülmektedir.
 
+### 🔎 Temel ilkeler
+
+Bilgi sistemlerinin güvenliğinde üç temel hedef gizlilik, bütünlük ve kullanılabilirliktir:
+
+açıklanmasının yetkili kişilerle sınırlandırılmasıdır.
+
+Bütünlük: Bilginin yetkisiz veya uygunsuz
+
+biçimde değiştirilmesine ve yok edilmesine karşı korunmasıdır.
+
+Kullanılabilirlik: Yetkili kullanıcıların
+
+bilgiye ve sistemlere zamanında ve güvenilir biçimde erişebilmesidir.
+
+Bunun sağlanması için duruma uygun güvenlik politikasının belirlenmesi ve uygulanması gereklidir.
+
+Yazılım güncellemeleri ve güvenlik açıklarının yönetimi.
+
+Güvenlik olaylarına müdahale ve kurtarma.
+
+Kullanıcı eğitimi ve kurumsal politikalar.
+
+NIST'in dijital kimlik doğrulama rehberi, kullanıcıların parolalarını yalnızca belirli bir süre geçtiği için değiştirmeye zorlanmamasını; parolanın ele geçirildiğine ilişkin kanıt bulunması durumunda ise değiştirilmesini öngörür.
+
+### 🔎 Bilgisayar güvenlik mimarisi
+
+Bilgisayar güvenlik mimarisi, bilgisayar sistemlerinin ve ağların güvenliğini sağlamak için tasarlanmış bir yapı veya planlama sürecini ifade eder. Temel olarak, bilgisayar güvenliği mimarisi, bilgisayar sistemlerinin ve ağların korunması için kullanılan önlemleri ve bu önlemlerin nasıl uygulanacağını belirleyen bir disiplindir.
+
+Bir bilgisayar güvenlik mimarisi genellikle aşağıdaki unsurları içerir:
+
+Güvenlik Politikaları ve Standartlar: Bir organizasyonun veya sistemlerin güvenlik gereksinimlerini tanımlayan ve belirleyen politika ve standartların oluşturulması.
+
+Güvenlik Mekanizmaları ve Kontrolleri: Bilgisayar sistemlerinde ve ağlarda kullanılan güvenlik önlemleri, teknik mekanizmalar ve kontroller. Örneğin, kimlik doğrulama, yetkilendirme, şifreleme, güvenlik duvarları, virüs taraması gibi.
+
 **Maddenin ana başlıkları:** Temel ilkeler · Bilgisayar güvenlik mimarisi · Risk yönetimi
 
 **Komşu kavramlar:**
@@ -172,4 +234,5 @@ Bilgisayar teknolojilerinde yer alan bilgisayar güvenliğinin amacı ise: "Kiş
 - [Lisansüstü ve Akademik Kariyer — CompTIA A+ & Security+: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — CompTIA A+ & Security+: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

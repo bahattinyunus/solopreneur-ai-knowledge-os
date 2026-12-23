@@ -2,7 +2,7 @@
 
 # 🧩 Turizm ve Seyahat Hizmetleri — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -39,6 +39,14 @@ flowchart LR
 ![Seyahat acentesi](../../assets/lessons/travel_agency.webp)
 
 Seyahat acentesi, özel bir satıcı veya kamu hizmetidir. Seyahat ve turizmle ilgili hizmetler, açık hava etkinlikleri, vize, hava yolu, oto kiralama, seyahat hattı, oteller, demiryolları, seyahat sigortası ve tur paketler sağlar. Sıradan turistlerle uğraşmaya ek olarak, çoğu seyahat acentelarının iş seyahatinde olanlar için seyahat düzenlemeleri yapmaya ayrılmış ayrı bir departmanı vardır. Bazı seyahat acenteleri ise sadece ticari ve ticari seyahatlerde uzmanlaşmıştır. Yabancı seyahat şirketleri için genel satış acentesi olarak hizmet veren ve merkezlerinin bulunduğu yerler dışındaki ülkelerde ofisleri bulunmalarına izin veren seyahat acenteleri de vardır.
+
+### 🔎 Kökenleri ve tarihçesi
+
+Modern seyahat acentesi ilk olarak 18. yüzyılın ikinci yarısında, 1758 yılında Cox & Kings Ltd.'nin kuruluşu olarak kök salmıştır. 1970 yılında Cox & Kings, kurulan en eski seyahat şirketi gibi, seyahat ve turizm işine odaklandı. Son zamanlarda Thomas Cook, Midland Railway ile birlikte 19. yüzyılın son çeyreğinde bir ajanslar zinciri kurdu. Sadece kendi turlarını halka satmakla kalmayıp, diğer tur şirketlerini de temsil ediyorlardı. Diğer İngiliz öncü seyahat acenteleri Dean & Dawson, Politeknik Gezici Derneği (Lunn Poly) ve Kooperatif Toptan Satış Derneği idi. Amerika Birleşik Devletleri'ndeki en eski seyahat acentesi Brownell Travel idi. Acente 4 Temmuz 1887'de, Walter T. Brownell rehberliğinde New York'tan SS Devonia'da yelken açtığı Avrupa gezisinde on gezgine liderlik etti.
+
+### 🔎 Operasyonlar
+
+Bir seyahat acentesinin ana işlevi, bir tedarikçi adına seyahat ürünleri ve hizmetleri satan bir arac olarak hareket etmektir. Sonuç olarak, diğer perakende işletmelerin aksine, düğün, balayı veya grup etkinliği gibi grup seyahat etkinliği için işlemler yaparlar. Seyahat gemisinde önceden rezervasyon yaptırmış otel odaları veya kabinleri olmadığı sürece, ellerinde stok bulundurmazlar. Bir müşteri tarafından talep edilmedikçe, bir paket tatil veya bilet tedarikçiden satın alınmaz. Tatil veya bilet acenteye indirimli olarak verilir. Bu nedenle kar, müşterinin ödediği ilan edilen fiyat ile acenteye verildiği indirimli fiyat arasındaki farktır. Bu komisyon olarak bilinir. Birçok ülkede, bilet satan tüm bireylerin veya şirketlerin seyahat acentesi olarak lisans almaları gerekir.
 
 **Maddenin ana başlıkları:** Kökenleri ve tarihçesi · Operasyonlar · Ajans geliri · Ajans türleri · Konsolidatör · Online seyahat acenteleri · Kariyer
 
@@ -108,6 +116,24 @@ pasaport sahibine gereken resmî kolaylık sağlanmasının belgesi olması
 
 sınırlardan giriş ve çıkışlarda kanıt oluşturan damgaların üzerine vurulması. PK'ye göre, uyruk durumu düzgün olmayanlara ve yurtsuzlara da 'yabancılara mahsus damgalı pasaport' verilebilir.
 
+### 🔎 Türkiye'de pasaport türleri
+
+Umumi Pasaport: Her Türk vatandaşına verilebilir. KKTC vatandaşları ile Türkiye'de ikamet eden vatandaşların da alabilecekleri en yaygın pasaport türüdür.
+
+Hususi Pasaport: 1. 2. ve 3. dereceli devlet memurlarına, belediye başkanlarına, eski TBMM üyelerine, ülke için olağanüstü faaliyetlerde bulunanlara ve bunların 18 yaşına kadar olan çocukları ile evlenmemiş kız çocukları ve 25 yaşın altında olup eğitimine devam eden erkek çocuklarına ve anne - babalarına verilir.
+
+Hizmet Pasaportu: Devlet tarafından görevlendirilen kişilere görevleri süresince geçerli olarak verilen kısa süreli pasaporttur.
+
+Diplomatik Pasaport: Diplomatik temsilciliklerde çalışanlara, TBMM üyelerine, Yüksek Yargı üyelerine ve Kuvvet Komutanları ile Genelkurmay Başkanına verilir.
+
+Geçici Pasaport: Pasaportu kayıp veya çalınmış olanlara verilen tek kişilik pasaport türüdür.
+
+### 🔎 Başka pasaport türleri
+
+Bazı ülkelerde iç seyahatler için de pasaport gerekebilir, bazı ülkelerde dış seyahat için seyahat amacına uygun daha amaç odaklı pasaportlar verilebilir.
+
+Yeni kimlik ispat teknolojileri pasaport alanında da kullanılmaya başlayalı biyometrik pasaport sayesinde sınırlarda giriş kontrol işlemlerinin kolaylaştırılması, internet üzerinden başka ülkelerin resmi dairelerine başvurularda kimlik doğrulanması olanağı doğmuştur.
+
 **Maddenin ana başlıkları:** Türkiye'de pasaport türleri · Başka pasaport türleri
 
 **Komşu kavramlar:**
@@ -146,4 +172,5 @@ sınırlardan giriş ve çıkışlarda kanıt oluşturan damgaların üzerine vu
 - [Lisansüstü ve Akademik Kariyer — Turizm ve Seyahat Hizmetleri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Turizm ve Seyahat Hizmetleri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

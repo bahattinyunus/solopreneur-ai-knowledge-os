@@ -2,7 +2,7 @@
 
 # 🧩 Güvenlik Bilimleri ve Strateji — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,20 @@ Security studies, also known as international security studies, is an academic s
 
 While the field (much like its parent field of international relations) is often meant to educate students who aspire to professional careers in think tanks, consulting, defense contractors, human rights NGOs or in government service positions focused on diplomacy, foreign policy, conflict resolution and prevention, emergency and disaster management, intelligence, and defense, it can also be tailored to students seeking to professionally conduct academic research within academia, or as public intellectuals, pundits or journalists writing about security policy.
 
+### 🔎 History
+
+The origin of the modern field of security studies has been traced to the period between World War I and World War II. Quincy Wright's 1942 book, Study of War, was the culmination of a major collaborative research project dating back to 1926. Scholars such as William T. R. Fox, Bernard Brodie, Harold Lasswell, Eugene Staley, Jacob Viner, and Vernon Van Dyke were involved in the project. Security studies courses were introduced at Columbia University, Princeton, The University of North Carolina, Northwestern, Yale, and the University of Pennsylvania in the 1940s. Think tanks, such as the RAND Corporation, played an influential role in post-WWII security studies in the United States.
+
+Some scholars have called for expanding security studies to include topics such as economic security, environmental security and public health.
+
+### 🔎 Journals
+
+International Security and Security Studies are the most prominent journals dedicated specifically to security studies. Other security studies journals include:
+
+European Journal of International Security
+
+Strategic Studies Quarterly (renamed "Æther: A Journal of Strategic Airpower & Spacepower" as from 2022)
+
 **Maddenin ana başlıkları:** History · Book series · Journals
 
 **Komşu kavramlar:**
@@ -73,6 +87,20 @@ Napoleon'un sonunu getiren Belçika'daki Waterloo Savaşı'nda önemli rol oynad
 1818'de tekrar Prusya Savaş Akademisi yöneticiliğine getirildi. Bu görev başındayken öldü.
 
 Clausewitz'in en ünlü eseri Savaş Üzerine'dir. Ona göre, "Savaş siyasetin başka araçlarla (şiddet araçlarıyla) devamıdır." Bütün savaşların amacı, düşman silahlı kuvvetlerini yok etme yoluyla onun iradesini teslim almaktır. Taktik, muharebe bilimi; strateji de savaş bilimidir. Taktik zaferler fiziki olgulardır; ama stratejik zafer manevi bir olgudur. Savaşta savunma pozisyonu saldırı pozisyonuna göre, pasif ve dolayısıyla savaşın doğasına aykırı olmakla birlikte avantajlı bir pozisyondur. Bu kitap hemen bütün dünya dillerine tercüme edilmiştir. Hayattayken kitabını yayınlayamadı, bunda mükemmeliyetçi üslubunun da payı vardır; ancak karısı onun notlarından yararlanarak kitabı yayına sürdü.
+
+### 🔎 Hayatı
+
+Orta dereceli feodal-aristokrat bir aileden geliyordu. Adındaki "von" sözcüğü onun aristokrat olduğunu gösterir. Devrimci Fransa'nın ordularına karşı piyade askeri olarak Rus-Alman Lejyonunda çarpışmalara katıldı, ilk askeri tecrübelerini böyle kazandı. (Napolyon Savaşları.) Kısa süre sonra Prusya Krallığı kalbinde askeri-siyasi bir kurmay subayı olarak görev aldı.
+
+Babası da Prusya ordusunda subaydı. Clausewitz, ilk muharebeye 13 yaşındayken girdi. 38 yaşında tuğgeneralliğe terfi etti. Aristokrat ailelerden birinin kızıyla evlendi. Askeri yetenekleri sebebiyle Berlin'deki merkezi askeri çevrelere girdi. 1812-1814 yılları arasında Rusya'daydı. Burada da I. Napolyon'un birliklerine karşı savaşlara katıldı.
+
+Napoleon'un sonunu getiren Belçika'daki Waterloo Savaşı'nda önemli rol oynadı.
+
+### 🔎 Eseri
+
+Clausewitz'in en ünlü eseri Savaş Üzerine'dir. Ona göre, "Savaş siyasetin başka araçlarla (şiddet araçlarıyla) devamıdır." Bütün savaşların amacı, düşman silahlı kuvvetlerini yok etme yoluyla onun iradesini teslim almaktır. Taktik, muharebe bilimi; strateji de savaş bilimidir. Taktik zaferler fiziki olgulardır; ama stratejik zafer manevi bir olgudur. Savaşta savunma pozisyonu saldırı pozisyonuna göre, pasif ve dolayısıyla savaşın doğasına aykırı olmakla birlikte avantajlı bir pozisyondur. Bu kitap hemen bütün dünya dillerine tercüme edilmiştir. Hayattayken kitabını yayınlayamadı, bunda mükemmeliyetçi üslubunun da payı vardır; ancak karısı onun notlarından yararlanarak kitabı yayına sürdü.
+
+Clausewitz savaş üzerine teknik-matematik teorilerin yersiz olduğunu, çünkü savaşın kendi kuralları ve yasaları olmakla birlikte esasen bir belirsizlik ortamı olduğunu söyler.
 
 **Maddenin ana başlıkları:** Hayatı · Eseri · Etkisi
 
@@ -110,6 +138,16 @@ Kuzey Atlantik Antlaşması Örgütü veya NATO (İngilizce: North Atlantic Trea
 İttifak üyeleri herhangi bir dış güçten gelebilecek saldırıya karşı ortak savunma yapmaktadır. NATO'nun merkezi, örgütün Kuzey Amerika ve Avrupa'daki 32 üyesinden biri olan Belçika'nın başkenti Brüksel'de bulunmaktadır. 19 ülke NATO'nun "Barış İçin Ortaklık" adlı girişiminde yer alırken 19 ülke kurumsallaşmış diyalog programlarına dâhildir. Tüm NATO üyelerinin toplam askerî harcaması, dünyadaki savunma harcamalarının %70'inden fazladır. Üyelerin savunma harcamalarının GSYİH'lerinin %5'i kadar olması taahhüt edilmiştir.
 
 NATO, Kore Savaşı üye ülkeleri harekete geçirene ve yüksek rütbeli iki Amerikalı komutanın yönlendirmesiyle birleşik bir askerî yapı kurulana kadar siyasi bir ortaklıktan ötesi değildi. Soğuk Savaş süreci, 1955'te kurulan Varşova Paktı'na üye ülkelerle çekişmelere yol açtı. Avrupa ülkeleri ile ABD arasındaki ilişkilerin dinamikleri ve savunma stratejilerinin güvenirliği konusundaki görüş ayrılıkları, bağımsız Fransız nükleer caydırıcılığına ve 1966'da Fransa'nın NATO'nun askerî kanadından çekilmesine yol açan NATO savunmasının olası bir Sovyet işgaline karşı güvenilirliğine olan şüpheler ile birlikte zaman zaman artış gösterdi.
+
+### 🔎 Tarihçe
+
+Belçika, Birleşik Krallık, Fransa, Hollanda ve Lüksemburg tarafından 17 Mart 1948'de imzalanan ve Soğuk Savaş'ın başındaki Sovyetler Birliği'nin askeri ve siyasi nüfuzuna karşı ortak bir savunma antlaşması olan Brüksel Antlaşması, NATO'nun kuruluşunun öncüsü olarak değerlendirilmektedir. Sovyetler Birliği'nin gerçekleştirdiği Berlin Ablukası, Eylül 1948'de Batı Avrupa Birliği Savunma Örgütü'nün kurulmasına yol açtı. Fakat taraf devletler, Sovyetler Birliği'nin askerî gücü karşısında zayıf konumdaydı. Ayrıca komünistlerce gerçekleştirilen 1948 Çekoslovakya askerî darbesi ile ülkedeki demokratik hükûmetin devrilmesinin ardından Birleşik Krallık Dışişleri Bakanı Ernest Bevin, benzer bir durumu önlemek için en iyi yolun Batılı ülkeler arasında ortak bir askerî strateji geliştirmek olduğunu belirtti.
+
+### 🔎 Askerî operasyonlar
+
+Soğuk Savaş sırasında NATO tarafından hiçbir askerî operasyon gerçekleştirilmedi. Soğuk Savaş sona erdikten sonra ilk operasyonlar 1990 ve 1991'de, Irak'ın Kuveyt'i işgali nedeniyle yapıldı. Havadan erken uyarı özellikli uçaklar Türkiye'nin güneydoğusuna gönderildi ve kısa süre sonra bölgeye birlikler sevk edildi.
+
+Yugoslavya'nın dağılmasının bir sonucu olan Bosna Savaşı 1992'de başladı. Kötüleşen durum 9 Ekim 1992'de Bosna-Hersek'in iç kesimlerinde uçuşa yasak bölge ilan eden Birleşmiş Milletler Güvenlik Konseyinin 816 sayılı kararının alınmasına yol açtı. NATO bu kararı 12 Ağustos 1993'te Uçuş Yasağı Harekâtı ile uygulamaya başladı. Yugoslavya Federal Cumhuriyeti'ne karşı alınan silah ambargosu ve ekonomik yaptırım kararları, Haziran 1993'ten Ekim 1996'ya kadar Sharp Guard Harekâtı ile denizden de uygulandı.
 
 **Maddenin ana başlıkları:** Tarihçe · Askerî operasyonlar · Katılımcı ülkeler · Yapılar
 
@@ -150,4 +188,5 @@ NATO, Kore Savaşı üye ülkeleri harekete geçirene ve yüksek rütbeli iki Am
 - [Lisansüstü ve Akademik Kariyer — Güvenlik Bilimleri ve Strateji: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Güvenlik Bilimleri ve Strateji: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Grafik Tasarımı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -41,6 +41,16 @@ flowchart LR
 Grafik tasarım bir mesajı iletmek, bir görseli geliştirmek veya bir düşünceyi görselleştirmek için metnin ve görsellerin algılanabilir ve görülebilir bir düzlemde, iki boyutlu, üç boyut ve dört boyut olarak organize edilmesini içeren yaratıcı bir süreçtir. Baskı, ekran, hareketli film, animasyon, iç mimari, ambalaj tasarımı gibi birçok ortamda dijital veya dijital olmayacak bir şekilde uygulanabilir. Grafik sanatı ve grafik tasarımlarda, görsel sanatların temel ilkeleri olan hizalama, denge, karşıtlık, vurgulama, hareket, görüntü, oran, yakınlık, tekrarlama, ritim ve birlik geçerlidir. Grafik tasarım için grafik tablet, grafik yazılımı, uygulama yazılımı ve programları kullanılır.
 
 Grafiker, Almanca Graphiker kelimesinin karşılığı, Grafik Tasarımcı ise İngilizce Graphic Designer kelimesinin karşılığı olup aynı manaya gelmektedir.
+
+### 🔎 Tarih
+
+Grafik tasarım tarihi, MÖ 14,000'lerde yapılmış mağara resimlerine ve İÖ 4. yüzyılda yazının başlamasına dayandırılabilir. Sonraları daha çok el yazması dini içerikli kitaplar ilk yayınlar olacaktır. Johann Gutenberg'in Avrupa'da 1450'lerde hareketli matbaayı icadı ile kitaplar yaygınlaşmaya başlamıştır. O dönemlerde entelektüel düşünce, din etrafında olduğundan ilk basılıp dağıtılmaya başlanan kitaplar dinsel kitaplardır. Basılı yayınlar için harf ve metin dizimi erken dönem grafik tasarım pratikleridir.
+
+Asıl çıkış noktası ise; sanayileşme ve modern yaşama geçiş ile, özellikle de fotoğrafın keşfi ile ortaya çıkan İzlenimcilik ve Post-İzlenimcilik akımlarının sonrasında başlamıştır. Çünkü resim sanatı farklı bir yöne ilerlemeye başlamış ve grafik, afiş, ürün katalogları vb. öne çıkmaya başlamıştır. Gazetenin ortaya çıkmasıyla reklam ve tanıtım öne çıkmıştır.
+
+### 🔎 Aletler
+
+1980'lerin ortalarında, masaüstü yayıncılık ve grafik sanatı yazılımı uygulamaları, daha önce manuel olarak yürütülen bilgisayar görüntüsü işleme ve oluşturma yeteneklerini tanıttı. Bilgisayarlar, tasarımcıların mizanpaj veya tipografik değişikliklerin etkilerini anında görmelerini ve geleneksel medyanın etkilerini simüle etmelerini sağladı. Kalemler gibi geleneksel araçlar, sonlandırma için bilgisayarlar kullanıldığında bile faydalı olabilir. Bir tasarımcı veya sanat yönetmeni, yaratıcı sürecin bir parçası olarak çok sayıda kavramın taslağını çizebilir. Stiluslar, el çizimlerini dijital olarak yakalamak için tablet bilgisayarlarla birlikte kullanılabilir.
 
 **Maddenin ana başlıkları:** Tarih · Aletler · Meslekler · Grafik tasarım ile ilgili alanlar · Grafik Tasarım ile ilişkili diğer disiplinler · Konular
 
@@ -90,6 +100,14 @@ Sanatsal anlamda posterin icadı Jules Chéret'e atfedilmektedir. Fransız hük�
 
 Manet, Gavarni, Daumier, Toulouse Lautrec gibi sanatçılar, afişin gelişmesine önemli katkılarda bulundular. Avrupa'nın çeşitli ülkelerinde ve Amerika'da afiş sanatına farklı bakış açıları doğdu. Cheret, William Bradley, Beggarstaff kardeşler gibi isimler, kendi yöntem ve bakış açılarını geliştirdiler. I. Dünya Savaşı süreciyle birlikte, Sovyetler Birliği'nde Ekim Devrimi'nin ardından El Lisitskiy gibi isimler, "soyut afiş" kavramını oluşturdular.
 
+### 🔎 Türkiye'de afiş
+
+Türkiye'de ilk örnekler Osmanlıların son dönemi ve Cumhuriyetin ilk yıllarında görülmeye başlandı. Ağırlığı metne dayanan tiyatro, sinema, yardım dernekleri ve Türkiye'de üretilmeyen ürünlerin reklamları afiş yapılıyordu. İlk dönem büyük çoğunluğu yurt dışından gelen afişler, yarı - kapalı ortamlarda (tiyatro girişi, dükkân vitrinleri vb.) sergilendi. İlk Türk afiş sanatçısı, yurt dışında eğitim görüp, 1925 yılında Türkiye'ye dönen İhap Hulusi Görey olmuştur. 1927'de Güzel Sanatlar Akademisi'nde ilk afiş atölyesi açıldı. Hulusi, Alman afiş sanatından etkilenmelerini yapıtlarına yansıttı. Aynı dönemin sanatçılarında Mithat Özar, Paris'te eğitim alarak Akademi'deki atölyenin başına getirildi.
+
+### 🔎 Propaganda Afişi
+
+Bir kampanyaya (alkollü içeceklerle mücadele, kara yolu kazalarını önleme) hizmet etmek ve siyasi mesajlar vermek için hazırlanan propaganda afişleri, ender olarak bilgi verici niteliktedir. Örnek işçilerin adlarını açıklayan Sovyet afişleri, emekçiler arasında rekabeti körükleme amacındaydı. Çin'de Mao Zedong'un Sovyetler birliği'nde Karl Marx ve Vladimir Lenin'in dev portreleri, bunların yüzlerinden çok ideolojilerini hatırlatıyordu. Bu ülkeler, piyasa ekonomisine açılınca ticari afişleri keşfetti. Çin'de bunların ilklerinden biri Coca Cola'yı övüyordu. Görüntünün genellikle ikinci planda kaldığı propaganda afişleri pek sanat eseri sayılmaz. Devrimin ilk yıllarına ait Sovyet afişleri veya çoğunlukla serigrafi yöntemiyle tek tek elle basılan Küba afişleri dikkat çekicidir. Nihayet afişler sık sık, graffiti biçiminde kendiliğinden bir propagandaya tabi olur.
+
 **Maddenin ana başlıkları:** Türkiye'de afiş · Propaganda Afişi
 
 **Komşu kavramlar:**
@@ -115,6 +133,30 @@ Birlikte iyi görünen renklere renk uyumu denmektedir. Sanatçılar ve tasarım
 İki tür renk tekerleği vardır. RYB veya kırmızı, sarı, mavi renk tekerleği, boya renklerini birleştirmeye yardımcı olduğu için genellikle sanatçılar tarafından kullanılmaktadır. Daha sonra RGB veya kırmızı, yeşil ve mavi renk tekerleği vardır. Çevrimiçi kullanım için tasarlanmıştır, çünkü bir bilgisayar veya TV ekranında olduğu gibi ışığı karıştırmak anlamına gelmektedir. Canva'nın renk tekerleği, çevrimiçi kullanım için tasarlandığı için bir RGB renk tekerleğidir.
 
 Renk teorisi, rengi kullanmanın hem bilimi hem de sanatıdır.
+
+### 🔎 Renk kombinasyonları
+
+Farklı renk kombinasyonları, renk teorisini ve renk psikolojisini kullanarak farklı ruh hallerini veya tonları uyandırmaktadır.
+
+Renk tekerleğinin karşı taraflarında olan iki renktir. Bu kombinasyon yüksek kontrastlı ve yüksek etkili renk kombinasyonu sağlar ve birlikte bu renkler daha parlak ve daha belirgin görünecektir.
+
+Üç ton, bir temel rengin tonları ve renk tonlarıdır. İnce ve muhafazakar bir renk birleşimi sağlamaktadır. Bu, uyumlu bir görünüm için tasarım projelerine uygulanması kolay çok yönlü bir renk kombinasyonudur.
+
+Renk tekerleğinde yan yana olan üç renktir. Bu renk kombinasyonu çok yönlüdür, ancak ezici olabilmektedir. Benzer bir renk düzenini dengelemek için bir baskın renk seçilmekte ve diğerlerini aksan olarak kullanılmaktadır.
+
+Renk tekerleğinde eşit aralıklı üç renktir. Bu, yüksek kontrastlı bir renk düzeni sağlar, ancak tamamlayıcı renk kombinasyonundan daha azdır.
+
+### 🔎 Birincil, ikincil ve üçüncül renkler
+
+Renk tekerleğinde 12 ana renk vardır. RGB renk tekerleğinde, bu tonlar kırmızı, turuncu, sarı, chartreuse yeşili, yeşil, bahar yeşili, Camgöbeği, masmavi, mavi, menekşe, Macenta ve gül renkleri bulunmaktadır.
+
+RGB renk tekerleğindeki birincil renkler, birlikte saf beyaz ışık oluşturan renklerdir. Bu renkler kırmızı, yeşil ve mavidir.
+
+RYB renk tekerleğinde, birincil renkler diğer renklerden karıştırılamaz renklerdir. Üç ana renk vardır: kırmızı, sarı ve mavidir.
+
+İkincil renkler, iki birincil rengin karıştırılmasıyla sonuçlanan renklerdir. Üç ikincil renk vardır. RGB renk tekerleğinde bunlar siyan, macenta ve sarıdır. Işığı karıştırdığınızda, kırmızı ve yeşil sarı, yeşil ve mavi siyan, mavi ve kırmızı ise macenta yapmaktadır.
+
+RYB renk tekerleğinde ikincil renkler mor (mavi ile karıştırılır kırmızı), turuncu (sarı ile karıştırılır kırmızı) ve yeşil (mavi ile karıştırılır) şeklindedir.
 
 **Maddenin ana başlıkları:** Renk kombinasyonları · Birincil, ikincil ve üçüncül renkler · Sıcak renkler · Soğuk Renkler · Gölge, renk tonları ve tonlar · Ton, Doygunluk ve Parlaklık · Renk anlamları
 
@@ -153,4 +195,5 @@ Renk teorisi, rengi kullanmanın hem bilimi hem de sanatıdır.
 - [Lisansüstü ve Akademik Kariyer — Grafik Tasarımı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Grafik Tasarımı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

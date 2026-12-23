@@ -2,7 +2,7 @@
 
 # 🧩 Savunma Sanayii Stratejileri — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,16 @@ The arms industry, also known as the defense (or defence) industry or military i
 
 In some regions of the world, there is a substantial legal trade in firearms for use by individuals (commonly cited purposes include self-defense and hunting/sporting). Illegal small arms trade occurs in many countries and regions affected by political instability.
 
+### 🔎 History
+
+Military technology evolved slowly until the 19th century when a quartet of factors suddenly globalized the arms trade. First, accelerating technical innovation created a shifting frontier of desirable weapons. Second, the development of mass production allowed technically advanced weapons to be exported at scale. Third, private firms, rather than government arsenals, became leaders in the manufacture of arms. And finally, global communications and transport networks facilitated long-distance trade. Early leading arms makers included Schneider-Creusot, Krupp, Vickers, and Armstrong Whitworth. These firms were encouraged both by market conditions and by their home nations to export far outside of Europe to areas such as South America, Asia, the Near East, and Africa as part of the 19th century vogue for imperialism.
+
+### 🔎 Sectors
+
+This category includes everything from light arms to heavy artillery, and the majority of producers are small. Many are located in third-world countries. International trade in handguns, machine guns, tanks, armored personnel carriers, and other relatively inexpensive weapons is substantial. There is relatively little regulation at the international level, and as a result, many weapons fall into the hands of organized crime, rebel forces, terrorists, or regimes under sanctions.
+
+One billion firearms were in global circulation in 2017; of those, 857 million (85%) were possessed by civilians, 133 million (13%) were possessed by national militaries, and 23 million (2%) belonged to law enforcement agencies. 1,135 companies based in more than 98 countries manufactured small arms as well as their various components and ammunition as of 2003.
+
 **Maddenin ana başlıkları:** History · Sectors · International arms transfers · Economics of the arms industry · Arms control
 
 **Komşu kavramlar:**
@@ -67,6 +77,16 @@ Ana muharebe tankı (AMT; İngilizce: main battle tank, MBT), ateş gücü, hare
 II. Dünya Savaşı sırasında tanklar genellikle ağırlıklarına ve görevlerine göre hafif, orta ve ağır sınıflara ayrılıyordu. Savaş sonrasında birçok orta tankın ağırlığı, önceki dönemin ağır tanklarına yaklaşmış ve bu ayrımlar belirginliğini yitirmiştir. Bu süreçte ağır tank ile orta tankın görevlerini tek bir araçta toplama fikri öne çıkmıştır. Birleşik Krallık'ın Centurion tankı, ağır kruvazör tankı olarak tasarlanmış ve çok sayıda muharebe görevini tek başına üstlenebilen ilk "evrensel tank" olarak nitelendirilmiştir; modern ana muharebe tankı kavramına öncülük ettiği kabul edilir. Centurion'dan 4.423 adet üretilmiş, tank Birleşik Krallık ve Kanada dışında 17 ülkenin ordusunda kullanılmıştır. Amerikan M26 Pershing ve Sovyet T-44 tankları da bu gelişimin öncülleri arasında gösterilmektedir.
 
 Soğuk Savaş döneminde Sovyetler Birliği'nin T-54/T-55 serisi çok büyük sayılarda üretilmiş ve Avrupa'daki NATO kara kuvvetleri için en ciddi tehditlerden biri olarak değerlendirilmiştir. Birleşik Krallık'ın Chieftain (FV4201) tankı ise ilk gerçek ana muharebe tanklarından biri olarak tanımlanmaktadır; tank yaklaşık yirmi yıl boyunca İngiliz Ordusu'nun ana muharebe tankı olarak hizmet vermiş ve 1990'ların başına kadar kullanılmıştır.
+
+### 🔎 Tarihçe
+
+II. Dünya Savaşı sırasında tanklar genellikle ağırlıklarına ve görevlerine göre hafif, orta ve ağır sınıflara ayrılıyordu. Savaş sonrasında birçok orta tankın ağırlığı, önceki dönemin ağır tanklarına yaklaşmış ve bu ayrımlar belirginliğini yitirmiştir. Bu süreçte ağır tank ile orta tankın görevlerini tek bir araçta toplama fikri öne çıkmıştır. Birleşik Krallık'ın Centurion tankı, ağır kruvazör tankı olarak tasarlanmış ve çok sayıda muharebe görevini tek başına üstlenebilen ilk "evrensel tank" olarak nitelendirilmiştir; modern ana muharebe tankı kavramına öncülük ettiği kabul edilir. Centurion'dan 4.423 adet üretilmiş, tank Birleşik Krallık ve Kanada dışında 17 ülkenin ordusunda kullanılmıştır. Amerikan M26 Pershing ve Sovyet T-44 tankları da bu gelişimin öncülleri arasında gösterilmektedir.
+
+### 🔎 Özellikleri
+
+1990'da imzalanan Avrupa Konvansiyonel Kuvvetler Antlaşması, muharebe tankını; yüksek namlu çıkış hızlı, doğrudan atışlı ana topu sayesinde ağır ateş gücüne, yüksek arazi hareket kabiliyetine ve yüksek düzeyde kendini korumaya sahip olan ve öncelikle muharip personel taşımak için tasarlanmamış kundağı motorlu zırhlı muharebe aracı olarak tanımlar. Antlaşmaya göre paletli muharebe tankları, boş ağırlığı en az 16,5 ton olan ve 360 derece dönebilen en az 75 mm çaplı bir topla donatılmış araçlardır; bu ölçütleri karşılayan tekerlekli zırhlı araçlar da muharebe tankı sayılır.
+
+Ana muharebe tanklarının tasarımı; ateş gücü, hareket kabiliyeti ve koruma arasında bir denge kurmayı gerektirir. Zırhın artırılması aracın ağırlığını yükselterek hareket kabiliyetini azalttığından, en kalın zırh genellikle silah kulesinin ön kısmı gibi belirli bölgelerde yoğunlaştırılır.
 
 **Maddenin ana başlıkları:** Tarihçe · Özellikleri
 
@@ -93,6 +113,28 @@ Türk Silahlı Kuvvetleri tarafından gerçekleştirilen Pençe Operasyonları'n
 
 Bayraktar TB2'nin kullanıldığı yoğun sayıda savaş ve operasyonlardaki uçuş saati toplamı 1.000.000'u geçmiştir. Böylelikle Bayraktar TB2 gökyüzünde en uzun süre görev yapan Türk yapımı İHA, SİHA, genel olarak hava aracı olmuştur.
 
+### 🔎 Gelişim
+
+Savunma Sanayi Müsteşarlığı tarafından 2007'de rekabet usulü dâhilinde (herhangi bir Ar-Ge desteği olmaksızın) "Taktik İnsansız Hava Aracı Sistemi Geliştirme Programı" başlatıldı. Bu program dahilinde Özdemir Bayraktar tarafından "Çaldıran" (Bayraktar TB1) tasarlandı. Eylül–Ekim 2009'da Bayraktar TB1'in tam otomatik taksi, kalkış, uçuş, iniş, frenleme ve tekrar hangara dönüş testleri yapıldı. Bayraktar TB1 İHA'sı hedeflenen tüm performans ölçütlerini başarıyla tamamladı.
+
+Test aşamalarının ardından Ocak 2010'da Savunma Sanayii İcra Komitesi 12 tane Taktik İHA alımı için Savunma Sanayii Müsteşarlığı'nı görevlendirdi. Böylelikle Baykar ile SSM arasında sözleşme görüşmelerine başlandı, Aralık 2011'de sözleşmenin imzalanmasının ardından Taktik İHA Geliştirme Projesi programının takvimi çıkarılarak takvime uygun olarak çalışmalara başlandı.
+
+### 🔎 Gelişim kronolojisi
+
+8 Haziran 2009 tarihinde Bayraktar Blok A (Bayraktar TB1) ilk otomatik uçuş testi Keşan Askeri Havalimanı'nda tamamlandı.
+
+3 Ekim 2009 tarihinde Bayraktar Blok A resmi heyet huzurundaki uçuş testlerini Sinop Havalimanı'nda gerçekleştirdi.
+
+6 Ocak 2010 Savunma Sanayi İcra Kurulu Kararı ile 2 Adet Taktik İHA Sistemi için Baykar ile sözleşme görüşmelerine başlanması kararı alındı.
+
+20 Aralık 2011 tarihinde icra kurulu kararından iki sene sonra sözleşme imzalandı.
+
+6 Ocak 2012 tarihinde Taktik İHA Geliştirme Projesi başladı.
+
+29 Nisan 2014 tarihinde Bayraktar Blok B (Bayraktar TB2) ilk otomatik uçuş testi tamamlandı.
+
+14 Haziran 2014 tarihinde Bayraktar Blok B tam yüklü olarak 27.030 feet irtifaya çıkarak Türkiye'deki irtifa rekorunu kırdı.
+
 **Maddenin ana başlıkları:** Gelişim · Gelişim kronolojisi · Operasyonel geçmiş · Verdiği toplam zayiat · Varyantlar · Teknik özellikler · Yorumlar ve eleştiriler · Kullanıcılar
 
 **Komşu kavramlar:**
@@ -116,6 +158,20 @@ Askerî teknoloji, savaş hâlinde kullanılan teknoloji tatbikatı. İmkânı d
 Sık sık incelenen askerî teknoloji, özellikle silahlı kuvvetler tarafından çatışmada kullanılması için bilim insanları ve mühendisler tarafından geliştirilmiştir. Çoğu yeni teknoloji sonuç olarak bilimin askerî fonlamasını getirmiştir. Silah mühendisliği, askerî silahlar ve sistemlerin tasarım, gelişim, deneme ve yaşam döngüsü yönetimidir. Makine mühendisliği, elektrik mühendisliği, mekatronik, elektro-optik, uzay mühendisliği, malzeme ve metalurji mühendisliği ve kimya mühendisliğini kapsayan çeşitli geleneksel mühendislik disiplinlerini düzenler.
 
 Askerî buluşlar, tarih boyunca bazı küçük değişikliklerle sivil kullanımına sunulmuştur. Aynı şekilde sivil yenilikler de askerî kullanıma eklenmiştir.
+
+### 🔎 Tarihi
+
+Taş aletlerin ilk kullanımı Paleolitik Dönem'de başladığı düşünülmektedir. Bilinen en eski taş aletler, 3,3 milyon yıl öncesine ait, Doğu Afrika'nın Turkana bölgesindendir. Aletler, 12.000 yıl önce sona eren Pleistosen Dönemi boyunca geliştirilmeye devam etmiştir.
+
+Bilinen en eski savaş yaklaşık 10.000 yıl önce Kenya'nın Turkana bölgesinde, göçebe avcı-toplayıcı gruplar arasında meydana gelmiştir. Bir obsidiyen bıçağın gömülü olduğu bir kafatası ve baş, boyun, kaburgalar, dizler ve ellerde ciddi hasarlara sahip insan iskeletleri bu olaydan artakalan kanıtlardır.
+
+İnsanlar silah yapmak amacıyla bakırı kalay ile alaşım haline getirerek eritmeyi öğrendiklerinde Bronz Çağı'na girilmiştir. İlk geniş kapsamlı demir silah kullanımı milattan önce 14. yüzyılda Anadolu'da başlamıştır. Bu gelişmeyi milattan önce 11. yüzyılda Orta Avrupa; ardından Hindistan ve Çin takip etmiştir.
+
+### 🔎 Postmodern teknoloji
+
+Askerî teknolojinin postmodern dönemi 1940'lardan sonraki dönemi kapsamaktadır. Bu dönemde nükleer silah, radar, jet motorları, gelişmiş denizaltılar, uçak gemileri ve diğer sgelişmiş silahlarla ilgili araştırma ve geliştirmeye büyük öncelik verilmiştir ve verilmektedir. Nükleer silahlar, jet motorları, balistik/güdümlü füzeler, radar, biyolojik savaş, elektronik, bilgisayar ve yazılım kullanımına ilişkin gelişmiş bilimsel araştırmaların askerî uygulamasına ilişkin çalışmalar yürütülmektedir.
+
+Soğuk Savaş esnasında, dünyanın iki büyük süper gücü gayri safi yurtiçi hasılalarının büyük oranlarını askerî teknolojilere harcamışlardır. Bu dönemde Uzay Yarışı başlamıştır. 1957'de Sovyetler Birliği ilk yapay uydu olan Sputnik 1'i fırlatmıştır.
 
 **Maddenin ana başlıkları:** Tarihi · Postmodern teknoloji
 
@@ -157,4 +213,5 @@ Askerî buluşlar, tarih boyunca bazı küçük değişikliklerle sivil kullanı
 - [Lisansüstü ve Akademik Kariyer — Savunma Sanayii Stratejileri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Savunma Sanayii Stratejileri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Enerji Yönetimi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,14 @@ Energy management objectives are resource conservation, climate protection and c
 
 The framework most widely used to structure such a system is ISO 50001, an international standard published by the International Organization for Standardization. ISO 50001 specifies requirements for establishing, implementing, maintaining, and improving an energy management system, providing organizations a systematic approach to achieve continual improvement in energy performance, energy efficiency, and energy use.
 
+### 🔎 Energy efficiency
+
+One of the initial steps for an effective energy cost control program is the base line energy assessment, which examines the pattern of existing energy usage by the government or any sub-entity of the government or private organization. This program will set the reference point for improvements in energy efficiency. Energy efficiency can improve the existing energy usage and benchmarking of every individual section such as area, sub-area, and the industry.
+
+### 🔎 Organizational integration
+
+It is important to integrate the energy management in the organizational structure, so that the energy management can be implemented. Responsibilities and the interaction of the decision makers should be regularized. The delegation of functions and competencies extend from the top management to the executive worker. Furthermore, a comprehensive coordination can ensure the fulfillment of the tasks. This kind of organizational integration is one of the core requirements of ISO 50001, which requires top management to demonstrate leadership and commitment to the energy management system, for example by defining an energy policy, assigning roles and responsibilities, and ensuring that necessary resources are made available.
+
 **Maddenin ana başlıkları:** Energy efficiency · Organizational integration · Energy management in operational functions · Energy strategies
 
 **Komşu kavramlar:**
@@ -69,6 +77,14 @@ Enerji santralları yakıt kaynaklarına erişim olan yerlerde, baraj bölgeleri
 İletim şebekesi elektrik enerjisini uzak mesafelere, zaman zaman bir ülkenin sınırları haricinde de olabilen dağıtım merkezlerine aktarır. Bu dağıtım merkezleri genellikle yerel dağıtım ağını işleten kuruluşlardır.
 
 İkincil(indirici) merkeze ulaşan elektrik enerjisi, iletim hattı gerilim seviyelerinden dağıtım gerilimi seviyesine indirilir. İndirici merkez çıkışında elektrik enerjisi dağıtım şebekesine aktarılır. Son olarak da servis merkezine ulaşan elektrik enerjisi dağıtım gerilimi seviyesinden gereksinim duyulan servis gerilim(ler)ine indirilir.
+
+### 🔎 Şebeke
+
+Şebeke terimi genel olarak bütünleşik bir ağ anlamında kullanılır ve belirli bir fiziksel nitelik ya da ölçeği ifade etmez. Tüm bir kıtanın elektrik ağını ifade edebileceği gibi bir sistem operatörüne ait iletim ağını ya da yerel bir dağıtım ağını da ifade edebilir.
+
+### 🔎 Tarihçe
+
+Sanayi Devrimi ile birlikte öncelikle birbirinden tecrit edilmiş ve belirli bir coğrafi alanı kapsayacak şekilde kurulan elektrik şebekeleri, zaman içinde genişleyerek pek çok alanı kapsayan bütünleşik ağlara dönüşmüştür. Önceleri tüm enerji üretimi talep merkezleri yakınında yapılmaktaydı. 19. yüzyıl başlarında elektrik enerjisi, buhar, hidrolik güç, ısı enerjisi, ışık ve en önemlisi doğalgaz ile rekabet edebilecek yenilikçi bir buluş haline gelmişti. Bu dönemde doğal gazın üretim ve dağıtımı çağdaş enerji endüstrisinin başlıca unsuruydu. Gaz üretimi öncelikle kullanıcının mülkiyetinde olarak başlamış, daha sonra büyük ölçekli gaz üretim tesisleri kurulmuştur. Konutlardaki enerji tüketimi ağırlıklı olarak gaza dayalı olduğundan, Amerika Birleşik Devletleri'nde hemen her kent belediyesinin bir gaz dağıtım sistemi mevcuttu.
 
 **Maddenin ana başlıkları:** Şebeke · Tarihçe · Özellikler · Yaşlanan altyapı · Modern eğilimler · Geleceğin eğilimleri · Akıllı şebekelerin ortaya çıkması
 
@@ -100,6 +116,10 @@ Elektrik santralı, elektrik üretecek bir fabrikayı meydana getiren tesislerin
 Bir elektrik santralı, jeotermik, hidrolik, nükleer, termik, rüzgâr ve gelgit enerjileri gibi değişik doğal enerjiler kullanan motorların çalıştırdığı alternatörlerle elektrik üretir. Hangi türde olursa olsun, her elektrik santralı, bir enerji kaynağı, bir motor, bir alternatör ve bir transformatör merkezinden oluşur. Transformatör, alternatörün ürettiği akımın gerilimini, ulusal veya uluslararası genel bağlantı şebekesinin füderlerini beslemek üzere uygun bir değere yükseltir. Elektrik santral tipinin seçimi, kilowatt/saatin maliyetini belirleyen ilk yatırıma, işletme ve bakım masraflarına bağlıdır.
 
 Termik santralın kuruluş masrafları, aynı güçteki hidroelektrik santrala oranla iki veya üç kat daha düşüktür. Buna karşılık, hidroelektrik santralın işletme masrafı çok azdır, termik santralda ise, daima pahalı yakıt kullanıldığından işletme masrafı çok yüksektir. Hidroelektrik santralda amortismanın yüksek olmasına rağmen kilowatt/saat, termik kilowatt/saate oranla daha ucuza malolur. Bugün, nükleer termik santralın ilk kuruluş masrafı, yaklaşık olarak hidroelektrik santral için yapılacak yatırıma eşittir. Hidroelektrik santralın işletme masrafları ihmal edilebilirse de bir nükleer santralın bakım ve işletme masrafları, neredeyse kuruluş masrafı daha düşük olan bir termik santral kadar yüksektir. Nükleer santralları, bugünden inşa etmek gerekiyorsa, bunun nedeni, verdikleri enerji fiyatının ucuz oluşu veya yakın bir gelecekte ucuzlama ihtimali değildir. Bu girişim iklim değişikliğini hafifletmeye dayanır.
+
+### 🔎 Elektrik santral türleri
+
+Hava jeneratörlü santral, rüzgâr enerjisinden yararlanılarak elektrik üretilen elektrik santralı türüdür. Bugün için, rüzgârla üretilen elektrik enerjisi, maliyet fiyatı yüksek olan sınıfa girer ve ancak kentten uzak olan çiftçiler, bağımsız radyoelektrik istasyonları, deniz fenerleri vb. yerlerde kullanılır. Gerçekten büyük hava jeneratörlü santrallar için rüzgâr, ancak belirli bir hızdan sonra elverişlidir. Elde edilebilen enerji, yaklaşık olarak rüzgâr hızının küpüyle orantılıdır. Saniyede 6 m, yani saatte 21,6 Km'den daha düşük hızlarda rüzgâr enerjisi çok zaman yetersiz kalır. Özel ihtiyaçlar için, akümülatörlerle düzenlilik verilen küçük hava jeneratörleriyle elektrik üretme tekniği nispeten isteneni verir. Fakat, 10 Kw'ı geçen makinelerin üretimini elverişli şekilde düzenleme çaresi henüz bulunamamıştır.
 
 **Maddenin ana başlıkları:** Elektrik santral türleri
 
@@ -139,4 +159,5 @@ Termik santralın kuruluş masrafları, aynı güçteki hidroelektrik santrala o
 - [Lisansüstü ve Akademik Kariyer — Enerji Yönetimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Enerji Yönetimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Veterinerlik — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,22 @@ Veteriner tıp uygulamaları genelde profesyonel gözlem dahilinde yapılmaktad�
 
 Veteriner tıp bilimi zoonoz hastalıklar (insanlara hayvanlardan bulaşan hastalıklar) konusunda, gıda güvenliği konusunda ve dolaylı veya doğrudan insan sağlığını etkileyen konularda temel araştırmalar yapar. Veteriner hekim bilim insanları, araştırdıkları konuya göre epidemiyologlar, biyologlar, beşeri hekimler ve diğer sağlık ve doğa bilim insanlarının yanı sıra hayvan refahı konularında mühendisler ile iş birliği yapabilirler. Çalışmalarında etik olarak hayvan refahı konusuna dikkat ederler.
 
+### 🔎 Tarih
+
+Kahun'un mısır papiruslarında (1900 BCE) ve eski Hindistan'da Veda literatüründe veteriner tıpla ilgili ilk yazılı kayıtlar bulunmuştur.[1] (Shalihotra) (Budizm) Hindistanın ilk Budist imparatorluğunun Asoka Fermanları'nda: "Her yerde Kral Piyadasi (Büyük Asoka) hayvanlar için ve insanlar için kullanılan iki çeşit ilaç yapmıştır (चिकित्सा). O insanlar ve hayvanlar için nerede şifalı bitkiler var ise, oradan alıp yetiştirilmesini emretti" yazmaktadır.[2]
+
+Antik Yunan'da ise bir veteriner cerrah olan Agathotychus'a rastlanır.
+
+Ekonomik değerleri nedeniyle, ilk düzenli tedavi uygulamalarında atlar üzerine odaklanılmıştır. Orta Çağ'da, nalburlar nalburluk ile diğer genel konuları birleştirerek At hekimliğinin ilk örneklerini sunmuşlardır.
+
+### 🔎 Veteriner tıp çalışanları
+
+Veteriner bakım ve hekimlik uygulamaları genellikle bir Veteriner hekim tarafından yapılır. Bu unvan genellikle beşeri hekimlikle eşdeğer bir unvandır ve yüksek lisans eğitimi gerektirir.
+
+Birçok ülkede, Veteriner tıp uygulamalarını Veteriner hekimler veya Veteriner hekimlerin gözetiminde, yardımcı veteriner sağlık çalışanları yapabilmektedir. Veteriner hekim unvanı alabilmek için veteriner fakültesi eğitimini bitirmek ve mesleği düzenleyici kuruluşa kaydolmak gereklidir. Bu şartları sağlamadan uygulama yapan kişiler suç işlemiş olurlar.
+
+Birçok Veteriner hekim klinik ortamda çalışır ve hayvanları doğrudan tedavi eder. Bu tedavi ve uygulamalar genel olarak birçok türü kapsayabilir veya hekim belli bir türde kendini geliştirebilir (kedi-köpek, çiftlik hayvanları vb) ya da belli bir alanda uzmanlaşabilir (dahiliye, cerrahi, hayvan besleme vb.)
+
 **Maddenin ana başlıkları:** Tarih · Veteriner tıp çalışanları
 
 **Komşu kavramlar:**
@@ -67,6 +83,18 @@ Veteriner tıp bilimi zoonoz hastalıklar (insanlara hayvanlardan bulaşan hasta
 Veteriner hekim ya da eski adıyla baytar, veteriner tıp uygulamalarını uzmanlıkla yapan ve insan harici hayvanların üremelerinin engellenmesi veya arttırılmasına, beslenmelerine, hastalıklarına, rahatsızlıklarına ve yaralanmalarına uzmanlıkla müdahale eden, koruyucu hekimlik uygulamalarıyla hastalıkları ve bozuklukları daha oluşmadan önleyen, hayvan hastalıklarının ve parazitlerin kontrol altına alınması için araştırmalar ve uygulamalar yapan, yaptığı çalışmalarla insan sağlığına da hizmet eden bir tıp mensubu. Veteriner fakültesinden mezun olarak ve ülkelere göre değişen şartları yerine getirerek unvan alırlar.
 
 Türkiye'de 6343 Sayılı Veteriner Hekimliği Mesleğinin İcrasına, Türk Veteriner Hekimleri Birliği İle Odalarının Teşekkül Tarzına ve Göreceği İşlere Dair Kanun'un 1. Maddesinde belirtildiği üzere "Yüksek veteriner okulları ile veteriner fakültelerinden veya muadeleti Maarif Vekaletince tasdik edilmiş veteriner okullarından diploma almış olanlara (Veteriner hekim) denir."
+
+### 🔎 Tanım
+
+Birçok ülkede veteriner hekim terimi tanımlanmıştır ve eğitimini almayan kişiler bu unvanı alamazlar. Birçok durumda, veteriner hekimlerin yapabileceği uygulamalar (hastalık tedavisi ve cerrahi operasyonlar gibi), bu eğitimi almayan kişiler tarafından yasal olarak yapılamazlar. Örneğin, Birleşik Krallık'ta ve diğer ülkelerde de olduğu gibi, hayvan tedavisi sadece kayıtlı veteriner hekimler tarafından yapılmaktadır (bazı uygulamalar yardımcı veteriner sağlık çalışanları tarafından yapılabilir) ve kayıtlı olmayan kişilerce yapılması yasaklanmıştır.
+
+### 🔎 Tarihi
+
+Antik Yunan'da 4. yüzyıl veya 5. yüzyılda Agathotychus adındaki bir veteriner cerraha rastlanır.
+
+İlk veteriner fakültesi 1762'de Claude Bourgelat tarafından Fransa'nın Lyon şehrinde kuruldu, Avrupa'da Sığır vebası'nın verdiği büyük zarar, bazı bilim insanlarının bu alanda çalışmalar yapılmasına ve hayvan sağlığı ve hastalıklarının araştırılmasına neden oldu, bu da ilk veteriner fakültesinin kurulmasıyla sonuçlandı. Veteriner tıbbına verilen destek ve yapılan araştırmalar sayesinde kısa bir süre sonra veba vakaları sonlandı."
+
+Odiham Tarım Derneği tarım ve sanayinin geliştirilmesi için İngiltere'de 1783 yılında kuruldu ve Britanya'da veteriner hekimliği eğitiminin başlatılmasında önemli rol oynadı. 1785'te bir dernek toplantısında "rasyonel bilimsel ilkeler üzerine Nalbantlık çalışmalarının" teşvik edilmesi kararı alındı.
 
 **Maddenin ana başlıkları:** Tanım · Etimoloji ve isimlendirme · Tarihi · Roller ve sorumluluklar · Hizmet · Eğitim ve düzenlemeler · İnsan tıbbına ve sağlığına etkileri · Popüler kültürdeki yansımaları
 
@@ -94,6 +122,16 @@ Tek toynaklılar (Perissodactyla) takımının, Atgiller (Equidae) familyasını
 
 At, cesur ve atılgan olduğu gibi sahibine son derece itaatkârdır. Sahibi dilerse dolu dizgin, dörtnala koşar, isterse aheste yürür, isterse durur.
 
+### 🔎 Özellikler
+
+Tek toynaklılar (Perissodactyla) takımının, Atgiller (Equidae) familyasının tek mevcut cinsi olan Equus cinsine ait bir memelidir. Erkeğine aygır, dişisine kısrak, yavrusuna tay, yumurtaları çıkarılmış, iğdiş edilmiş olana da beygir denir. Küçük başlı ve kısa kulaklıdır. Yelesi ve kuyruk ucu uzun kıllıdır. Ömrü 20 ila 30 sene civarındadır. Arapçada binek ve yük hayvanı olan ata; dabbe, matiyye, Farsçada semend, tusen denir. Firdevsî'nin Şehnâme efsanelerinde adı geçen çil ata da rahş (رخش) denir. Hepsi otla beslenir. Geviş getirmezler. Memeleri kasık bölgesinde arka ayaklarına yakındır. Üçüncü parmakları geniş bir tırnakla çevrilmiş olup “toynak” adını alır. Bunun üzerine basarak yürürler. Ayrıca atların insanlardan 18 tane fazla kemiği vardır.
+
+### 🔎 Irklar
+
+Evcil atlar: Bazı bilim adamlarına göre atı ilk evcilleştiren topluluğun İskitler olduğu ileri sürülmektedir. Bu bölge, Türklerin tarih sahnesine çıktığı Avrasya bozkır kuşağıdır ve göçebe-atlı kültürün doğduğu coğrafyadır. Günümüzde bilim dünyasında, atın evcilleştirilmesinin Avrasya bozkır hattında (Pontus–Hazar–Altay–Türkistan) gerçekleştiği genel kabul görmektedir.
+
+Yakın dönem genetik çalışmalarda atın tek bir merkezde değil, farklı coğrafyalarda yerel yabani at popülasyonlarının evcil sürülere katılmasıyla genetik çeşitlilik kazandığı ileri sürülmüş olsa da, atın ana yurdunun Avrupa olduğu iddiasını destekleyen tek bir arkeolojik evcilleştirme bulgusu bulunmamaktadır. Avrupa’daki Chauvet, Lascaux, Niaux, Cougnac, Cosquer ve Pech Merle mağaralarındaki at tasvirleri Paleolitik döneme ait sanatsal betimlemeler olup, evcilleştirme kanıtı değildir.
+
 **Maddenin ana başlıkları:** Özellikler · Taksonomi ve Evrim · Irklar · Atın rengi (don) · Atın tarihçesi · Fotoğraf galerisi · Kitap
 
 **Komşu kavramlar:**
@@ -115,6 +153,12 @@ At, cesur ve atılgan olduğu gibi sahibine son derece itaatkârdır. Sahibi dil
 Veteriner cerrahisi, hayvanlar üzerinde veteriner hekimler tarafından gerçekleştirilen cerrahidir ve prosedürler üç geniş kategoriye ayrılır: ortopedi (kemikler, eklemler, kaslar), yumuşak doku cerrahisi (cilt, vücut boşlukları, kardiyovasküler sistem, GI/ürogenital/solunum yolları) ve beyin cerrahisi. Eklem replasmanı, kırık onarımı, kraniyal çapraz bağ eksikliğinin stabilizasyonu, onkolojik (kanser) cerrahi, fıtık disk tedavisi, komplike gastrointestinal veya ürogenital prosedürler, böbrek nakli, deri greftleri gibi ileri cerrahi prosedürler veteriner hekimler tarafından (kendi yetki alanlarında kayıtlı olduğu şekilde) gerçekleştirilir. Çoğu genel uygulama veteriner hekimleri, kısırlaştırma ve küçük kitle eksizyonları gibi rutin ameliyatları gerçekleştirebilir.
 
 Veteriner cerrahinin amacı evcil hayvanlarda ve çiftlik hayvanlarında oldukça farklı olabilir. Evcil hayvan ameliyatlarında, durum insana daha yakındır, burada hastaya fayda önemli faktördür. Çiftlik hayvanlarında ise ekonomik fayda daha önemlidir.
+
+### 🔎 Veteriner anestezisi
+
+Hayvanlarda anestezi, insan anesteziyle benzerlikler taşır, ancak bazı farklılıklar da vardır. Lokal anestezi öncelikle yaraların kapatılması ve küçük tümörlerin çıkarılması için kullanılır. Lidokain, mepivakain ve bupivakain, veteriner hekimlerin en sık kullanılan lokal anesteziklerdir. Daha kapsamlı işlemler için genel anestezi olmadan sedasyon kullanılır. Yaygın olarak kullanılan yatıştırıcılar arasında asepromazin, hidromorfon, midazolam, diazepam, ksilazin ve medetomidin bulunur.
+
+Genel anestezi hayvanlarda büyük ameliyatlar için yaygın olarak kullanılmaktadır.
 
 **Maddenin ana başlıkları:** Cerrahide uzmanlık · Veteriner anestezisi
 
@@ -156,4 +200,5 @@ Veteriner cerrahinin amacı evcil hayvanlarda ve çiftlik hayvanlarında oldukç
 - [Lisansüstü ve Akademik Kariyer — Veterinerlik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Veterinerlik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

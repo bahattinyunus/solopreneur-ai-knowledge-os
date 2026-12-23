@@ -2,7 +2,7 @@
 
 # 🧩 Blokzincir ve Web3 — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,18 @@ Blok zinciri, blokzincir ya da özgün İngilizce tabiriyle blockchain, kriptogr
 
 Her blok tipik olarak işlem verilerini, önceki blokun bir kriptografik hash fonksiyonunu 'nu, bir zaman damgasını içerir. Tasarım gereği, bir blok zinciri, kayıtların sonradan değiştirilmesine dirençlidir. Kullanılan kayıt listesi, “iki taraf arasındaki işlemleri verimli, doğrulanabilir ve kalıcı bir şekilde kaydedebilen açık, dağıtılmış bir defterdir”. Dağıtılmış bir defter olarak kullanmak için, bir blok zinciri tipik olarak, topluca bir protokole bağlı düğümler arası iletişim ve yeni blokları onaylamak için bir eşler arası (peer-to-peer) ağ tarafından yönetilir.
 
+### 🔎 Tarihi
+
+Kriptograf David Chaum, ilk olarak 1982 tarihli "Karşılıklı Şüpheli Gruplar Tarafından Kurulan, Korunan ve Güvenilen Bilgisayar Sistemleri" adlı tezinde blockchain benzeri bir protokol önerdi.
+
+Kriptografik olarak güvenli bloklar zincirindeki ilk çalışma 1991 yılında Stuart Haber ve W. Scott Stornetta tarafından açıklanmıştır. 1992 yılında Bayer, Haber ve Stornetta, Merkle ağaçlarını tasarıma dahil etti ve bu da birkaç belgenin bir blok halinde toplanmasına olanak sağlayarak verimliliğini artırdı. (bkz: Merkle tree)
+
+İlk blok zincir 2008 yılında Satoshi Nakamoto olarak bilinen bir kişi (veya bir grup insan) tarafından kavramsallaştırılmıştır. Nakamoto tarafından ertesi yıl, kripto-para birimi bitcoin'in çekirdek bir bileşeni olarak uygulandı ve burada ağdaki tüm işlemler için kamu defteri olarak görev yaptı.
+
+### 🔎 Yapı
+
+Bir blok zinciri, birçok bilgisayardaki işlemleri kaydetmek için kullanılan merkezi olmayan, dağıtılmış ve halka açık bir dijital defterdir. Böylece, tüm sonraki blokların değişmesi ve ağın anlaşılması dışında kayıt geriye dönük olarak değiştirilemez. Bu, katılımcıların işlemleri ucuza doğrulamasına ve denetlemesine izin verir. Bir blok zincir veritabanı, bir peer-to-peer ağı ve dağıtılmış zaman damgası sunucusu kullanılarak bağımsız olarak yönetilir. Toplu öz çıkarlarla desteklenen kitle işbirliği ile doğrulanırlar. Sonuç, katılımcıların veri güvenliği konusundaki belirsizliğinin marjinal olduğu sağlam bir iş akışıdır. Bir blok zinciri kullanımı, dijital bir varlıktan sonsuz yeniden üretilebilirlik özelliğini kaldırır. Her bir birim değerinin sadece bir kez aktarıldığını ve double spending 'in uzun süredir devam eden problemini çözdüğünü doğrular.
+
 **Maddenin ana başlıkları:** Tarihi · Yapı · Kullanımlar · Blok zincir çeşitleri · Çalışma
 
 **Komşu kavramlar:**
@@ -65,6 +77,16 @@ Her blok tipik olarak işlem verilerini, önceki blokun bir kriptografik hash fo
 Bitcoin, Satoshi Nakamoto adını kullanmış bilinmeyen bir kişi veya grup tarafından 2008'de icat edilmiş bir kripto paradır. 2009'da bir açık kaynak kodlu yazılım olarak piyasaya sürüldüğünde insanlar tarafından kullanılmaya başlandı. Herhangi bir merkez bankasına veya tek bir yöneticiye bağlı olmamasıyla da bilinen Bitcoin, aracılara ihtiyaç duyulmadan Bitcoin ağında kullanıcıdan kullanıcıya transfer edilebilen, merkezi olmayan bir dijital para birimidir. İşlemler, kriptografi yoluyla düğümler tarafınca doğrulanır ve blok zinciri adı verilen halka açık bir ana deftere kaydedilir. El Salvador, 8 Haziran 2021 tarihinde senatodan geçen tasarı sayesinde Bitcoin'i resmi para birimi ilan etmiştir.
 
 ABD başkanlık seçim sonuçlarının netleşmesi, Donald Trump'ın yedi kritik eyaleti kazanması ve Kongre'de çoğunluğu elde etmesiyle Bitcoin yine rekor tazeledi. Haftaya 80 bin doları aşarak başlayan Bitcoin'in değeri 87 bin doların üzerine çıktı. Bitcoin bu yıl yüzde 80'den fazla değerlendi. Seçim öncesinde Trump, bir Bitcoin stoğu oluşturmayı ve mali kurumlara, dijital varlıklara olumlu bakan kişilerin atanacağını söylemişti.
+
+### 🔎 Tarihçe
+
+Bütün devrimsel teknolojilerde olduğu gibi Bitcoin öncülleri ve oluşturucusunun makalesinde atıfta bulunduğu kaynaklar vardır. Wei Dai B-Cash, Nick Szabo BitGold, David Chaum Digicash'ı dijital paraların en ilkel ve devletler tarafından engellenen ilk versiyonlarıdır. Satoshi Nakamoto öncüllerinin yaşadığı bu olumsuz deneyimlerden dolayı kimliğini gizli tutmayı başarmıştır.
+
+Bitcoin ağı 3 Ocak 2009'da hayata geçmiştir. Makalenin yazarı Satoshi Nakamoto'dur. Gerçek ismi, mahlası veya bir ekibe ait unvan olduğu konusunda tartışmalar vardır. Üretilebilecek en fazla Bitcoin sayısı genesis blokta belirtilerek 21 milyonla sınırlandırılmıştır. İlk Bitcoin transferi Satoshi Nakamoto'ya geliştirmesi için ona yardım sağlayan kriptograf Hal Finney arasında gerçekleşmiştir. İlk alışveriş 22 Mayıs 2010 tarihinde 10.000 Bitcoin karşılığında pizza alımı ile gerçekleşmiştir.
+
+### 🔎 Teknoloji
+
+Herhangi bir merkezden üretilmeyen Bitcoin, BitTorrent ağlarına benzer şekilde noktadan noktaya dağıtık bir ağ özelliği gösterir. Bu ağda gerçekleşen işlemler diğer noktalara hızla ulaşır, böylece hangi adresten hangi adrese işlem yapıldığı kayıtlara geçer. Toplanan kayıtlar, blok adı verilen yapıların içinde yer alır. Her bir blok üzerinde yüksek işlem gücü gerektiren bir hash algoritması uygulanarak, belli bir sıfır sayısıyla başlayan ifadenin bulunması istenir. Yaklaşık 10 dakikada bire tekabül eden bu işlemi gerçekleştiren ilk kullanıcıya sıfırdan 50 BTC (şu anda 6.25 BTC) ödül olarak verilir. Böylece Bitcoin'ler emisyona sürülmüş olur. Her bir blok kendisinden önce gelen son bloğun da hash ifadesini içerir. Böylece bozulması oldukça zor (%51 saldırısı hariç) bir blok zinciri oluşur. Bundaki amaç da, çifte harcamayı önlemek ve gönderimleri kayıt altında tutmaktır.
 
 **Maddenin ana başlıkları:** Tarihçe · Teknoloji · Ekonomi · Hukuki durumu, vergi ve yönetmelik · Suç Aktiviteleri · Güvenlik · Blok zincirindeki veri · Medya ve Eğlence
 
@@ -94,6 +116,18 @@ Ether ya da kısa adıyla ETH, Ethereum platformu tarafından üretilen kripto p
 
 Ocak 2016 itibarıyla, Ethereum protokolü saniyede 25 işlem yapabilir hale gelmiştir. 19 Aralık 2016'da ise Ethereum ilk defa bir gün içinde bir milyon işlemi aşmıştır.
 
+### 🔎 Etimoloji
+
+Vitalik Buterin, Ethereum adını bilimkurgu romanlarından esinlenerek seçmiştir. O bu hususta şunları söylemektedir:Bu ismi gördüğümde fark ettim ki, diğer alternatif isimlere göre bu ad bana çok daha güzel gelmişti. Bu durumun Ethereum kelimesinin kulağa güzel gelmesi ve "ether" kelimesini içermesinden dolayı olduğunu düşünüyorum. Ether, evrene nüfuz eden ve ışığın hareket etmesini sağlayan teorik bir olgudur.
+
+### 🔎 Tarih
+
+Vitalik Buterin, Ethereum'u piyasaya sürme sürecinden önce Bitcoin'in kripto paralarla ilgili kuramsal bir altyapı oluşturmaktan uzak olduğunu düşünmüştür. İşte bu görüş Ethereum'un ortaya çıkmasını sağlamıştır.
+
+Ethereum'un oluşturulma sürecinde çalışan kişiler Vitalik Buterin, Mihai Alisie, Anthony Di Iorio ve Charles Hoskinson'dur. Ethereum projesinin resmi olarak geliştirilmesi 2014 yılının başlarına tekabül etmektedir. Geliştirme aşamasından sonra blok zincirin işlerliğini sağlamak üzere kâr amacı gütmeyen, Ethereum Vakfı kurulmuştur. Ethereum'a ilk sermaye girişleri 2014 yılının temmuz ayında çevrimiçi talep toplama yöntemiyle sağlanmıştır. Bu noktada Ether alımları Bitcoin ile takas yolu ile yapılmıştır.
+
+Mart 2017'de, çeşitli blok zincir kuruluşları, araştırma grupları ve 500 firma temsilcisi Kurumsal Ethereum İttifakı'nı desteklediğini açıklamıştır.
+
 **Maddenin ana başlıkları:** Etimoloji · Tarih · Ether · Akıllı sözleşmeler · Ethereum forkları
 
 **Komşu kavramlar:**
@@ -117,6 +151,20 @@ Kriptografi ve bilgisayar bilimlerinde, Hash ağacı ya da Merkle ağacında her
 Bir yaprak düğümün verilen Merkle ağacının bir parçası olduğunu göstermek için, ağaçtaki yaprak düğümü sayısının logaritması kadar bir takım hesaplama yapılması gerekmektedir; bu da yaprak düğümü sayısı kadar işlem gerektiren özet listeleriyle çelişir.
 
 Merkle ağacı kavramı adını 1979 yılında Ralph Merkle'in patentiyle almıştır.
+
+### 🔎 Kullanım
+
+Merkle ağaçları bilgisayarlar arası transfer edilen ya da bilgisayarlarda saklanan, işlenen her türlü verinin doğrulanmasında kullanılabilir. Kişiden kişiye (P2P) ağlarda alınan veri bloklarının hasarsız, değiştirilmemiş ve hatta sahte olup olmadığını anlamamıza yardımcı olurlar.
+
+Merkle ağaçları kriptografik hash fonksiyonlarında kullanılmaktadır. Merkle ağaçları aynı zamanda IPFS, Btrfs ve ZFS dosya sistemlerinde (veri bozulmalarını saymak için), Dat protokolünde, Apache Wave protokolünde, Git ve Mercurial dağıtık versiyon kontrol sistemlerinde, Tahoe-LAFS yedek sisteminde, Zeronet, Bitcoin ve Ethereum P2P ağlarında, seritfika şeffaflığı sisteminde ve Apache Cassandra, Riak, Dynamo gibi birçok NoSql sisteminde kullanılmaktadır.
+
+### 🔎 Genel bakış
+
+Merkle ağaçları bir dosya veya dosya grubu örneğinde olduğu gibi yaprakları veri bloklarının özeti olan bir özet ağacıdır. Ağaçta bulunan düğümler altlarındaki kendi ilgili çocuklarının özet değerleri alınmış halidir. Örneğin, resimde görüldüğü gibi özet değeri 0, altından barındırdığı özet değeri 0-0 ve özet değeri 0-1 birleşiminin özet değerinin hesaplanması sonucudur. Yani, + işaretinin birleştirme olduğu özet 0 = özet(özet 0-0 + özet 0-1) ifadesi ile anlatımı ifade edebiliriz.
+
+Çoğu Merkle ağacı uygulaması ikilidir (her düğüm altındaki iki alt düğüm); ancak her düğümün altında çok daha fazla alt düğümde kullanılabilir.
+
+Genellikle, özet değeri için SHA-2 gibi bir kriptografik özet fonksiyonu kullanılır. Merkle ağacı yalnızca istem dışı hasarlara karşı korunması gerekiyorsa, CRC’ler gibi daha az güvenli checksumlar kullanılabilir.
 
 **Maddenin ana başlıkları:** Kullanım · Genel bakış · Başvurular
 
@@ -155,4 +203,5 @@ Merkle ağacı kavramı adını 1979 yılında Ralph Merkle'in patentiyle almı�
 - [Lisansüstü ve Akademik Kariyer — Blokzincir ve Web3: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Blokzincir ve Web3: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Yer Bilimleri — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,10 @@ Yer bilimlerine hem indirgemeci hem de bütüncül yaklaşımlar bulunmaktadır.
 
 Yer bilimleri, jeoloji, litosfer ve büyük ölçekli Dünya iç yapısının yanı sıra atmosfer, hidrosfer ve biyosferin incelenmesini kapsayabilir. Yer bilimciler Dünya'nın nasıl işlediği ve evrimleştiği hakkında nicel bir anlayış oluşturmak için genellikle jeoloji, kronoloji, fizik, kimya, coğrafya, biyoloji ve matematik bilimlerini kullanır. Örneğin, meteorologlar hava durumunu inceler ve tehlikeli fırtınaları araştırırlar. Hidrologlar suyu inceler ve gözlemleri sonucunda sel uyarısında bulunurlar. Sismologlar depremleri inceler ve nerede gerçekleşeceğini anlamaya çalışırlar.
 
+### 🔎 Dünya'nın küreleri
+
+Yer bilimleri genellikle dört küre olduğunu var sayar. Bunlar litosfer, hidrosfer, atmosfer ve biyosferdir. Her biri sırasıyla taşlar, su, hava ve yaşama karşılık gelmektedir. Bazıları tarafından hidrosferin ayrı bir bölümü olarak kriyosfer (buzlara karşılık gelir) ile aktif ve karışık bir küre olan pedosfer (toprağa karşılık gelir) bu dört ana küreye dahil edilmektedir.
+
 **Maddenin ana başlıkları:** Dünya'nın küreleri
 
 **Komşu kavramlar:**
@@ -72,6 +76,18 @@ Dünya'nın katmanlanması dolaylı olarak depremlerin yarattığı kırılmış
 
 dalgalarının içinden geçmesine izin vermezken, seyahat hızı (sismik hız) diğer katmanlarda farklıdır. Farklı katmanlar arasındaki sismik hızdaki değişiklikler Snell yasası nedeniyle bir prizmadan geçerken hafif bükülme gibi kırılmaya neden olur.
 
+### 🔎 Kütlesi
+
+Dünya'nın yerçekimi tarafından uygulanan kuvvet kütlesini hesaplamak için kullanılabilir. Gökbilimciler, yörüngedeki uyduların hareketini gözlemleyerek Dünya'nın kütlesini de hesaplayabilirler. Dünya'nın ortalama yoğunluğu, tarihsel olarak sarkaçları içeren gravimetrik deneylerle belirlenebilir.
+
+### 🔎 Yapısı
+
+Dünya'nın yapısı iki şekilde tanımlanabilir: reoloji gibi mekanik özelliklerle veya kimyasal olarak. Mekanik olarak litosfer, astenosfer, mezosferik manto, dış çekirdek ve iç çekirdeğe ayrılabilir. Kimyasal olarak, Dünya kabuk, üst manto, alt manto, dış çekirdek ve iç çekirdeğe ayrılabilir. Dünya'nın jeolojik bileşen katmanları yüzeyin aşağıdaki derinliklerinde bulunur:
+
+Dünya'nın katmanlanması dolaylı olarak depremlerin yarattığı kırılmış ve yansıtılmış sismik dalgaların yolculuk süresi kullanılarak çıkarılmıştır. Çekirdek, kesme
+
+dalgalarının içinden geçmesine izin vermezken, seyahat hızı (sismik hız) diğer katmanlarda farklıdır. Farklı katmanlar arasındaki sismik hızdaki değişiklikler Snell yasası nedeniyle bir prizmadan geçerken hafif bükülme gibi kırılmaya neden olur. Benzer şekilde, yansımalara sismik hızda büyük bir artış neden olur ve bir aynadan yansıyan ışığa benzer.
+
 **Maddenin ana başlıkları:** Kütlesi · Yapısı
 
 **Komşu kavramlar:**
@@ -94,6 +110,20 @@ Dünya yüzeyinde gerçekleşen depremler kendilerini bazen sallantı bazen de y
 
 Genel olarak deprem sözcüğü herhangi bir sismik olayın ürettiği (doğal bir fenomen olarak gerçekleşmiş veya insanların sebebiyet verdiği) sismik dalgaları adlandırmak için kullanılır. Depremler genellikle kırıkların (fay hatları) çatlamasıyla oluşur. Bunun yanı sıra volkanik faaliyetler, toprak kaymaları, mayın patlamaları veya nükleer patlamalar sonucunda da depremler gerçekleşebilir.
 
+### 🔎 Doğal depremler
+
+Üç çeşit kırık (fay) tipi vardır. Bunlar; Eğim atımlı ters fay, eğim atımlı normal fay ve doğrultu atımlı faylardır.
+
+Yeryüzünde pek çok deprem eğim atımlı ve doğrultu atımlı faylardaki kırıklar sonucunda oluşur.
+
+Normal faylar, esasen kabuğun ıraksak sınır gibi uzamış olduğu alanlarda meydana gelir. Normal faylarla ilişkili depremler genellikle 7 büyüklüğünden daha azdır. Birçok normal fay boyunca maksimum büyüklükler daha da sınırlıdır, çünkü bunların çoğu kırılgan tabakanın kalınlığının yalnızca yaklaşık 6 km olduğu İzlanda'da olduğu gibi yayılma merkezleri boyunca yer alır.
+
+Ters faylar, yakınsak sınır gibi kabuğun kısaldığı alanlarda meydana gelir. Ters faylar, özellikle yakınsak levha sınırları boyunca olanlar, en güçlü depremlerle, mega bindirmeli depremlerle ilişkilidir, bunların neredeyse tümü 8 veya daha büyük büyüklükteki depremlerdir.
+
+### 🔎 Yapay depremler
+
+Depremlerin büyük çoğunluğu dünyadaki tektonik tabakaların hareketi sonucu meydana gelir. Bunun yanı sıra insanlar da deprem oluşumuna neden olabilir. Büyük barajlar ve köprüler inşa ederken, toprağı delerken, kömür madeni kazarken veya petrol kuyuları açarken insanlar yapay depremlere sebebiyet verebilirler. Bunun en bilinen örneklerden biri 2008 yılında Çin'in Sichuan kentindeki Zipingpu Barajı'nın çökmesi sonucu oluşan ve 69.227 kişinin ölümüne sebep olan yapay depremdir.
+
 **Maddenin ana başlıkları:** Doğal depremler · Yapay depremler · Büyüklüğü ve gerçekleşme sıklığı · Ölçümü ve yerlerinin belirlenmesi · Sonuçları · Başlıca depremler · Tahmin · Depreme hazırlık
 
 **Komşu kavramlar:**
@@ -115,6 +145,22 @@ Genel olarak deprem sözcüğü herhangi bir sismik olayın ürettiği (doğal b
 Yer kabuğunu oluşturan üç temel kayaç türü vardır. Bunlar; magmatik kayaçlar, tortul kayaçlar ve başkalaşım kayaçlarıdır. Bu kayaçlar oluştukları günden bugüne kadar geçen zamanda birçok değişikliğe uğramışlardır. Her ne kadar bulundukları yerde hiç hareket etmeden kalsalar da, her biri çok uzun yıllardır süren bir değişikliğin parçasıdır. Kayaçların oluştukları günden bu yana devam eden ve farklı tür kayaçların doğal yollarla birbirine dönüşmesini açıklayan bu olaya "kayaç döngüsü" denir. Kayaç döngüsünü devam ettiren süreç, jeolojik süreçlerdir. Kayaç döngüsünün geçtiği evreler:
 
 Yer altındaki magmanın soğumasıyla oluşan magmatik kayaçlar, yer kabuğundaki tektonik hareketler sonucu yeryüzüne çıkar. Yüzeye çıkan bu kayaç; erozyon, yağmur suyu ve rüzgar gibi dış etkenlerden etkilenir. Bu olayların sonucunda kayaç, fiziksel ve kimyasal olarak değişime uğrar ve taşınma sonucu bir yerde çökelir. Farklı yerlerden gelen tüm çökeller, yeni gelen çökellerin de etkisiyle sıkışarak zamanla kendi içinde birleşerek taşlaşır. Ve böylelikle tortul kayacı oluşur. Oluşan bu yeni kayaç üzerine uzun bir süre daha yeni çökelmeler devam eder. Zamanla üstündeki malzeme birikeceği için kayaç basınca ve sıcaklığa daha fazla maruz kalacak demektir. Bu da tortul kayacının yapısında çok daha farklı değişimlere yol açacaktır. Basıncın ve sıcaklığın belli bir düzeye gelmesi sonucu oluşan yeni kayaç artık bir başkalaşım kayacıdır. Oldukça yüksek bir sıcaklığa maruz kalırsa başkalaşım kayaçlarının da değişimi kaçınılmazdır ve bu sıcaklığa dayanamayan kayaç sonunda eriyerek magmatik kayaca dönüşür. Böylece döngü başladığı yere, yani tekrar magmatik kayaçlara gelmiş olur.
+
+### 🔎 Kayaç türleri
+
+Magmanın yükselerek yer kabuğunun içerisine girmesi veya yeryüzüne ulaşıp soğuyarak katılaşması sonucu oluşan kayaç türüdür. Magmanın sıvı halde kalması için koşullar artık mevcut değilse, soğur ve magmatik bir kayaya dönüşür. Magmatik kayaçlar çok çeşitli jeolojik ortamlarda meydana gelir. Magmatik kayaçlar temel olarak silikat minerallerinden oluşmuşlardır.
+
+Metamorfik veya diğer ismiyle başkalaşım kayaçları, magmatik ve tortul kayaçların çeşitli etkilerle (yüksek sıcaklık veya basınç) değişikliğe uğraması sonucu oluşur. Metamorfik kayaçlara; mermer, gnays, elmas, şist örnek olarak gösterilebilir.
+
+Atmosfere maruz kalan kayaçlar değişken olarak kararsızdır. Ayrışma ve erozyon süreçlerine tabidir. Ayrışma ve erozyon orijinal kaya parçasını daha küçük parçalara ayırır ve çözünmüş malzemeyi taşır. Bu parçalanmış malzeme birikir ve diğer malzeme ile gömülür.
+
+### 🔎 Kayaç döngüsünü yönlendiren kuvvetler
+
+Levha hareketleri veya levha tektoniği, geniş anlamıyla litosferin yapısını ve bu yapıyı doğrudan araştıran jeoloji dalıdır.
+
+Birbirine yaklaşan levhalar bir süre sonra birbiriyle çarpışır. İki levhanın çarpışmasıyla oluşan yeryüzü şekli, levhaların tümüne göre değişir. Bu çarpışmalar depremlere ve yanardağların oluşumuna neden olur. Yanardağların çoğu erimiş kayaçlardan levhadaki çatlaklardan yaralanarak fışkırdığı levha sınırında yer alır.
+
+Okyanus ortası farklı sınırları yeni magma tarafından üretilir manto upwelling ve sığ eritme bölgesi. Bu durum bazaltik magma, döngüsünün magmatik kısmının erken bir evresi olarak yapısal plakaları yeni kaya ayrı sırt hareketi her taraf üzerindeki oluğa gerçekleştirilir. Isıtılmış dolaşan etkileşim deniz suyu yoluyla kırık başlar retrograd başkalaşım yeni kaya olarak ortaya çıkar.
 
 **Maddenin ana başlıkları:** Kayaç türleri · Kayaç döngüsünü yönlendiren kuvvetler
 
@@ -156,4 +202,5 @@ Yer altındaki magmanın soğumasıyla oluşan magmatik kayaçlar, yer kabuğund
 - [Lisansüstü ve Akademik Kariyer — Yer Bilimleri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Yer Bilimleri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

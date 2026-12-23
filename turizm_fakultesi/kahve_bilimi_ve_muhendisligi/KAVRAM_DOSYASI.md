@@ -2,7 +2,7 @@
 
 # 🧩 Kahve Bilimi ve Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,18 @@ Kahve bir içecek olarak toz haline getirilmiş kahve tanelerinin demlenmesi ile
 
 Kahve sözcüğü, Türkçeye Arapçadaki kahve (قهوة) sözcüğünden geçmiştir. Öte yandan bu tabirin Arapçada ilk kez hangi tarihte kullanıldığı hâlen bilinmemektedir.
 
+### 🔎 Niteliği
+
+Kahve bitkisinin kökeninin Afrika'ya dayandığı, içecek olarak kullanımının ise ilk kez Güney Arabistan'da gerçekleştirildiği düşünülmektedir. Kahve kültürünün gelişimi Arap dünyasında gerçekleştiğinden, günümüzde tüm dünyada yaygınlık kazanmış olan bu kültürün başlangıcına inmek için genellikle Arap edebiyatına müracaat edilmektedir.
+
+17. yüzyılda Venedikli tüccarlar yolu ile Avrupa'ya taşınan kahve, kısa zamanda kıtaya yayılmıştır. Amerika, Asya ve Afrika kıtalarındaki Avrupa sömürgeciliği ile dünyanın çeşitli yerlerinde kahve plantasyonları kurulmuş, kahve dünyada geniş çapta tüketilen bir içecek halini almıştır. Kahvenin günümüzde ağırlıklı olarak Brezilya, Vietnam ve Kolombiya başta olmak üzere tropikal iklimli ve yükseltili bölgelerde tarımı yapılmaktadır.
+
+### 🔎 Etimoloji
+
+Kahve sözcüğü, Türkçeye Arapçadaki kahve (قهوة) sözcüğünden geçmiştir. Öte yandan bu tabirin Arapçada ilk kez hangi tarihte kullanıldığı hâlen bilinmemektedir. Arapçadaki bu sözcüğün etimolojisi şüphelidir. Büyük olasılıkla bu kelime Arapçada "iştahı kesildi" anlamındaki kahiye fiilinden türetilmiştir. Bu anlam, kahve sözcüğünün Arapçada ilk kez, içenlerin iştahını kesen bir tür şarapla ilişkilendirilmesiyle alakalıdır. Arapçadaki bu kök, "dumansı" ve "mat" gibi anlamlara sahip olan İbranice k-h-h (כהה) köküyle de kökteştir>. Ayrıca kahve kelimesinin etimolojisi, Etiyopya'daki Kaffa (ከፋ) bölgesi ile de ilişkilendirilmektedir.
+
+Kahve sözcüğü bugünkü anlamını muhtemelen 14. yüzyılda kazanmaya başlamıştır. Arapça "kahve" sözcüğü; Türkçede "kahve" sözcüğüne dönüşmüş, Avrupa'da ise café, caffe, koffie, coffee, koffie, kaffee sözcükleriyle adlandırılmıştır.
+
 **Maddenin ana başlıkları:** Niteliği · Etimoloji · Tarihçe · Kahve ağacı · Tarım · Kahve çeşitleri · Ticaret · Tıbbi etkileri
 
 **Komşu kavramlar:**
@@ -70,6 +82,18 @@ Roasting coffee transforms the chemical and physical properties of green coffee 
 
 Coffee tends to be roasted close to where it will be consumed, as green coffee is more stable than roasted beans. The vast majority of coffee is roasted commercially on a large scale, but small-scale commercial roasting has grown significantly with the trend toward "single-origin" coffees served at specialty shops. Some coffee drinkers roast coffee at home as a hobby in order to both experiment with the flavor profile of the beans and to ensure the freshest possible roasted coffee.
 
+### 🔎 History
+
+Historical sources indicate that coffee beans were already being deliberately roasted as part of beverage preparation in Yemen by the 15th century, where Arab communities developed roasting and boiling techniques that distinguished coffee from earlier raw or food-based uses of the plant.
+
+The earliest surviving roasting implements were thin, circular, often perforated pans made from metal or porcelain, used in the 15th century in the Ottoman Empire and Greater Persia. This type of shallow, dished pan was equipped with a long handle so that it could be held over a brazier (a container of hot coals) until the coffee was roasted. The beans were stirred with a slender spoon. Only a small amount of beans could be heated at one time. The first cylinder roaster with a crank to keep the beans in motion appeared in Cairo around 1650.
+
+### 🔎 Process
+
+The coffee-roasting process follows coffee processing and precedes coffee brewing. It consists essentially of sorting, roasting, cooling, and packaging but can also include grinding. Bags of green coffee beans are dumped into a hopper and screened to remove debris. The beans are then weighed and transferred manually, by belt, or pneumatic conveyor to storage hoppers. From the storage hoppers, the beans are conveyed to the roaster.
+
+Initially, the process is endothermic (absorbing heat), but at around 175 °C (347 °F) it becomes exothermic (giving off heat). For the roaster, this means that the beans are heating themselves, and an adjustment of the roaster's heat source might be required. At the end of the roasting cycle, the roasted beans are dumped from the roasting chamber and are typically cooled by air or water-quenching.
+
 **Maddenin ana başlıkları:** History · Process · Equipment · Roasts · Home roasting · Packaging · Emissions and control
 
 **Komşu kavramlar:**
@@ -91,6 +115,18 @@ Coffee tends to be roasted close to where it will be consumed, as green coffee i
 Espresso, yaklaşık 9 bar basınç altındaki 90-96 °C sıcaklıktaki suyun, ince öğütülmüş kahve yatağından geçirilerek 20-30 saniye gibi kısa bir sürede demlenmesiyle elde edilen, yoğun gövdeli ve üzerinde crema adı verilen altın-kahverengi renkte, emülsiyon halindeki aromatik bir tabakaya sahip kahve türüdür."Specialty Coffee Association - Espresso Standards" (PDF). Specialty Coffee Association. Arşivlenmesi gereken bağlantıya sahip kaynak şablonu içeren maddeler (link)
 
 Modern kahvecilikte espresso, sadece bir içecek değil; öğütme boyutu, dozaj, su kalitesi, basınç profili ve sıcaklık kontrolü gibi pek çok değişkenin hassas bir dengeyle yönetildiği bir demleme metodolojisidir. 20. yüzyılın başında İtalya'da geliştirilen bu yöntem, günümüzde üçüncü dalga kahve akımının temelini oluşturur. Espresso; tek başına tüketilebildiği gibi, süt bazlı içecekler (cappuccino, latte, flat white vb.) için de temel bir bileşen görevi görür. Elde edilen içeceğin karakteristik özellikleri olan yoğunluk, aromatik zenginlik ve kalıcı tat profili, çekirdeğin kavrulma derecesi ve demleme parametrelerine doğrudan bağlıdır.
+
+### 🔎 Espresso kullanarak yapılan kahveler
+
+Americano: Cappucino bardağı büyüklüğünde bir kupada, tek veya duble espresso üzerine, kupa doluncaya kadar kaynar su eklenir.
+
+Cappuccino: Bardağın 1/3'ü tek ölçü espresso, 1/3'ü buharla ısıtılmış kıvamlı süt ile karıştırılır. Üzerlerine bardağın 1/3'ü hacminde kalın süt köpüğü yerleştirilir. Tarçın veya çikolata rendesi ile süslenir.
+
+Latte: Tek veya duble espresso buharla ısıtılmış kıvamlı süt dolu bir kupaya eklenir. Tercihe göre üzerine çok az miktarda süt köpüğü ve tatlı krema eklenir.
+
+Mocha: Tek veya double espresso, buharla ısıtılmış kıvamlı süt ve çikolata harmanlanır. Kahve ve çikolata lezzeti bir arada sunulur.
+
+Ristretto: Espresso yaparken su yarısı kadar kullanılır. Yani fincanın yarısına gelmeden makineden alınır. Çok kuvvetli, konsantre ve nefis bir espresso ortaya çıkar.
 
 **Maddenin ana başlıkları:** Espresso kullanarak yapılan kahveler
 
@@ -146,4 +182,5 @@ Arabica çekirdekleri, daha yumuşak lezzet profilleri ve daha yüksek şeker ve
 - [Lisansüstü ve Akademik Kariyer — Kahve Bilimi ve Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Kahve Bilimi ve Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

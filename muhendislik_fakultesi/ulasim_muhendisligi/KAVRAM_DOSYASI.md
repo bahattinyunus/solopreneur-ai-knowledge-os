@@ -2,7 +2,7 @@
 
 # 🧩 Ulaşım Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -44,6 +44,28 @@ Transportation engineering or transport engineering is the application of engine
 Transportation engineering encompasses the planning, design, construction, maintenance, operation, and management of highway, railway, air, pipeline, and water transportation systems and facilities, including travel demand forecasting, traffic operations, logistics, network analysis, financing, and transportation policy.
 
 Highway engineering, railroad engineering, port and harbor engineering, and airport engineering are subdisciplines of transportation engineering.
+
+### 🔎 Theory
+
+The planning aspects of transportation engineering relate to elements of urban planning, and involve technical forecasting decisions and political factors. Technical forecasting of passenger travel usually involves an urban transportation planning model, requiring the estimation of trip generation, trip distribution, mode choice, and route assignment. More sophisticated forecasting can include other aspects of traveler decisions, including auto ownership, trip chaining (the decision to link individual trips together in a tour) and the choice of residential or business location (known as land use forecasting). Passenger trips are the focus of transportation engineering because they often represent the peak of demand on any transportation system.
+
+### 🔎 Specialization
+
+Handle the planning, design, construction, and operation of highways, roads, and other vehicular facilities as well as their related bicycle and pedestrian realms
+
+Estimate the transportation needs of the public and then secure the funding for projects
+
+Analyze locations of high traffic volumes and high collisions for safety and capacity
+
+Use engineering principles to improve the transportation system
+
+Utilize the three design controls, which are the drivers, the vehicles, and the roadways themselves
+
+Railway engineers handle the design, construction, and operation of railroads and mass transit systems that use a fixed guideway (such as light rail or monorails).
+
+Determine horizontal and vertical alignment of the railways
+
+Design functional segments of stations like lines, platforms, etc.
 
 **Maddenin ana başlıkları:** Theory · Specialization
 
@@ -111,6 +133,18 @@ Toplu ulaşım veya kamu ulaşımı, bir ülkede her kullanıcı için erişileb
 
 İnsanlar toplu ulaşım araçlarını daha çok kullanmalıdır, çünkü şu anda etkisini gösteren küresel ısınmanın nedenlerinden biri de araçlardan çıkan egzoz dumanlarıdır. Toplu taşıma araçlarında daha çok insan taşındığı için kişi başına egzoz gazı üretimi azalacak ve egzoz gazı kaynaklı kirliliğin azalması sağlanacaktır. Toplu taşıma araçları kullanımları esnasında uyulması gereken kurallar, yukarıda da belirtildiği gibi küresel ısınma faktörünü azaltacak, kişi başına düşen egzoz emisyonunu minimum seviye ye indirecektir. 21. yüzyılda sürdürülebilir ulaşımın yaygın olması amaçlanmaktadır.
 
+### 🔎 Özellikleri
+
+Toplu ulaşımın en önemli özellikleri şunlardır:
+
+Her kullanıcı için genel erişilebilirlik (taşıt trafiğinde taşıma yükümlülüğü veya nakliye yükümlülüğü),
+
+Özel imtiyazlı ulaşım şirketleri tarafından (örneğin demiryolu, havacılık, teleferikler, denizyolu ulaşımı, asansör tesisleri) veya imtiyazlı hatlar veya güzergahlarda veya imtiyazlı hizmet sağlayıcılar tarafından gerçekleştirilmesi
+
+Taşıt trafiğinde, belirli bir tarife gibi şeffaf ve yasalarla güvence altına alınmış norm ve kurallarla ulaşım koşullarının, kurallarının ve fiyatların belirlenmesi.
+
+Burada, kamu ulaşımı temel hizmetlerin veya kamu hizmetlerinin bir parçası olarak, sübvanse edilmiş veya uygun tarifelerle karayolu, demiryolu ve feribot ulaşım araçları, bunlardan ilki genel kullanımda “kamu ulaşım araçları” olarak adlandırılır.
+
 **Maddenin ana başlıkları:** Özellikleri
 
 **Komşu kavramlar:**
@@ -149,4 +183,5 @@ Toplu ulaşım veya kamu ulaşımı, bir ülkede her kullanıcı için erişileb
 - [Lisansüstü ve Akademik Kariyer — Ulaşım Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Ulaşım Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

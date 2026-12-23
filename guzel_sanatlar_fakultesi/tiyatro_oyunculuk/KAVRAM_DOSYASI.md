@@ -2,7 +2,7 @@
 
 # 🧩 Tiyatro ve Oyunculuk — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -66,6 +66,22 @@ Tiyatro metinlerine "oyun", metinleri yazan kişiye oyun yazarı (müellif) ve o
 
 En yaygın tiyatro türlerine amatör tiyatro, uyumsuz tiyatro, epik tiyatro, Engelliler Tiyatrosu, radyo tiyatrosu, drama tiyatrosu, müzikal tiyatro, çocuk tiyatroları, minyatür tiyatro, tulûat tiyatrosu, sokak tiyatrosu, varyete, oyuncak tiyatrosu, kukla tiyatrosu, opera tiyatrosu, gölge tiyatrosu, pandomim dahildir.
 
+### 🔎 Tarihi
+
+Tiyatro, Yunanca theatron yani "görme yeri" sözcüğünden gelmektedir. Çünkü günümüzdeki anlamıyla çağdaş tiyatronun tarihi, bağ bozumu tanrısı Dionysos adına yapılan dinsel törenlere dayanmaktadır.
+
+İlk tiyatro şenliği MÖ 534 yılında Atina'da yapılmıştır. Antik Çağ'da tiyatro, üst sınıfa özgü bir etkinlikti. Her yıl Dionysos'u kentin hangi ileri geleninin onurlandıracağına karar verilir ve bu kişi etkinlikleri düzenlerdi. Bu nedenle sosyal itibarla doğrudan ilgiliydi. Tanrı adına bir yarışma yapılır ve en iyi oyun, hazırlayan kişinin itibarını arttırırdı. Ayrıca, ilk tiyatro eserleri ile Yunan mitolojisinin el ele olduğunu söylemek gerekir. Bu nedenle bu iki alan birlikte değerlendirilmelidir.
+
+Bu dönemde oyunlarda dekor ya da kostüm bulunmazdı. Sahne tamamıyla boş olur, başroller de önemli kişiler tarafından oynanırdı. Bir de anlatıcı görevi gören "koro" bulunurdu.
+
+### 🔎 Türleri
+
+Tiyatro eserleri müziksiz (trajedi, komedi, dram) ve müzikli (opera, operet, müzikal, pandomim, bale, revü, skeç, tuluat, vodvil) olmak üzere iki grupta toplanır. Edebî türler içinde en canlı ve yaşama en yakın olanı tiyatrodur.
+
+Trajedi, amacı kişilere korku, heyecan ve acındırma telkinleriyle ders vermek olan en eski tiyatro çeşididir. Şiirsel olarak yazılması ve değişmez kurallara bağlı olması sebebiyle öbür tiyatro çeşitlerinden kolayca ayrılır. Yunan tanrısı Dionysos'un şenliklerinde yapılan yarışmalarda sahnelenen oyunlarla varolagelmiştir.
+
+Klasik trajediler genellikle beş perdelik oyunlardır. Eski Yunan'da başlayan bu eserler 3 veya 6 perdelik olurdu. O zamanki tiyatrolarda dekor bulunmaz, ancak sahnenin bir köşesinde olayların sebep ve sonuçlarını anlatan bir koro yer alırdı.
+
 **Maddenin ana başlıkları:** Tarihi · Türleri
 
 **Komşu kavramlar:**
@@ -85,6 +101,14 @@ En yaygın tiyatro türlerine amatör tiyatro, uyumsuz tiyatro, epik tiyatro, En
 ![Konstantin Stanislavski](../../assets/lessons/konstantin_stanislavski.webp)
 
 Konstantin Sergeyevic Alekseyev Stanislavski (Rusça: Константин Сергеевич Станиславский; d. 17 Ocak 1863 – ö. 7 Ağustos 1938) Rus tiyatro oyuncusu, yönetmen. Metot olarak da bilinen oyunculuk yöntemi, modern oyunculuk anlayışına yön vermiştir.
+
+1877'de amatör olarak oyunculuğa başladı. F. P. Komisarjevski'nin yönetimi altında vodvillerde, operetlerde, dramlarda ve komedilerde oynadı. 1898 yılında Vladimir İvanoviç Nemiroviç-Dançenko ile birlikte “Moskova Sanat Topluluğu”nu kurdu. Çehov’un yapıtlarını sahneleyerek büyük ün kazandı. 1938 yılında hayata gözlerini kapadı.
+
+Büyük Rus devrimi ve öncesi önemli bir tiyatro yönetmenidir. Devrimden önce gerçekçilik akımını benimseyip, daha sonra Toplumcu gerçekçi akıma yönelmiştir. Sanat Yaşamım adlı kitabında anılarını anlatır.
+
+Nemirovic Dancenko ile birlikte kurdukları "Moskova Sanat Tiyatrosu"; Rus tiyatrosunun bir adım öne çıkmasını sağlar. Psiko-realist oyunculuk kavramını ortaya atan ilk kişidir. Çehov'un oyunlarını klasik tarzların dışına çıkarak yönetti.
+
+### 🔎 Hayatı
 
 1877'de amatör olarak oyunculuğa başladı. F. P. Komisarjevski'nin yönetimi altında vodvillerde, operetlerde, dramlarda ve komedilerde oynadı. 1898 yılında Vladimir İvanoviç Nemiroviç-Dançenko ile birlikte “Moskova Sanat Topluluğu”nu kurdu. Çehov’un yapıtlarını sahneleyerek büyük ün kazandı. 1938 yılında hayata gözlerini kapadı.
 
@@ -148,4 +172,5 @@ Batı tiyatrosunun kökenleri antik Yunanistan'da bulunmaktadır. Antik Yunan ti
 - [Araştırma ve Bitirme — Tiyatro ve Oyunculuk: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
 - [Lisansüstü ve Akademik Kariyer — Tiyatro ve Oyunculuk: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Tiyatro ve Oyunculuk: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

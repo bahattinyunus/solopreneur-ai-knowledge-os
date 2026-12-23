@@ -2,7 +2,7 @@
 
 # 🧩 Hititoloji — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,18 @@ Hititler veya Etiler, Batı Asya'da Tunç Çağı'nın ilk büyük medeniyetleri
 
 MÖ 3000 yıllarında pek iyi bilinmeyen nedenlerden ötürü Karadeniz'in kuzeyinden güneye doğru göç eden kavimlerden birisi olduğu iddia edilen Hititler, Anadoluya MÖ 2100-2000 yılları arasında Kafkasya üzerinden gelmişler ve Doğu ve Güneydoğu Anadolu'ya geçmişlerdir. MÖ 2000-1600 yılları arasında, Anadolu'da o dönemlerde hâkim olan Hatti ve Hurri beyliklerinin yanı sıra Hint-Avrupalı kavimlere de rastlanmaktadır. Bu dönemlerde Hitit prenslerinin kendilerine çeşitli politik sebeplerle Hattice ve Hurrice ad takmaları kimin yerli halk, kimin Hint-Avrupalı göçmen kavimler olduğunun anlaşılmasını zorlaştırmaktadır. Hititlerin Anadolu'daki egemenlikleri Eski Krallık Dönemi (MÖ 1660-1460) ve Büyük Krallık Dönemi (MÖ 1460-1190) olarak iki kısımda incelenebilir. MÖ 1660 civarında İç Anadolu'daki Hatti beyliklerini ele geçirerek Hattuşaş merkezli olarak kurdukları devlet MÖ 14.
 
+### 🔎 Etimoloji
+
+Hititler krallıklarına Hattuşa (Akadca Hatti) adını vermişlerdir; bu isim, MÖ 2. bin yılın başlarına kadar Orta Anadolu'da yaşayıp hüküm sürmüş olan Hatti adlı farklı bir halktan devralınmıştı. Hatti dili ise Hititçe ile akraba olmayan bambaşka bir dildi.
+
+Modern anlamda kullandığımız "Hititler" ismi ise 19. yüzyıl arkeologlarının, Hattuşa halkını İncil'de bahsedilen Hititler ile ilişkilendirmelerinden kaynaklanıyor. Günümüzde Hitit olarak adlandırdığımız halk aslında kendine "Nesili" yani Nesice konuşan adını vermiştir. Nesili sözcüğü Kültepe'nin en eski adı olan Neşa'dan gelmektedir. Hititler'in başta politik sebepler olmak üzere, diğer birçok sebepten ötürü bulundukları yeri "Hatti Ülkesi" kendilerini de "Hatti sakini" olarak adlandırmalarından ötürü yüzyılın başında Anadolu'da çalışma yapan bilim insanları, Hititlere Hatti adını koydular.
+
+### 🔎 Keşfi
+
+Hitit uygarlığının arkeolojik olarak keşfedilmesinden önce haklarındaki tek bilgi kaynağı Eski Ahit'te bulunan atıflardı. Francis William Newman, 19. yüzyılın başlarında yaygın olan eleştirel görüşü şu şekilde ifade etmişti: "Hiçbir Hitit kralı, güç konusunda bir Yehuda Kralı ile karşılaştırılamaz..."
+
+19. yüzyılın ikinci yarısındaki keşifler Hitit krallığının ölçeğini ortaya çıkardığında, Archibald Sayce, Anadolu medeniyetinin Yehuda ile karşılaştırılmasından ziyade "bölünmüş Mısır Krallığı ile karşılaştırılmaya değer olduğunu" ve "Yehuda'nınkinden sonsuz derecede daha güçlüydü" şeklinde fikirler öne sürdü.
+
 **Maddenin ana başlıkları:** Etimoloji · Keşfi · Tarihçe · Sanat · Dil ve yazı · Kanunlar · Din · Eski Ahit ve Hititler
 
 **Komşu kavramlar:**
@@ -68,6 +80,16 @@ Kentte yerleşime dair ilk bulgular MÖ 6. binyıla kadar gitmektedir. MÖ 3. bi
 
 Kent yaklaşık olarak 2 kilometrekarelik dağlık bir arazide inşa edilmiştir. Ketnin etrafında MÖ 1344-1322 arasında hüküm sürmüş I. Şuppiluliuma döneminde inşa edilen surlar mevcuttur. Kentin içinde devletin idari merkezi, asillerin ikamet ettiği evler, tapınaklar ve askerî yapılar mevcuttur. Kraliyet mensupları kentin yukarı kısmında ikamet ederken tahkimatların içinde iç kale de mevcuttur.
 
+### 🔎 Hattuşaş Antik Kenti
+
+Kent, tarih sahnesinde, Hitit İmparatorluğu'nun MÖ 17. ile 13. yüzyıllar arasında başkenti olarak yer almıştır. Hattuşaş, 1986 yılında UNESCO Dünya Mirasları listesine dâhil edilmiştir. Hattuşaş Çorum'un Sungurlu ilçesinin güneydoğusunda Boğazkale ilçesinin 4 km doğusundadır.
+
+Kentte yerleşime dair ilk bulgular MÖ 6. binyıla kadar gitmektedir. MÖ 3. binyılda Hattiler bölgeye yerleşmeye başlar. Yerleşime bu dönemde Hattuş denilir. MÖ 19. ve 18. yüzyıllarda bölgeye gelen ve Kültepe merkezli ticaret kolonisi kuran Asurlular burada bir yerleşim yeri oluşturmuş, kentin aşağı kısmına yerleşmişlerdir. Kentin MÖ 1700 civarında Kuşşara kralı Anitta tarafından yakılıp yıkıldığı bilinmektedir. İlerleyen dönemde Hitit Kralı I. Hattuşili başkenti buraya taşımıştır. Kent kuzeyden gelen ve Asur-Mısır arşivlerinde Kaşkalar adı verilen kavimin saldırısına uğramıştır.
+
+### 🔎 Hattuşaş'ta Ortaya Çıkarılan Şehir Katmanları
+
+Hitit Devleti'nin başkenti olan Hattuşaş sanat ve mimarlık alanında gelişmeler göstermiştir. Hattuşaş sözcüğü Hattus sözcüğünden yani Hatti insanlarının verdiği orijinal addan gelir. Hattuşaş çok geniş bir alana yayılmıştır. Yapılan kazılarda 5 kültür katı ortaya çıkmıştır. Bu katlarda Hatti, Asur, Hitit, Frig, Galat, Roma ve Bizans dönemlerinden kalma kalıntılar bulunmuştur. Kalıntılar Aşağı Kent, Yukarı Kent, Büyük Kale (Kral Kalesi), Yazılıkaya'dan oluşmaktadır.
+
 **Maddenin ana başlıkları:** Hattuşaş Antik Kenti · Hattuşaş'ta Ortaya Çıkarılan Şehir Katmanları · Aşağı Şehir · Yukarı Şehir · Büyük Kale · Yazılıkaya · Hattuşaş'ta Tapınaklardan Ele Geçirilen Antik Eserler
 
 **Komşu kavramlar:**
@@ -91,6 +113,16 @@ Hititçe veya Hitit dili (Hititçe: 𒉈𒅆𒇷; nešili veya nešaumnili), Tun
 Dilin tarihi, Asur Akadcasında yer alan alıntı sözcük ve özel isimler baz alınarak MÖ 20. yüzyıla kadar dayandırılabilir, ancak Hititçe yazılmış Anitta metinleri gibi ilk kaynakların tarihte ortaya çıkması MÖ 16. yüzyılda gerçekleşmiştir. Dil, Geç Tunç Çağı'nda yerini Luviceye bırakmaya başlamıştır. 13. yüzyılda ise Luvice, Hititlerin başkenti Hattuşa'da dominant dil haline gelmiştir. Bronz Çağı Çöküşü sonrasında Hititçe ölü bir dil hâline gelse de Luvice, Geç Hitit Devletleri'nde varlığını bir süre daha sürdürmüştür.
 
 Dil, Çek bilim insanı Bedřich Hrozný'nin çalışmaları sonunda çözümlenmiş, kendisi 1917'de ilk Hitit gramerini yayınlamıştır.
+
+### 🔎 Dilin çözülmesi
+
+1902 yılında Jørgen Alexander Knudtzon Mısır-Hitit hükümdarları arasındaki mektupları inceleyerek ve dilin morfolojik yapısını dikkate alarak Hititçenin Hint-Avrupa dili olabileceğini öne sürdü. Bu teori Hint-Avrupa dillerinin morfolojik özelliklerinin alakasız başka dillerde de var olmasından ötürü geniş ölçüde kabul görmedi.
+
+Hugo Winckler, Boğazköy'de Akad çivi yazısıyla bilinmeyen bir dil ile yazılmış tabletler keşfetti. Bedřich Hrozný'nin bu tabletleri incelemesi ile dilin bir Hint-Avrupa dili olduğu kesinlik kazandı. Hrzony, bu çıkarımını Hint-Avrupa dillerinde yaygın olan, çekimlenen adlarda seslilerinin (ablaut, İngilizcedeki sing, sang, sung örneği gibi) ve sessizlerin (r/n) değişmesi gibi özelliklere dayandırarak yaptı. Örneğin "su" anlamına gelen tekil nominatif watar kelimesi, "suyun" anlamına gelen tekil genitif wedenas olarak çekimlenmekteydi.
+
+### 🔎 Yazı sistemi
+
+Dil, Akadca'dan alındığı düşünülen Hitit çivi yazısı kullanılarak yazılmıştır, ancak bunun yanında farklı yazılar da kullanımdaydı. Resmî diplomatik yazışmaları ve saray arşivleri Âsur (Akad) çivi yazısıyla yazılırken kayalardaki kabartmalar ve yazıtlar için Anadolu hiyeroglifleri de denilen yazı sistemi kullanılırdı. Günümüzde, bu harflerle yazılan dilin Hititçe yerine dil ile akraba bir Luvice lehçesi olduğu bilinmektedir.
 
 **Maddenin ana başlıkları:** Dilin çözülmesi · Yazı sistemi
 
@@ -121,6 +153,16 @@ Metinlerin çevirisi, bu yazıtın başlangıçta her iki tarafa verilen ve o za
 Mısır barış antlaşmasının versiyonu, Firavun II. Ramses'e ait Teb'deki iki tapınak olan Ramesseum ve Karnak Tapınağı'ndaki Amon-Ra Kutsal Alanı duvarlarına hiyerogliflerle kazınmıştır. Antlaşmanın Mısır versiyonunu kazıyan yazıcılar, Hititlerin teslim ettiği tabletin üzerindeki figürlerin ve mühürlerin tanımlarını da eklemiştir.
 
 Hitit versiyonu, şu anda Türkiye'de bulunan Hitit başkenti Hattuşa'da bulunmuş olup, Hitit kraliyet sarayının geniş arşivlerinde keşfedilen pişmiş kil tabletler üzerinde korunmuştur.
+
+### 🔎 Öncesi
+
+Antlaşma, Hitit İmparatorluğu ile doğu Akdeniz toprakları üzerinde egemenlik sağlamak için iki yüzyıldan fazla bir süre boyunca savaşmış olan Antik Mısırlılar arasındaki uzun bir savaşı sona erdirmek için imzalanmıştır. Çatışma, MÖ 1274'teki Mısır'ın Orontes Nehri üzerindeki Kadeş şehrine (günümüzde Suriye'de) yaptığı saldırının Hititler tarafından durdurulmasıyla doruğa ulaşmıştır. Kadeş Savaşı, her iki tarafın da ağır kayıplar vermesiyle sonuçlanmış, ancak ne savaşta ne de savaşın tamamında kesin bir zafer elde edilememiştir. Çatışma, antlaşma imzalanmadan önce yaklaşık on beş yıl boyunca sonuçsuz bir şekilde devam etmiştir. "Kadeş Antlaşması" olarak adlandırılmasına rağmen, aslında savaşın uzun zaman sonrasında imzalanmış olup, metinde Kadeş'ten bahsedilmemektedir. Antlaşmanın, iki hükümdarın hiç yüz yüze gelmeden aracılar vasıtasıyla müzakere edildiği düşünülmektedir.
+
+### 🔎 İçeriği
+
+Antlaşma metninde "Mısır ülkesi kralı, büyük kral, kahraman Mısır ülkesi kralı, büyük kral, kahraman Re-masesa-mai Amana'nın (II. Ramses), Hatti ülkesinin büyük kralı Hattuşili ile dostluklarının, kardeşliklerinin ve büyük krallıklarının devamı için yaptıkları antlaşmadır." denmektedir.
+
+II. Ramses ve Hattuşili III arasındaki barış antlaşması, antik Yakın Doğu'dan iki büyük güç arasında bilinen en önemli resmi "uluslararası" barış antlaşmalarından biri olarak kabul edilir çünkü metnin tam şekli bize ulaşmıştır. Maddelere ayrılmış olan antlaşma, Mısırlılar ve Hititler arasında her iki tarafın da diğerine kardeşlik ve barış taahhüdünde bulunduğu bir dizi madde içerir. Antlaşma, her iki gücün karşılıklı olarak birbirlerinin topraklarına saldırmayacaklarına dair verdikleri garantiyle barış ve ittifak vaadi olarak görülebilir.
 
 **Maddenin ana başlıkları:** Öncesi · İçeriği · Analiz ve teoriler · Antlaşmanın amacı · Sonuçları ve önemi
 
@@ -162,4 +204,5 @@ Hitit versiyonu, şu anda Türkiye'de bulunan Hitit başkenti Hattuşa'da bulunm
 - [Lisansüstü ve Akademik Kariyer — Hititoloji: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Hititoloji: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

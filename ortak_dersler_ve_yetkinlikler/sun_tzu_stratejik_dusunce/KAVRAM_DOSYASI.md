@@ -2,7 +2,7 @@
 
 # 🧩 Sun Tzu Stratejik Düşünce — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -66,6 +66,34 @@ Savaş Sanatı veya Bingfa (Çince: 孙子兵法, Pinyin: Sūnzĭ Bīngfǎ) Sun 
 
 Bing Fa, Çin'in Yedi Askeri Klasik'i arasında en önemlisi olarak kabul görmektedir.
 
+### 🔎 Kitaptan Vecizeler
+
+'... Savaşların tümünde savaşarak zapt etmek en üstün başarı değildir. Üstün başarı düşmanın direncini savaşmadan kırmaktır.' (III. Bölüm 2. madde)
+
+'Sonuçta, düşmanı ve kendinizi iyi biliyorsanız, yüzlerce savaşa girseniz bile sonuçtan emin olabilirsiniz. Kendinizi bilip, düşmanı bilmiyorsanız, kazanacağınız her zafere karşın yenilgiyle de tanışabilirsiniz. Ne kendinizi ne de düşmanı bilmiyorsanız sizin için gireceğiniz her savaşta yenilgi kaçınılmazdır.' (III. Bölüm 19. Madde)
+
+'İnsanlar bir kez birleştiler mi, cesurlar tek başlarına ilerleyemez, korkaklar ise tek başlarına geri çekilemezler.' (VII. Bölüm 14.Madde)
+
+'Savaşta usta asker sinirlenmeyen askerdir. Zaferde usta asker korkusuz askerdir. Bu nedenle akıllı olan savaşı önceden kazanır, oysa cahil olan kazanmak için savaşmak zorundadır.'
+
+### 🔎 Harp Sanatı
+
+1. Savaş, insanlar için hayati önem taşır.
+
+2. O, bir ölüm kalım meselesi, güvenli yaşam veya yok olma yoludur. Hiçbir şekilde ihmal edilemez.
+
+3. İrdelenmesi gereken şu beş ana faktör savaşı belirler.
+
+4. Bunlar; Dao, Gök, Yer, Komutanlık, Düzen.
+
+5. Dao; halkın yöneticileriyle uyum içinde birleşmesini sağlayan ortak davadır, öyle ki kendi hayatlarını bile hiçe sayarak onu takip edecekler ve her türlü tehlikeye göğüs gereceklerdir.
+
+6. Gök; gece ve gündüzü, soğuk ve sıcağı, vakti ve mevsimleri ifade eder.
+
+7. Yer; uzağı ve yakını, tehlikeli ve güvenli araziyi, açık araziyi ve dar geçitleri, yaşam ve ölüm fırsatlarını kapsar.
+
+8. Komutanlık; fazileti, içtenliği, gönüldaşlığı, cesaret ve kesin kararlılığı temsil eder.
+
 **Maddenin ana başlıkları:** Kitabın Bölümleri · Kitaptan Vecizeler · Harp Sanatı · Kitabın Yorumcuları
 
 **Komşu kavramlar:**
@@ -82,6 +110,22 @@ Bing Fa, Çin'in Yedi Askeri Klasik'i arasında en önemlisi olarak kabul görme
 ![Go](../../assets/lessons/go_game.webp)
 
 Go (Japonca: 囲碁, igo; Çince: 圍棋 / 围棋, wéiqí; Korece: 바둑, baduk), tahta üzerinde oynanan iki kişilik eski bir strateji oyunudur. Çin kökenli bir oyun olmakla birlikte Doğu Asya'da tanınır ve yaygın bir şekilde oynanır. Oyunda siyah ve beyaz renklerdeki küçük ve yuvarlak taşlar kullanılır. Oyuna siyah taşlar başlar. Siyah taşların kimde olacağına karar vermek içinse önce beyaz oyuncu eline sayısını bilmeden birkaç taş alır. Siyah oyuncu ise, beyaz oyuncunun elinde bulunan taşların sayısının tek mi yoksa çift mi olduğunu tahmin etmeye çalışır. Eğer doğru tahmin ederse siyah oyuncu siyah oyuncu olarak kalır. Eğer tahmini yanlış çıkarsa beyaz oyuncu, siyah oyuncu olur ve siyah oyuna başlar. Sırası gelen oyuncunun kendi taşını oyun tahtasındaki mümkün olan bir yere yerleştirmesiyle oyun devam eder. Tahtaya konulan taşlar, esir alınmadığı müddetçe oyun sonuna kadar hareket edemez. Tüm taşlar aynı değere sahiptir ancak birbirleri arasındaki stratejik konum oyunun yapısını belirler. Oyun sonunda en çok alana sahip olan oyuncu oyunu kazanmış olur.
+
+### 🔎 Oyunun Amacı ve Yapısı
+
+Oyunun temel amacı şu benzetmeyle açıklanabilir: İki general, bir bölgeyi kontrol altına almak istemektedir. Bunun için önce gözetleme kuleleri kurar, ardından kendileri için güvenli bir konum oluşturmaya çalışırlar. Oyunun amacı; rakibi tamamen ortadan kaldırmak ya da taşlarını ele geçirmekten ziyade, rakibe karşı stratejik üstünlük sağlayarak mümkün olduğunca fazla alanı kontrol altında tutmaktır.
+
+Oyunda taşların hareket alanı, satrançta olduğu gibi belirli kurallarla sınırlandırılmamıştır. Bu nedenle bir taşın oynanabileceği konum sayısı oldukça fazladır.
+
+Satranç oyununda ilk yarım hamlede 20, ikinci yarım hamlede yine 20 ve bir tam hamlede (bir beyaz ve bir siyah hamlesi birlikte) toplam 400 olasılık bulunmaktadır. Buna karşılık Go oyununda ilk taş (siyah) için 361, ikinci taş (beyaz) için 360 olmak üzere toplam 129.960 farklı olasılık vardır.
+
+### 🔎 Geçmişi
+
+Go bugün dünya üzerinde oynanan en eski oyunlardan biridir. Çin efsaneleri kökenini kral Yao'ya dayandırmaktadır. Bu efsanelere göre Yao oğluna astronomiyi öğretmeye çalışmaktadır ancak bir türlü oğlu yıldız sistemlerini anlayamamıştır. Bunun için bir tahta üzerine taşları dizerek açıklamaya çalışır ve Go oyunu Çin'de bu şekilde wéiqí (veyçi) ismiyle doğar. Go'nun kökenine ait kesin bulgular ise bundan 2500 yıl öncesine, Çinli kralların birbirleri ile savaştıkları yıllara dayanır.
+
+Han Hanedanlığı zamanında Go gözle görülür bir şekilde halk arasında yayılmaya başlamıştır. Ayrıca elit kesim tarafından da kabul gören bir hobi olmaya başlamıştır. Bu devirde Go ile alakalı düşülen ilk kayıt MS 127 yılını göstermektedir.
+
+Çin tarihinde ayrı bir öneme sahip olan Tang Hanedanlığı zamanında ise Go ilk altın çağını yaşamaktadır. Bu hanedanlık döneminde Go oyunu saraya kadar girmiştir.
 
 **Maddenin ana başlıkları:** Oyunun Amacı ve Yapısı · Geçmişi · Go'nun Japonya'daki Tarihi · Go ve Felsefe · Go ve Bilgisayarlar · Türkiye'de Go Oyunu · Seviyelendirme · Dipnot ve kaynakça
 
@@ -144,4 +188,5 @@ Qin Shihuang Mezarı ve Terra Cotta Ordusu, 1987 yılında UNESCO tarafından D�
 - [Araştırma ve Bitirme — Sun Tzu Stratejik Düşünce: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
 - [Lisansüstü ve Akademik Kariyer — Sun Tzu Stratejik Düşünce: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Sun Tzu Stratejik Düşünce: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

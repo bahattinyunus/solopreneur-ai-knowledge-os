@@ -2,7 +2,7 @@
 
 # 🧩 Sosyoloji — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,32 @@ Sociology kelimesi, Yunanca “bilim” anlamına gelen “logy” eki ve Latinc
 
 Toplum bilimi geniş çerçeveli bir disiplin olduğu için profesyonel toplum bilimcilerin bile tanımını yapması güçtür. Bu disiplini tanımlamak için işe yarayan yollardan biri bu disiplini toplumun farklı boyutlarını inceleyen alt dalların oluşturduğu bir küme olarak tanımlamaktır. Örneğin toplumsal sınıflaşma; eşitsizliği ve sınıfsal yapıları, demografi; nüfusun miktar ve türündeki değişimleri, suç bilimi; suç davranışı ve çarpıklıkları, politik toplum bilimi; hükûmet ve yasaları, ırk toplum bilimi ve cinsiyet toplum bilimi; ırk ve cinslerin eşitsizliği kadar ırk ve cinsiyetlerin toplumsal yapılarını inceler.
 
+### 🔎 Tarihçe
+
+Ekonomi, politika bilimi, antropoloji, tarih ve psikolojiyi kapsayan diğer sosyal bilimler ile karşılaştırıldığında toplum bilimi oldukça yeni bir bilim dalıdır. Arkasındaki düşüncelerin ise daha uzun bir geçmişi vardır ve ortak insan bilgisi ve felsefesinin karışımına kadar izleri takip edilebilir.
+
+Toplum bilimi 19. yüzyılın ilk yarısında modernliğin iddialarına karşı bir akademik tepki olarak belirmeye başladı: dünya küçülmeye başlayıp bütünleşmeye başlıyor, insanların yeryüzündeki deneyimleri hızlı bir şekilde atomize olup yayılıyordu. Toplum bilimciler sadece toplumsal grupları nelerin bir arada tuttuğunu öğrenmeyi değil aynı zamanda toplumsal dağılmaya karşı bir çare geliştirmeyi de umut ettiler.
+
+Sociology kelimesi 1838'de Auguste Comte tarafından Latince socius (arkadaş, dost) ve Yunanca logos (bilim) kelimelerinin bir araya getirilmesi ile oluşturuldu.
+
+### 🔎 Sosyolojinin özellikleri
+
+Bireysel sorunlarla değil toplumsal sorunlarla ilgilenir
+
+Sosyoloji bilimi evrensel kural ve tanımlar yapmaz
+
+Sosyoloji bilimi olması gerekeni değil olanı inceler
+
+Sosyoloji diğer bilim dallarıyla dayanışma içinde hareket eder
+
+Sosyoloji bilimi olaylar arasında neden-sonuç ilişkisi kurarak genellemelere ulaşır
+
+Sosyoloji bilimi sistemli ve düzenli bilgiden oluşur
+
+Sosyoloji ise toplumsal yapıları, ilişkileri, normları ve kültürü inceleyen, insan davranışları üzerindeki etkileşimlere odaklanan bir sosyal bilimdir.
+
+Sosyoloji, genellikle toplumları genel kurallar ve tanımlar eşiğinde inceleyerek anlamaya çalışır.
+
 **Maddenin ana başlıkları:** Tarihçe · Sosyolojinin özellikleri · Sosyolojik bakış açısı · Sosyal teori · Bilim ve matematik · Araştırma yöntemleri · Diğer toplum bilimleri · Yaklaşımlar ve yöntemler
 
 **Komşu kavramlar:**
@@ -78,6 +104,20 @@ Oğlu André-Armand Durkheim'ın I. Dünya Savaşı sırasında Makedonya cephes
 
 Durkheim'e göre toplumsal düzen ve dayanışma her şeyden önce gelmektedir. Toplumsal düzen ve dayanışma oluşturulabilmesi için ise işbölümü ve uzmanlaşma gerekmektedir.
 
+### 🔎 Hayatı
+
+David Émile Durkheim, 15 Nisan 1858'de Épinal, Lorraine, Fransa'da Yahudi bir ailede; Mélanie ve Moïse Durkheim'un oğlu olarak doğdu. Babası, büyükbabası ve büyük-büyükbabası hahamdı ve Durkheim'de eğitimine ilk Yahudi okulunda başladı.
+
+1885 yılında Durkheim, Almanya'da bulundu. Fransa'ya dönüşte yayımladığı makaleler ilgi topladı. 1887 Bordeaux Üniversitesi'nde ders vermeye başladı. 1902 yılında Sorbonne Edebiyat Fakültesi'nde çalışmalarını sürdürdü. 1906 yılında Buisson'un ölümü üzerine Sorbonne Eğitimbilim Profesörlüğüne getirildi.
+
+Durkheim sosyolojiyi sistemleştiren ve ona asıl unsurlarını ekleyen en önemli isimlerin başındadır. Durkheim, toplum yaşamını doğal dünyayı inceleyen bilim adamları ile aynı nesnellikte incelememiz gerektiğini savunur.
+
+### 🔎 Toplum teorisi
+
+Durkheim'e göre toplumsal düzen ve dayanışma her şeyden önce gelmektedir. Toplumsal düzen ve dayanışma oluşturulabilmesi için ise işbölümü ve uzmanlaşma gerekmektedir. Sanayi toplumu ile insanlar belirli mesleklerde uzmanlaşmaya gitmeye başlamıştır. Bu sebeple dayanışma zorunlu hale gelmiştir. Ona göre toplumsal düzenin sürdürülebilmesi için iki türlü dayanışma vardır. Mekanik dayanışma ve organik dayanışma.
+
+Mekanik dayanışma: Mekanik dayanışmanın hakim olduğu toplumlar homojen bir yapıya sahiptirler. Bu toplumlar fazla gelişmemiş toplumlardır, Üretim az makineleşme yok denilecek orandadır. Ağırlıklı olarak ceza hukukuna tabi olup cezaları ağır cezalardır. ceza hukukuna tabi olmalarının bir sebebi ise insanların işlevlerinin aynı olmasından kaynaklıdır. İnsanların işlevleri birbirinin aynısı olduğu için bir diğerinin yeri kolaylıkla doldurulabilir.
+
 **Maddenin ana başlıkları:** Hayatı · Toplum teorisi · Başlıca eserleri · Not listesi
 
 **Komşu kavramlar:**
@@ -104,6 +144,18 @@ Max Weber, sosyoloji alanında dönüştürücü bir figür olarak kabul edilir.
 
 Weber aynı zamanda devleti şiddet tekelinde tanımlayan ve sosyal otoriteyi karizmatik, geleneksel ve rasyonel-legal olmak üzere üç kategoriye ayıran teorileriyle tanınır. Metodolojik antipozitivizmi savunan Weber, sosyal eylemlerin sadece ampirik değil, aynı zamanda yorumlayıcı yöntemlerle de incelenmesi gerektiğini öne sürdü. Ekonomik sosyoloji, siyasi sosyoloji ve din sosyolojisi gibi alanlarda önemli katkılarda bulundu.
 
+### 🔎 Hayatı
+
+Weber, Almanya’nın Erfurt kentinde doğmuştur. Max Weber Sr.’un yedi çocuğunun en büyüğüdür. Babası seçkin bir liberal politikacı, annesi Helene Fallenstein ise ılımlı bir Protestandı. Weber Sr. politikanın içinde bir figürdü ve aile yaşantısına da bunu yansıtmıştı, Weber’lerin salonunda birçok göze batan entelektüel ve siyasi ağırlanırdı.
+
+Genç Weber ve daha sonra kendisi gibi bir sosyolog ve ekonomist olan kardeşi Alfred, işte böyle bir entelektüel ortamda büyümüşlerdir. 1876’da, Max henüz 12 yaşındayken, ailesine Noel hediyesi olarak iki tarihi metin kaleme almıştır: “Alman Tarihi Hakkında, İmparator ve Papa’ya Özel Atıflarla” ve “Konstantin’den Kavimler Göçüne, Roma İmparatorluğu”. 14'üne geldiğinde Homeros, Vergilius, Cicero ve Livius atıflı makaleler yazıyor ve henüz üniversiteye girmeden evvel Goethe, Spinoza, Kant ve Schopenhauer’u genişçe biliyordu.
+
+### 🔎 Weber'in düşüncesi
+
+Heinrich Rickert'e göre, Weber'in düşüncesi büyük ölçüde Alman idealizminden, özellikle de Yeni-Kantcılık'tan etkilenmiştir. Özellikle gerçekliğin kaotik ve anlaşılamaz olduğu, insanların dikkatlerini gerçekliğin bazı görünümlerine odakladığı ve sonuçta oluşan algılarını organize etme yoluyla akılcı bir çıkarım yaptıkları şeklindeki Yeni-Kantçı inanış Weber'in eserlerinde önemlidir. Weber'in fikirleri sosyal bilimler metodolojisi açısından çağdaşı olan Yeni-Kantçı filozof ve önemli sosyolog Georg Simmel'in çalışmaları ile paralellik taşır.
+
+Weber, dinsel kesinliklerin kaybolduğu modern çağda anlamsız hale gelmiş olmasına rağmen, Kantçı ahlaktan da etkilenmişti. Bunun dışında Friedrich Nietzsche'nin felsefesinden etkilendiği de belirgindir.
+
 **Maddenin ana başlıkları:** Hayatı · Weber'in düşüncesi · Otorite (Meşru İktidar) Tipolojisi · Eserleri
 
 **Komşu kavramlar:**
@@ -129,6 +181,16 @@ Sosyal ağlar, bireyleri internet üzerinde toplum yaşamı içinde kendilerini 
 Sosyal ağ sitelerinin büyük bir kısmı belirli bir amaç üzerine kurulmuştur. Örneğin Facebook'un asıl amacı sizin gerçek hayatta tanımış olduğunuz kişilerle etkileşime geçmenizi sağlamaktır. LinkedIN'in amacıysa profesyonel iş ağı olarak size iş dünyası ve proje bazlı bir sosyal ağ deneyimi sunmaktadır.
 
 Günümüzde bazı popüler sosyal ağ siteleri şunlardır:
+
+### 🔎 Sosyal ağ kullanımı
+
+Sosyal ağ kullanımı uyum sürecini tamamlamış ve oldukça yüksek penetrasyon oranlarına ulaşmış günümüzdeki önemli olgulardandır. Bu ağların ortaya çıktığı günden itibaren en önemli kitlesini öğrenciler oluşturmaktadır. Sosyal ağların kullanım devamlılığına yönelik çeşitli araştırmalar oldukça geniş bir çerçevede gerçekleştirilmektedir. Günümüzde ağ ve bilgisayar teknolojilerindeki gelişmeler sonucunda ortaya çıkan yeni platformlar, etkileşim özellikleri ve kullanım kolaylıklarıyla kullanıcıları, eski teknolojilere oranla daha fazla kontrol altına almıştır. Bu yeni teknolojilerin benimsenme ve yaygınlaşma hızı, nasıl kullanılacağı konusundaki bilgiden daha yüksek olmuştur.
+
+Sosyal ağlar, ortak ilgi alanlarına ve amaçlara sahip kişilerin bilgi ve enformasyon paylaşımında ve sosyal etkileşimlerde bulunabildikleri çevrimiçi platformlardır.
+
+### 🔎 Sosyal ağ bağımlılığı
+
+Tıpkı diğer bağımlılık türleri gibi (oyun bağımlılığı, alışveriş bağımlılığı, alkol bağımlılığı, madde bağımlılığı, internet bağımlılığı) sosyal ağ bağımlılığı da psikolojik bir sorun olarak görülmekte ve ele alınmaktadır. Sosyal ağ bağımlılığının, diğer bağımlılık türlerinde olduğu gibi kişileri birçok açıdan olumsuz yönde etkilediği ve gündelik yaşam düzeni üzerinde de olumsuz etkileri olduğu görülmektedir. Literatürdeki çalışmalar incelendiğinde, sosyal medya bağımlılığı ile ilgili konuların farklı açılardan incelendiği görülmektedir.
 
 **Maddenin ana başlıkları:** Sosyal ağ kullanımı · Sosyal ağ bağımlılığı · Sosyal ağ analizi · Kaynakça ve atıflar
 
@@ -170,4 +232,5 @@ Günümüzde bazı popüler sosyal ağ siteleri şunlardır:
 - [Lisansüstü ve Akademik Kariyer — Sosyoloji: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Sosyoloji: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Diyaliz — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -48,6 +48,16 @@ The concept of dialysis was introduced in 1861 by the Scottish chemist Thomas Gr
 
 From this concept dialysis can be defined as a spontaneous separation process of suspended colloidal particles from dissolved ions or molecules of small dimensions through a semi permeable membrane. Most common dialysis membrane are made of cellulose, modified cellulose or synthetic polymer (cellulose acetate or nitrocellulose).
 
+### 🔎 Principles
+
+Dialysis is the process used to change the matrix of molecules in a sample by differentiating molecules by the classification of size. It relies on diffusion, which is the random, thermal movement of molecules in solution (Brownian motion) that leads to the net movement of molecules from an area of higher concentration to a lower concentration until equilibrium is reached. Due to the pore size of the membrane, large molecules in the sample cannot pass through the membrane, thereby restricting their diffusion from the sample chamber. By contrast, small molecules will freely diffuse across the membrane and obtain equilibrium across the entire solution volume, thereby changing the overall concentration of these molecules in the sample and dialysate (see dialysis figure at right).
+
+### 🔎 Types
+
+Diffusion dialysis is a spontaneous separation process where the driving force which produces the separation is the concentration gradient. It has an increase in entropy and decrease in Gibbs free energy which means that it is thermodynamically favorable. Diffusion dialysis uses anion exchange membranes (AEM) or cation exchange membranes (CEM) depending on the compounds to separate. AEM allows the passage of anions while it obstructs the passage of cations due to the co-ion rejection and preservation of electrical neutrality. The opposite happens with cation exchange membranes.
+
+Electrodialysis is a process of separation which uses ion-exchange membranes and an electrical potential as a driving force. It is mainly used to remove ions from aqueous solutions.
+
 **Maddenin ana başlıkları:** Etymology · Principles · Types · Procedure · Dialysis membranes and MWCO · Laboratory dialysis formats · Applications · Advantages and disadvantages
 
 **Komşu kavramlar:**
@@ -86,6 +96,30 @@ Hemodiyaliz prensibi diğer diyaliz yöntemleriyle aynıdır; yarı geçirgen bi
 
 Sıvı uzaklaştırma (ultrafiltrasyonu), diyalizat bölmesinin hidrostatik basıncı değiştirilerek, serbest su ve bazı çözünmüş maddelerin oluşturulan basınç gradyanı boyunca membran içinden geçmesiyle sağlanır.
 
+### 🔎 Avantajları ve dezavantajları
+
+Tansiyon ve karın kramplarının daha iyi kontrolü
+
+Günlük hemodiyaliz için daha iyi erir madde temizleme etkisi: daha sık diyaliz ile daha iyi tolerans ve daha az komplikasyon.
+
+Seyahat özgürlüğünü kısıtlar. Hemodiyalize giren kişiler diyaliz merkezi ayarlamadan seyahat edemezler.
+
+Daha fazla kaynak gerektirir yüksek kaliteli su ve elektrik gibi
+
+Güvenilir teknolojide diyaliz makinelerine ihtiyaç duyar.
+
+Hemodiyaliz aşaması karmaşık olduğundan uygulayanların iyi yetiştirilmiş olmaları gerekmektedir.
+
+Kurulum ve temizlik için belirli bir süre gereklidir. Makineler ile makineyi işletmek pahalıdır.
+
+### 🔎 Mekanizma ve teknik
+
+Hemodiyaliz prensibi diğer diyaliz yöntemleriyle aynıdır; yarı geçirgen bir zardan çözünenlerin difüzyonunu içerir. Hemodiyaliz, ekstrakorporeal devrede diyalizatın kan akışı ile ters yönde aktığı karşı akım akışını kullanır. Karşı akım akışı, membran içinden geçen konsantrasyon gradyanını maksimumda tutar ve diyalizin verimliliğini arttırır.
+
+Sıvı uzaklaştırma (ultrafiltrasyonu), diyalizat bölmesinin hidrostatik basıncı değiştirilerek, serbest su ve bazı çözünmüş maddelerin oluşturulan basınç gradyanı boyunca membran içinden geçmesiyle sağlanır.
+
+Kullanılan diyaliz solüsyonu, mineral iyonlarının sterilize edilmiş bir solüsyonu olabilir ve diyalizat denilir. Üre, potasyum ve fosfat dahil olmak üzere diğer atık ürünler diyaliz solüsyonuna yayılır. Ancak sodyum ve klorür konsantrasyonları, kaybı önlemek için normal plazma ile benzerdir.
+
 **Maddenin ana başlıkları:** Avantajları ve dezavantajları · Mekanizma ve teknik · Türleri · Ekipman
 
 **Komşu kavramlar:**
@@ -109,6 +143,14 @@ The human kidneys are two reddish-brown bean-shaped blood-filtering organs that 
 The kidney participates in the control of the volume of various body fluids, fluid osmolality, acid–base balance, various electrolyte concentrations, and removal of toxins. Filtration occurs in the glomerulus: one-fifth of the blood volume that enters the kidneys is filtered. Examples of substances reabsorbed are solute-free water, sodium, bicarbonate, glucose, and amino acids. Examples of substances secreted are hydrogen, ammonium, potassium and uric acid. The nephron is the structural and functional unit of the kidney. Each adult human kidney contains around 1 million nephrons, while a mouse kidney contains only about 12,500 nephrons. The kidneys also carry out functions independent of the nephrons. For example, they convert a precursor of vitamin D to its active form, calcitriol; and synthesize the hormones erythropoietin and renin.
 
 Chronic kidney disease (CKD) has been recognized as a leading public health problem worldwide. The global estimated prevalence of CKD is 13.4%, and patients with kidney failure needing renal replacement therapy are estimated between 5 and 7 million.
+
+### 🔎 Structure
+
+The human kidneys are located high in the abdominal cavity, one on each side of the spine, and lie in a retroperitoneal position at a slightly oblique angle. The asymmetry within the abdominal cavity, caused by the position of the liver, typically results in the right kidney being slightly lower and smaller than the left, and being placed slightly more to the middle than the left kidney. The left kidney is approximately at the vertebral level T12 to L3, and the right is slightly lower. The right kidney sits just below the diaphragm and posterior to the liver. The left kidney sits below the diaphragm and posterior to the spleen. On top of each kidney is an adrenal gland. The upper parts of the kidneys are partially protected by the 11th and 12th ribs.
+
+### 🔎 Gene and protein expression
+
+In humans, about 20,000 protein coding genes are expressed in human cells and almost 70% of these genes are expressed in normal, adult kidneys. Just over 300 genes are more specifically expressed in the kidney, with only some 50 genes being highly specific for the kidney. Many of the corresponding kidney specific proteins are expressed in the cell membrane and function as transporter proteins. The highest expressed kidney specific protein is uromodulin, the most abundant protein in urine with functions that prevent calcification and growth of bacteria. Specific proteins are expressed in the different compartments of the kidney with podocin and nephrin expressed in glomeruli, Solute carrier family protein SLC22A8 expressed in proximal tubules, calbindin expressed in distal tubules and aquaporin 2 expressed in the collecting duct cells.
 
 **Maddenin ana başlıkları:** Structure · Gene and protein expression · Development · Function · Clinical significance · Other animals · Society and culture · History
 
@@ -141,6 +183,14 @@ Diyaliz, böbrek yetmezliği olan kişilerde, vücutta biriken fazla sıvı ve a
 Diyaliz tedavisinin iki farklı türü vardır;
 
 Diyaliz teknolojisinde sağlanan gelişmeler diyalize girenlerde öncelikle yaşam süresini uzatmış daha sonra da yaşam kalitesinin artması sağlanmıştır. Türkiye'de de 2005 sonu istatistiklerine göre yaklaşık 35.000 kişi yaşamlarını diyaliz tedavisiyle sürdürmektedir.
+
+### 🔎 Arka plan
+
+Böbreklerin sağlığın korunmasında önemli bir rolü vardır. Kişi sağlıklı olduğunda böbrekler vücudun su ve minerallerden (sodyum, potasyum, klorür, kalsiyum, fosfor, magnezyum, sülfat) oluşan iç dengesini korur. Vücudun solunumla kurtulamadığı asidik metabolizma son ürünler de böbrekler yoluyla dışarı atılır. Böbrekler ayrıca endokrin sistemin bir parçası olarak da işlev görür ve eritropoetin, kalsitriol ve renin üretir. Eritropoietin kırmızı kan hücrelerinin üretiminde rol oynar ve kalsitriol kemik oluşumunda rol oynar. Diyaliz, böbreğin bozulmuş endokrin fonksiyonlarını düzeltmediği için böbrek fonksiyonunun yerini alacak kusurlu bir tedavidir. Diyaliz tedavileri, difüzyon (atıkların uzaklaştırılması) ve ultrafiltrasyon (sıvı uzaklaştırılması) yoluyla bu işlevlerden bazılarının yerini alır. Diyalizde yüksek oranda saflaştırılmış ("ultra saf" olarak da bilinir) su kullanılır.
+
+### 🔎 Prensip
+
+Diyaliz, çözünen maddelerin difüzyonu ve sıvının yarı geçirgen zarında ultrafiltrasyonu prensiplerine göre çalışır. Difüzyon sudaki maddelerin bir özelliğidir; sudaki maddeler yüksek konsantrasyonlu bir alandan düşük konsantrasyonlu bir alana doğru hareket eder. Kan, yarı geçirgen bir zarın bir tarafından akar ve diyalizat veya özel diyaliz sıvısı diğer taraftan akar. Yarı geçirgen zar, çeşitli boyutlarda delikler veya gözenekler içeren ince bir malzeme tabakasıdır. Küçük çözünen maddeler ve sıvılar zardan geçer, ancak zar daha büyük maddelerin (örneğin kırmızı kan hücreleri ve büyük proteinler) geçişini engeller. Bu, kan böbreklere girdiğinde böbreklerde gerçekleşen filtreleme işleminin aynısını yapar ve glomerulusta büyük maddeler küçük maddelerden ayrılır.
 
 **Maddenin ana başlıkları:** Arka plan · Prensip · Diyaliz makinesi
 
@@ -182,4 +232,5 @@ Diyaliz teknolojisinde sağlanan gelişmeler diyalize girenlerde öncelikle yaş
 - [Lisansüstü ve Akademik Kariyer — Diyaliz: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Diyaliz: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

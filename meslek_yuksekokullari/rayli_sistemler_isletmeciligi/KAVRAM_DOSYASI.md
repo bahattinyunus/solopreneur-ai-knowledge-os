@@ -2,7 +2,7 @@
 
 # 🧩 Raylı Sistemler İşletmeciliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -74,6 +74,14 @@ Kavşak istasyonu: Değişik yönlerden gelen demir yollarının bir noktada bir
 
 Banliyö istasyonu: Şehir içi yolcu taşımasını kolaylaştırmak amacıyla ve kısa aralıklarla kurulmuş ve sadece banliyö trenlerine hizmet veren istasyonlara denir (Kartal, Gazi ve Şirinyer gibi).
 
+### 🔎 İstasyon türleri
+
+Gar (Merkezî istasyon): Bir şehirde birden fazla tren istasyonunun bulunmasına rağmen merkez istasyon diğerlerinden büyüklük farkı gösterir. Bunun yanında peron sayısı genelde daha fazladır ve şehirdeki diğer istasyonların aksine aktarmalı yolculuk daha kolaydır ve böylece "Aktarma İstasyonu" olarak da adlandırılabilir.
+
+Bölgesel istasyon: Şehir semtlerinde veya küçük şehirlerde bulunan ve sadece banliyö veya her istasyonda duran trenlerin ama hızlı veya yüksek hızlı trenlerin durmadığı istasyonlar, örneğin "Durak".
+
+Aktarma istasyonu: Yolcu ve eşyaların bir trenden başka bir trene veya bir vagondan başka bir vagona aktarılmasını yapan istasyonlara denir. Aktarma yapılırken yolcu ve eşyaların gidecekleri yönlere dikkat edilmelidir. Aktarma istasyonlarında doğrudan tren teşkili yapılmaz.
+
 **Maddenin ana başlıkları:** Tarihçe · İstasyon türleri · Resimler
 
 **Komşu kavramlar:**
@@ -98,6 +106,18 @@ Charles Minot, a Division Superintendent on the Erie Railroad is credited with t
 
 From that beginning, a system of train dispatching evolved. The operating rule book, later standardized for all railroads, contained the basic rules for the operation of trains, such as the meaning of the all fixed, audible and hand signals; the form, format and meaning of train orders; and the duties and obligations of each class of employee. The operating, or official, timetable established train numbers and schedules; meeting points for those trains; showed the length of passing tracks at each station as well as indicating the locations where train orders might be issued and contained a variety of other information which might be necessary or useful to train crews operating trains over the territory covered.
 
+### 🔎 History
+
+Charles Minot, a Division Superintendent on the Erie Railroad is credited with the first effort to control the movement of a train beyond the rule book and operating timetable, when, in September 1851, he sent a telegram to a railroad employee at another location directing that all trains be held at that point until the train Minot was riding could arrive.
+
+From that beginning, a system of train dispatching evolved. The operating rule book, later standardized for all railroads, contained the basic rules for the operation of trains, such as the meaning of the all fixed, audible and hand signals; the form, format and meaning of train orders; and the duties and obligations of each class of employee.
+
+### 🔎 By country
+
+In Australia train dispatchers are known as Train/Network controllers. Most train controllers are employed by such government organisations as the Australian Rail Track Corporation, the Public Transport Authority of Western Australia, Queensland Rail and Sydney Trains. Others are the employees of privately operated railways such as those found in the Pilbara region. The mining giants BHP, Fortescue, Rio Tinto and Roy Hill, all operate their own networks from Remote Operation Centres and employ large numbers of train controllers.
+
+In Canada a train dispatcher is known as a rail traffic controller (RTC). The two biggest employers of rail traffic controllers are Canadian National and Canadian Pacific.
+
 **Maddenin ana başlıkları:** History · By country
 
 **Komşu kavramlar:**
@@ -120,6 +140,10 @@ Metro için yeraltında istasyon olarak metro istasyonu kurulur. Metro sistemler
 Dünyanın ilk hızlı ulaşım sistemi, Metropolitan Demiryolu'ydu. 1863'te buharlı lokomotifler kullanılarak açıldı ve şu anda Londra Metrosu'nun bir parçasını oluşturur, kısmen yer altında bulunur. 1868'de New York, başlangıçta statik buhar motorları kullanan kablolu bir hat olan yükseltilmiş Batı Yakası ve Yonkers Patent Demiryolunu açtı.
 
 2021 itibarıyla Çin, dünyada en fazla hızlı ulaşım sistemine sahip ülkedir; sayıları 40'tır ve 4.500 km'den (2.800 mil) fazla yol üzerinde çalışmaktadır.
+
+### 🔎 Türkiye'de metro
+
+1875 yılında Fransız mühendis Eugene Henri Gavand tarafından ilk kez Karaköy - Beyoğlu istikametinde ilk raylı sistem kuruldu. Bu, İstanbul'un ve Osmanlı Devleti'nin ilk metro sistemidir. 1980'li yıllarda İstanbul'un metro altyapısı hızla gelişmeye başlamıştır. Şu an Türkiye'de işletmede olan metro sistemleri Adana Metrosu, Ankara Metrosu, BursaRay, İstanbul Metrosu, İzmir Metrosu olup inşa hâlinde olan metrolar ise Kocaeli Metrosu'dur. Planlanan metro projesi ise Gaziantep Metrosu'dur.
 
 **Maddenin ana başlıkları:** Türkiye'de metro
 
@@ -160,4 +184,5 @@ Dünyanın ilk hızlı ulaşım sistemi, Metropolitan Demiryolu'ydu. 1863'te buh
 - [Lisansüstü ve Akademik Kariyer — Raylı Sistemler İşletmeciliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Raylı Sistemler İşletmeciliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

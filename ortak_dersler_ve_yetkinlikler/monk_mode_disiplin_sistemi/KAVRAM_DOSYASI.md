@@ -2,7 +2,7 @@
 
 # 🧩 Monk Mode Disiplin Sistemi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,16 @@ Manastır, din görevlilerinin ve kendini dine adayan kimselerin bir arada yaşa
 
 Manastır binaları genellikle kilise, yemekhane, yatakhane, kütüphane, revir ve bahçelerden oluşur. Manastırın bulunduğu yere, manastır düzenine ve içinde yaşayanların mesleklerine göre manastırda kendi kendine yeterlilik ve topluma hizmet etmek için bir takım binalar vardır. Bunlar okul ve darülaceze gibi hizmet binaları ve demirci, bira imalathanesi, ahır, ambar vb. imalat ve tarımsal binalardır.
 
+### 🔎 Etimoloji
+
+Manastır kelimesi, Yunanca: monastírios, μοναστήριος‘nün Yunanca: monastírion, μοναστήριον nötür halidir. Kelime, Yunanca: monazein, μονάζειν – "yalnız yaşamak", "yalnız veya bekar" (tüm hristiyan keşişler yalnız yaşar) anlamında Yunanca: mónos, μόνος kelimesi ile "-terion" "bir şey yapmak için yer" anlamındaki son ek iki kelimenin birleşimidir.
+
+### 🔎 Manastır hayatı
+
+Pek çok dinde manastırdaki hayat, sakinlerinin bekar hayatı sürmelerini ve hiç mal ve mülke sahip olmamalarını şart koşan cemaat kurallarınca belirlenir. Manastırın içindeki hayatın çevre halktan ayrı olma derecesi de manastırdan manastıra değişir. Bazı dini gelenekler, gündelik hayattan kopuk derin düşünceye dalmaları için manastır cemaati üyelerinin birbirinden bile ayrı zaman geçirmelerini zorunlu kılar. Bazı keşişler veya rahibeler de eğitim, tıbbi bakım gibi hizmetler vererek yerel halkla etkileşim kurar.
+
+Bazı manastır cemaatleri ise hem ilgili geleneklere hem de yerel hava durumuna göre mevsimsel olarak bir araya gelir. Manastırdaki keşiş veya rahibeler, birkaç günden bir ömre kadar değişen sürelerde manastır cemaatine dahil olabilirler.
+
 **Maddenin ana başlıkları:** Etimoloji · Manastır hayatı
 
 **Komşu kavramlar:**
@@ -62,6 +72,16 @@ Manastır binaları genellikle kilise, yemekhane, yatakhane, kütüphane, revir 
 Meditasyon ya da dalınç, Latince meditatio kelimesinden türetilmiş, sözcük anlamıyla birçok Batı dilinde "derin düşünme" anlamına gelmekte olan bir terim olup, sözlüklerde, "kişinin iç huzuru, sükûnet, değişik şuur halleri elde etmesine ve öz varlığına ulaşmasına olanak veren, zihnini denetleme teknikleri ve deneyimlerine verilen ad" olarak tanımlanır. Meditasyon tekniklerine, ait oldukları, Budizm (Hindistan), Taoizm (Çin), Bön (Tibet), Zen (Japonya) ve İslamiyet'te (tefekkür) gibi inanç sistemlerine göre ve izledikleri yöntemlere göre değişik adlar verilmiştir. Ayrıca günümüzde mevcut farklı inanç sistemleri, mezhepler ve ekoller meditasyonu farklı olarak yorumlamakta ve farklı şekillerde uygulamaktadırlar. Bu bakımdan standart ya da tek biçimli bir meditasyondan söz etmek olanaksızdır.
 
 Meditasyon, birçok kültürde ve dinde uygulanan manevi bir arınma tekniğidir. Uyanıklık ve konsantrasyon çalışmalarıyla kişi kendini toplar ve zihnini, ruhunu dinlendirir. Doğu kültürlerinde meditasyon, köklü ve bilinç açıcı bir teknik olarak kabul edilir. Söz konusu olan bilinç açma durumu, her inanışa göre farklı adlandırılır. Bunlar; boşluk, farkındalık, tek olma, burada ve şimdide olma, düşüncedeki özgürlük olarak tanımlanabilir. Transandantal Meditasyon(TM)için: "Biz meditasyonu tanımlarken onun çok dinlendirici, sakin ama artmış bir uyanıklığın da olduğu ve genellikle iç mutluluğu yaşatan öznel bir deneyimi kazanmak amacıyla tekrar tekrar yapılan zihinsel bir teknik olarak tanımlarız" denilmektedir."
+
+### 🔎 Meditasyonun amacı
+
+Meditasyon yapmak; genel inanışa göre sessiz, sakin olmak ve farkındalığı artırmak için, bilinçli olmayan, sadece zihni izleme amaçlı bir çaba gibi görünmektedir. Ancak bu terim standart ya da tek biçimli olmayan çok sayıdaki farklı uygulamaların genel adıdır. Oldukça hareketli olan, açık bilinçli düzeyde yapılan veya fiziksel sağlık ve tedavi amacıyla yapılan meditasyonlar da mevcuttur. Dinî inançlardan bağımsız olarak meditasyon bir başka düzeydeki gerçekliği algılamayı sağlayabilir. Meditasyon ister bir dua, ister derin, mistik bir düşünce ve bilinç durumu veya fiziksel ve psikolojik sağlık kazanma arayışı olarak yapılsın, bu başka düzeydeki gerçeklik farkındalığı kişisel olgunlaşma ve gelişim olarak tezahür eder. Varlığı hissetmekle, insanın içinde ve çevresinde olan bitenlerle yoğun bir biçimde ilişkiye geçmektir.
+
+### 🔎 Meditasyon teknikleri
+
+Meditasyon teknikleri, belli başlı gruplarda toplanamayacak kadar çeşitlilik gösterir. Bu söz konusu teknikler dinsel kökenli geleneklere göre, her birinin kendine özgü öğretileri olan dini okullara ya da dini yönelişlere göre farklı olabilir. Birçok okul değişen meditasyon tekniklerine bağlı kalmıştır. Meditasyon teknikleri bunun yanı sıra, özellikle 20.yy.ın 50'li yıllarından itibaren batı öğretilerine ve uzak doğu öğretilerinin bir kısmına ilham vermiştir. Meditasyon teknikleri gereksinimlere göre batı öğretilerine uyarlanmıştır.
+
+Tüm meditasyon teknikleri, gündelik bilinç halinin gerçek farkındalığa dönüştürülmesini sağlayan manevi bir aracı yöntem olarak adlandırılabilir. Bu yöntem vasıtasıyla, şimdiye kadar yaşanmış olan şeyler geride bırakılır, kişi özellikle beklentilerden, geçmişteki öznel anlam yüklü yaşanmışlıklardan ve gelecekle ilgili planlardan meditasyon sayesinde arınır.
 
 **Maddenin ana başlıkları:** Meditasyonun amacı · Meditasyon teknikleri · Meditasyonun etkileri · Uzakdoğu’dan esinlenmiş yeni meditasyon teknikleri · Meditasyon’un Doğulu ve Batılı tarafından yorumlanma farkı · Dinsel sistemlerde meditasyon · Meditasyonun faydaları · Meditasyon üzerine araştırmalar
 
@@ -84,6 +104,22 @@ Meditasyon, birçok kültürde ve dinde uygulanan manevi bir arınma tekniğidir
 Zen (Japonca: 禪, hiragana: ぜん), kökeni Hindistan'daki dhyana (ध्यान) ekolüne kadar uzanan bir Mahāyāna Budist ekolünün Japoncadaki ismidir. Hindistan'dan Çin'e geçen eköl, burada ch'an (禪) olarak ismini duyurmuştur. Tang Hanedanlığı döneminde Çin'de belli başlı Budist okullar arasına giren ch'an, Çin'den Kore, Vietnam ve Japonya'ya yayılmıştır. 20. yüzyılda Batı'da tanınmaya başlanan bu okul, İngilizce ve diğer Batı dillerine Zen ya da Zen Budizm ismiyle girmiştir.
 
 Zen, diğer Budist okulların arasından aydınlanma amacıyla yapılan meditasyona verdiği önemle ayırt edilir. Meditasyon anlamına gelen Çince zuochan ve Japonca zazen kelimeleri Ch'an/Zen kelimesinden türetilmiştir. Bu nedenle Batı'da yalnızca bir meditasyon pratiğinden ibaret olarak algılanan Zen, aslında Budizmin bir koludur. 20. yüzyılın ortalarından itibaren Batı'da bir felsefe, bir yaşam tarzı, bir sanat akımı vs. olarak yaygınlaşmıştır. Ancak bu Batılı bakış açısı, Uzakdoğu'daki Zen Budistlerin çoğunluğu tarafından paylaşılmamaktadır.
+
+### 🔎 Zen okulunun kökeni
+
+Zen'in kökleri Hint Budizmine kadar geri götürülür. Adını meditasyon anlamına gelen Sanskritçe dhyana teriminden alır.
+
+Zen okulunun en önemli tezi Sakyamuni Buddha'nın öğretisinin sözle anlatılamayacağıdır. Efsaneye göre Buda, bir gün elinde bir çiçekle onun vaazını bekleyen öğrencilerinin önünde konuşmadan oturur. Öğrencileri arasından sadece Kasyapa Buda'nın mesajını anlar ve gülümser. Böylelikle Dhyana (Zen) Kasyapa'ya aktarılmıştır.
+
+Geleneksel kaynaklara göre Çin Zen'i milattan sonra yaklaşık 500 yıllarında Bodhidharma adlı Hint Budist keşiş tarafından kurulmuştur. 6. yüzyılda Kasyapa'nın 28. kuşaktan öğrencisi Bodhidharma Çin'e gelir ve Ch'an okulunu burada kurar.
+
+Bodhidharma, yerine müridi Huike'yi atamış ve böylece o, ilk Çinli patrik ve Zen okulunun Çin'deki ikinci piri olmuştur.
+
+### 🔎 Zen Öğreti ve Pratikleri
+
+Mahayana Budizmindeki diğer okullarda olduğu gibi, Zen'de de tüm duyarlı varlıkların Buda-doğasına sahip olduğu kabul edilir ve bunun zihnin kendi doğasından başka bir şey olmadığı vurgulanır. Zen uygulamasının amacı her bir bireyin içindeki bu Buda-doğasının, günlük yaşamda meditasyon ve farkındalık yoluyla keşfedilmesidir. Zen uygulayıcıları bu çalışmanın varoluş hakkında yeni bir perspektif ve kavrayış kazandıracağına ve nihayetinde aydınlanmaya ulaşılacağına inanır.
+
+Diğer Budist okulların pek çoğundan farklı olarak, Zen kutsal metinlere ve metafizik konularda konuşmalara bel bağlanmaması gerektiğini iddia eder. Çünkü bunlar uygulayıcıyı, kendi içinde Buda-doğasını doğrudan sezgisel olarak kavramaya çalışmak yerine, dışsal bir cevap arayışına yöneltir.
 
 **Maddenin ana başlıkları:** Zen okulunun kökeni · Zen Öğreti ve Pratikleri · Zen ve Sanat · Batı'da Zen · Kitaplar
 
@@ -142,4 +178,5 @@ Scriptorium, Orta Çağda el yazması kitapların üretildiği ve kopyalandığ�
 - [Lisansüstü ve Akademik Kariyer — Monk Mode Disiplin Sistemi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Monk Mode Disiplin Sistemi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

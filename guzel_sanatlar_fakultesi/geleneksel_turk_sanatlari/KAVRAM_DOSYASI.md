@@ -2,7 +2,7 @@
 
 # 🧩 Geleneksel Türk Sanatları — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -36,6 +36,28 @@ flowchart LR
 
 İznik çinisi, ilk olarak 15. yüzyılda Çin'den gelen mavi ve beyaz seramiklerden etkilenerek ortaya çıkmıştır. O dönemde yapılan Bursa Yeşil Camii ve türbesinde (1421), Bursa Muradiye Camii'nde (1426) ilk örneklerine rastlanır. 16. yüzyıldaysa Osmanlı Devleti'nin de güçlenmesi ve yeni yapıların ortaya çıkmasıyla İznik çinisi en ihtişamlı günlerini yaşadı. Bu dönemde yapılan Süleymaniye Camii ve Selimiye Camii gibi eserlerde İznik çinisiyle süslemeler yapılmıştır. 17. yüzyılda ise İznik çinisi kaybolmaya başlamış ve 18. yüzyıl başlarında tamamen yok olmuştur. 300 yıl aradan sonra 1985'te Faik Kırım Usta, İstanbul'dan İznik'e gelerek Eşref Eroğlu ve eşi Seyhan Eroğlu ile birlikte bir atölye kurmuştur. İznik çinileri tekrar üretilmeye başlanmıştır. XV. ve XVI. yüzyıllarda Osmanlı Türk medeniyet sanatının zirvelerinden biri olan İznik çinisinin camilerde, saraylarda, Türk ve dünya müzelerinde mevcut örnekleri sergilenmektedir.
 
+### 🔎 İznik Çinisi yapım aşamaları
+
+Desen Tasarımı: İznik çinisi değişik biçimlerde olduğundan (tabak, vazo vb.) öncelikle uygun desen bu yapılacak çalışmaya göre belirlenir.
+
+Desen İğneleme: Yapılacak desen kâğıt üzerinde çizgileri iğneyle delinir.
+
+Hamur Hazırlama: Yapılacak olan çiniye göre kuvars yoğunluğu yüksek hamur karışımı el ile yoğrulur.
+
+Kalıba Dökme: Hazırlanan tahta kalıplara hamur hâlindeki karışım el baskısı yardımıyla basılır.
+
+Kurutma: Baskılar doğal ortamda kurutulur.
+
+Ön Fırınlama: Kuruyan kalıplar için ön fırınlama yapılır.
+
+Dolgu: İznik çinisi yapısına desenin tam olarak uygulanabilmesi için dolgu yapılır.
+
+Desen Aktarımı: Delikli desen kalıbından kömür tozu ile çini kalıbına aktarım yapılır. Çini kalıbında desen belirmiş olur.
+
+Kontürleme: Çizgiler kalem yardımıyla belirginleştirilir.
+
+Boyama: Desenler oksit özelliği taşıyan boyalar ile boyanır.
+
 **Maddenin ana başlıkları:** İznik Çinisi yapım aşamaları
 
 **Komşu kavramlar:**
@@ -62,6 +84,12 @@ Osmanlı devletinde süslü el yazma üretiminin ana kaynağı Osmanlı İmparat
 
 16. yüzyıl boyunca Osmanlı Nakkaşhanesinde özellikle Herat, Semerkant, Şiraz, Bağdat ve Tebriz saraylarından nakkaşların getirilmesiyle büyük değişimler yaşanmıştır. Sonrasında da Balkanlar, Avrupa ve Orta Asya'dan resim ustalarının gelişiyle resimde batı ve doğu usulleri Osmanlı nakkaşhanesinde harmanlanmıştır.
 
+### 🔎 Gelişim ve tarihçe
+
+Minyatür sanatının Osmanlılara geçişi Osmanlıların etkileşim içerisinde bulunduğu kendinden önce ve aynı dönem var olmuş İlhanlılar, batı İran, Irak ve Kafkasya yöresinde bulunan Karakoyunlular, kuzey batı İran ve doğu Anadolu'da bulunan Akkoyunlular, İran ve Orta Asya'da bulunan Timurlular ve Memlûkler vasıtasıyla geçmiştir. Özellikle Fars kültürü Osmanlı Saray kültürüne model olmuş ve Osmanlı sanatı ve edebiyatı Fars kültüründen güçlü bir şekilde etkilenmiştir.
+
+Osmanlı İmparatorluğunda, minyatür sanatı etkileşim halinde olduğu bu kültürlerden izler barındırmakla birlikte, Osmanlı döneminde kendine özgü bir şekil almıştır. Osmanlıların ayrıca Avrupa, Balkan ve Akdeniz topluluklarıyla da kültürel alış veriş içerisinde olması bunda etkili olmuştur.
+
 **Maddenin ana başlıkları:** Gelişim ve tarihçe · Diğer kaynaklar · Ek kaynaklar
 
 **Komşu kavramlar:**
@@ -81,6 +109,12 @@ Osmanlı devletinde süslü el yazma üretiminin ana kaynağı Osmanlı İmparat
 ![Hüsn-i hat](../../assets/lessons/islamic_calligraphy.webp)
 
 Hüsn-i hat, Arap harfleri çevresinde oluşmuş güzel yazı sanatıdır. "İnce, uzun, doğru yol, birçok noktanın birbirine bitişerek sıralanmasından meydana gelen çizgi, çizgiye benzeyen şeyler ve yazı" anlamlarına gelen hat; İslam kültüründe "yazı" ve "güzel yazı" (hüsn-i hat, hüsnü'l hat, el-hattu'l hasen) manalarında kullanılmıştır. Hat sanatkarına verilen isim olan "hattat" tahminen 4. - 5. yüzyıldan sonra kullanılmaya başlanmıştır. İlk hattat Ali, hat sanatını kullanarak Kur'an-ı Kerim'in güzel biçimde yazılmasını sağlamıştır.
+
+Hat sanatının doğduğu dönemde ortaya çıkan başlıca yazı çeşitlerin Makîlı ve Kûfi'dir. Bu yazıların köşelenmesi ve yuvarlanıp yumuşatılması halinde ortaya çıkmış diğer yazı çeşitleri Muhakkak, Nesih, Rika, Reyhânî, Sülüs ve Tevkî gibi çeşitlerdir. Bunların geneline Aklam-ı Sitte
+
+denir. bunlar dışında Tâlik, Tomar, Divâni, Sümbüli, İcaze ve Gubarî gibi hat çeşitleri de vardır. Bölgelere göre hatlar Mağribî (Kayrevânî, Endülüsî, Fâsî, Mağribî, Sudanî), Tâlik (Tâlik, Nestâlik, Divanî, Şîkeste, Divanî Celî) ve Uzakdoğu (Sinî, Cavî) olarak da adlandırılabilecek çeşitleri vardır.
+
+### 🔎 Hat türleri
 
 Hat sanatının doğduğu dönemde ortaya çıkan başlıca yazı çeşitlerin Makîlı ve Kûfi'dir. Bu yazıların köşelenmesi ve yuvarlanıp yumuşatılması halinde ortaya çıkmış diğer yazı çeşitleri Muhakkak, Nesih, Rika, Reyhânî, Sülüs ve Tevkî gibi çeşitlerdir. Bunların geneline Aklam-ı Sitte
 
@@ -120,4 +154,5 @@ denir. bunlar dışında Tâlik, Tomar, Divâni, Sümbüli, İcaze ve Gubarî gi
 - [Araştırma ve Bitirme — Geleneksel Türk Sanatları: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
 - [Lisansüstü ve Akademik Kariyer — Geleneksel Türk Sanatları: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Geleneksel Türk Sanatları: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

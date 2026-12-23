@@ -2,7 +2,7 @@
 
 # 🧩 Orman Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -68,6 +68,18 @@ Dünyanın en canlı, en kuvvetli ve yayılma kabiliyeti en yüksek olan orman t
 
 Büyük çoğunluğu, her dem yeşil ağaçlardan meydana gelen tropik yağmur ormanında ağaçların tepeleri zayıf, dallanma gevşek, gövde şekilleri düzensiz, ağaç kabukları parlaktır. Dallar üzerinde epiphyte denen eğrelti, orkide gibi konuk bitkiler, çeşitli sarılıcı ve tırmanıcı bitkiler, ormanın genel görünüşünde büyük rol oynarlar. Tozlaşma, böcekler ve kelebekler yoluyla olur. Tropik yağmur ormanının bazı ağaçları gövde üzerinde de çiçeklenme yapabilirler. Olağanüstü istila edici bir kuvvete sahiptir.
 
+### 🔎 Orman çeşitleri
+
+Dünyanın en canlı, en kuvvetli ve yayılma kabiliyeti en yüksek olan orman tipidir. Orman ekosistemi bu tipte en yüksek seviyesine ulaşmıştır. Yüksek sıcaklık ve rutubetin bir araya geldiği yörelerde yağmur ormanı teşekkül etmiştir. Yağış miktarı esas itibarıyla 2000-4000 milimetre arasında değişmekle beraber bazı mıntıkalarda 10.000 milimetreye ulaşır. Ortalama yıllık sıcaklık 20-30 °C arasında değişir. En soğuk ayda 18 °C'nin altına düşmez. Mevsim değişmeleri olmadığından tropik yağmur ormanı ağaçlarında, ilkbahar ve sonbahar odunu meydana gelişi görülmez.
+
+Büyük çoğunluğu, her dem yeşil ağaçlardan meydana gelen tropik yağmur ormanında ağaçların tepeleri zayıf, dallanma gevşek, gövde şekilleri düzensiz, ağaç kabukları parlaktır. Dallar üzerinde epiphyte denen eğrelti, orkide gibi konuk bitkiler, çeşitli sarılıcı ve tırmanıcı bitkiler, ormanın genel görünüşünde büyük rol oynarlar.
+
+### 🔎 Ormanların yararları
+
+Ormanların yapacak, yakacak ve tali ürünlerle sağladığı değerlerdir. Ormanın ilk bakıştaki faydası, ürünlerin çeşitli iş ve sanayi kollarında hammadde olarak kullanılması veya tüketimi şeklinde göze çarpmaktadır. İnşaatta, kimya ve diğer sanayi kuruluşlarında, madencilik, ulaştırma, bayındırlık gibi ekonomik faaliyetlerde odun hammaddesinin kullanış yerleri gün geçtikçe artmaktadır. Odun hammaddesinin bu derece önem kazanmasının sebebi, sahip olduğu teknolojik vasıflarından ve devamlı üreyebilen; iyi bakıldığı takdirde tükenmez bir kaynağı olmasından ileri gelmektedir.
+
+Teknolojinin gelişmesi ve elektrik enerjisi, petrol, maden kömürü gibi çeşitli enerji maddelerinin bulunmuş olmasına rağmen odun, yakacak maddesi olarak önemini sürdürmektedir. Dünya odun üretiminin hemen hemen % 50'si yakacak olarak kullanılmakta ve özellikle gelişmekte olan ülkelerde bu oran % 80'e varmaktadır.
+
 **Maddenin ana başlıkları:** Orman çeşitleri · Ormanların yararları
 
 **Komşu kavramlar:**
@@ -113,6 +125,16 @@ Bir büyüme, halkanın iç kısmında büyüme nispeten hızlı olduğundan erk
 
 Ilıman bölgelerde birçok ağaç kabuğu her yıl bir büyüme halkası yapar. Bir ağacın hayatının tüm dönem için, bir yıl-by yıllık kayıt, ağaçın hangi iklim koşullarında büyüdüğü yansıtır.
 
+### 🔎 Tarih
+
+Dendrokronoloji, astronom AE Douglass, Arizona Üniversitesi'nde Ağaç Halka Araştırma Laboratuvarı kurucusu olup 20. yüzyılın ilk yarısında geliştirilmiştir. Douglass güneş lekesi faaliyet döngülerini anlamak için güneş aktivite değişikliklerini daha sonra ağaç halkası büyüme modelleri (yani, güneş lekeleri → iklim → ağaç halkaları) tarafından kaydedilen yeryüzünde iklim modellerini kullanılarak oluşturulan bir sistemdir.
+
+### 🔎 Büyüme halkaları
+
+Ayrıca, ağaç halkalar veya halkaları olarak adlandırılan büyüme halkaları, bir ağacın gövdesinden geçen yatay bir kesitini gösterebilir. Büyüme halkaları vasküler kambiyum (demet kambiyumu), yanal bir meristem olarak sınıflandırılır ve kabuğa yakın hücre tabakası ise yeni büyüme sonucu oluşur. Bu büyüme çapı, ikincil büyüme olarak bilinir. Yılın sezon boyunca büyüme hızındaki değişim sonucu halkaları görülür ve böylece bir halka genellikle ağacın hayatında bir yıl geçişi işaretler. Mevsimlerdeki farklılık oldukça belirgindir.
+
+Bir büyüme, halkanın iç kısmında büyüme nispeten hızlı olduğundan erken büyüme mevsimi oluşur. (dolayısıyla ahşap daha az yoğun olan) ve "erken odun" veya "bahar ahşap" ya da "geç bahar ağaç" olarak bilinir. Dış kısmı "geç ahşap" (ve bazen ama bazen sonbaharda genellikle yaz aylarında üretilen "yaz ahşap", olarak adlandırılan olmuştur) ve yoğundur.
+
 **Maddenin ana başlıkları:** Tarih · Büyüme halkaları · Uygulamalar
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dendrokronoloji) · CC BY-SA 4.0 — Görsel: Arpingstone · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tree.ring.arp.jpg)*
@@ -142,4 +164,5 @@ Ilıman bölgelerde birçok ağaç kabuğu her yıl bir büyüme halkası yapar.
 - [Lisansüstü ve Akademik Kariyer — Orman Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Orman Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

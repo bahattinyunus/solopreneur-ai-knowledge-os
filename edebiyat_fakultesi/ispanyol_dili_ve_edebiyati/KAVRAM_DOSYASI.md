@@ -2,7 +2,7 @@
 
 # 🧩 İspanyol Dili ve Edebiyatı — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -41,6 +41,16 @@ flowchart LR
 Don Kişot (İspanyolca telaffuz: [doŋ kiˈxote]) veya Don Kihote (İspanyolca telaffuz: [doŋ kiˈʃote]), İspanyol yazar Miguel de Cervantes tarafından yazılan klasik bir romandır. İlk olarak 1605 ve 1615 yıllarında iki bölüm halinde yayımlanan roman, Batı edebiyatının kurucu eserlerinden biri olarak kabul edilir ve genellikle ilk modern roman olarak değerlendirilir. Roman, birçok tanınmış yazar tarafından "tüm zamanların en iyi kitaplarından biri" ve "dünya edebiyatının en iyi ve en merkezi eseri" olarak nitelendirildi. Aynı zamanda dünyanın en çok tercüme edilen kitaplarından biri ve tüm zamanların en çok satan romanlarından biridir.
 
 Romanın konusu, La Mancha'da yaşayan ve alt tabaka soylu olan Alonso Quijano'nun maceralarına odaklanır. Quijano, okuduğu şövalye romanslarına kendini öyle kaptırır ki aklını yitirir ve Don Kişot de la Mancha adını alarak gezgin bir şövalye olmaya karar verir. Amacı, şövalyelik geleneğini yeniden canlandırmak ve ülkesine hizmet etmektir. Yanına sadık bir silahşor olarak basit bir köylü olan Sancho Panza'yı alır. Sancho, Don Kişot'un yüce söylemlerine karşılık, pratik zekâsı ve saf gerçekçiliğiyle hikâyeye ayrı bir boyut kazandırır. Romanın ilk bölümünde Don Kişot, dünyayı olduğu gibi görmek yerine, kendini efsanevi bir şövalye hikâyesinin başkahramanı olarak hayal etmeyi tercih eder. Ancak Salvador de Madariaga'nın Guía del lector del Quijote adlı eserinde belirttiği gibi, hikâye boyunca "Sancho’nun ruhu gerçeklikten hayale yükselirken, Don Kişot’unki ise hayalden gerçeğe doğru alçalır."
+
+### 🔎 Yazılış aşaması
+
+Cervantes, çalışmalarını dilin Orta Çağ biçimi olan eski İspanyolca'dan bolca örnekleme yaparak modern İspanyolca dilinde yazdı. Temmuz 1604'te Cervantes, eserin ilk bölümünün haklarını bilinmeyen bir meblağ karşılığında yayıncı Francisco de Robles'a sattı. Basım ruhsatı Eylül'de verildi, basımı Aralık'ta tamamlandı ve kitap 16 Ocak 1605'te çıktı.
+
+Eserin satış başarısı, korsan basımlara zemin hazırladı. 1614 yılında gizemli bir yazar tarafından Avellaneda mahlasıyla sahte bir ikinci bölüm yayınlandı. Bu gelişme, Cervantes'i gerçek bir ikinci bölüm yazmaya teşvik etti ve yeni sahte kitapların önüne geçmek niyetiyle olay örgüsünde Don Kişot'u öldürdü. Bu ikinci eser Cervantes'in ölümünden bir sene önce, 1615 yılında yayınlandı.
+
+### 🔎 Hiciv yönü
+
+Cervantes, hakikatte öyle olmadığı halde, ünlü kişilere atfedilerek, süslü sözlerle doldurulmuş olan ve böylece yazarının aslında okura karşı sahtekarlık yapmış olduğu dönemin şövalyelik romanlarını eleştirir. Ona göre bu tür hilekâr tutumlar yerine, yazar özgün olabilmeli ve bu uğurda gerektiğinde yerleşik kalıplarla kavga ederek ve okuru aldatmaksızın ona ulaşabilmelidir. Cervantes'in yine roman kahramanları üzerinden, eski dönemi temsil eden şövalyelik romanlarına yönelik eleştiride bulunurken, "akıllıca sanattan mahrum" bu eserlerin, gereksiz kimseler gibi Hristiyanlık topraklarından kovulması gerektiğinin belirtilmesi dikkat çekicidir.
 
 **Maddenin ana başlıkları:** Yazılış aşaması · Hiciv yönü · Ana karakterler · Konu · Türkçe baskısı
 
@@ -90,6 +100,16 @@ Yaşamının sonlarına doğru ünlü eseri Don Quijote (Don Kişot)'u hapishane
 
 MS 711'de başlayan Arap istilası sonrasında, İber Yarımadası'nda konuşulan Latince giderek yerel bir dile dönüştü. 9. yüzyılda iç bölgenin kuzeyindeki Burgos kenti dolaylarında ortaya çıkan Kastilya lehçesi, İspanya'nın Arap istilasından kurtulmasıyla güneye doğru yayılma gösterdi. 11. yüzyılda Madrid ve Toledo dolaylarında konuşulan bu dil, 15. yüzyılda Kastilya ve Aragon krallıklarının birleşmesiyle İspanya'nın resmi dili oldu.
 
+### 🔎 Orta Çağ
+
+11. yüzyıldan kalma bilinen ilk İspanyol edebiyatı metinleri Arap harfleriyle Kastilya lehçesiyle yazılmış, yalnızlık ve sevgi gibi ince duyguları dile getiren kısa şiirlerdir. Daha sonraları ise Avrupa'nın tümünde yaygınlık kazanan kahramanlık destanları, İspanya'da da yaygın bir edebiyat türü oldu. Bunlar arasında en önemlisi olan ve 12. yüzyıldan günümüze ulaşan Poema (Cantar) de Mio Cid adlı 3.750 dizelik, yazarı bilinmeyen şiir El Cid lakabıyla tanınan Kastilyalı soylu Ruy Diaz de Vivar'ın başından geçen olayları anlatıyordu. Fransız destanlarının yanı sıra, aynı dönemde dinsel konulu şiirler de yazılıyordu.
+
+Öte yandan, 1085'te Toledo'nun Arap istilasından kurtulmasıyla bu kent, doğu dillerinden yapılan çeviriler için bir merkez olmuştu. Bu çeviriler ise düzyazı türünün gelişmesinde önemli bir etken oldu.
+
+### 🔎 Altın Çağ
+
+1479'da İspanya'nın Aragon ve Kastilya krallıklarının yönetiminde bir birliğe kavuşması, basım yönteminin bulunması, Kristof Kolomb'un Amerika'yı keşfi ve İtalya ile kurulan kültür alışverişi İspanyol Rönesansının başlamasında etken oldu. 16. ve 17. yüzyılları kapsayan altın çağ İspanyol edebiyatının en görkemli dönemidir. Dönemin başlangıcında yazarı bilinmeyen Comedia de Calixto y Melibea (1499) adlı roman bir başyapıt niteliği taşıyordu. Halkın uzun bir süre beğendiği şövalye romanslarının yerini bir yandan İtalyan edebiyatından etkilenen ve kırsal yaşamı yücelten pastoral roman, bir yandan da kökeni İspanya'da olan pikaresk roman aldı. Şövalye romansına tepki olarak doğan ve sevimli bir serserinin yaşamöyküsünü konu alan pikaresk romanın ünlü örneği yazarı bilinmeyen Lazarillo de Tormes'tir (1554).
+
 **Maddenin ana başlıkları:** Orta Çağ · Altın Çağ · 18. ve 19. yüzyıllar · Çağdaş Dönem
 
 **Komşu kavramlar:**
@@ -119,6 +139,26 @@ Amerika Birleşik Devletleri'nin anayasası bir resmî dil tanımlamamakla birli
 Özellikle güney bölgelerinde sadece İspanyolca konuşarak yaşanabilir.
 
 İspanyolca; Birleşmiş Milletler, Avrupa Birliği, Amerikan Devletleri Örgütü, İbero-Amerikan Devletleri Örgütü, Afrika Birliği, UNASUR, Antarktika Anlaşması Sekreterliği, Latin Birliği, Karayip Ortak Pazarı ve NAFTA gibi uluslararası ve bölgelerarası organizasyonlarda resmî dil olarak kullanılmaktadır.
+
+### 🔎 Konuşulduğu coğrafya
+
+Günümüzde dünyada 470 milyon ila 500 milyon kişinin İspanyolca konuştuğu tahmin edilmektedir.
+
+İspanyolca dünyada en çok ülkede resmî dil olarak kabul edilen dildir. Resmî dil olarak İspanyolcayı kullanan ülkeler: İspanya, Küba, Arjantin, Bolivya, Kolombiya, Kosta Rika, Şili, Ekvador, Guatemala, Ekvator Ginesi, Honduras, Meksika, Nikaragua, Panama, Paraguay, Peru, Porto Riko, Dominik Cumhuriyeti, El Salvador, Uruguay ve Venezuela'dır.
+
+Amerika Birleşik Devletleri'nin anayasası bir resmî dil tanımlamamakla birlikte, ülkenin genelinde İngilizceden sonra en çok konuşulan ikinci dil İspanyolcadır. Ülke içinde ana dili İspanyolca olan 41 milyon kişi vardır.
+
+Özellikle güney bölgelerinde sadece İspanyolca konuşarak yaşanabilir.
+
+### 🔎 İspanik dünyası
+
+Avrupa'da İspanyolca sadece İspanya'da resmî dildir. Cebelitarık'ta resmî dil İngilizce olmasına rağmen İspanyolca yoğun şekilde konuşulur. Benzer şekilde Andorra'da da Katalanca resmî dil olmasına rağmen, İspanyolca büyük halk kesimleri tarafından konuşulan dil olma özelliğini taşır.
+
+İspanyolca dünyada 20 ülkede yoğun biçimde konuşulmaktadır. Ayrıca Avrupa'da Birleşik Krallık, Fransa ve Almanya'da küçük topluluklar da bu dili konuşmaktadır. İspanyolca Avrupa Birliği'nin de resmî dillerinden bir tanesidir. İsviçre'de nüfusun %1,7'sinin ilk dili İspanyolcadır ve bu 4 resmî dilin ardından en çok konuşulan dildir.
+
+İspanyolca; Avrupa'da İngilizce, Fransızca ve Almancanın ardından en çok konuşulan dördüncü dildir.
+
+İspanyolca konuşulan ülkeler arasında İspanya ve Ekvador Ginesi haricinde, resmî dili İspanyolca olan tüm ülkeler Amerika kıtasında bulunur.
 
 **Maddenin ana başlıkları:** Konuşulduğu coğrafya · İspanik dünyası · İspanyol Kraliyet Akademisi · İspanyol Dili Akademileri Birliği · Kastilyaca · Alfabe · Dilin yapısı ve dilbilgisi · İspanyolca bazı ifadeler
 
@@ -159,4 +199,5 @@ Amerika Birleşik Devletleri'nin anayasası bir resmî dil tanımlamamakla birli
 - [Lisansüstü ve Akademik Kariyer — İspanyol Dili ve Edebiyatı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — İspanyol Dili ve Edebiyatı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

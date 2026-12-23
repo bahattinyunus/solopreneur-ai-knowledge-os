@@ -2,7 +2,7 @@
 
 # 🧩 Aktüerya Bilimleri — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,16 @@ Actuarial science includes a number of interrelated subjects, including mathemat
 
 Many universities have undergraduate and graduate degree programs in actuarial science. In 2010, a study published by job search website CareerCast ranked actuary as the #1 job in the United States. The study used five key criteria to rank jobs: environment, income, employment outlook, physical demands, and stress. In 2024, U.S. News & World Report ranked actuary as the third-best job in the business sector and the eighth-best job in STEM.
 
+### 🔎 Subfields
+
+Actuarial science became a formal mathematical discipline in the late 17th century with the increased demand for long-term insurance coverage such as burial, life insurance, and annuities. These long term coverages required that money be set aside to pay future benefits, such as annuity and death benefits many years into the future. This requires estimating future contingent events, such as the rates of mortality by age, as well as the development of mathematical techniques for discounting the value of funds set aside and invested. This led to the development of an important actuarial concept, referred to as the present value of a future sum. Certain aspects of the actuarial methods for discounting pension funds have come under criticism from modern financial economics.
+
+### 🔎 History
+
+Historically, much of the foundation of actuarial theory predated modern financial theory. In the early twentieth century, actuaries were developing many techniques that can be found in modern financial theory, but for various historical reasons, these developments did not achieve much recognition.
+
+As a result, actuarial science developed along a different path, becoming more reliant on assumptions, as opposed to the arbitrage-free risk-neutral valuation concepts used in modern finance. The divergence is not related to the use of historical data and statistical projections of liability cash flows, but is instead caused by the manner in which traditional actuarial methods apply market data with those numbers. For example, one traditional actuarial method suggests that changing the mix of investments can change the value of liabilities and assets (by changing the discount rate assumption).
+
 **Maddenin ana başlıkları:** Subfields · History
 
 **Komşu kavramlar:**
@@ -65,6 +75,20 @@ Sigorta, risklerin gerçekleşmesi sonucu doğabilecek zararları gidermek için
 
 İnsanların tüm varlık ve girişimleri risk (riziko) adı verilen belirsizliklerin tehdidi altındadır. Sigorta, risklerin gerçekleşmesi halinde doğan zararı karşılar, böylece geleceğin maddi açıdan belirli hale gelmesini sağlar. Sigorta kişi ve kurumlara güven sağlar, böylece geleceğin planlanmasını mümkün kılar, girişimciliği teşvik eder.
 
+### 🔎 Sigortanın işleyişi
+
+Sigorta, temelde, benzer riske maruz kalan kişilerin (sigortalılar) maddi güçlerini birleştirerek yardımlaşmasıdır. Sigorta şirketlerinin işlevi, bu kişilerin birbirlerini bulmasını ve gerçekleşen zararların giderilmesini organize etmektir.
+
+Aynı riske maruz kalan kişiler bir araya gelerek gerçekleşen riskleri hep birlikte karşıladıklarında, kişi başına düşen ödeme miktarı düştüğünden büyük bir risk bile herkes için karşılanabilir hale gelebilir. Bir araya gelen kişi sayısı ne kadar fazla olursa, kişi başına düşen zarar miktarı o kadar tahmin edilebilir hale gelir. Olasılık hesaplarında büyük adetler kanunu (veya büyük sayılar kanunu) adı verilen kanuna göre, aynı riske konu olan kıymetlerin sayısı ne kadar fazla olursa, gerçekleşecek hasar, riskin oluşma ihtimaline o denli yakın olacaktır.
+
+### 🔎 Tarihçe
+
+Babilliler'in M.Ö. 1800 yıllarında geliştirdiği Hammurabi Kanunları, sigortanın bilinen ilk hukuki şeklini içeriyordu. Buna göre, bir kervana haydutların saldırması halinde, zarar kervan sahipleri arasında bölüşülür.
+
+Antik Yunan ve Roma medeniyetlerinde bir tür nakliyat sigortası vardı. Gemi sahipleri, ticaret seferine çıkacakları zaman sermaye olarak deniz ödüncü denilen bir borç alırlardı. Eğer gemi sağ salim geri dönerse, gemi sahibi deniz ödüncünü misliyle geri öderdi. Ancak gemi yolda batarsa, deniz ödüncü gemi sahibinde kalırdı.
+
+Yine aynı dönemde, Rodos Kuralları denilen bir düzenlemeyle müşterek avarya kavramı ortaya çıktı. Buna göre, kaptan bir tehlikeyle karşılaştığında gemisini kurtarmak için yükün bir kısmını denize atarsa, bu zarar gemi ve yük sahipleri arasında paylaşılırdı.
+
 **Maddenin ana başlıkları:** Sigortanın işleyişi · Tarihçe · Konservasyon
 
 **Komşu kavramlar:**
@@ -82,6 +106,22 @@ Sigorta, risklerin gerçekleşmesi sonucu doğabilecek zararları gidermek için
 Risk veya riziko, bir olayın gerçekleşme olasılığı ve olaydan etkilenme olanağıdır. Değerler, fiziksel sağlık, toplumsal statü, duygusal durum ya da görülemeyen belirli bir eylem, aksiyon ya da eylemsizlik sonucu risk alındığında kazanılabilir ya da kaybedilebilir. Risk aynı zamanda belirsizlikle kasıtlı etkileşim olarak da tanımlanabilir. Belirsizlik olası, tahmin edilemeyen, ölçülemeyen ve kontrol edilemeyen sonuç olup; risk bu sonuca rağmen karar almanın bir neticesidir.
 
 Risk algısı, bir riskin olasılığı ve şiddeti hakkında insanların aldığı sübjektif bir yargı (kanı) olup, kişiden kişiye değişiklik gösterebilir. Her bir insan çabası biraz risk taşır, ama bazıları diğerlerinden daha risklidir.
+
+### 🔎 Tanımlar
+
+Oxford İngilizce Sözlüğü 1621'deki şekliyle kâr ve gelir elde etmek için çalışma anlamına gelen İngilizcedeki ilk kullanımından bahseder (Arapça orijinalinden gelen kelime şekli ‘رزق’ “risque”dir) ve 1655’ten itibaren “risk” şekliyle kullanılır.
+
+Riski şöyle tanımlar: Kayıp, yaralanma olasılığı (na maruz kalmak) veya istenmeyen ve tehlikeli durum; şans ya da böyle bir olasılığı içeren durum.
+
+1. Risk belirsiz bir olay hatta bir koşuldur ki, eğer meydana gelirse, en azından bir proje (obje)nin etkilenmesini içerir (Bu tanım ‘Proje’ terminolojisi kullanılarak, projelere başvuruları kaldırarak kolayca evrensel yapılır).
+
+2. Bir şeyin olasılığı eğer meydana gelirse ortaya çıkan maliyet veya faydayla çarpılır (Bu konsept “Beklenen Değer” ya da “Risk Faktörü olarak bilinir ve riskin seviyelerini kıyaslamakta kullanılır).
+
+### 🔎 Uygulama Alanları
+
+Risk hayatın bütün alanlarındadır ve risk yönetimi büyük bir organizasyonu yönetirken ya da sadece yolda karşıdan karşıya geçerken hepimizin yapması gereken bir şeydir. Bununla birlikte riski bazı özel uygulama alanlarındaki risk uygulayıcılarını göz önünde bulundurarak tanımlamak daha uygundur.
+
+Ekonomik risk beklenenden daha yüksek maliyet ya da beklenenden düşük kâr olarak anlaşılabilmektedir. Sebepler çok sayıda olabilir, örneğin hammadde fiyatlarındaki artış, tesisin yapımının gecikmesi, üretim hattındaki sorunlar, piyasada ciddi bir rakibin ortaya çıkması, kilit personel kaybı, siyasi rejimin değişimi ya da doğal felaketler. Ekonomi, risk ve din arasında kuvvetli bir bağ vardır. Max Weber olağanüstü durumlar ile kapitalizm arasındaki bağlantıyı tanımlayan ilk kişidir. İlk eserlerinde Amerikalıları ve üretimlerin hali hazırdaki anlamlarının etkilerini araştırmıştır.
 
 **Maddenin ana başlıkları:** Tanımlar · Uygulama Alanları · Risk değerlendirme ve analizi · Endişe, risk ve karar alma · Denetim riski · Bibliyografi
 
@@ -117,4 +157,5 @@ Risk algısı, bir riskin olasılığı ve şiddeti hakkında insanların aldı�
 - [Lisansüstü ve Akademik Kariyer — Aktüerya Bilimleri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Aktüerya Bilimleri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

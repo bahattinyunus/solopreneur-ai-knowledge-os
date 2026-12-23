@@ -2,7 +2,7 @@
 
 # 🧩 Görsel İletişim Tasarımı — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -38,6 +38,16 @@ flowchart LR
 
 İletişim alanında etkileşimi yeniden dizayn etmek ve iletişim olanaklarını geliştirmekle ilgilenen tasarımlar şeklinde yeni bir sistem ortaya çıkmıştır. Yazılım ve uygulamalar iletişim için fırsatlar yaratmakta ve kısıtlamalar getirmektedir. Son zamanlarda Guth ve Brabham, fikirlerin bir sosyal platformda rekabet etme şeklini inceleyerek tasarım fikirleri, iletişim ve platform arasındaki ilişkiler hakkında bir model oluşturdu.
 
+### 🔎 Genel bakış
+
+İletişim tasarımı, insanları mesajlara yanıt vermeleri ve olumlu etki yaratmaları için cezbetmeyi, ilham vermeyi ve motive etmeyi amaçlar. Bu etki, görevlendirilen kuruluşun bir marka oluşturmak veya satışları harekete geçirmek gibi olabilecek hedeflerine yöneliktir. Davranışların değiştirilmesinden, bir mesajın tanıtılmasına ve bilginin yayılmasına kadar uzanabilir. İletişim tasarımı süreci, pazar araştırması, yaratıcılık, problem çözme ve renk teorisi, sayfa düzeni, tipografi ve görsel hiyerarşiler oluşturma gibi teknik beceri ve bilgileri kullanmayı da içeren stratejik iş düşüncesini içerir. İletişim tasarımcıları, fikirleri ve bilgileri çeşitli medyalar aracılığıyla tercüme ederler. Ayrıca güvenilirlik sağlamak ve iletişim yoluyla kitleleri etkilemek için hem geleneksel somut becerileri, hem de tasarım ve pazarlama açısından stratejik düşünme yeteneğini kullanır.
+
+### 🔎 Eğitim
+
+İletişim tasarımı öğrencileri, görsel mesajların nasıl oluşturulacağını ve bunları dünyaya yeni ve anlamlı yollarla nasıl yayınlayacaklarını öğrenirler. Çevremizdeki karmaşık dijital ortamda iletişim tasarımı, hedef kitleye ulaşmanın önemli bir yolu haline geldi. Öğrenciler, iletişimi sanat ve teknolojiyle nasıl birleştireceklerini öğrenmektedir. İletişim tasarımı disiplini, web sayfalarının, video oyunlarının, animasyonların, hareketli grafiklerin ve daha fazlasının nasıl tasarlanacağını öğretmeyi içerir.
+
+İletişim tasarımının ana amacı içeriktir. İçerik, satışları çekmek veya bir mesaj iletmek için bir etkileşim kazanmalı veya müşterinin bir ürünü etkileyici bir şekilde görmesini sağlamalıdır.
+
 **Maddenin ana başlıkları:** Genel bakış · Eğitim · Alt disiplinler
 
 **Komşu kavramlar:**
@@ -68,6 +78,20 @@ Modern haritalarda, özellikle transit sistemler için rota haritaların da bir�
 
 Trafik ve diğer kamu işaretleri bilgi grafikleri sistemlerine dayandırılmaktadır. Yapay insan figürleri gibi simgeler ve amblemlerde verimi, dikkati ve trafik yönü gibi kavramları göstermek amacıyla kullanılır.
 
+### 🔎 Genel bakış
+
+Bilgilendirme grafiklerini bilimsel ya da basit düzeyde medyada ve yayımlanmış çalışmalarda görmekteyiz. Bu metinler kullanışsız yazı formlarını bilgilere dönüştürürler ve dur-git gibi günlük hayatta kullandığımız görsel kısaltmaları bilgileri için kullanırlar.
+
+Gazeteler infografikleri genel olarak hava durumlarının yanı sıra haber değeri olan haritalar ve site planlarını ve istatistiksel veri grafiklerini göstermek için kullanırlar. David Macaulay'ın The Way Things Work kitabı gibi bazı kitaplar neredeyse tamamen infografiklerden oluşmaktadır.
+
+Çoğunlukla çocuk kitaplarında kullanılmasına rağmen, akademik literatürde de yaygın olarak fiziksel sistemi göstermede, özellikle de fotoğraflanamayanlarda (kesit görünüş diyagramlarında, astronomik diyagramlarda, mikroskop ve alt mikroskop sistemlerin resimlerinde) kullanılır.
+
+### 🔎 Tarih
+
+Tarih öncesindeki insanlar ilk bilgi grafiklerini mağara resimlerinde ve haritalarda oluşturdular. Harita yapımı yazı bulunmazdan binlerce yıl önce M.Ö 7500 yıllarında Çatalhöyük'te başladı. Daha sonraları büyükbaş hayvan ve stokları kayıt altına almak için kullanıldı. Mezo Amerikan yerlileri geçmişteki yolculukları tasvir etmek için kullandılar. Okunamayan hikâye ve anıların anlatımı için açıklayıcı ve destekleyici unsur oldular.
+
+1626 yılında Christopher Scheiner'in yayınladığı güneşi incelediği astrolojik araştırma kitabı Rosa Ursina sive Sol'da çeşitli grafikleri kullanmıştır. Güneşin zaman içindeki dönüş rotasını açıklamak için resim serilerini(güneş izlerini takip ederek) kullanmıştır.
+
 **Maddenin ana başlıkları:** Genel bakış · Tarih
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0nfografik) · CC BY-SA 4.0 — Görsel: Sameboat · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Washington_Metro_diagram_sb.svg)*
@@ -89,6 +113,14 @@ Kullanıcı odaklı tasarım (ing. user centered design): Bu tasarım yöntemi, 
 Etkileşim tasarımı (ing. interaction design: İnsan ile makine arasındaki etkileșimin (ing. interaction) hedeflerinin ve yöntemlerinin tespiti.
 
 Hedeflere en etkin biçimde ulaşmanın önündeki makineden veya insandan kaynaklanan engellerin araştırılarak ortadan kaldırılması.
+
+### 🔎 Kullanıcı arayüzü çeşitleri
+
+Grafiksel kullanıcı arayüzü (ing. Graphical User Interface / GUI): Bir programı kullanmak için ekran üzerinde sunulan tüm butonlar, linklenmiş grafikler, linkler, girdi alanları.
+
+İşitsel kullanıcı arayüzü (ing. Auditory User Interface): Ses ile ekran okuma (görme engelliler için) ve sesli kumanda olanağı sağlayan teknolojilerle donatılmış arayüz.
+
+Dokunsal kullanıcı arayüzü (ing. Tactile User Interface): Joystick; robotları uzaktan kumanda etmeye yarayan, dokunmaya, çevirmeye ve çekmeye duyarlı butonlar; dokunmatik ekranlar, dokunarak okunan tek satırlık braille ekran ve görme engelliler için parmak ucu uyarabilen fare.
 
 **Maddenin ana başlıkları:** Kullanıcı arayüzü çeşitleri
 
@@ -123,4 +155,5 @@ Hedeflere en etkin biçimde ulaşmanın önündeki makineden veya insandan kayna
 - [Lisansüstü ve Akademik Kariyer — Görsel İletişim Tasarımı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Görsel İletişim Tasarımı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

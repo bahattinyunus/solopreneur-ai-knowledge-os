@@ -2,7 +2,7 @@
 
 # 🧩 Yazılım Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -41,6 +41,12 @@ flowchart LR
 Yazılım mühendisliği, yazılım geliştirme ile ilgilenen mühendislik dalıdır. Yazılım mühendisliği tanımı ilk olarak 1968 yılında Friedrich L. Bauer tarafından Almanya'da gerçekleştirilen NATO toplantısında gündeme gelmiştir. Ayrıca, matematikçi ve bilgisayar bilimcisi Margaret Hamilton "yazılım mühendisliği" terimini ortaya atan kişilerden biri olarak kabul edilmektedir. Yazılım mühendisliği tanım olarak "karmaşık yazılım sistemlerinin belirli bir hedefe ve sisteme dayalı olarak ve iş bölümü yapılarak, belirli prensipler, yöntemler ve araçlar kullanılarak geliştirilmesidir."
 
 Yazılım mühendisliği belirli aşamalardan oluşmaktadır. Yazılım geliştirmenin yanında yazılımı işletmek de yazılım mühendisliğinin en önemli görevlerindendir. Bu alandaki güncel gelişmeler "Software Engineering Body of Knowledge" (SWEBOK) adlı belgede tarif edilmektedir.
+
+### 🔎 Yazılım geliştirme aşamaları
+
+Karmaşık yazılımları geliştirmek ve bakımını yapmak çok masraflı ve zordur. Bu yüzden, yazılımlar yazılım mühendisleri tarafından nizami olarak planlı bir proje şeklinde geliştirilmektedir. Bu nizami geliştirme planına "yazılım geliştirme süreci" (İngilizce: software development process) adı verilmektedir. Yazılım geliştirme süreci, zamanlamaya dayalı, içerik olarak bölünmüş ve görselleştirilmiş aşamalardan oluşmaktadır. Bu sayede yazılım adım adım ve planlı bir şekilde geliştirilmektedir. Bu aşamalar birbirleri ile bağlantılı olarak geliştirilmektedir.
+
+Başlıca yazılım geliştirme aşamaları şunlardır:
 
 **Maddenin ana başlıkları:** Geçmiş · Yazılım geliştirme aşamaları
 
@@ -112,6 +118,20 @@ Git sürüm kontrol sistemini kullanan her bir çalışma dizini (proje), intern
 
 Git'in şu anki yazılım bakıcılığını, Junio Hamano üstlenmiş durumdadır. Git, GNU Genel Kamu Lisansı'nın 2. sürümüyle lisanslanmış bir özgür yazılımdır. 2.26.0 sürümünden itibaren Türkçe dil desteği sunmaktadır.
 
+### 🔎 Tarihçe
+
+Git'in ortaya çıkışı, çok sayıda Linux çekirdeği geliştiricisinin proje yönetimi için bir önceki sürüm kontrol sistemi olan BitKeeper'ı tercih etmesiyle başlamıştır. Andrew Tridgell, bir takım tersine-mühendislik yöntemleriyle BitKeeper protokolüne müdahalelerde bulunmuş ancak BitKeeper'ın telif haklarını elinde bulunduran Larry McVoy, BitKeeper'ın ücretsiz kullanımını reddederek konuyu hukuki platforma taşıyınca BitKeeper'ın kullanımından vazgeçilmiş, böylece Git'in temelleri atılmıştır.
+
+O günlerde Linus Torvalds, BitKeeper uygulamasında olduğu gibi dağıtık çalışan bir sürüm kontrol sistemi istiyordu ancak piyasadaki mevcut özgür çözümlerin hiçbiri özellikle performans konusunda Torvalds'ın beklentilerini karşılamıyordu.
+
+Bunun dışında Torvalds'ın başka tasarım kriterleri de vardı:
+
+### 🔎 Kullanım
+
+Aslında bilgisayar başında yazıp çizen ve akılda tutulamayacak kadar karmaşık bir ürün amaçlı çalışan her kişi veya ekibin sürüm kontrolü bilip kullanabilmesi akıllıca olur. git sürüm kontrol ürünlerinin en popüleri ve en hızlı pazar oranı arttıranıdır; o yüzden git.
+
+Eğer üzerinde çalışılan ürün bir klasör içindeki dosyalar ve alt klasörlerden oluşuyorsa git yazılımı verilen komutlara uyarak o klasör içinde kendi kullanımı için.git adında bir alt klasör oluşturur, üründe yapılan değişiklikleri sezer, anlamlı bir çalışma sonucu yapılanları, farkın ne olduğunu anlatan bir kısa notla kabul eder ve son durumu kendi alt klasörüne kaydeder. Böylece ürünün geliştirilme sürecinin bir tarihçesi tutulmuş olur.
+
 **Maddenin ana başlıkları:** Tarihçe · Kullanım · Tasarım · Kısaca Git kavramları ve işlemleri · Yaygınlaşması · İsmin kökeni
 
 **Komşu kavramlar:**
@@ -151,4 +171,5 @@ Git'in şu anki yazılım bakıcılığını, Junio Hamano üstlenmiş durumdad�
 - [Lisansüstü ve Akademik Kariyer — Lisansüstü Literatür, Ampirik Araştırma ve Biçimsel Metodoloji](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Endüstriyel Standartlar, Kalite Güvencesi ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Ambalaj Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -40,6 +40,30 @@ flowchart LR
 
 Ambalaj, ürünlerin, tüketiciye ulaştırılması aşamasında, taşınması, korunması, saklanması ve satışa sunulması için kullanılan herhangi bir malzemeden yapılmış ürünlerdir. Paketleme aynı zamanda paket tasarlama, değerlendirme ve üretme sürecini de ifade eder. Paketleme, malları nakliye, depolama, lojistik, satış ve son kullanım için hazırlamanın koordineli bir sistemi olarak tanımlanabilir. Ambalaj ürünü içerir, korur, muhafaza eder, taşır, bilgilendirir ve satar. En yaygın kullanılan ambalajlar paket, kutu, teneke, poşet, çuval, şişe, kap, torba, kasa, kavanoz ve diğerleridir. Ambalaj üretiminde plastik, cam, metal, ahşap, kağıt, karton, lif gibi malzemeler kullanılır.
 
+### 🔎 Ambalajın tarihi
+
+İlk paketler o sırada mevcut olan doğal malzemelerle yapıldı: saz sepetler, şarap tulumları (bota çantalar), ahşap sandıklar, çanak çömlek vazolar, seramik amforalar, ahşap fıçılar, dokuma çantalar vb. işlenmiş malzemeler geliştirildikçe ambalajların yapımında kullanıldı: ilki cam ve bronz kaplardı. Eski ambalajların incelenmesi arkeolojinin önemli bir konusudur.
+
+Kağıdın ambalajda ilk kullanımı, Çinliler tarafından MÖ birinci veya ikinci yüzyılda gıda sarmak için kullanılan işlenmiş dut kabuğu yapraklarıydı.
+
+Avrupa'da kağıt benzeri malzemelerin kullanımı, Romalılar'ın tütsü paketlemede kötü kalite ve geri dönüştürülmüş papirüs kullandığı zamandı.
+
+Kağıdın ambalajda en eski kayıtlı kullanımı ise Kahire'de Arap Mısır pazarlarını gezen Fars gezgininin müşterilere sebze, baharat ve donanım satıldıktan sonra kağıda sarıldığını not ettiği notlarıydı.
+
+### 🔎 Paketleme makineleri
+
+Paketleme makinesi seçimi, teknik yetenekler, işgücü gereksinimi, işçi güvenliği, sürdürülebilirlik, servis verilebilirlik, güvenilirlik, paketleme hattıyla birleştirilebilme özelliği, sermaye maliyeti, taban alanı, esneklik (değişim- fazla, malzeme, çoklu ürün vb.), enerji gereksinimleri, giden paketlerin kalite kontrolu, nitelikler (gıda, ilaç vb. için), iş hacmi, verimlilik, üretkenlik, ergonomi, yatırım getirisi vb. kapsar.
+
+Paketleme makinesi şunlardan birisi olabilir:
+
+standart, kullanıma hazır ekipman olarak satın alınan
+
+özel yapım veya özel operasyonlara göre özel olarak satın alınan
+
+şirket içi mühendisler ve bakım personeli tarafından üretilen veya değiştirilen
+
+Paketleme hattındaki otomasyon çalışmalarında giderek daha çok programlanabilir mantık denetleyicisi ve robotik kullanılmaktadır.
+
 **Maddenin ana başlıkları:** Ambalajın tarihi · Malzeme cinslerine göre ambalaj malzemeleri · Ambalaj ve paketlemede kullanılan semboller · Ambalaj türleri · Paketleme makineleri
 
 **Komşu kavramlar:**
@@ -69,6 +93,24 @@ Oluklu mukavvanın temeli 19.Yüzyıl ortalarında şekillendirilmiş kâğıtla
 1890 yılında İskoçya'da doğan Robert Gair ilk oluklu mukavva kutuyu keşfetti.Oluklu mukavva plakalarını yarı keserek kurmalı bir kutu yapan Gair, bir gün nakliye hasarına uğrayan daktiloların koruma amaçlı bir sipariş alınca fabrikasyon üretimine geçmiştir. Oluklu mukavva 20. Yüzyılda ahşap ambalajın yerine geçmiş kullanımı oldukça yaygınlaşmıştır.
 
 Oluklu mukavvakutular ilk olarak cam ve porselen çanak gibi nakliye esnasında kolaylıkla kırılabilen malzemelerin paketlemesinde kullanılmış, daha sonra ise meyvelerin tüketiciye zedelenmeden ulaşmasını sağlamak amacıyla meyve sandığı olarak kullanılmaya başlamıştır. Günümüzde ise vazgeçilmez bir ambalaj malzemesi olarak yerini almıştır.
+
+### 🔎 Tarihçe
+
+Oluklu mukavvanın temeli 19.Yüzyıl ortalarında şekillendirilmiş kâğıtların nazik malzemelerin nakliyesinde kullanılması ile başlar. Patenti ise 1856 yılında İngiltere'de alınır. Ancak şu an anladığımız anlamda kullanımı Albert Jones tarafından New York'ta gerçekleşir. Jones, ilk defa lamba camlarının korunması amacıyla silindir şeklinde oluklu mukavvalar geliştirir.
+
+İlk makine ise 1874 yılında yüksek miktarlı oluklu mukavva üretmek amacıyla G. Smyth tarafından tasarlanır ve aynı yıl Oliver Long tarafından Jones'in geliştirdiği buluş paralelinde üretilir. Bugün bilinen oluklu mukavva üretimi tekniği de bu makineye dayanmaktadır.
+
+1890 yılında İskoçya'da doğan Robert Gair ilk oluklu mukavva kutuyu keşfetti.Oluklu mukavva plakalarını yarı keserek kurmalı bir kutu yapan Gair, bir gün nakliye hasarına uğrayan daktiloların koruma amaçlı bir sipariş alınca fabrikasyon üretimine geçmiştir.
+
+### 🔎 Oluklu mukavva üretimi
+
+Oluklu mukavvalar yüksek hassasiyet gerektiren makinalarda üretilirler. Bunlar dakikada 500 feet (157m/dak) ve üzeri hızda üretim yapan makinalardır ve eğrilme, deformasyon gibi bazı problemlerin oluşmaması için çok kompleks mekanizmalara sahiptirler.
+
+Kâğıtlar, yüksek buhar basıncı ile nemlendirilirler. Nemlendirmenin amacı kâğıda istenilen özelliklerde dalga verebilmek ve tutkallamak için yumuşatmaktır. İşlem önemli miktarda su gerektirmektedir.
+
+Kâğıt plakalar şekillendirdikten sonra neminden arındırılır. Yeni formunda 120-180 C'de kurutma işlemine tabi tutulurlar. Oluklu mukavva üretiminde oldukça yüksek enerji tüketilmektedir.
+
+Selüloz ve bakır liflerinden elde edilen bu koli ham maddesi sağlamlığını bünyesindeki bakır birleşiminden almaktadır. Bu koli çeşidinin ön yüz kısmında lineer olarak tabir edilen kâğıt kullanılırken, iç kısmında ise fluting cinsi kâğıt kullanılır.
 
 **Maddenin ana başlıkları:** Tarihçe · Oluklu mukavva üretimi
 
@@ -125,6 +167,16 @@ kolay açılır alüminyum uçların kullanımı: konserve açacağı için gere
 
 Alüminyum kutular genellikle geri dönüştürülmüş alüminyumdan - alüminyum atıklardan yapılır; standart bir Kuzey Amerika kutusunun yaklaşık% 68'i geri dönüştürülmüş alüminyumdur. 2012'de İsviçre'de satılan alüminyum içecek tenekelerinin% 92'si geri dönüştürüldü. Kutular, dünya çapında% 69 oranında en geri dönüşümlü içecek kabıdır.
 
+### 🔎 Kullanım
+
+Kutularda alüminyum kullanımı 1957'de başlamıştır. Alüminyum daha fazla işlenebilirlik sunar ve üretim kolaylığı sağlar; bu, iki parçanın kabarmasına neden oldu; burada, tenekenin üst kısmı hariç, zahmetle iki parça çelikten imal edilmek yerine, tek bir alüminyum parçanın üzerine damgalandı. Bir etiket doğrudan kutunun yanına basılır veya eğri yüzeyinin dışına yapıştırılarak içeriği belirtilir.
+
+Çoğu alüminyum kutu iki parçadan oluşur. Taban ve gövde, düz bir plaka veya sığ bir kaptan "çekilir" veya "çekilir ve ütülenir". Doldurduktan sonra, teneke kutu "son" teneke kutu üzerine kapatılır.
+
+Alüminyumun çelik (teneke) kutularının avantajları;
+
+kolay açılır alüminyum uçların kullanımı: konserve açacağı için gerek yok
+
 **Maddenin ana başlıkları:** Kullanım
 
 **Komşu kavramlar:**
@@ -164,4 +216,5 @@ Alüminyum kutular genellikle geri dönüştürülmüş alüminyumdan - alüminy
 - [Lisansüstü ve Akademik Kariyer — Ambalaj Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Ambalaj Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Dilbilim — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -41,6 +41,18 @@ flowchart LR
 Dilbilim, dil bilimi, lengüistik ya da lisaniyat; dilleri dilbilgisi, sözdizim (sentaks), ses bilgisi (fonetik), sesbilim (fonoloji), biçimbilim (morfoloji) ve edimbilim (pragmatik) gibi çeşitli yönlerden yapısal, anlamsal ve bildirişimin çıkış bağlamını temel alarak sözlerin gönderimlerini ve iletişimde dilin yaptırım gücünü inceleyen bilim dalıdır.
 
 Genel dilbilim (ya da kuramsal dilbilim), dillerin yapılarını (dilbilgisi) ve anlamlarını (anlambilim) inceler. Dilbilgisinin incelenmesi, biçimbilimi (kelimelerin oluşumu ve değişimi) ve sözdizimi (sözlerin kelime öbeği veya cümle oluşturmak için bir araya getirilmesi ile ilgili kurallar) kapsar. Dili sesler aracılığıyla ifade etmek için kullanılan sistem olan sesbilim de dilbilimin bir alt dalıdır. Dilbilim, genelgeçer dil niteliklerini bulmak ve gelişimleri ile kökenlerini açıklamak için dilleri karşılaştırır (karşılaştırmalı dilbilim) ve dillerin tarihleri üzerinde araştırma yapar (tarihsel dilbilim). Sesbilim, dilbilimin bir dalı olarak, seslerin üretilişi, hareketi ve algılanışını inceler. Sosyal bir bilim olan dilbilim ile doğa bilimlerinden fiziğin ilişkilendirilebileceği bir nokta, sesbilimdir. Uygulamalı dilbilim, dilbilimsel teorileri, yabancı dil öğretimi, konuşma terapisi, çeviri ve konuşma bozukluğu gibi alanlarda uygulamaya geçirir.
+
+### 🔎 Tarihçe
+
+Antik Çağ'ın başlarında Hindistan'da dinî metinlerin yorumlanması ve Yunanistan'da filolojiye hazırlık gibi farklı amaçlardan dolayı dille ilgilenilmiştir. Dilbilim tarihi, Antik Çağ başlarındaki halinden, çok sayıda alt alana sahip modern ve bağımsız bir bilim olan günümüz dilbilimine kadarki süreyi kapsar. Bu süreç içerisinde; son zamanlarda gerçekleşen özellikle 19. yüzyılda Hint-Avrupa dil ailesinin tespit edilmesi, 20. yüzyılda Ferdinand de Saussure tarafından yapısalcılığın kurulması ve 20. yüzyılın ortalarından bu yana Noam Chomsky sayesinde üretici dilbilgisinin geliştirilmesi en önemli dilbilimsel gelişmeler arasında sayılabilir.
+
+Modern dilbilim olarak da bilinen dilbilim, insan dilini farklı yaklaşım biçimlerinde araştıran ve birçok bilim alanından yararlanan bir bilimdir.
+
+### 🔎 Dilin yapısı
+
+Yapı yönünden, bugüne kadar yapılmış dil incelemelerinde dil, öğelerine ayrılarak analiz edilir. Birbirinden ayrılan bu öğelerin türleri ve işlevleri tespit edilir. Dilin varsayılan durumu olarak ses dili kabul edilir. Ayrı seslerden oluşan her ses sırası, sesbilim düzleminde işlevsel öğeler olan ses ve hece öğelerini oluşturur. Bunun üst düzleminde (biçim bilgisinde) bu parçalar, biçimbirimleri ve kelimeleri oluştururlar. Bunun da üstündeki düzlemde, dilsel bir ifadenin temel birimi olan ve belli sözdizimsel kurallara göre oluşturulan cümle vardır.
+
+Bir cümlenin (tümcenin) öğeleri farklı açılardan belirlenebilir. Parçaların (temel cümle, yancümle) yanı sıra cümle içerisinde az ya da çok sayıda olabilen kapsamlı kelime bileşimleri de cümle kurucu birimler olarak belirlenebilir. Dönüşümlük dilbilgisiyle birlikte "cümle" kavramı yeniden tanımlanmıştır.
 
 **Maddenin ana başlıkları:** Tarihçe · Dilin yapısı · Dilin işlevi · Dilbilimin alt dalları · Söylem çözümlemesi · Yazı bilgisi · Ünlü dilbilimciler
 
@@ -95,6 +107,14 @@ Mısır'da kale yapımındaki bir kazı sırasında rastlantı eseri bir Fransı
 Taş, belli başlı üç Mısır tapınağına gönderilmek amacıyla ve üç dilde yazılmış. Bu diller: Demotik (Mısır'da halkın kullandığı dil), Hiyeroglif ve Antik Yunancadır. Bir kısmı kırılmış olan taşın üzerinde 14 satır hiyeroglif yazı, 32 satır Demotik yazı, 53 satır da Antik Yunan yazısı bulunmaktadır. Böylece Mısır halkı ile Mısır asilleri ve Yunanlar bu antlaşmayı rahatlıkla okuyabilmişlerdir.
 
 Yüzyıllar boyunca çözülemeyen bir sır olarak kalan hiyeroglif, Napolyon'un 1798 yılındaki Mısır Seferi sırasında bulunan bu taşın yardımıyla çözülmüştür. Antik Mısır yazıları çözülmeden önce arkeologlar, Hiyerogliflerin Mısır'ın tufan'dan önceki yaşamına ait şekiller olduğunu düşünürlerdi. MÖ 196 yılında yazıldığı tahmin edilen bu taş adını bulunduğu Reşit (Rosetta) kasabasından almaktadır. Ağırlığı 760 kg dan daha fazla ve 114 cm uzunluğunda, 72 cm genişliğinde, 28 cm kalınlığındaki bu taş granit ya da siyah bazalttan yapılmıştır.
+
+### 🔎 Rosetta Taşı'nda yazanlar
+
+Saltanatta, genç bir hükümdar babasının krallığının varisi olmuştur. O hükümdar ki hükümdarların efendisi, en şanlı, şereflisi, Mısır'ın kurucusudur ve onun dindarlığı tanrılara doğru, zaferleri düşmanların üzerinedir, o insanlığın uygar hayatını geliştirmiş olandır, Otuz Yıl Festivalleri'nin efendisi, Ptaah kadar yüce, Ra gibi bir kraldır. O aşağı ve yukarı ülkelerin muhteşem hükümdarıdır. Philopatores'in evladı, Ra'nın zafer bahşettiklerinden olmaya, Ptaah'ın kabul edip onayladıklarından biri, Amon'un yaşayan suretidir.
+
+### 🔎 Tarih
+
+Rosetta Taşı MÖ 305 - MÖ 30 yılları arasında Mısır'ı yöneten Hellenistik Ptolemaios Hanedanlığı'nın yazıt taşıdır. Ptolemaios hükmünün, hüküm serisinin en iyi bilinen bir örneğidir. Ptolemaios hükmünün kopyaları pek çok tapınağın avlusuna dikildi. Rosetta Taşı'ndaki hükmün metni Nil Nehri'ndeki bir adada olan Philae Tapınağı'na oyuldu.
 
 **Maddenin ana başlıkları:** Rosetta Taşı'nda yazanlar · Tarih · Keşfi
 
@@ -160,4 +180,5 @@ Dil aileleri, bir filogenetik ağaç şeması olarak gösterildikleri için kend
 - [Lisansüstü ve Akademik Kariyer — Dilbilim: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Dilbilim: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

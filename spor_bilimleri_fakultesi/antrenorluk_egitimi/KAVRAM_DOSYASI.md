@@ -2,7 +2,7 @@
 
 # 🧩 Antrenörlük Eğitimi — Kavram Dosyası
 
-> Bu dosya bölümün 2 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 2 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -62,6 +62,20 @@ Training works by progressively increasing the force output of the muscles and u
 
 Strength training can increase muscle, tendon, and ligament strength as well as bone density, metabolism, and the lactate threshold; improve joint and cardiac function; and reduce the risk of injury in athletes and the elderly. For many sports and physical activities, strength training is central or is used as part of their training regimen.
 
+### 🔎 Principles and training methods
+
+Strength training follows the fundamental principle that involves repeatedly exercising a muscle group. This is typically done by contracting the muscles during an exercise and then returning to the starting position. This process may be repeated for several repetitions until the muscles reach the point of failure. Strength training typically follows the principle of progressive overload, in which muscles are subjected to gradually increasing resistance over time to stimulate adaptation and growth. They respond by growing larger and stronger.
+
+People who are beginning strength training are in the process of training the neurological aspects of strength, including the ability of the brain to generate a rate of neuronal action potentials that will produce a muscular contraction that is close to the maximum of the muscle's potential.
+
+### 🔎 Aerobic exercise versus anaerobic exercise
+
+Strength training exercise is primarily anaerobic. Even while training at a lower intensity (training loads of ≈20-RM), anaerobic glycolysis is still the major source of power, although aerobic metabolism makes a small contribution. Weight training is commonly perceived as anaerobic exercise, because one of the more common goals is to increase strength by lifting heavy weights. Other goals such as rehabilitation, weight loss, body shaping, and bodybuilding often use lower weights, adding aerobic character to the exercise.
+
+Except in the extremes, a muscle will fire fibres of both the aerobic or anaerobic types on any given exercise, in varying ratio depending on the load on the intensity of the contraction. This is known as the energy system continuum.
+
+Circuit weight training is a form of exercise that uses a number of weight training exercise sets separated by short intervals.
+
 **Maddenin ana başlıkları:** Principles and training methods · Aerobic exercise versus anaerobic exercise · Nutrition · Effects · History · Subpopulations
 
 **Komşu kavramlar:**
@@ -96,4 +110,5 @@ Strength training can increase muscle, tendon, and ligament strength as well as 
 - [Lisansüstü ve Akademik Kariyer — Antrenörlük Eğitimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Antrenörlük Eğitimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

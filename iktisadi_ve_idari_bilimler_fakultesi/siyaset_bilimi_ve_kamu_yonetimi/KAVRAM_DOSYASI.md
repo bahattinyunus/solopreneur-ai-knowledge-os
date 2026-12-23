@@ -2,7 +2,7 @@
 
 # 🧩 Siyaset Bilimi ve Kamu Yönetimi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,16 @@ Siyaset bilimi, karşılaştırmalı siyaset, siyasi ekonomi, uluslararası ili�
 
 Siyaset bilimi metodolojik olarak çeşitlidir ve psikoloji, sosyal araştırma ve bilişsel sinirbilimden kaynaklanan birçok yöntemi benimser.
 
+### 🔎 Siyaset biliminin alanları
+
+Siyaset bilimi geçmişte dar anlamda devlet ve iktidar kavramları üzerine araştırmalar yapmaktayken günümüzde, siyasi kararların tahlili, sosyal grupların karar ve etki ilişkilerindeki rolü, siyasi katılma, toplumsal yapı ve iktidar ilişkisi, devletin kökeni, siyasi değişme ve gelişme gibi konuları da incelemektedir.
+
+Siyaset bilimi, karşılaştırmalı siyaset, siyasi ekonomi, uluslararası ilişkiler, siyaset felsefesi, kamu yönetimi, kamu politikası ve siyasal metodoloji dahil olmak üzere çok sayıda alt alanı kapsar. Ayrıca, ekonomi, hukuk, sosyoloji, tarih, felsefe, beşeri coğrafya, gazetecilik, siyasal antropoloji ve sosyal politika alanlarıyla da ilgilidir ve bunlardan yararlanır.
+
+### 🔎 Tarihi
+
+"Siyaset bilimi" terimi sosyal bilimlerin ayrı bir alanı olarak geç kavramlaşmış bir alan olsa da siyasal iktidarı ve tarih üzerindeki etkilerini analiz etmek için Antik Çağ'dan beri var olan bir olgudur. Bununla birlikte "siyaset bilimi" konuları, siyaset felsefesi içinde incelenmiştir. Modern disiplinin içinde ahlakî felsefe, siyasi ekonomi, siyasi teoloji, tarih, olması gerekenlerin normatif olarak belirlenmesi ile ideal devletin özelliklerinin ve işlevlerinin tümdengelimiyle uğraşan diğer alanlar olmak üzere bir dizi öncüleri bulunmaktadır.
+
 **Maddenin ana başlıkları:** Siyaset biliminin alanları · Tarihi · Metodoloji · Uluslararası ilişkiler · Krizlerin öngörülmesi · Yakın dönemdeki gelişmeler · Çalışma alanları · Konuyla ilgili İngilizce yayınlar
 
 **Komşu kavramlar:**
@@ -72,6 +82,14 @@ Kelimenin kökeni olan Eski Fransızca parlement kelimesi, "konuşmak" anlamına
 
 İngiltere'de parlamento iki meclislidir. Bunlardan biri zengin ve soyluların meydana getirdiği Lordlar Kamarası, diğeri ise halkın temsilcilerinden meydana gelen Avam Kamarasıdır. On üçüncü yüzyılın başlarında İngiltere'de Lordlar Kamarası daha ağır basıyordu. Sonraları, Lordlar Kamarasının parlamentodaki gücü zayıfladı. Avam Kamarası daha güçlü duruma geldi.
 
+### 🔎 Tarihçe
+
+İngiltere'de krallar, devletin işlerini görüşmek ve özellikle yeni bir vergi koymak istedikleri zaman, devlet üstlerinden başka, halk tarafından da salgutlar seçilmesini emreder ve bunları bir meclis biçiminde toplarlardı. Konular görüşüldükten sonra, karar meclisi dağılırdı. Yurdun dört bir köşesinden gelen mebuslar, mebusluk hakkını kaybederek evlerine dönerlerdi. Kral yeniden bir görüşmede bulunmak isterse yeniden seçimler yapılır ve yeni bir meclis meydana getirilirdi. Böylece bir sene içinde üç kez seçim yapılır, üç yeni meclisin toplandığı görülürdü. Meclisin belli bir zamanı ve süresi yoktu. Aslen bu meclis tamamıyla uzman nitelikli bir meclisti. Sonradan bu yöntem değiştirilmiş ve daha pratik bir yöntem konulmuştur. Neticede, seçilen milletvekillerinin üç dört sene gibi daha uzun bir zaman görevde kalmaları ve parlamento adı verilen bir meclis meydana getirmeleri sağlanmıştır.
+
+### 🔎 Parlamento sayısı
+
+Hemen hemen bütün dünya devletlerinde üye sayıları ve yetkileri ülke şartlarına göre değişen parlamentolar vardır. Her ülkede yasa oluşturmak, yeni kurallar saptama yetkisi parlamentolara verilmiştir. Eskiden yasa oluşturma yetkisi de krallara ait olduğu için, parlamentonun doğuşu büyük uğraşlar sonucu gerçekleşmiştir. Özellikle Fransız tarihi bu tip uğraşlarla doludur. Parlamento tek meclisli veya birden fazla meclisli olabilmektedir. İngiltere'de, ABD'de, Fransa'da iki meclisli parlamento vardır. Türkiye'de 1876 Kanun-ı Esasi iki meclisli, 1921 ve 1924 Teşkilat-ı Esasiye Kanunları tek meclisli, 1961 Anayasası iki meclisli 1982 Anayasası tek meclisli parlamento usulünü kabul etmiştir.
+
 **Maddenin ana başlıkları:** Kelime kökeni · Tarihçe · Parlamento sayısı · Çalışması
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Parlamento) · CC BY-SA 4.0 — Görsel: UK government · OGL 3 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:House_of_Commons_2010.jpg)*
@@ -85,6 +103,18 @@ Kelimenin kökeni olan Eski Fransızca parlement kelimesi, "konuşmak" anlamına
 Kuvvetler ayrılığı veya güçler ayrılığı, devlet organları olan yasama, yürütme ve yargı güçlerinin birbirinden ayrılmış oldukları bir devlet yönetim modelidir. Devletin her biri birbirinden ayrı ve bağımsız güçlerdeki kol ve sorumluluk alanlarına ayrıldığı ve böylece her bir güç ve kolun bir diğeri ile güç ve sorumluluk alanları bakımından bir çatışma yaşamadıkları bu model ilk olarak antik Yunan ve Roma'da geliştirildi. Kuvvetler ayrılığında güçler normal olarak yasama, yürütme ve yargı olmak üzere üç kola ayrılmaktadır.
 
 Kuvvetler ayrılığı sistemi; yasama, yürütme ve yargı olarak tanımlanan kuvvetlerin değişik yollardan göreve gelen ve aralarında fren ve denge mekanizması bulunan farklı organlara verilmesi (Soysal, 1990:47) olarak tanımlanmıştır. Devletin yasama ve yargı dışındaki faaliyetleri yürütme işlevidir. Yasama kural koymak; genel, sürekli, objektif, kişisel olmayan işlemler yapabilmektir. Yargı; yasama ve yürütme organından 'bağımsız mahkemelerce görevlerin yerine getirilmesini ifade etmektedir. Yargıçların bağımsızlığı ise yasama ve yürütme organlarına bağlı olmadan Anayasaya ve hukuka uygun olarak vicdani kanılarına göre hüküm vermelerini amaçlar.
+
+### 🔎 Tarihçe
+
+Aristoteles karma hükûmet düşüncesini Antik Yunan'daki kent devletlerinin anayasal biçimlerinin hatlarını çizdiği Politika adlı eseriyle ilk ortaya atan kişi oldu. Polybios'a göre Roma Cumhuriyeti'nde; Roma Senatosu, Romalı konsülleri ve Roma Meclisleri karma hükûmetin bir örneğini göstermektedir.
+
+Üç parçalı sistem terimi Fransız Aydınlanma çağı siyaset bilimi düşünürü Baron de Montesquieu'ya atfedilmektedir. Montesquieu politik gücün ayrılmasını; yasama, yürütme ve yargı güçlerinin birbirinden ayrılması olarak tanımlamıştır. Bu modeli Roma Cumhuriyeti ve Birleşik Krallık anayasal sistemi üzerinden geliştirerek açıklamıştır. Montesquieu bu bakış açısını Roma Cumhuriyetindeki ayrılmış güçlerden hiçbirisinin bir diğerinin gücünü elde edemiyor oluşundan almıştır.
+
+### 🔎 Bakiye durumunu dengede tutmak
+
+Yasama ve yürütme birimlerinin teorideki bağımsızlığı bir miktar bu iki birimin ayrı ayrı seçilmelerinden ve halka karşı doğrudan sorumlu olmalarından kaynaklanmaktadır. Bununla birlikte birimlerin birbirlerinin işlerine müdahalesini engellemek için yargısal önlemler de vardır. Yargısal bağımsızlık yaşam boyu görevlendirme, gönüllü emeklilik ve yasama tarafından çok zor görevden alınabilmeleri sayesinde sağlanmaktadır.
+
+Üç devlet biriminin güçlerini sınırlayan yasal düzenekler çok büyük oranda halkın fikirlerine (kamuoyuna) dayanmaktadırlar. Kamuoyu, yasal otoritenin meşruiyetine ve fiilen uygulanmasına olanak sağlar. Fren ve denge sistemi aynı zamanda kendi kendine yönetilebilir bir sistemdir. Gücün suistimali caydırılabilinir ve gücü elinde toplama durumu da diğer iki birimin düzeltmesi sonucu engellenebilir.
 
 **Maddenin ana başlıkları:** Tarihçe · Bakiye durumunu dengede tutmak · Kuvvetler ayrılığı modellerinin temel görünümleri ve mukayeseleri
 
@@ -115,6 +145,18 @@ Temsilci demokrasilerde temsilcilerin seçimi için seçimlerin küresel olarak 
 Seçim reformu, adil seçim sistemlerini olmayan yerlere getirme veya mevcut sistemlerin adil veya etkiliğini artırma sürecini tanımlar. Seçim sonuçlarını ve diğer istatistikleri inceleme (özellikle gelecekteki sonuçları tahmin etmeye yönelik olarak) psefologidir. Seçim, seçme veya seçilme gerçeğidir.
 
 Türkiye'de seçim siyasi bakımdan, 1876 Birinci Meşrutiyet Anayasasıyla ilk defa uygulandı. Buna göre, her il bir seçim çevresi ve seçimler gizli olacaktı.
+
+### 🔎 Tarihçe
+
+Seçimler, antik Yunan ve antik Roma gibi tarihin eski dönemlerinden itibaren kullanıldı ve Orta Çağ boyunca Kutsal Roma İmparatoru ve papa gibi yöneticileri seçmek için kullanıldı.
+
+Hindistan'ın Veda döneminde, bir gaṇa (bir kabile örgütlenmesi) krallığı (raja) gaṇa üyeleri tarafından seçilirdi. Raja her zaman Kshatriya varnasına (savaşçı sınıfı) aitti ve genellikle önceki raja'nın oğluydu. Ancak, gaṇa üyeleri seçimlerde son söz sahibiydi. Sangam Dönemi boyunca insanlar temsilcilerini seçmek için oylarını kullanarak seçim yaparlardı ve oy kutuları (genellikle bir kap) ip ile bağlanır ve mühürlenirdi. Seçimden sonra oylar çıkarılır ve sayılırdı. Orta Çağ döneminde Bengal'da Pala Kralı Gopala bir grup feodal şef tarafından seçilirdi. Bu tür seçimler, bölgenin çağdaş toplumlarında oldukça yaygındı.
+
+### 🔎 Düzenlenme
+
+Seçimler çeşitli siyasi, kurumsal ve kurumsal ortamlarda düzenlenir. Birçok ülke, hükûmetlerinde görev yapmak üzere insanları seçmek için seçimler düzenler, ancak diğer türden organizasyonlar da seçimler düzenler. Örneğin, birçok şirket, yönetim kurulu seçmek için hissedarlar arasında seçimler düzenler ve bu seçimler genellikle şirket yasası tarafından zorunlu kılınır. Birçok yerde, hükûmete yapılan bir seçim genellikle zaten bir siyasi parti içinde bir ön seçimi kazanmış kişiler arasında bir yarışma olarak gerçekleşir. Şirketler ve diğer organizasyonlar içindeki seçimler genellikle hükûmet seçimlerine benzer yöntemler ve kurallar kullanır.
+
+Cumhuriyet dönemi Türkiye'de, millî iradeyi, dürüst bir şekilde yansıtabilecek ve çok partili hayata yol açabilecek ilk seçim kanunu, 16 Şubat 1950 tarihli ve 5545 sayılı Milletvekilleri Seçimi Kanunu'dur.
 
 **Maddenin ana başlıkları:** Tarihçe · Düzenlenme · Seçmenler · Seçilenler · Seçim sistemleri · Kampanya · Seçim tarihi · Demokratik olmayan seçimler
 
@@ -155,4 +197,5 @@ Türkiye'de seçim siyasi bakımdan, 1876 Birinci Meşrutiyet Anayasasıyla ilk 
 - [Lisansüstü ve Akademik Kariyer — Siyaset Bilimi ve Kamu Yönetimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Siyaset Bilimi ve Kamu Yönetimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

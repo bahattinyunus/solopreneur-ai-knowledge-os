@@ -2,7 +2,7 @@
 
 # 🧩 Metaverse — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -41,6 +41,20 @@ Metaverse veya Türkçe tabiriyle sanal evren, geleneksel kişisel bilgisayarlar
 
 Bugün dünyadaki en önemli metaverse yatırımcılarının başında sanal gerçeklik cihazları üzerine çalışan Oculus şirketini 2 milyar dolara alan Facebook gelmektedir. Nitekim Facebook bu alanda Microsoft gibi önemli yazılım şirketleriyle iş birliği anlaşmaları imzalamıştır. Ayrıca Roblox gibi oyun platformları da bu alanda büyük arge yatırımları yapmaktadır.
 
+### 🔎 Metaverse terimleri
+
+1. Sanal Dünya: Sanal dünya, çok sayıda birey tarafından erişilebilen simüle edilmiş bir ortamdır.Sanal ortam, kullanıcının algısal verilerini ve gerçek zamanlı kullanıcı davranışlarını ve tartışmalarını görüntüler.Sanal gerçeklik şu anda video oyunlarında kullanılmaktadır, ancak gelecekte sanal toplantılarda, tıbbi eğitimde ve askeri eğitimde kullanılma potansiyeline sahiptir
+
+2. Karma Gerçeklik: Karma gerçeklik kullanımları arasında video oyunları, eğitim, askeri eğitim, sağlık hizmetleri ve insan-robot işbirliği yer alır.Bir üniversite dersi sırasında sanal gerçeklik başlıklarında veya gözlüklerinde sunulan çizelgelerin veya kavramların 3D temsilleri gibi konuma özgü simülasyonlar, karma gerçeklik simülasyonlarının örnekleridir.
+
+### 🔎 Gelişim
+
+Metaverse kavramı ilk kez Neal Stephenson'ın 1992 yılında yayımladığı bilimkurgu romanı Snow Crash'de ortaya çıkmıştır. Metaverse kavramı kurgusal bir dünyayı nitelemiştir. Nitekim metaverse kavramı, ortaya atıldığı ilk dönemlerde aşırı abartılı ve spekülatif bir gelecek perspektifi olmakla eleştirilmiştir.
+
+Özellikle Facebook'un konuya ilgi duymaya başlamasıyla kavram daha da ön plana çıkmıştır. Nitekim elinde büyük bir veri havuzu olan Facebook, milyonlarca insanın metaverilerine sahiptir. Bu da yapay zekâ temelli bir yapay dünyanın, insanların bireysel sınırlarını tehdit edeceği endişesini doğurmuştur.
+
+Metaverse, sanal bir kamusal alan oluşturmayı vadetmektedir. Bu kamusal alanın sanal para birimleri bugün hâlihazırda kripto para piyasasında işlem görmektedir. Bu açıdan kavram internetin geleceği olarak görülmektedir.
+
 **Maddenin ana başlıkları:** Metaverse terimleri[11] · Gelişim · Yatırımlar · Hayal ürünü
 
 **Komşu kavramlar:**
@@ -64,6 +78,14 @@ Sanal gerçeklik (İngilizce: virtual reality; VR), teknoloji kullanılarak olu�
 Sanal gerçeklik teknolojisi, bireylerin çok daha karmaşık sorunları çözmek için bilgisayarlarla doğrudan etkileşimde bulunabilecekleri bir araçtır ve sanal gerçekliğin en önemli özelliği gerçek ortamları taklit etmesidir. Geliştiriciler günümüzde, inandırıcı davranışlarda bulunan yapay zekalarla dolu, şaşırtıcı derecede gerçekçi dünyalar yaratabilmektedirler. Sanal gerçeklik ifadesi tarihsel süreçte her ne kadar sanal ortam, üç boyutlu simülasyon, bilgisayar ve konsol oyunları, görselleştirme, sayısal prototip gibi ifadeleri karşılamak için kullanılsa da, günümüzde başlıklar aracılığıyla, 360 derece görüş sağlayan sanal bir küre içerisinde etkileşim kurulabilen sanal ortamların deneyimlenebildiği sistemler için kullanılmaktadır.
 
 Sanal gerçeklik teknolojisi kullanılan donanım özelliklerine göre farklılık göstermektedir. Bu farklılıklar değerlendirilerek; bilgisayar tabanlı, mobil tabanlı ve bağımsız sanal gerçeklik başlıkları olmak üzere üç farklı kategori oluşturulabilir.
+
+### 🔎 Bilgisayar tabanlı sanal gerçeklik başlıkları
+
+Facebook tarafından geliştirilen Oculus Rift ve HTC tarafından geliştirilen Vive gibi sanal gerçeklik başlıkları, kablo ile bir bilgisayara bağlanılarak kullanılmaktadır. Bilgisayar veri kaynağı olarak kullanılmaktadır. Başlıkların içinde ayrıca bir görüntüleyici bulunmaktadır. Uygulamalarda bilgisayar işlemcisi kullanıldığı için daha gerçekçi simülasyonlara yer verilebilmektedir. Ancak kullanılan kablolar kullanıcının hareket alanını kısıtlamaktadır.
+
+### 🔎 Mobil tabanlı sanal gerçeklik başlıkları
+
+Bir akıllı telefon ile birlikte çalışan sanal gerçeklik uygulama türünde başlık bir bilgisayara bağlanmamakta ve kablo bağlantısı bulunmamaktadır. Kablosuz ve mobil tabanlı olduğu için kullanıcının hareketler bakımında daha esnek davranabilmesi söz konusudur. Bir akıllı telefonun bir sanal gerçeklik başlığı içine yerleştirilmesi ile kullanılmaktadır. Mobil cihaz hem görüntüleyici hem de veri kaynağı görevi görmektedir. Mobil cihazda bir sanal gerçeklik uygulaması açıldıktan sonra mobil cihazın başlığa yerleştirilmesi ya da mobil cihaz başlığa yerleştirildikten sonra mobil cihazdaki sanal gerçeklik başlatıcısı yardımıyla uygulamalara erişilmesi, sanal gerçeklik deneyimi yaşamak için yeterli olmaktadır.
 
 **Maddenin ana başlıkları:** Bilgisayar tabanlı sanal gerçeklik başlıkları · Mobil tabanlı sanal gerçeklik başlıkları · Bağımsız sanal gerçeklik başlıkları · Sanallık felsefesi · Psikoloji ve Sanal Gerçeklik
 
@@ -141,4 +163,5 @@ Kullanıcıların belirledikleri karakterlerle sokaklarda gezebilmelerini, gerç
 - [Lisansüstü ve Akademik Kariyer — Metaverse: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Metaverse: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

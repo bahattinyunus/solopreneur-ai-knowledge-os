@@ -2,7 +2,7 @@
 
 # 🧩 Çin Klasik Çalışmaları — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -45,6 +45,20 @@ MÖ 551 - MÖ 479 tarihleri arasında, Doğu Zhou Hanedanlığı döneminde yaş
 Çin uygarlığının en önemli temsilcilerinden biri kabul edilir. Kongzi (Konfüçyüs), Çin geleneklerini derleyip yeni kuşaklara aktarmıştır. Öğretmenliği bir uğraş haline getirmiş ve kendine özgü eğitim yöntemlerini halka yaymayı başarmış bir düşünürdür. Hala da Çin ve çevresindeki kimi ülkelerde sosyal yapışkan niteliği taşıyan hakim ahlaki değerler Kongzi tarafından ortaya konmuş değerlerdir.
 
 Kongzi (Konfüçyüs), kendinden önceki Çin klasik metinlerinin içerdiği dao evren anlayışı ilkelerinin toplum ve devlet için uyarlanabileceğini görüşünü ortaya koymuştur. Temel görüşü erdemli insan ve uyum içinde yaşayan toplum olmuştur. Bu ideale ulaşabilmek için ise, erdemli insanı tanımlamak ve onun ortaya çıkmasına yardımcı olmak gerekiyordu. Öğretisinde öteki dünya, tanrı, ruhlar, tabiatüstü varlıklar, benzeri kavramlar ve olgular yer bulmaz. Bu bakımdan ele alındığında Grek Felsefesi'nde Sokrates de benzer yaklaşımlar sergilemiştir. Fikirleri, kendisi tarafından yazılı hâle getirilmemiş, çoğunluğu birer düşünür ve bilim insanı olarak yetişen öğrencileri tarafından kâğıda dökülmüştür. Kongzi'nin düşüncelerini ve konuşmalarını derleyen "Lun Yu♧" adlı kitap, öğretiler kitabı olarak kabul görmüştür.
+
+### 🔎 İsminin tarihçesi
+
+Asıl adı Qui, soyadı Kong, lakabı ise Zhonngni'dir. Çin'de Kong-Fuzi (孔夫子, Kǒng Fū Zǐ) veya Kung-Fu-Tzu adıyla tanındı. Fuzi, "üstat, bilge, öğretmen, filozof" anlamlarına gelir. İsminin anlamı "Bilge-Filozof Kong"dur.
+
+Konfüçyüs isminin Batı dillerindeki karşılığı olan "Confucius", Kong-Fuzi'nin Latince şeklidir. İsmin sonundaki "-us" parçasının kaynağı, yazıtlarının ilk başta Cizvitler tarafından Latinceye çevrilmesiyle ilgilidir. Böylece "Kǒng Fū Zǐ", "Konfüçyüs"e dönüşmüştür.
+
+Kong ailesi günümüzde hâlâ çınar ailesi olmakta ve dünyanın tarihçe kanıtlanmış en eski ailelerinden biri sayılmaktadır. Kong ailesinin 75. nesil üyesi bugün Tayvan'da oturan çınar olarak yaşamaktadır. Qufu şehrinde yaşayan diğer bir ailenin de yine Konfüçyüs soyağacına dayandığı bilinmektedir. Soyağacının çok eskiye dayanmasından ötürü, binlerce ailenin çınar ailesine bağlı olması mümkün sayılır.
+
+### 🔎 Hayatı
+
+MÖ 28 Eylül 551 tarihinde, Kuzey Çin'in şimdiki Şantung eyaletinin Lu şehrinde, Kong ailesinden Shu-Liang He'nin oğlu olarak dünyaya geldiği düşünülür. Kaynaklarda soyu ve gençliği ile ilgili çeşitli rivayetler ve anlatımlar bulunmaktadır. Bir rivayete göre fakir fakat saygın bir aristokrat aileden gelmekteydi. Babasını henüz üç yaşında iken kaybetti.
+
+Bilge bir aileye mensup olan annesinden yazı yazmayı öğrendi. On üç yaşına geldiğinde dedesinin yanına gönderildi; altı yıl süreyle dedesinden özel eğitim alarak altı marifet (sanat-hüner) diye adlandırılan, töre (tarihî gelenek ve görenekler), müzik, ok ve yay kullanma, araba sürme, yazı yazma ve hesap yapmayı öğrendi. Altı yılın sonunda dedesi, MÖ 529 yılında ise annesi öldü. Konfüçyüs, yaşadığı beyliğin kuralları gereği üç yıl annesinin yasını tuttu.
 
 **Maddenin ana başlıkları:** İsminin tarihçesi · Hayatı · Etkileri · Eserler · Öğretisi
 
@@ -89,6 +103,14 @@ Konfüçyüs, bir ülkenin refahının, ulusun liderliğinden başlayarak, halk�
 Dört Kitap ve Beş Klasik (Çince: 四書五經; pinyin: Sìshū Wǔjīng), Çin'de Konfüçyüsçülük hakkında MÖ 300'den önce yazılmış yetkili kitaplardır.
 
 Dört Kitap (四書 sìshū), Konfüçyüsçülüğün temel değer ve inanç sistemlerini gösteren klasik Çin metinleridir. Bu metinler, Song Hanedanı'nda Zhu Xi tarafından Konfüçyüsçü düşünceye genel bir giriş olarak hizmet etmek üzere seçildiler ve Ming ve Qing hanedanlarında kamu hizmeti sınavlarının resmi müfredatının özünü oluşturdular. Bu kitaplar:
+
+Beş Klasik (五經 wǔjīng), geleneksel Konfüçyüs kanonunun bir parçasını oluşturan beş Qin öncesi kitaptır. Metinlerin birçoğu Savaşan Devletler Çağı'nda zaten öne çıkmıştı. Zamanın önde gelen Konfüçyüsçü bilim insanı Mensiyüs, Bahar ve Güz Yıllıkları klasiğini önceki dönemlerin yarı efsanevi kronikleri kadar eşit derecede önemli kabul etti. Konfüçyüsçülüğü resmi ideolojisi olarak benimseyen Batı Han Hanedanı döneminde, bu metinler devlet destekli müfredatın bir parçası haline geldi. Metinler ilk kez bir dizi koleksiyon olarak değerlendirilmeye ve toplu olarak "Beş Klasik" olarak adlandırılmaya başlandı. Bu klasikler:
+
+### 🔎 Dört Kitap
+
+Dört Kitap (四書 sìshū), Konfüçyüsçülüğün temel değer ve inanç sistemlerini gösteren klasik Çin metinleridir. Bu metinler, Song Hanedanı'nda Zhu Xi tarafından Konfüçyüsçü düşünceye genel bir giriş olarak hizmet etmek üzere seçildiler ve Ming ve Qing hanedanlarında kamu hizmeti sınavlarının resmi müfredatının özünü oluşturdular. Bu kitaplar:
+
+### 🔎 Beş Klasik
 
 Beş Klasik (五經 wǔjīng), geleneksel Konfüçyüs kanonunun bir parçasını oluşturan beş Qin öncesi kitaptır. Metinlerin birçoğu Savaşan Devletler Çağı'nda zaten öne çıkmıştı. Zamanın önde gelen Konfüçyüsçü bilim insanı Mensiyüs, Bahar ve Güz Yıllıkları klasiğini önceki dönemlerin yarı efsanevi kronikleri kadar eşit derecede önemli kabul etti. Konfüçyüsçülüğü resmi ideolojisi olarak benimseyen Batı Han Hanedanı döneminde, bu metinler devlet destekli müfredatın bir parçası haline geldi. Metinler ilk kez bir dizi koleksiyon olarak değerlendirilmeye ve toplu olarak "Beş Klasik" olarak adlandırılmaya başlandı. Bu klasikler:
 
@@ -150,4 +172,5 @@ Geç dönem Shang kehanet kemiği yazıları, bronz dökümden farklı bir stild
 - [Araştırma ve Bitirme — Çin Klasik Çalışmaları: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
 - [Lisansüstü ve Akademik Kariyer — Çin Klasik Çalışmaları: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Çin Klasik Çalışmaları: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

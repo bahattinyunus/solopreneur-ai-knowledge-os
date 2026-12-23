@@ -2,7 +2,7 @@
 
 # 🧩 Jeofizik Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -38,6 +38,26 @@ Jeofizik, yerfiziği olarak da bilinir, fiziğin temel ilkelerinden yararlanıla
 
 Jeofizik, Yerküre ve onun etrafındaki uzay çevresinin fiziksel özellikleri ve fiziksel süreçleri ile bunların analizi için nicel yöntemlerin kullanımı ile ilişkili doğa bilimidir. Jeofizik terimi ile bazen sadece katı Yerküre uygulamaları kastedilir: Yerküre'nin biçimi, onun gravite ve manyetik alanı, iç yapısı ve bileşimi, dinamiği ve levha tektoniğinde bunların yüzeydeki dışavurumu, magmaların üretimi, volkanizma ve kayaç oluşumu. Ancak modern jeofizik organizasyonları daha geniş bir tanımı kullanır ki bunlar; kar ve buzu içerecek biçimde su döngüsü, atmosferin ve okyanusların akışkan dinamiği, iyonosferde ve manyetosferde elektrik ve manyetizma, Güneş-Yer ilişkileri, Ay ve diğer gezegenlerle ilişkili benzer problemleri de kapsamaktadır.
 
+### 🔎 Jeofizik sözcüğünün doğuşu
+
+Jeofizik anlamına gelen Almanca "Geophysik" sözcüğü, bilindiği kadarıyla, ilk olarak 1844'te J. Fröbel tarafından kullanılmıştır.
+
+Jeofizik sözcüğü 1834 ile 1880 yılları arasında dönemin çeşitli yazılı eserlerinde görünür. Fröbel tarafından yazıldığı sanılan fakat Meyers Grosses Conversationslexikon adlı eserde anonim bir “Geophysik” maddesi vardır. 1863'te Adolph Muhry (1810-1888) sözcüğü meteoroloji ve klimatoloji ile ilişkili olarak kullanır. 1870'lerde, Georg von Neumayer (1826-1909) sözcüğü okyanusları içerecek şekilde ve Ferdinand von Richthofen (1833-1905) katı Yerküre'yi içerecek şekilde kullanır. İngilizcede, İtalyancada ve büyük olasılıkla diğer dillerde ilişkili terimler vardır. Herschel "terrestrial physics" sözcüğünü kullanır (Herschel, 1840).
+
+### 🔎 Jeofizik dalları
+
+Türkiye'deki üniversitelerde Uygulamalı Jeofizik, Yerfiziği ve Sismoloji Ana Bilim Dallarında eğitim yapılmaktadır. Son yıllarda özellikle zemin etütlerinde, petrol, doğal gaz ve jeotermal aramacılığında jeofiziğin kullanım alanları her geçen gün artmaktadır.
+
+Sismoloji (Depremlerin büyüklük ve şiddetlerinin belirlenmesi ve elastik dalga kuramı)
+
+Gravite ve jeodezi (Yer'in gravite alanı ve Yer'in biçimi ve boyutu)
+
+Atmosfer bilimleri; ki izleyen alanları kapsar: Atmosfer Elektriği ve Yer Manyetik Alanı (İyonosfer, Van Allen Kuşağı, Tellürik Akımlar vb. içerecek biçimde) Meteoroloji ve Klimatoloji, Her ikisi de iklim çalışmalarını kapsar. Aeronomi, atmosferin fiziksel ve kimyasal yapısı.
+
+Jeotermik ve jeotermal (Yer ısısı, ısı akısı, Volkanoloji ve sıcak noktalar)
+
+Hidroloji (yer altı ve yüzey suyu, bazen glasiyolojiyi de kapsar)
+
 **Maddenin ana başlıkları:** Jeofizik sözcüğünün doğuşu · Jeofizik dalları · Uygulama alanları · Kullanılan başlıca yöntemler
 
 **Komşu kavramlar:**
@@ -62,6 +82,12 @@ En basit türü bir ucu dayanaklı, öbür ucunda bir kayıt kalemi bulunan, yay
 
 Ölçümler için bir doğrultu boyunca jeofonlar yere 1 metre saplanacak kadar yerleştirilir. Her bir jeofon arasında 1,5-2 metre bırakılır. Daha sonra, en baştaki jeofondan yerin altına titreşim yollanarak diğer jeofonlardan geri dönüş dalgaları ölçülür. Geri gelen s-p dalga boylarına göre zemin sınıflandırılır.
 
+### 🔎 Modern aletler
+
+Modern enstrümanlar elektronik sensörler, amplifikatörler ve kayıt cihazları kullanır. Çoğu, geniş bir frekans aralığını kapsayan geniş banttır. Bazı sismograflar 500 Hz ila 0,00118 Hz (1/500 = döngü başına 0,002 saniyeden, 1/0,00118 = döngü başına 850 saniyeye kadar) arasındaki frekanslardaki hareketleri ölçebilir. Yatay aletler için mekanik süspansiyon yukarıda açıklanan bahçe-kapısı olarak kalır. Dikey aletler, LaCoste süspansiyonu gibi bir tür sabit kuvvet süspansiyonu kullanır. LaCoste süspansiyonu, uzun periyot (yüksek hassasiyet) sağlamak için sıfır uzunlukta yay kullanır.
+
+Bazı modern cihazlar, üç özdeş hareket sensörünün dikeyle aynı açıda, yatayda ise 120 derece aralıklarla yerleştirildiği "üç eksenli" veya "Galperin" tasarımını kullanır. Üç sensörün çıkışlarından dikey ve yatay hareketler hesaplanabilir.
+
 **Maddenin ana başlıkları:** Sismoskop · Modern aletler
 
 **Komşu kavramlar:**
@@ -83,6 +109,18 @@ En basit türü bir ucu dayanaklı, öbür ucunda bir kayıt kalemi bulunan, yay
 Dünya'nın manyetik alanı, diğer adıyla jeomanyetik alan, Dünya'dan uzaya doğru uzanan manyetik alandır. Dünya'dan çıkan manyetik alan, Güneş'ten gelen yüklü parçacıklardan oluşan Güneş rüzgarlarıyla buluşur. Manyetik alanın büyüklüğü, Dünya yüzeyinde 25 ve 65 microtesla arasıdır (0,25 ve 0,65 gauss arası). Kabaca bakarsak, bu alan, Dünya'nın dönüş eksenini baz alarak, yaklaşık 10 derece kaymış bir manyetik dipoldur. Diğer bir deyişle, düz bir dikdörtgen mıknatısın, yine aynı açıyla Dünya'nın merkezine konması gibidir. Kuzey jeomanyetik kutup, Grönland'ın yakınlarında kuzey yarımkürede olan kutup, aslında manyetik olarak Dünya'nın manyetik alanının güney kutbudur ve Güney jeomanyetik kutup da manyetik alanın kuzey kutbudur. Çubuk mıknatıslardan farklı olarak, Dünya'nın manyetik alanı zamanla değişir çünkü bu manyetik alan, Dünya'nın dönüş hareketinden meydana gelir (Dünya'nın içindeki yüksek sıcaklıktaki demir alaşımlarının yaptığı hareket).
 
 Kuzey ve Güney manyetik kutuplar jeolojik zaman aralıkları arasında değişim gösterir; fakat bu değişim çok küçük hızlarla olduğundan genel pusulaların çalışmalarını engelleyecek bir harekette bulunmaz ve böylece pusulalar yön bulmakta kullanılabilir. Ancak, belirsiz zaman aralıklarında, yaklaşık birkaç yüz bin yıllar arası, Dünya'nın manyetik alanı, yer değiştirir ve kuzey ve güney kutupları birbirinin yerine geçer. Bu değişimler, kayalar üzerinde izler bıraktığından gözlemlenmiştir ve bu gözlemle, geçmişteki jeomanyetik alanlarla ilgili bilgi edinilmiştir. Bu tarzda bir bilgi, kıtaların ve okyanus tabanlarının levha hareketleriyle birlikte yer değiştirmesi üzerine yapılan çalışmalarda yardımcı olur.
+
+### 🔎 Önemi
+
+Dünya'nın manyetik alanı, Dünya'yı Güneş rüzgarlarından ve rüzgarlardan gelen yüklü parçacıklardan korur ve bu sayede bu tarz zararlı parçacıklar ozon tabakasını içinde bulunduran üst atmosfere zarar veremez. Ozon tabakası da Dünya'yı zararlı ultraviyole ışınlardan korur. Örnek olarak, manyetik alana sıkışan gazlar, güneş rüzgarları tarafından serbest kalabilir. Mars yüzeyindeki karbondioksidin kaybını baz alarak yapılan hesaplamalardan yola çıkılarak, manyetik alanın zayıflayarak azalmasının sonucu olarak, Mars neredeyse bütün atmosferini kaybetmiştir.
+
+Dünya'nın, geçmişteki manyetik alanı üzerine yapılan çalışmalar, paleomanyetizma olarak bilinmektedir. Dünya'nın manyetik alanının polaritesi, manyetik kayaçlar içinde kaydedilmiştir, manyetik alan üzerindeki değişimler ise okyanusların orta seviyelerindeki sırtlardaki çizgilere bakarak anlaşılabilir.
+
+### 🔎 Ana özellikleri
+
+Herhangi bir noktada, Dünya'nın manyetik alanı, üç boyutlu vektör bazında tarif edilebilir. Normal prosedür açısından, pusula, yön bulmak için, yani manyetik kuzeyi bulmak için kullanılır. Gerçek kuzey ve manyetik kuzey arasındaki açı ise sapma (D) açısı olarak adlandırılır. Manyetik kuzeye bakarsak, manyetik kuzey ve yatay düzlem arasındaki açı ise eğilim (I) olarak adlandırılır. Manyetik alanın şiddeti (F) ise, mıknatıs üzerindeki kuvvetle doğru orantılıdır. Diğer genel bir gösterim ise, X, Y, Z bazındadır, X kuzeye, Y doğuya, Z ise aşağıya tekabül eder.
+
+Manyetik alan şiddeti, çoğunlukla gauss (G) cinsinden ölçülür; fakat genel olarak nanotesla (nT) cinsinden yazılır. 1 Gauss, 100,000 nanotesla büyüklüğündedir. Nanotesla, aynı zamanda gamma (γ) olarak da adlandırılır. Tesla, manyetik alanın (B), SI ölçü birimidir.
 
 **Maddenin ana başlıkları:** Önemi · Ana özellikleri · Manyetosfer · Zaman bağımlılığı · Fiziksel kökeni · Ölçümü ve analizi · Biomanyetizma
 
@@ -118,4 +156,5 @@ Kuzey ve Güney manyetik kutuplar jeolojik zaman aralıkları arasında değişi
 - [Lisansüstü ve Akademik Kariyer — Jeofizik Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Jeofizik Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

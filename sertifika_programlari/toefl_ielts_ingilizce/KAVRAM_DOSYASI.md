@@ -2,7 +2,7 @@
 
 # 🧩 TOEFL & IELTS İngilizce — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,18 @@ Orta İngilizce döneminde yazım varyantları yaygındır. Kaynaklarda Englissh
 
 Adlandırmada iki ayrım öne çıkar. Birincisi, halk adı (English/İngiliz) ile dil adı (English/İngilizce) eş kökenlidir ancak kullanım bağlamları farklıdır.
 
+### 🔎 Etimoloji ve adlandırma
+
+İngilizce adı, Eski İngilizcedeki Englisc (yakl. [ˈeŋɡliʃ]) sözcüğünden gelir. Englisc, Britanya'ya yerleşen Germen topluluklarından Anglusların (Lat. Angli) adından türetilmiştir. Anglus adının kökeni çoğu kez Schleswig-Holstein'daki Angeln yarımadasıyla ilişkilendirilir. Ülke adı England, Eski İngilizcedeki Engla land "Anglusların ülkesi" bileşiminden evrilmiştir.
+
+Orta İngilizce döneminde yazım varyantları yaygındır. Kaynaklarda Englissh, Englysshe ve English biçimleri görülür. İskoçya'da 16. yüzyıldan itibaren yerel yazı dili için Scottis/Scots adlandırması yerleşmiştir. Böylece Inglis adı İngiltere'ye atıf yapan daha dar bir kapsama çekilmiştir. Güncel otoglotonim Englishtir. Başka dillerdeki karşılıklar çoğunlukla Latince–Fransızca çizgisi üzerinden türemiş biçimlerdir. Örnek olarak Fransızca anglais, İtalyanca inglese, İspanyolca inglés ve Türkçe İngilizce sayılabilir.
+
+### 🔎 Sınıflandırma
+
+İngilizce, Hint-Avrupa dil ailesinin Cermen dilleri alt ailesinin bir üyesidir. Diğer Cermen dillerinden Almanca ve Felemenkçe ile birlikte bu alt ailenin batı koluna mensup olan dil, bu grup içerisinde Friz dilleri ile beraber Anglo-Friz dilleri grubuna bağlıdır. Modern İngilizce ve tarihi İngilizce formları ile İngilizce ile çok yakın bir ilişkide olan Scots (Kelt İskoççası ile karıştırılmamalıdır) İngiliz dilleri alt grubunu oluşturmaktadır.
+
+İzlandaca ve Faroece dillerinde olduğu gibi İngilizcenin bir ada grubunda konuşulmasının yarattığı izolasyon, dilin Kıta Avrupası'ndaki diğer Cermen dillerinden etkilenmesini engellemiş ve farklılaşmasına neden olmuştur. Modern İngilizce, en yakın akrabası olduğu Friz dilleri de dahil olmak üzere hiçbir Anakara Cermen dili ile karşılıklı anlaşılabilirlik göstermemektedir.
+
 **Maddenin ana başlıkları:** Etimoloji ve adlandırma · Sınıflandırma · Tarihçe · Coğrafi dağılım · Fonoloji ve sesbilgisi · Lehçeler, aksanlar ve çeşitleri · Örnek yazı
 
 **Komşu kavramlar:**
@@ -69,6 +81,10 @@ Cambridge Üniversitesi (İngilizce: University of Cambridge veya resmî adıyla
 Cambridge 31 bağlı kolej ve 100'ü aşkın akademik departmanın altı okulda organize olmasıyla oluşturulmuştur. Üniversitenin binaları kentin birçok yerine dağılmıştır ve bunlardan birçoğu tarihi öneme sahiptir. Bünyesindeki kolejler kendi kendilerini yönetir ve üniversite bünyesinin ayrılmaz birer parçasıdır. 31 Temmuz 2015 rakamlarına göre üniversitenin toplam geliri 1.638 milyar £ olup bunun 397 milyon £'lik kısmı araştırma bağışları ve sözleşmelerdir. Merkezi üniversite ve bünyesindeki kolejlerin toplam geliri 5.89 milyar £'i bulur ve bu rakam Amerika Birleşik Devletleri dışında bulunan üniversiteler içinde en yüksek bağış anlamına gelmektedir. Altın üçgen olarak adlandırılan Britanya'nın en iyi üniversitelerinden olan Cambridge "Silicon Fen" adı verilen yüksek teknoloji alanının gelişmesine oldukça katkı sağlamıştır.
 
 Üniversite Fitzwilliam Müzesi ve botanik bahçesinin de aralarında olduğu sekiz sanat, kültür ve bilim müzesine sahiptir.
+
+### 🔎 Organizasyon ve yönetim
+
+Cambridge Üniversitesi'nin şu an 31 tane koleji bulunmaktadır. Bunlardan 3 tanesi (New Hall, Newnham, Lucy Cavendish) sadece kız öğrenci kabul etmektedir. Kalan 28 tanesinde karma eğitim verilmektedir. En son Magdalene, 1988 yılında sadece erkek öğrenci eğitiminden, karma eğitime geçmiştir. Bu kolejlerden ikisi ise (Clare Hall ve Darwin) yalnızca lisansüstü öğrenci kabul eder. Şu an eğitim vermeyen kolejleri de bulunmaktadır. Üniversitenin kolejleri şunlardır:
 
 **Maddenin ana başlıkları:** Tanınmışlık · Organizasyon ve yönetim · Önemli mezunlar
 
@@ -141,4 +157,5 @@ Oxford English Dictionary (OED), İngilizceden İngilizceye açıklamalı sözl�
 - [Lisansüstü ve Akademik Kariyer — TOEFL & IELTS İngilizce: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — TOEFL & IELTS İngilizce: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

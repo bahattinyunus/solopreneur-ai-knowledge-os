@@ -2,7 +2,7 @@
 
 # 🧩 El Sanatları — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -80,6 +80,28 @@ Gücüler yardımıyla gruplar halindeki çözgüler arasında oluşturulan aral
 
 Geleneksel Türk dokumaları, ev, çarşı, saray dokumaları olarak sınıflandırılabilir. Kadınlar tarafından evlere yün, ipek, keten veya pamuk kullanılarak yapılan bu dokumalar el sanatı örneklerindendir. Kumaş, çevre, peşkir, yağlık gibi çeşitlilik göstermektedir.
 
+### 🔎 Dokumacılık
+
+Dokuma, atkı ve çözgü ipliklerinin dikey açı yapacak şekilde, birbirinin altından, üstünden geçirilmesiyle ortaya çıkan düz yüzeyli üründür.
+
+Dokuma tezgâhlarında çözgü denilen yan yana duran ipliklerin gücü nire denilen araçlarla bir kısmının yukarı kaldırılması, diğer kısmının aşağı çekilmesi suretiyle açılan aralıktan ki bu aralığa ağızlık denir, mekik yardımıyla atkı denilen iplikle yapılır.
+
+### 🔎 Dokumacılık türleri
+
+Dokumacılık, yapım teknikleri ve kullanılan araçlara göre üç grup altında incelenir.
+
+Mekik Dokumalar: Kumaş Dokuma, Siirt Battaniyesi, Kolan, çarpana dokuma
+
+Kirkitli Düz Dokumalar; Kilim, Cicim, Zili (sili), Sumak
+
+Mekiksiz Dokumalar: Palaz, Kolan, çarpana (kartlı, kartsız dokumalar), Dokusuz Dokular (Keçe)
+
+Gücüler yardımıyla gruplar halindeki çözgüler arasında oluşturulan aralıktan, atkı ipinin mekikle geçirilmesi sonunda elde edilen düz yüzeyli dokumalardır.
+
+Çeşitli kumaş dokumaları, Siirt battaniyesi, kolanlar ve grup içinde yer almaktadır. Siirt battaniyesi düz bez ayağı dokumalardandır.
+
+Geleneksel Türk dokumaları, ev, çarşı, saray dokumaları olarak sınıflandırılabilir. Kadınlar tarafından evlere yün, ipek, keten veya pamuk kullanılarak yapılan bu dokumalar el sanatı örneklerindendir. Kumaş, çevre, peşkir, yağlık gibi çeşitlilik göstermektedir.
+
 **Maddenin ana başlıkları:** Dokumacılık · Dokumacılık türleri
 
 **Komşu kavramlar:**
@@ -113,6 +135,10 @@ Halı insanların rahat ve sıcak bir zemin arayışı sonucu ortaya çıkan ve 
 Günümüze kadar gelen halı, yaşantımıza ekonomik, sosyal ve kültürel olarak önemli bir yer tutar. Gerek Türklerdeki, gerekse doğu ülkelerindeki ev dekorasyonundaki başlıca unsur halı ve kilimdir.
 
 Günümüzde modern teknolojinin sınırsız avantajlarını kullanan halı sektörü kendini sürekli yenilemektedir. Her yıl yeni trendlerin, kalitelerin ortaya çıktığı halı sektörü yaratıcılığın sınırlarını zorlamaya devam etmektedir.
+
+### 🔎 Temizlik ve yıkama
+
+Halılar düzenli süpürmenin yanı sıra belirli aralıklarla yıkanır. Taşınabilir halılar halı yıkama işletmelerinde yıkanır, santrifüjle suyu alındıktan sonra askıda ya da kurutma odasında kurutulur. Türkiye'de 2025'te yapılan yönetmelik değişikliğiyle halı yıkama yerlerinin en az 250 metrekare olması; santrifüj, su uzaklaştırma sistemi, ısı yalıtımlı kurutma odası ve atık su çökeltme havuzu bulundurması ruhsat şartı hâline getirilmiştir. Duvardan duvara halılar ise genellikle bulundukları yerde, sıcak su ve deterjanın basınçla verilip kirli suyun geri çekildiği sıcak su ekstraksiyonu ya da daha az su kullanan kuru temizlik yöntemleriyle temizlenir.
 
 **Maddenin ana başlıkları:** Temizlik ve yıkama
 
@@ -177,4 +203,5 @@ Günümüzde Anadolu'nun pek çok yerleşim yerinde çömlek yapılmaktadır. Ha
 - [Lisansüstü ve Akademik Kariyer — El Sanatları: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — El Sanatları: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

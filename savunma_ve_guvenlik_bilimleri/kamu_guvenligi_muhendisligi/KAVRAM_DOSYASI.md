@@ -2,7 +2,7 @@
 
 # 🧩 Kamu Güvenliği Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -55,6 +55,16 @@ Acil telefon numarası ani gelişen ciddi bir durumda çabuk yardım gerektiğin
 
 Genel acil numara cep telefonu birçok cep telefonunda şifreyle kilitliyken (yani telefon sahibinin yardımı gerekmeden) veya telefon SIM kartı takılı değilken (yani cep telefon hizmeti veren ağa abone olunduğunun ispatı gerekmeden) bile aranabilir.
 
+### 🔎 Türkiye
+
+112, Türkiye ve Avrupa Birliği'nde genel acil durum telefon numarası olarak kullanılır. Bu numara üzerinden Türkiye'de acil sağlık, itfaiye, polis, jandarma, orman yangını, sahil güvenlik, afet arama kurtarma ve trafik polisi hizmetlerine tek yerden ulaşılabilir. Ayrıca Türkiye'de bunların dışındaki farklı kurumlara ulaşabilmek ve ihbarda bulunmak için farklı özel numaralar da bulunmaktadır.
+
+Batı ülkelerinde, emniyet, sağlık ve yangın gibi acil yardım hizmetleri tek merkezden koordine edilmekte olup, Avrupa Birliği'ne üye ülkelerde 112, Amerika'da 911 numarası acil yardım hattı olarak kullanılmaktadır. Avrupa Birliği, 29 Temmuz 1991 tarihli kararı ile birlik çatısı altındaki tüm ülkelerde 112 hattının “Tek Avrupa Acil Çağrı Numarası-Single European Emergency Call Number” olarak kullanımını öngörmüştür.
+
+### 🔎 Amerika Birleşik Devletleri
+
+911 Amerika'nın genel amaçlı acil numarasıdır; Amerikan filmlerinde 911'in acil servis numarası olarak kullanılmasını görenlerin yanlış öğrenip onun yerine 112 kullanılan ülkelerde kullanıcıların sorun yaşamamaları için birçok modern telefon 911'i 112'ye yönlendirir.
+
 **Maddenin ana başlıkları:** Türkiye · Amerika Birleşik Devletleri · Birleşik Krallık
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Acil_telefon_numaras%C4%B1) · CC BY-SA 4.0 — Görsel: The RedBurn · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Emergency_telephone_numbers_in_the_world.svg)*
@@ -68,6 +78,16 @@ Genel acil numara cep telefonu birçok cep telefonunda şifreyle kilitliyken (ya
 Kapalı devre televizyon (İngilizce: Closed-Circuit Television, CCTV), kameraların görüntü sinyallerini belirli bir konuma ilettikleri sistemdir. Televizyondan en önemli farkı sinyalin herkese açık bir biçimde taşınmamasıdır. Kısaca CCTV çalışmakta olduğu banka, şirket, havaalanı gibi tesislerin kullanımına mahsus bir televizyon sistemidir. Belirli bir alanın görüntüsünün belirli monitörlere verildiği görüntüleme sistemi olarak da düşünülebilir. CCTV'nin önceleri deneysel kullanım alanları bulunsa da günümüzde genellikle güvenlik amacıyla kurulur.
 
 Bir CCTV sistemi CCTV kameralar, lensler, dijital kayıt cihazı ve monitörlerden oluşur. CCTV sisteminin en büyük özelliği görüntülerin zamana doğru orantılı olarak kaydedilmesidir.
+
+### 🔎 Tarihçe
+
+İlk ticari CCTV sistemi Amerika Birleşik Devletleri'nde Vericon tarafından 1949 yılında duyurulmuştur. İlk kapalı devre televizyonların en büyük problemi video görüntülerinin kayıt edilebilme imkânının olmamasıydı. Bu da monitörlerin sürekli bir operatör tarafından izlenmesini gerektiriyordu. Video kaydı ancak 1970'lerde video kaset kaydediciler (VCR) çıktıktan sonra mümkün olabildi. 90'ların sonunda dijital kayıt cihazlarının duyurulmasıyla birlikte de artık video kasetler yerine sabit disklere (HDD) kayıt dönemi başlamış oldu. Günümüzde de CCTV kayıt cihazlarında sabit diskler kullanılmaktadır.
+
+### 🔎 Kullanım alanları
+
+CCTV günümüzde elektronik güvenlik endüstrisinin bir parçası hâline gelmiştir. Türkiye'de 2007'den beri kurulmaya başlanan MOBESE (MOBil Elektronik Sistem Entegrasyonu) ile İstanbul'da suç ve suçla mücadele amacıyla 1206 noktada toplam 4212 kameralı coğrafî açıdan geniş bir alana yayılan CCTV sistemi oluşturulmuştur. Günümüzde özel şirketlerin de hemen hepsi CCTV sistemine sahiptirler. Çok yaygın olmasa da ev kullanımına uygun CCTV sistemleri de yavaş yavaş bakıcı izleme, evcil hayvan kontrolü ve benzeri amaçlarla güvenlik için kullanılmaktadır.
+
+Gelişen teknoloji ile birlikte trafik kurallarını ihlal eden araçların tespit edilmesi amacına yönelik olarak İstanbul'da ve Türkiye'nin çeşitli illerinde EDS (Elektronik Denetleme Sistemi) adıyla bilinen CCTV sistemleri kurulmuştur.
 
 **Maddenin ana başlıkları:** Tarihçe · Kullanım alanları
 
@@ -89,6 +109,16 @@ Bir CCTV sistemi CCTV kameralar, lensler, dijital kayıt cihazı ve monitörlerd
 > Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
 
 Crowd control is a public security practice in which large crowds are managed in order to prevent the outbreak of crowd crushes, affray, fights involving drunk and disorderly people or riots. Crowd crushes in particular can cause many hundreds of fatalities. Effective crowd management is about managing expected and unexpected crowd occurrences. Crowd control can involve privately hired security guards as well as police officers. Crowd control is often used at large, public gatherings like street fairs, music festivals, stadiums and public demonstrations. At some events, security guards and police use metal detectors and sniffer dogs to prevent weapons and drugs being brought into a venue.
+
+### 🔎 Equipment
+
+Materials such as stanchions, crowd control barriers, fences and decals painted on the ground can be used to direct a crowd. A common method of crowd control is to use high visibility fencing to divert and corral pedestrian traffic to safety when there is any potential threat for danger. Keeping the crowd comfortable and relaxed is also essential, so things like awnings, cooling fans (in hot weather), and entertainment are sometimes used as well. Thus, restrictive measures and the application of force can actually make crowding more dangerous, for instance during the Hillsborough disaster. For controlling riots and demonstrations, see riot control.
+
+### 🔎 History
+
+The earliest form of crowd control was the riot line. This was the standard procedure from the 1920s to the 1940s, before the existence of dedicated crowd control police units. The formation consisted of ten to twenty officers in a line, typically armed with blunt weapons and wearing minimal protection. There were typically three to four lines, spaced twenty to thirty feet apart. The goal of these lines was to push back and possibly disperse the crowd. This usually resulted in fighting once the crowd contacted the riot line, and officer injuries often occurred.
+
+Later in the 1950s, the first actual riot control teams armed with riot shields and batons appeared; the goal was for the riot shield officers to hold up the lines. When they came to actual contact with the crowd, the officers with the batons were supposed to help the riot shield officers.
 
 **Maddenin ana başlıkları:** Equipment · History
 
@@ -128,4 +158,5 @@ Crowd control is a public security practice in which large crowds are managed in
 - [Lisansüstü ve Akademik Kariyer — Kamu Güvenliği Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Kamu Güvenliği Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

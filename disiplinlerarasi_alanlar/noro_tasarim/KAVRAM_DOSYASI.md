@@ -2,7 +2,7 @@
 
 # 🧩 Nöro-Tasarım — Kavram Dosyası
 
-> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -58,6 +58,18 @@ Nöropazarlama, nörobilim ve pazarlama ana bilim dallarındaki yöntem ve uygul
 
 Akademik olarak nöropazarlama, "pazarlama stratejilerini geliştirmek için beyin aktivitelerini ve biyolojik tepkileri analiz eden bir yaklaşım" olarak tanımlanabilir. Tüketicilerin satın alma sürecindeki davranışlarını anlamak ve anlamlandırmak amacıyla Nörobilim verilerinden yararlanılmasına dayanan Nöropazarlama, markaların müşterileriyle daha etkili bir şekilde iletişim kurmasını amaçlar.
 
+### 🔎 Tarihçe
+
+Nöropazarlama (neuromarketing) kavramı ilk olarak ABD'de, Martin Lindstrom'un "Buyology" isimli kitabı ile pazarlama dünyasının gündemine girmiştir. Martin Lindstrom'un doğrudan bu yönde herhangi bir iddiası olmasa da pazarlama uzmanları müşterinin ve genel anlamda tüketicinin "beynindeki satın alma tuşu"nu sonunda bulabileceklerine ikna olarak nöropazarlama tekniklerini uygulamaya başlamışlardır.
+
+Teorik olarak ele alındığında nöropazarlamanın temel hipotezleri, Harvard Üniversitesi'nden Gerald Zaltman tarafından 1990'lı yıllarda ortaya konulmuştur. Bu pazarlama yaklaşımları bütünü için "neuromarketing" ismi ise 2002 yılında Ale Smidts tarafından literatüre kazandırılmıştır.
+
+### 🔎 Teknik ve yöntemler
+
+En çok uygulanan nöropazarlama teknik ve yöntemleri arasında; fMRI (Fonksiyonel Manyetik Rezonans Görüntüleme), EEG (Elektroensefalografi), ''Eye Tracking'' (Göz İzleme), GSR 7 Temmuz 2020 tarihinde Wayback Machine sitesinde arşivlendi. (Deri İletkenliği), ''Facial Coding'' (Yüz Kodlama), PPG (Kalp Ritmi) ve Implicit Tests (Örtülü Bağlantı Testleri) bulunmaktadır.
+
+Geçmişten günümüze teknolojik, tıp ve bilim anlamında yaşanan gelişmeler sonucu geldiğimiz noktada nöro bilim uzmanları beyin görüntüleme teknikleri ve araçları sayesinde bireyin duyusal ve zihinsel aktivitelerini yerine getirirken beyin içinde gerçekleşen elektriksel aktiviteleri ve beynin farklı bölgelerinin birlikte nasıl çalıştığı, nasıl sinyaller gönderdiğini tespit edebilmektedirler. Böylece belirli kalıplar içerisinde oluşan davranış ve duyguların hangi tür aktivitelerle ilişkili olduğunu tanımlayabilmektedirler.
+
 **Maddenin ana başlıkları:** Tarihçe · Teknik ve yöntemler · Eğitim
 
 **Komşu kavramlar:**
@@ -79,6 +91,14 @@ Akademik olarak nöropazarlama, "pazarlama stratejilerini geliştirmek için bey
 Functional magnetic resonance imaging or functional MRI (fMRI) measures brain activity by detecting changes associated with blood flow. This technique relies on the fact that cerebral blood flow and neuronal activation are coupled: When an area of the brain is in use, blood flow to that region increases.
 
 The primary form of fMRI uses the blood-oxygen-level dependent (BOLD) contrast, discovered by Seiji Ogawa and his colleagues in 1990. This is a type of specialized brain and body scan used to map neural activity in the brain or spinal cord of humans or other animals by imaging the change in blood flow (hemodynamic response) related to energy use by nerve cells. Since the early 1990s, fMRI has come to dominate brain mapping research because it is noninvasive, typically requiring no injections, surgery, or the ingestion of substances such as radioactive tracers as in positron emission tomography. Data acquired using fMRI, however, is frequently corrupted by noise from various sources; hence, statistical procedures are used to extract the underlying signal. The resulting brain activation can be graphically represented by color-coding the strength of activation across the brain or the specific region studied. The technique can localize activity to within millimeters but, using standard techniques, no better than within a window of a few seconds. Other methods of obtaining contrast are arterial spin labeling and diffusion MRI. Diffusion MRI is similar to BOLD fMRI but provides contrast based on the magnitude of diffusion of water molecules in the brain.
+
+### 🔎 Overview
+
+The fMRI concept builds on the earlier MRI scanning technology and the discovery of properties of oxygen-rich blood. MRI brain scans use a strong, uniform, static magnetic field to align the spins of nuclei in the brain region being studied. Another magnetic field, with a gradient strength rather than a uniform one, is then applied to spatially distinguish different nuclei. Finally, a radiofrequency (RF) pulse is applied to flip the nuclear spins, with the effect depending on where they are located, due to the gradient field. After the RF pulse, the nuclei return to their original (equilibrium) spin populations, and the energy they emit is measured with a coil. The use of the gradient field allows the positions of the nuclei to be determined. MRI thus provides a static structural view of brain matter.
+
+### 🔎 BOLD hemodynamic response
+
+The change in the MR signal from neuronal activity is called the hemodynamic response (HR). It lags the neuronal events triggering it by a couple of seconds, since it takes a while for the vascular system to respond to the brain's need for glucose. From this point it typically rises to a peak at about 5 seconds after the stimulus. If the neurons keep firing, say from a continuous stimulus, the peak spreads to a flat plateau while the neurons stay active. After activity stops, the BOLD signal falls below the original level, the baseline, a phenomenon called the undershoot. Over time the signal recovers to the baseline. There is some evidence that continuous metabolic requirements in a brain region contribute to the undershoot.
 
 **Maddenin ana başlıkları:** Overview · BOLD hemodynamic response · Matching neural activity to the BOLD signal · Medical use · Animal research · Analyzing the data · Combining with other methods · Issues in fMRI
 
@@ -117,4 +137,5 @@ The primary form of fMRI uses the blood-oxygen-level dependent (BOLD) contrast, 
 - [Lisansüstü ve Akademik Kariyer — Nöro-Tasarım: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Nöro-Tasarım: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Anestezi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -40,6 +40,20 @@ Anestezi (Yunanca yoksunluk öneki an- ve aesthētos, "hissetmek"), genellikle c
 
 Anestezi, duyumsama yokluğudur. Genel anestezi, geçici bilinç kaybı ile birlikte duyu fonksiyonlarının ortadan kalkmasıdır. Bu tür anestezi Alman tıbbında ve Türkiye'de bazı insanlar arasında genel anestezi deyimi yerine “Narkoz” da denilmektedir. Narkoz, anestezi ile eş anlamlı gibi görülüyor olsa da, tam bilinç kaybı olmadan, duyarlılığın ileri derecede ortadan kalkmasıyla oluşan belirgin uyuşma halidir.
 
+### 🔎 Anestezi Tarihi
+
+Genel anesteziye yönelik ilk girişimler muhtemelen bitkisel ilaçlardı. Alkol bilinen en eski sakinleştiricilerden biridir ve binlerce yıl önce antik Mezopotamya'da kullanılmıştır. Sümerlerin MÖ 3400 gibi erken bir tarihte Aşağı Mezopotamya'da afyon haşhaşını (Papaver somniferum) yetiştirip hasat ettikleri kaydedilmektedir. Antik Mısırlıların bazı cerrahi aletleri ve mandrake meyvesinden hazırlanan bir özütle kullandıkları bir anstezi ilaçları vardı.
+
+Çin'de, Bian Que (Çince: 扁鹊, Wade–Giles: Pien Ch'iao, yaklaşık MÖ 300) cerrahi prosedürler için genel anestezi kullandığı bildirilen efsanevi bir Çinli iç hastalıkları uzmanı ve cerrahtı. Buna rağmen, tarihçiler, bir tür anestezi karışımı geliştiren ilk doğrulanabilir tarihi figür olarak Çinli hekim Hua Tuo'yu kabul ettiler, ancak tarifi henüz tam olarak bilinmiyor.
+
+### 🔎 Anestezi türleri
+
+Duyuları uyuşturmak üzere kullanılan anestezinin birkaç türü mevcuttur.
+
+Genel anestezi olarak da bilinen narkoz, ciddi ameliyatlarda kullanılan bir yöntem olup maruz bırakılan hasta dokunsal, ağrısal ve sözel uyaranlara tepki veremez. Genel anesteziklere örnek olarak sevofluran verilebilir.
+
+Sedasyonun uygulanmasının genel amacı; ağrı, kaygı ve ajitasyonu kontrol etmek, bakımı kolaylaştırmak, ventilatör desteğine uyum sağlamaktır.
+
 **Maddenin ana başlıkları:** Anestezi Tarihi · Anestezi türleri
 
 **Komşu kavramlar:**
@@ -64,6 +78,14 @@ Makine genellikle mekanik ventilatör, solunum sistemi, emme ekipmanı ve hasta 
 
 Gelişmiş ülkelerde en sık kullanılan tür, sürekli akışlı anestezi makinesi veya "Boyle makinesi" olup, bu makine, doğru bir anestezik buhar konsantrasyonuyla karıştırılmış tıbbi gazların doğru bir şekilde beslenmesini sağlamak ve bunu sürekli olarak anestezik buhara iletmek üzere tasarlanmıştır.
 
+### 🔎 Tarihçe
+
+Sürekli akışlı makinelerin orijinal konsepti, 1917'de İngiltere'nin Londra kentindeki St Bartholomew Hastanesi'nde İngiliz anestezist Henry Boyle tarafından icat edilen Boyle anestezi makinesiyle popüler hale geldi, ancak benzer makineler Fransa ve Amerika Birleşik Devletleri'nde de kullanılıyordu. Bundan önce, anestezistler genellikle tüm ekipmanlarını yanlarında taşıyorlardı, ancak ağır, hacimli silindir depolama ve giderek daha karmaşık hale gelen hava yolu ekipmanlarının geliştirilmesi, bunun çoğu durumda artık pratik olmadığı anlamına geliyordu. Günümüzdeki anestezi makinelerine bazen hâlâ "Boyle makinesi" denmektedir ve genellikle rahat taşıma için antistatik tekerlekler üzerine monte edilmiştir.
+
+### 🔎 Vaporizatör
+
+Anestezik vaporizatör veya buharlaştırıcı, genellikle bir anestezi makinesine takılan ve belirli bir konsantrasyonda uçucu bir anestezik madde sağlayan bir cihazdır. Anestezik maddelerin sıvı halden buharlaşmasını kontrol ederek ve daha sonra bunların taze gaz akışına eklenme konsantrasyonunu doğru bir şekilde kontrol ederek çalışır. Bu cihazların tasarımı, değişen ortam sıcaklığını, taze gaz akışını ve madde buhar basıncını dikkate alır. Genellikle iki tip vaporizatör vardır: plenum ve çekmeli (draw-over). Her ikisinin de belirgin avantajları ve dezavantajları vardır. Çift devreli gaz-buhar karıştırıcı, yalnızca -buhar basıncı çok yüksek olan ve oda sıcaklığında kaynayan- desfluran maddesi için kullanılan üçüncü bir vaporizatör türüdür.
+
 **Maddenin ana başlıkları:** Tarihçe · Vaporizatör · Tipik makine bileşenleri
 
 **Komşu kavramlar:**
@@ -86,6 +108,12 @@ Genellikle genel anestezi gerektiren cerrahi operasyonlarda, yoğun bakım ünit
 
 İşlem sırasında hekim, genellikle laringoskop adı verilen ışıklı bir alet kullanarak dili ekarte eder ve ses tellerini (glottis) görüntüler. Tüp, ses telleri arasından geçirilerek trakeanın, akciğerlerin ikiye ayrıldığı nokta olan karinanın hemen üzerine yerleştirilir. Tüpün ucundaki şişirilebilir bir balon (kaf), havanın geri kaçmasını engeller ve akciğerlere mide içeriğinin kaçmasını (aspirasyon) önler. Tüpün doğru yerde olduğu genellikle göğüs dinlemesi (oskültasyon) ve dışarı verilen havadaki karbondioksit miktarının ölçülmesi (kapnografi) ile doğrulanır.
 
+### 🔎 Uygulama Alanları ve Yöntem
+
+Genellikle genel anestezi gerektiren cerrahi operasyonlarda, yoğun bakım ünitelerinde mekanik ventilasyon desteğine ihtiyaç duyan solunum yetmezliği hastalarında veya hava yolu koruyucu reflekslerinin (öksürme, yutkunma) kaybolduğu acil durumlarda (örn. kardiyak arrest, kafa travması) uygulanır.
+
+İşlem sırasında hekim, genellikle laringoskop adı verilen ışıklı bir alet kullanarak dili ekarte eder ve ses tellerini (glottis) görüntüler. Tüp, ses telleri arasından geçirilerek trakeanın, akciğerlerin ikiye ayrıldığı nokta olan karinanın hemen üzerine yerleştirilir. Tüpün ucundaki şişirilebilir bir balon (kaf), havanın geri kaçmasını engeller ve akciğerlere mide içeriğinin kaçmasını (aspirasyon) önler. Tüpün doğru yerde olduğu genellikle göğüs dinlemesi (oskültasyon) ve dışarı verilen havadaki karbondioksit miktarının ölçülmesi (kapnografi) ile doğrulanır.
+
 **Maddenin ana başlıkları:** Uygulama Alanları ve Yöntem
 
 **Komşu kavramlar:**
@@ -101,6 +129,12 @@ Genellikle genel anestezi gerektiren cerrahi operasyonlarda, yoğun bakım ünit
 ![Anesteziyoloji](../../assets/lessons/anesthesiology.webp)
 
 Anestezi bilimi ya da Anesteziyoloji (Fransızca: anesthésiologie), herhangi bir cerrahi girişim öncesinde, esnasında ve sonrasında, hastanın güvenliğini gözeten; ağrı duyusunun giderilmesi dâhil olmak üzere tüm bakımına yoğunlaşan tıp ile alakalı bir bilim dalıdır. Köken olarak Eski Yunancadan an- olumsuz ön eki, duymak, algılamak anlamına gelen aisthánō fiili ve söz anlamına gelen ancak günümüzde bilim anlamında son ek olarak kullanılan logos kelimesinin birleşimiyle oluşmuştur. Ağırlıklı olarak cerrahi girişimlerde büyük yer tutan anestezi, farmakolojik maddelerin insanın duyu yollarına etkisini inceler ve ona göre uygulamalar sunar. Bu bilim dalının uygulamasından sorumlu temel olarak tıp eğitimi almış anesteziyolog (anestezist ya da anestezi uzmanı), anestezi hemşiresi ve anestezi teknikeri vardır. Bu söylenen meslek grupları hastalara farmakolojik maddelerin verilmesi, etkilerinin araştırılması ve düzenlenmesi, fizyolojik değişikliklerin takibi ve bozukluklarında müdahale edilmesi, makinelerin kullanımı ve zaman zaman kalibrasyonundan sorumludur.
+
+### 🔎 Tarihçe
+
+İlk çağ ve Ortaçağda ağrıların dindirilmesi için çeşitli coğrafyalarda çeşitli bitkiler denemiş, hatta basit cerrahi işlemler için bile önceden uyuşturma amacıyla bu maddelerin sistematik olmasa da deneysel anestezik olarak kullanımı söz konusudur. Ancak modern dönemde anestezinin başlangıcı 1774'te Joseph Priestley'nin oksijeni tanımlaması kabul edilmiştir. Daha sonrasında nitröz oksitin keşfedilmesi, eterin kullanımı gibi uygulamalarda günümüzdeki anestezi rejimlerine geçen bir süreç söz konusu oldu.
+
+Türkiye'de anestezinin gelişimi için aslında öncelikle Osmanlı Döneminden bahsetmek gerekir. Çünkü modern anestezinin Türkiye'ye gelişi Mekteb-i Tıbbiye-i Şahanede 1847'de kloroformun kullanımıyla başlar.
 
 **Maddenin ana başlıkları:** Tarihçe
 
@@ -141,4 +175,5 @@ Anestezi bilimi ya da Anesteziyoloji (Fransızca: anesthésiologie), herhangi bi
 - [Lisansüstü ve Akademik Kariyer — Anestezi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Anestezi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

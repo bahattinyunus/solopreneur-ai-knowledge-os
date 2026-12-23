@@ -2,7 +2,7 @@
 
 # 🧩 Lojistik Yönetimi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -41,6 +41,26 @@ Lojistik ya da nakliye; ürün, hizmet ve insan gibi kaynakların, ihtiyaç duyu
 Lojistik kelimesinin Türk Dil Kurumu sözlüğüne göre anlamı, "geri hizmet" olarak verilmiştir. TDK sözlüğünde "Kişilerin ihtiyaçlarını karşılamak üzere her türlü ürünün, hizmetin ve bilgi akışının çıkış noktasından varış noktasına kadar taşınmasının etkili ve verimli bir biçimde planlanması ve uygulanması." olarak tanımlanmıştır.
 
 Lojistik, doğru zamanda doğru fiyatla, doğru miktara sahip olmak olarak tanımlanabilir. Lojistik bir proses bilimidir. Tüm endüstriyel sektörlerde, verimlilik, tedarik zinciri ve proje devreye alma sürelerinin istenen düzeyde olup olmadığı denetlenir. Lojistik, askerlerin ihtiyaçlarının kendileri tarafından karşılanması sürecinden doğmuş bir konsepttir ve bu temelden yola çıkarak çok daha ileriye gitmiştir. Antik Yunan, Roma ve Bizans uygarlıklarında ihtiyaçların dağıtımı ve finanse edilmesinden sorumlu Logistikas denen bölümler ve subaylar vardı. Oxford Üniversitesi, sözlüğünde lojistik kelimesi; ‘Askerlik biliminin personel, teçhizat, malzeme taşıma ve bakım ile ilgili bir dalı’ olarak tarif edilir.
+
+### 🔎 Meslek eğitimi
+
+Lojistik, özellikle akademik düzeyde endüstriyel ve ticari meslekler için ilginç bir meslek alanı haline gelmiştir. Dünya Bankası'nın yaptığı güncel bir çalışma olan 2014 Lojistik Performans Endeksi, lojistik uzmanlarının ve tedarik zinciri yönetimi uzmanlarının eğitimini küresel ekonominin işleyişi bakımından en önemli görevlerden biri olarak görmektedir.
+
+Orta veya üst yönetim düzeyinde liderlik pozisyonları, hammadde tedarikçilerinden nihai tüketiciye kadar olan küresel tedarik zincirlerini kontrol ve optimize etmek amacıyla bugün akademik derecesine gerek duymaktadır. Lojistik ve tedarik zinciri yönetimi alanında uzmanlaşma sunan çok sayıda üniversite, lisans veya yüksek lisans programı bulunmaktadır.
+
+Tedarik zinciri yönetimi ve lojistik konusunda araştırma ve eğitim üzerine yoğunlaşan dünyanın tek üniversitesi Hamburg'daki (Almanya) Kühne Lojistik Üniversitesi'dir.
+
+### 🔎 (3PL) 3. parti lojistik
+
+Günümüz ekonomik koşullarında şirketlerin asıl üretim (uzmanlık) alanlarının dışından çekilerek, maliyet azaltmayı hedeflemeleri nedeni ile bu sektör gelişimini hızlandırmıştır. 3.parti denmesinin nedeni aşağıdadır:
+
+1. parti; Üretici, imalatçı, gönderici, toptancı vs. malın ve/veya hizmetin üreticisidir.
+
+2. parti; Birinci partinin doğrudan müşterisi veya akışa göre tedarikçisi olan işletmedir.
+
+3. parti; Dolayısıyla bu iki taraf arasındaki mal ve hizmet akışına giren şirkettir.
+
+Kelime anlamıyla, lojistik hizmetlerinde dış kaynak kullanımı veya 3. Parti Lojistik tanımı geleneksel olarak halihazırda şirket bünyesindeki lojistik aktivitelerinin gerçekleştirmesi işinin 3. bir şirkete devredilmesidir. Bu bağlamda şirketler uluslararası nakliye, depolama, stok kontrolü, paketleme, etiketleme, sevkiyat, dağıtım vb.
 
 **Maddenin ana başlıkları:** Meslek eğitimi · (3PL) 3. parti lojistik · Lojistiğin alanları
 
@@ -87,6 +107,22 @@ Forklift, kısa mesafelerde malzeme kaldırmak ve taşımak için kullanılan mo
 Modern forkliftlerin öncüleri, yükleri kaldırmak için elle çalışan vinç sistemleriydi. 1906 yılında Pennsylvania Railroad firması Altoona, Pensilvanya istasyonunda bagaj taşımak amacıyla batarya ile çalışan platformlu taşıma araçlarını kullanıma sundu.
 
 Birinci Dünya Savaşı sırasında, İngiltere'de Ransomes, Sims & Jefferies (Ipswich) firması tarafından çeşitli malzeme taşıma ekipmanları geliştirildi. Bu gelişmeler, savaşın neden olduğu iş gücü eksikliğinden kaynaklanıyordu. 1917 yılında, Amerika Birleşik Devletleri’nde Clark firması kendi fabrikalarında motorlu ve kaldırma özellikli traktörler geliştirmeye ve kullanmaya başladı. 1919’da Towmotor Company ve 1920’de Yale & Towne Manufacturing, ABD’de kaldırma aracı pazarına girdi. 1920’ler ve 1930’lar boyunca forkliftlerin geliştirilmesi ve yaygınlaşması devam etti. Hidrolik sistemlerin kullanılmaya başlanması, ilk elektrikli forkliftlerin geliştirilmesi ve 1930’ların sonlarında standart paletlerin kullanılmaya başlanması, forkliftlerin popülerliğini büyük ölçüde artırdı.
+
+### 🔎 Tarihi
+
+Modern forkliftlerin öncüleri, yükleri kaldırmak için elle çalışan vinç sistemleriydi. 1906 yılında Pennsylvania Railroad firması Altoona, Pensilvanya istasyonunda bagaj taşımak amacıyla batarya ile çalışan platformlu taşıma araçlarını kullanıma sundu.
+
+Birinci Dünya Savaşı sırasında, İngiltere'de Ransomes, Sims & Jefferies (Ipswich) firması tarafından çeşitli malzeme taşıma ekipmanları geliştirildi. Bu gelişmeler, savaşın neden olduğu iş gücü eksikliğinden kaynaklanıyordu. 1917 yılında, Amerika Birleşik Devletleri’nde Clark firması kendi fabrikalarında motorlu ve kaldırma özellikli traktörler geliştirmeye ve kullanmaya başladı. 1919’da Towmotor Company ve 1920’de Yale & Towne Manufacturing, ABD’de kaldırma aracı pazarına girdi. 1920’ler ve 1930’lar boyunca forkliftlerin geliştirilmesi ve yaygınlaşması devam etti.
+
+### 🔎 Tasarım
+
+Tipik bir denge ağırlıklı forklift aşağıdaki ana bileşenlerden oluşur:
+
+Şasi – Mast, akslar, tekerlekler, denge ağırlığı, üst koruma kafesi ve güç kaynağının monte edildiği makinenin temel yapısıdır. Bazı forkliftlerde yakıt ve hidrolik sıvı depoları, şasiye entegre bir şekilde tasarlanmıştır.
+
+Denge ağırlığı – Forkliftin arka kısmına yerleştirilmiş kütledir. Amacı, kaldırılan yükü dengelemektir. Elektrikli forkliftlerde büyük batarya, denge ağırlığının bir parçası olarak görev görebilir.
+
+Kabin – Operatörün oturduğu alan olup, kontrol pedalları, direksiyon, kollar, anahtarlar ve göstergeleri içeren bir kontrol paneli barındırır. Kabin açık veya kapalı olabilir; her iki durumda da üst koruma kafesiyle çevrilidir. Kapalı kabinlerde, soğuk iklimlerde ısıtıcı; sıcak ortamlarda ise fan veya klima sistemi bulunabilir.
 
 **Maddenin ana başlıkları:** Tarihi · Tasarım · Kullanım · Forklift Çeşitleri · Güvenlik · Mevzuatlar
 
@@ -136,4 +172,5 @@ Dağıtım merkezi, ürünlerin nihai tüketicilere ulaştırılmadan önce depo
 - [Lisansüstü ve Akademik Kariyer — Lojistik Yönetimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Lojistik Yönetimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

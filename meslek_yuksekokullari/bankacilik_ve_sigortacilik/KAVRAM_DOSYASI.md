@@ -2,7 +2,7 @@
 
 # 🧩 Bankacılık ve Sigortacılık — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,16 @@ Banka, faizle para alınıp verilebilen, kredi, iskonto, kambiyo işlemleri yapa
 Bankalar, sermaye, para ve kredi işlemlerini yapan ticari kuruluşlardır. Evrensel bir banka kişi ve kuruluşlara kredi tahsis eder, mevduat hesaplarını korur, sermaye, para ve kredi ile ilgili her türlü işlemi yapar. Örneğin Almanya'daki bir kredi kurumu, kanunen (kredi yasalarınca) banka muamelelerinin icra edildiği bir müessese olarak tanımlanır.
 
 Bankalar tarafından üstlenilen faaliyetler arasında para basımı, kişisel bankacılık, etik bankacılık, tam rezerv bankacılığı, kesirli rezerv bankacılığı, mevduat bankacılığı, kurumsal bankacılık, yatırım bankacılığı, özel bankacılık, işlem bankacılığı, perakende bankacılık, toptan bankacılık, borsa, menkul kıymet, hisse senedi, stok, tahvil, sigorta, istikraz, kredi, tüketici finansmanı, ticaret finansmanı, yatırım, sermaye ve diğer ilgili alanlar bulunmaktadır.
+
+### 🔎 Anlamı
+
+Banka sözcüğü, Orta Fransızcada, "masa" anlamına gelen "banque" ve eski İtalyancada "banca"dan alınmıştır. Daha sonra Orta İngilizceye geçti. Eski Yüksek Almancada, banka "bank, sayaç" anlamında idi. Banklar, Rönesans döneminde Floransalı bankacılar tarafından derme çatma masalar veya döviz tezgâhları olarak kullanıldı.
+
+### 🔎 Tarihi
+
+Bankacılık, Orta Çağ'da Vatikan'a bağlı kiliselerin kutsal topraklara yapılan seyahatlerde hacı adaylarının kıymetli eşyalarını korumak amacı ile zamanın ihtiyaçları gereğince doğmuş kuruluşlardır.
+
+Bankacılığın başlangıcı konusunda çeşitli görüşler vardır. Bunlardan biri insanların uzak yerlere seyahate giderlerken para ve değerli madenlerini güvenli olduğu düşüncesiyle kilise papazına emanet etmeleriyle başladığıdır. Bu şekilde biriken paralardan zaman zaman ihtiyaç sahiplerine papazlar tarafından ödünç verilmesi suretiyle geliştiği rivayet edilir. Uzak bir şehre ticari iş için giden bir tacirin gittiği yerde kendini tanıtabilmek için kendi şehrindeki tanınmış, önemli, güvenilir bir kişiden mektup alması da bankacılık hizmetlerinden "teminat mektubu"nun ortaya çıkışının başlangıcı olduğu söylenir.
 
 **Maddenin ana başlıkları:** Anlamı · Tarihi · Türkiye'de bankacılık · İşlevleri · Banka türleri · Merkez Bankası · Kur Politikası · Para politikası
 
@@ -89,6 +99,16 @@ Banknot, 17. yüzyıldan başlamak üzere bilhassa tarihte I. Dünya Savaşına 
 
 Banknot, para birimi yasasından sonra yetkili bankalar tarafından tedavüle çıkarılmış, tutarı para değeri birimlerinin ortalaması üzerinden belirlenen kâğıt paradır. Banknot bir ödeme aracıdır. Para birimi yasasından sonra tedavüle çıkan banknotların bedelini ödeme yükümlülüğü olmadığı için, bu para birimi mal ya da hizmet takasına ilişkin herhangi bir kanuna bağlı değildir. Banknotlar bu yüzden talep hakkı sağlamaz.
 
+### 🔎 Banknotun tarihi
+
+Banknotun ortaya çıkışında ise tarihsel olarak bankalar etkin olmuştur. Değerli madenler (altın para, gümüş para) güvenlik açısından bankalara emanet edilmiş ve karşılığında bu durumu ispatlamak için bankadan bir belge alınmıştır. Alışveriş sonrasında tacir paranın kendisini karşı tarafa vermek yerine bu belgeyi vermiştir. Belgeyi elinde bulunduran kişi artık bankadaki paranın sahibi olmuştur. Ya da tacir müşterisinin paranın bir kısmını çekebilmesine olanak sağlamak üzere bankaya bir ödeme emri içeren imzalı bir kâğıt göndermiştir (günümüzdeki “Çek” benzeri bir uygulamadır, ancak çağdaş bankacılık sisteminde elbette ki aralarında belirgin farklar vardır). Böylece değerli madeni taşıma güçlüğünden ve risklerden kurtulma olanağı sağlanmıştır.
+
+### 🔎 Materyal
+
+Banknotlar genellikle kâğıttan yapılır -bazen ham maddeden- ve birçok ülkede hala kâğıt şeklinde basılır; fakat farklı maddeler de kullanılabilir (Örn. sentetik madde, polimer). Avro banknotların kâğıtları saf pamuktan yapılmaktadır. Polimer banknotlar Avrupa'da Romanya'da tedavüle çıkmıştır. Ayrıca Kuzey İrlanda'da Northern Bankası'nda da çıkarılmaktadır. Polimer banknotlara Avrupa dışında dönence ve dönencealtı bölgelerindeki ülkelerde rastlanabilir: Avustralya, Bangladeş, Brezilya, Brunei, Şili, Birleşik Çin Cumhuriyeti, Endonezya, Kuveyt, Malezya, Meksika, Nepal, Yeni Zelanda, Papua Yeni Gine, Sambia, Samoa, Singapur, Solomon Adaları, Sri Lanka, Tayvan, Tayland ve Vietnam.
+
+Polimerden yapılan banknotların avantajı dayanıklı olmasıdır. Üretiminde kâğıt banknotlara göre daha masraflıdır ve bazı durumlarda hâlihazırdaki banknotlar tarafından işlenememektedir.
+
 **Maddenin ana başlıkları:** Banknotun tarihi · Materyal · Güvenlik · Banknotla ilgili kitaplar
 
 **Komşu kavramlar:**
@@ -110,6 +130,20 @@ Banknot, para birimi yasasından sonra yetkili bankalar tarafından tedavüle ç
 Sigorta, risklerin gerçekleşmesi sonucu doğabilecek zararları gidermek için kullanılan mali araçtır. Sigorta sözleşmesi, sigorta yapılması için hukuken gerekli sözleşmedir. Sigorta şirketi, sigorta işlerinin yönetilmesi, işletilmesi, satışı ile ilgilenen şirkettir. Sigortacılık, bu işlerle ilgilenen meslektir.
 
 İnsanların tüm varlık ve girişimleri risk (riziko) adı verilen belirsizliklerin tehdidi altındadır. Sigorta, risklerin gerçekleşmesi halinde doğan zararı karşılar, böylece geleceğin maddi açıdan belirli hale gelmesini sağlar. Sigorta kişi ve kurumlara güven sağlar, böylece geleceğin planlanmasını mümkün kılar, girişimciliği teşvik eder.
+
+### 🔎 Sigortanın işleyişi
+
+Sigorta, temelde, benzer riske maruz kalan kişilerin (sigortalılar) maddi güçlerini birleştirerek yardımlaşmasıdır. Sigorta şirketlerinin işlevi, bu kişilerin birbirlerini bulmasını ve gerçekleşen zararların giderilmesini organize etmektir.
+
+Aynı riske maruz kalan kişiler bir araya gelerek gerçekleşen riskleri hep birlikte karşıladıklarında, kişi başına düşen ödeme miktarı düştüğünden büyük bir risk bile herkes için karşılanabilir hale gelebilir. Bir araya gelen kişi sayısı ne kadar fazla olursa, kişi başına düşen zarar miktarı o kadar tahmin edilebilir hale gelir. Olasılık hesaplarında büyük adetler kanunu (veya büyük sayılar kanunu) adı verilen kanuna göre, aynı riske konu olan kıymetlerin sayısı ne kadar fazla olursa, gerçekleşecek hasar, riskin oluşma ihtimaline o denli yakın olacaktır.
+
+### 🔎 Tarihçe
+
+Babilliler'in M.Ö. 1800 yıllarında geliştirdiği Hammurabi Kanunları, sigortanın bilinen ilk hukuki şeklini içeriyordu. Buna göre, bir kervana haydutların saldırması halinde, zarar kervan sahipleri arasında bölüşülür.
+
+Antik Yunan ve Roma medeniyetlerinde bir tür nakliyat sigortası vardı. Gemi sahipleri, ticaret seferine çıkacakları zaman sermaye olarak deniz ödüncü denilen bir borç alırlardı. Eğer gemi sağ salim geri dönerse, gemi sahibi deniz ödüncünü misliyle geri öderdi. Ancak gemi yolda batarsa, deniz ödüncü gemi sahibinde kalırdı.
+
+Yine aynı dönemde, Rodos Kuralları denilen bir düzenlemeyle müşterek avarya kavramı ortaya çıktı. Buna göre, kaptan bir tehlikeyle karşılaştığında gemisini kurtarmak için yükün bir kısmını denize atarsa, bu zarar gemi ve yük sahipleri arasında paylaşılırdı.
 
 **Maddenin ana başlıkları:** Sigortanın işleyişi · Tarihçe · Konservasyon
 
@@ -146,4 +180,5 @@ Sigorta, risklerin gerçekleşmesi sonucu doğabilecek zararları gidermek için
 - [Lisansüstü ve Akademik Kariyer — Bankacılık ve Sigortacılık: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Bankacılık ve Sigortacılık: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

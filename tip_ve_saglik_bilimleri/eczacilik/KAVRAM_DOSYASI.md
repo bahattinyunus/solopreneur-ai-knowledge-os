@@ -2,7 +2,7 @@
 
 # 🧩 Eczacılık — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -42,6 +42,20 @@ Eczacılık; hastalık teşhisi, önlenmesi, tedavi edilmesi ve semptomların az
 Eczane uygulamasının kapsamı, ilaçların bir araya getirilmesi ve dağıtılması gibi daha geleneksel rolleri ve ayrıca sağlık bakımı ile ilgili klinik hizmetler dahil, ilaçların güvenlik ve etkililik açısından gözden geçirilmesi ve ilaç bilgilerinin sağlanması gibi daha modern hizmetleri de içerir. Bu nedenle eczacılar, ilaçla tedavi ve hastaların yararına ilaç kullanımının optimize edilmesi konularında birincil sağlık uzmanlarıdır.
 
 Eczacıların, bitkisel veya kimyasal kaynaklı içeriklerin araştırılması konularında yaptıkları çalışmalar modern kimya ve farmakoloji bilimlerinin temelini oluşturur.
+
+### 🔎 Bilim dalları
+
+Eczacılık, tam anlamıyla temel veya biyomedikal bir bilim dalı değildir. Farmasötik kimya, farmakoloji, organik kimya ve biyokimyayı birleştiren farklı, sentetik bir kimya dalıdır. Farmakoloji, tam olarak başlı başına bir eczacılık bilim dalı olmamakla birlikte eczacılıktan çokça yararlanır. Eczacılık alanında son zamanlarda yeni bilim dalları da ortaya çıkmıştır: Farmakogenomik, hastaların klinik yanıtlarını, alerjilerini ve ilaçların metabolizmasını etkileyen genetik bağlantılı varyantların incelenmesidir. Farmakoinformatik, sistematik ilaç keşfi ve ilaçların verimliliği, güvenliğiyle ilgilenir.
+
+Analitik kimya: İlaçların analizi için elektrokimyasal, spektrofotometrik, kromatografik vb. yöntemlerin uygulanması ve geliştirilmesi
+
+Biyokimya: Biyokimyasal kinetik, ilaçların metabolizması, klinik biyokimya çalışmaları
+
+### 🔎 Meslek sahipleri
+
+Dünya Sağlık Örgütü, dünya çapında en az 2,6 milyon eczacı ve diğer eczacılık personeli olduğunu tahmin etmektedir.
+
+Eczacılar, ilaçların kaliteli kullanımı yoluyla hastalar için en uygun sağlık sonuçlarını sağlamak amacıyla çeşitli roller üstlenen, uzmanlaşmış eğitim ve öğretime sahip sağlık erbaplarıdır. Eczacılar, çalıştıkları eczanenin sahibi olarak küçük işletme sahibi de olabilirler. Eczacılar belirli bir ilacın etki şeklini, metabolizmasını ve insan vücudu üzerindeki fizyolojik etkilerini ayrıntılı olarak bildikleri için, her bir hastanın ilaç tedavisinin optimizasyonunda önemli rol oynarlar.
 
 **Maddenin ana başlıkları:** Bilim dalları · Meslek sahipleri · Eczane destek personelleri · Eğitim · Tarih
 
@@ -87,6 +101,14 @@ Tablet baskı işlemi için, baskıya alınacak toz karışımının mümkün me
 
 Tabletleri yutmak genellikle zor olmuştur ve kolay yutulmalarını sağlamak için yöntemler araştırılmıştır. Orta Çağ'da insanlar tabletleri kaygan bitkisel maddelerle kaplamışlardır. Başka bir yaklaşım tabletleri altın veya gümüş tozuyla kaplamak olmuştur, tabi bunun yapılması tabletin sindirim sisteminden etkisiz bir şekilde geçmesi demektir. 1800'lerde kapsüllerin icadının yanında, şeker ve jel kaplama geliştirildi.
 
+### 🔎 Tablet formülasyonu
+
+Tablet baskı işlemi için, baskıya alınacak toz karışımının mümkün mertebe kuru olması gerekmektedir. Toz karışımının nem içeriğinin limiti değişken olmakla birlikte genellikle %2-%5 civarındadır. Tozun akışkan olması, tablet baskı işleminin rahat yapılması için önemlidir. Toz karışımı oluşturan taneciklerin boyutlarının farklı olması, segregasyona yol açıp tabletlerin farklı etken madde içeriğine sahip olmasına neden olabilir fakat granülasyon işlemi bunu engeller. Karışım tekdüzeliği testi ile etken maddenin karışım içerisinde homojen olarak dağılmış olduğundan emin olunur.
+
+### 🔎 Tablet Kaplama
+
+Tabletleri yutmak genellikle zor olmuştur ve kolay yutulmalarını sağlamak için yöntemler araştırılmıştır. Orta Çağ'da insanlar tabletleri kaygan bitkisel maddelerle kaplamışlardır. Başka bir yaklaşım tabletleri altın veya gümüş tozuyla kaplamak olmuştur, tabi bunun yapılması tabletin sindirim sisteminden etkisiz bir şekilde geçmesi demektir. 1800'lerde kapsüllerin icadının yanında, şeker ve jel kaplama geliştirildi.
+
 **Maddenin ana başlıkları:** Tablet formülasyonu · Tablet Kaplama
 
 **Komşu kavramlar:**
@@ -102,6 +124,26 @@ Tabletleri yutmak genellikle zor olmuştur ve kolay yutulmalarını sağlamak i�
 ![Farmakoloji](../../assets/lessons/pharmacology.webp)
 
 Farmakoloji ya da eczabilim (Antik Yunancada: farmakon (φάρμακον) ilaç; logos (λόγος) bilim demektir) günümüzdeki anlamıyla canlı organizmadaki (deney hayvanı ve insan) ilaç etkilerini ve canlı organizmaya alınan ilaçların yapısını inceleyen bir bilim dalıdır. Yeni sentezlenmiş veya bitkilerden ayrıştırılmış maddelerin etkilerini biyolojik yapısını laboratuvar çalışmaları ile deney hayvanlarında, klinik araştırmalar ile insanlarda inceleyerek ilaç geliştirme çalışmalarına katkı veren bir tıp ve eczacılık bilimidir. Diğer bir deyişle, ilaçların yapımından, kullanıma sunulmasına, ilaçlar ile biyolojik dizgeler arasındaki etkileşimleri inceleyen bilim dalıdır. Farmakoloji, deneyleri ve canlılar üzerindeki araştırmalardan klinik uygulamaya değin uzanan bu karmaşık ve yoğun süreci birçok alt dalı ve yardımcı bilim dalları ile yakından bağlantılı yürütür.
+
+### 🔎 Tarihi
+
+Günümüzdeki anlamıyla canlı organizmadaki (deney hayvanı ve insan) ilaç etkilerini ve canlı organizmaya alınan ilaçların yapısını inceleyen bir bilim dalıdır. Yeni sentezlenmiş veya bitkilerden ayrıştırılmış maddelerin etkilerini biyolojik yapısını laboratuvar çalışmaları ile deney hayvanlarında, klinik araştırmalar ile insanlarda inceleyerek ilaç geliştirme çalışmalarına katkı veren bir tıp ve eczacılık bilimidir.
+
+### 🔎 Farmakoloji alt dalları
+
+Farmakodinamik: İlaçların canlılardaki (insan veya deney hayvanı) etkileri ile etki mekanizmalarını araştırır. İlaçların organizmaya ne yaptığı sorusuyla ilgilenir.
+
+Farmakokinetik: İlaçların canlı (insan veya deney hayvanı) vücuttaki emilimini, dağılımını, dönüşümünü ve vücuttan atılmasını inceler. Organizmanın ilaca ne yaptığı sorusuna cevap arar.
+
+Klinik farmakoloji: İlaçların insan organizması üzerindeki etkilerini ve insan vücudundaki sürecini inceler.
+
+Farmakoterapi: Hastalıkların tedavisinde ilaçların uygulanmasını konu alır. Konusu itibarı ile klinik farmakolojiye benzer
+
+Nörofarmakoloji: İlaçların sinir sistemi üzerindeki etkilerini inceleyen farmakoloji alt dalıdır.
+
+Psikofarmakoloji: İlaçların canlı psikolojisi ve davranışları üzerindeki etkilerini inceler.
+
+İmmünofarmakoloji: İlaçların canlıların bağışıklık sistemleri üzerindeki etkilerini inceler.
 
 **Maddenin ana başlıkları:** Tarihi · Farmakoloji alt dalları · Farmakolojiye yardımcı bilim dalları · Farmakoloji ile ilgili temel eserler
 
@@ -142,4 +184,5 @@ Farmakoloji ya da eczabilim (Antik Yunancada: farmakon (φάρμακον) ilaç;
 - [Lisansüstü ve Akademik Kariyer — Eczacılık: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Eczacılık: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

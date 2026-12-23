@@ -2,7 +2,7 @@
 
 # 🧩 Deniz Bilimleri ve Teknolojisi — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -68,6 +68,18 @@ Mercan, deniz anemonları ve denizanası içeren hayvan filesi Cnidaria'daki Ant
 
 Bazen denizin yağmur ormanları olarak adlandırılan sığ mercan kayalıkları, Dünya'nın en çeşitli ekosistemlerini oluşturur. Dünya okyanus alanının% 0.1'inden daha azını, Fransa'nın yaklaşık yarısını işgal ediyorlar, ancak tüm deniz türlerinin en az% 25'ine ev sağlıyorlar, balık, yumuşakçalar dahil, solucanlar, kabuklular, ekinodermler, süngerler, tunikler ve diğer cnidarians. Mercan kayalıkları, az miktarda besin sağlayan okyanus sularında gelişir.
 
+### 🔎 Formasyon
+
+Çoğu mercan kayalığı, buzulların erimesinin deniz seviyesinin yükselmesine ve kıta sahanlığına su basmasına neden olduğu son buzul döneminden sonra oluşmuştur. Çoğu mercan kayalığı 10.000 yaşından küçüktür. Topluluklar kendilerini kurdukça, resifler yükselerek deniz seviyelerinin yükselmesine neden oldu. Çok yavaş yükselen resifler, yeterli ışık olmadan boğulabilir. Mercan kayalıkları derin denizde kıta sahanlıklarından uzakta, okyanus adaları ve atollerin çevresinde bulunur. Bu adaların çoğu volkanik kökenlidir. Diğerleri plaka hareketlerinin derin okyanus tabanını kaldırdığı tektonik kökene sahiptir.
+
+Mercan Resiflerinin Yapısı ve Dağılımı'nda Charles Darwin, Beagle'ın yolculuğu sırasında tasarladığı bir fikir olan atol resiflerinin oluşumu teorisini ortaya koydu. Okyanusların altındaki Dünya kabuğunun yükselmesi ve çöküşünün atolleri oluşturduğunu teorize etti.
+
+### 🔎 Tipleri
+
+Darwin'in üç klasik resif oluşumunu tanımlamasından bu yana - volkanik bir ada çevresindeki saçaklı resif, daha sonra bir bariyer resifi ve ardından bir Mercan adası - bilim adamları daha fazla resif türü belirlediler. Bazı kaynaklar sadece üçünü bulurken, Thomas ve Goudie dört "başlıca büyük ölçekli mercan kayalığı türü" - saçaklı resif, bariyer resifi, atol ve masa resifi listelerken Spalding ve diğerleri beş "ana tip" - saçaklı resif, bariyer resifi, atol, platform resifi ve yama resifi listelediler.
+
+Kıyı resifi olarak da adlandırılan bir saçak resifi doğrudan bir kıyıya bağlıdır veya araya giren dar, sığ bir kanal veya lagün ile sınırlar. En yaygın resif türüdür. Saçak resifleri sahilleri takip eder ve kilometrelerce uzayabilir. [Genellikle 100 metreden daha azdı. Saçak resifleri başlangıçta düşük su seviyesinde sahilde oluşur ve büyüdükçe denize doğru genişler.
+
 **Maddenin ana başlıkları:** Formasyon · Tipleri · Bölgeler · Mekanlar · Mercan
 
 **Komşu kavramlar:**
@@ -132,4 +144,5 @@ Okyanus akıntısı, dalga kırılması, rüzgâr, Coriolis etkisi, gelgitler, s
 - [Lisansüstü ve Akademik Kariyer — Deniz Bilimleri ve Teknolojisi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Deniz Bilimleri ve Teknolojisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

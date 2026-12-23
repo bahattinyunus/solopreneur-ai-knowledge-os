@@ -2,7 +2,7 @@
 
 # 🧩 Cisco CCNA / CCNP — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -43,6 +43,18 @@ Bir yöneltici iki veya daha fazla ağ arasındaki kesişme noktasıdır ve par�
 
 Her ne kadar IP iletişim kuralı günümüzde en çok bilinen yöneltilebilir iletişim kuralıysa da AppleTalk, IPX SNA, XNS ve DECnet gibi başka iletişim kurallarının da yöneltilebilir özelliği olduğunu unutmamak gerekir. Yöneltilebilir iletişim kuralı (İngilizce: routable protocol) ve yöneltme iletişim kuralı (İngilizce: routing protocol) birbirleriyle karıştırılmaması gereken farklı kavramlardır.
 
+### 🔎 Çalışma Şekli
+
+Bir yöneltici iki veya daha fazla ağ arasındaki kesişme noktasıdır ve parçası olduğu her ağ için bir arayüz taşır. Her iki ağın da parçası olduğu için veri paketlerinin ağlar arasında yollarını bulmaları görevini üstlenir. Yöneltme işlemi bir veri paketinin bir istasyondan diğerine yolunun belirlenmesidir. Yolun seçimi için yöneltici yöneltme iletişim kurallarını (İngilizce: routing protocol) kullanarak diğer yönelticilerle bağlantı kurar ve gelen bilgileri yöneltme tablosuna ekler. Gerektiğinde elle de oluşturulabilen yöneltme tablosu bilinen hedeflere giden yolları içerir. Eğer gelen bir veri paketinin hedefi yöneltme tablosu ile belirlenemiyorsa ve bu durum için standart bir ağ geçidi tanımlanmamışsa, yöneltme işlemi başarısızlıkla sonuçlanmış olur. Aksi takdirde paket hedefe ya da hedefin bağlı olduğu varsayılan yönelticiye gönderilir.
+
+### 🔎 Farklılıkları
+
+Yönelticiler ortamdan bağımsız ama ağ iletişim kurallarına bağımlı çalışırlar. Köprü ya da dağıtıcıda durum tam tersidir. Mesela üzerinde bir modem, bir WLAN arayüzü ve bir ethernet kartı olan bir yöneltici bu farklı ortamlarda çalışan ağların bir parçası olabilir. Ama işlevini gerçekleştirebilmesi için ortamların aynı ağ iletişim kurallarını (Ör.: IP) kullanıyor olmaları gerekir. Bu durum yönelticinin birden fazla iletişim kuralını tanımasına engel değildir.
+
+Her ne kadar günlük yaşamda ve bazı işletim sistemlerinde ağ geçidi ve yöneltici aynı anlamda kullanılıyorsa da, ağ geçidi OSI yedi katman modelinin dördüncü ve yukarısındaki katmanlarında uygulama bulur. Ağ geçidi farklı ağ iletişim kuralı (TCP/IP ve SNA gibi) kullanan iki ağı birbirine bağlamakta kullanılabilir.
+
+Yönlendiriciler işletimler içinde, işletimle internet arasında ve internet servis sağlayıcıları arasında bağlantı sağlar.
+
 **Maddenin ana başlıkları:** Çalışma Şekli · Farklılıkları
 
 **Komşu kavramlar:**
@@ -66,6 +78,20 @@ Dağıtıcının her bir kapısı diğerlerinden bağımsız veri alış-verişi
 Çalışma şekli itibarıyla ağ köprüsü ve ağ göbeğine (İngilizce: hub) benzerliğinden dolayı saydam köprü, çok kapılı köprü ya da akıllı hub olarak da adlandırıldığı olur. Saydamlığı dağıtıcının kullanıcı için fark edilemez olmasından, yani gelen paketlerin dağıtıcıdan geçtiğinin anlaşılamamasından kaynaklanmaktadır. Bu da dağıtıcıların yönetimini zorlaştıran durumlardan biridir. Bu zorluğu özellikle ağ yöneticileri için ortadan kaldırmak için belli bir kapıdan geçen veri trafiğini dışardaki bir hedefe yansıtan kapı ikizleme (İngilizce: port mirroring) yöntemi geliştirilmiştir. SMON iletişim kuralları RFC 2613 ile tanımlanmış ve standardlaşmıştır.
 
 Dağıtıcı yıldız topolojisine sahip yerel ağlar oluşturmanın yanında, paket anahtarlamalı farklı ağları birbirine bağlamakta da kullanılabilirler.
+
+### 🔎 Çalışma Şekli
+
+Dağıtıcının her bir kapısı diğerlerinden bağımsız veri alış-verişinde bulunabilir. Bir veri paketi (veri çerçevesi) kapılardan birine ulaştığında dağıtıcı gönderenin MAC adresini ve gönderilen kapıyı adres tablosuna kaydeder. MAC adres tablosundaki mevcut kayıtlar incelenerek hedef MAC adresinin bağlı olduğu kapıyı tespit etmeye çalışır. Eğer herhangi bir kayıt bulunamazsa, veri paketi gelen kapı hariç bütün kapılara gönderilir. Eğer MAC adresi biliniyorsa, bu durumda veri paketi sadece hedef kapıya gönderilir. Eğer gönderenin ve alıcının MAC adresleri aynıysa paket silinir.
+
+Çalışma şekli itibarıyla ağ köprüsü ve ağ göbeğine (İngilizce: hub) benzerliğinden dolayı saydam köprü, çok kapılı köprü ya da akıllı hub olarak da adlandırıldığı olur. Saydamlığı dağıtıcının kullanıcı için fark edilemez olmasından, yani gelen paketlerin dağıtıcıdan geçtiğinin anlaşılamamasından kaynaklanmaktadır.
+
+### 🔎 Kullanımı
+
+Dağıtıcı yıldız topolojisine sahip yerel ağlar oluşturmanın yanında, paket anahtarlamalı farklı ağları birbirine bağlamakta da kullanılabilirler. Yıldız topolojisine sahip çok sayıda ağın birbirine bağlandığı topolojiye ağaç topolojisi denir. İki dağıtıcı arasındaki bağlantıyı sağlamak için genelde üstbağ kapısı (İngilizce: uplink port) kullanılır. Switchlerin konfigürasyonu için CLI(command line interface) arayüzü veya http arayüzü kullanılabilir. CLI arayüzü http arayüzüne göre daha profesyonelce ve daha fazla opsiyonu içinde barındırır.
+
+Kullanım alanlarına bakıldığında ise, switchler VLAN(virtual Local Area Network) uygulamaları yapılabilir, ayrıca SPB(shortest path bridging), STP(Spanning tree protocol)protokolünü de içinde barındırır.
+
+Bir dağıtıcının kullanabileceği dört çeşit iletme yöntemi vardır:
 
 **Maddenin ana başlıkları:** Çalışma Şekli · Kullanımı · Ayrıca Gözat
 
@@ -93,6 +119,24 @@ ISO standartlarının ağ üzerindeki iletişimi sağlarken karmaşık bir yol i
 
 Daha fazla kaynak erişimi için aşağıdan yukarıya doğru İngilizce karşılıkları: Physical Layer, Data Link Layer, Network Layer, Transport Layer, Session Layer, Presentation Layer, Application Layer
 
+### 🔎 OSI Katmanlarının Açıklaması
+
+X.200 önerisi 1 numaraları katman en alt katman olacak şekilde 1'den 7'ye numalandırılmış yedi adet katmandan oluşur.
+
+Fiziksel katmanın başlıca özellikleri şunlardır:
+
+Fiziksel Katman, ağ arabirimi denetleyicisi, Ethernet hub'ı veya ağ anahtarı gibi bir aygıt ile fiziksel iletim ortamı arasında yapılandırılmamış ham verilerin iletilmesinden ve alınmasından sorumludur. Dijital bitleri elektrik, radyo veya optik sinyallere dönüştürür. Katman özellikleri, voltaj seviyeleri, voltaj değişikliklerinin zamanlaması, fiziksel veri hızları, maksimum iletim mesafeleri, modülasyon şeması, kanal erişim yöntemi ve fiziksel konektörler gibi özellikleri tanımlar. Bu, kablosuz cihazlar için pimlerin düzenini, voltajları, hat empedansı, kablo özelliklerini, sinyal zamanlamasını ve frekansını içerir.
+
+### 🔎 TCP/IP ile OSI arasındaki Farklar
+
+TCP/IP haberleşme görevini karmaşık bir iş olarak niteleyerek daha basit alt görevlere böler. Her bir alt görev diğer alt görevler için belirli servisler sunar ve diğer alt görevin servislerini kullanır. OSI modeli de aynı kavramı kullanır, ancak OSI modelinde her bir katmandaki protokollerin özellikleri ve birbiri ile ilişkileri kesin bir dille tanımlanmıştır. Bu özellik OSI modeli ile çalışmayı daha verimli kılar.
+
+OSI modelinde katmanların görevlerinin kesin bir şekilde belirlenmiş olması yeni bir protokol geliştirmeyi kimi zaman güçleştirebilir.
+
+TCP/IP ise böyle bir kısıtlama getirmediğinden, gerektiğinde yeni bir protokol mevcut katmanlar arasına rahatlıkla yerleştirilebilir.
+
+OSI modelinde gerekmeyen bir katmanın kullanılmaması gibi esnek bir yapıya izin verilmemektedir. TCP/IP ise katı kurallarla tanımlı olmadığından gereksinim duyulmayan katmanların kullanılmamasına izin verir.
+
 **Maddenin ana başlıkları:** OSI Katmanlarının Açıklaması · TCP/IP ile OSI arasındaki Farklar
 
 **Komşu kavramlar:**
@@ -115,6 +159,22 @@ Ethernet, kablolu veri ağları için yazılım (protokoller, vb.) ve donanım (
 Kavram,"ether" kelimesinden türetilmiştir. OSI ağ modelinin fiziksel katmanı için veri bağlantısı katmanı/ ortam erişim kontrolü (İngilizce: Media access control) üzerinden kablosuz ağ (İngilizce: Wireless local areal network) yoluyla bir dizi kablolama ve sinyalleşme düzeni ve ortak bir adresleme şekli tanımlar.
 
 Ethernet IEEE 802.3 olarak standartlaştırılmıştır. Uç sistemleri ağa bağlamakta kullanılan bükülü tel çifti ve düzenek kurulumunda kullanılan fiberoptik kablolama yöntemlerinin birleşimi kullanılan en yaygın kablolu yerel ağ teknolojisidir. Token Ring, FDDI ve ARCNET gibi diğer muadil ağ teknolojilerinin yerini büyük ölçüde alarak 1980'li yıllardan itibaren kullanılmaktadır.
+
+### 🔎 Tarihçe
+
+Ethernet ilk olarak 1973-1975 yılları arasında Xerox PARC tarafından geliştirildi. 1975 yılında Xerox Robert Metcalfe, David Boggs, Chuck Thacker ve Butler Lampson adına bir patent başvurusunda bulundu (ABD patent 4.063.220: Multipoint data communication system (with collision detection)). 1976'da, sistemin PARC'da kullanıma girmesinin ardından Metcalfe ve Boggs taslak bir metin yayımladılar.
+
+Bu metinde tanımlanan deneysel Ethernet 3 Mbit/s hızındaydı ve 8-bit kaynak ve hedef adresi alanlarını içermekteydi, yani ilk Ethernet adresleri bugün kullanılan MAC adresleri değildi.
+
+Metcalfe 1979 yılında Xerox'tan ayrılarak kişisel bilgisayarların ve yerel alan ağlarının kullanımını yaygınlaştırmak amacıyla 3Com'un kurucu ortağı oldu. DEC, Intel ve Xerox 'u etherneti "Digital/Intel/Xerox" 'tan gelen DIX standardı olarak teşvik etmek için birlikte çalışmaya ikna etti.
+
+### 🔎 Standartlaştırma
+
+Teknik kabiliyetlerine rağmen Ethernet'in başarısı hızlı standartlaştırılmasına bağlıydı. Bunun için Uluslararası Elektrik ve Elektronik Mühendisleri Enstitüsü (İngilizce: Institute of Electrical and Electronics Engineers (IEEE)), Avrupa Bilgisayar Üreticileri Birliği(İngilizce: European Computer Manufacturers Association (ECMA)), Uluslararası Elektroteknik Komisyonu (İngilizce: International Electrotechnical Commission (IEC)) ve Uluslararası Standartlaştırma Kurumu (İngilizce: International Organization for Standardization (ISO)) içinde koordineli çalışmalar yürütülmesi gerekliydi.
+
+Şubat 1980'de IEEE Yerel Ağların (LAN) standartlaştırılması için IEEE 802 adında bir proje başlattı.
+
+DEC'ten Gary Robinson, Intel'den Phil Arst ve Xerox'tan Bob Printis "Blue Book" olarak bilinen LAN spesifikasyonu olmaya aday ilk CSMA/CD spesifikasyonunu yayınladı.
 
 **Maddenin ana başlıkları:** Tarihçe · Standartlaştırma · Genel tanım · Birden fazla istemciyi destekleme · Autonegotiation ve çift yönlülük uygunsuzluğu · Donanım Katmanı · Ethernet çerçevesi tipleri ve  EtherType alanı · Ethernet türleri
 
@@ -156,4 +216,5 @@ Ethernet IEEE 802.3 olarak standartlaştırılmıştır. Uç sistemleri ağa ba�
 - [Lisansüstü ve Akademik Kariyer — Cisco CCNA / CCNP: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Cisco CCNA / CCNP: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)

@@ -2,7 +2,7 @@
 
 # 🧩 Gıda Mühendisliği — Kavram Dosyası
 
-> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, derinleşme bölümleri, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
 
 ## 🗺️ Kavram Haritası
 
@@ -46,6 +46,16 @@ Gıda Teknolojileri Bilim Dalı: Gıda mühendisliği temel işlemleri, yağ tek
 
 Gıda mühendisliği bölümlerinin eğitim süresi 4 veya 5 (hazırlık sınıfı olan okullarda) yıldır. Eğitimin ilk yıllarında matematik, fizik, kimya ağırlıklı dersler ile birlikte ekonomi, biyoloji ve temel mühendislik dersleri okutulmakta, eğitim ilerledikçe gıda mühendisliği alanına özgü olan yağ teknolojisi, meyve-sebze teknolojisi, hububat teknolojisi, süt teknolojisi, et teknolojisi, gıda maddelerinin ambalajlanması, duyusal analiz, temel işlemler, moleküler biyoloji, mikrobiyoloji, fizikokimya, organik kimya, akışkanlar mekaniği, kütle aktarımı, ısı aktarımı, mühendislik termodinamiği, gıda katkı maddeleri gibi derslere yoğunlaşılmaktadır. Öğrencilere ayrıca gıda sanayisini tanıması, uygulama bilgileri edinmesi ve beceri kazanması amacıyla endüstride staj yaptırılmaktadır.
 
+### 🔎 Gıda mühendisliği bölümünün bilim dalları
+
+Gıda Bilimleri Dalı: Gıda kimyası, gıda mikrobiyolojisi, gıda kalite kontrolü ve beslenme bilim dalları olarak kendi arasında ayrılır.
+
+Gıda Teknolojileri Bilim Dalı: Gıda mühendisliği temel işlemleri, yağ teknolojisi, meyve-sebze teknolojisi, hububat teknolojisi, süt teknolojisi, et teknolojisi, gıda maddelerinin ambalajlanması, biyoteknoloji, gıda ekonomisi ve endüstrisi işletmeciliği bilim dalları olarak kendi arasında ayrılır.
+
+### 🔎 Belli başlı dersler
+
+Gıda mühendisliği bölümlerinin eğitim süresi 4 veya 5 (hazırlık sınıfı olan okullarda) yıldır. Eğitimin ilk yıllarında matematik, fizik, kimya ağırlıklı dersler ile birlikte ekonomi, biyoloji ve temel mühendislik dersleri okutulmakta, eğitim ilerledikçe gıda mühendisliği alanına özgü olan yağ teknolojisi, meyve-sebze teknolojisi, hububat teknolojisi, süt teknolojisi, et teknolojisi, gıda maddelerinin ambalajlanması, duyusal analiz, temel işlemler, moleküler biyoloji, mikrobiyoloji, fizikokimya, organik kimya, akışkanlar mekaniği, kütle aktarımı, ısı aktarımı, mühendislik termodinamiği, gıda katkı maddeleri gibi derslere yoğunlaşılmaktadır. Öğrencilere ayrıca gıda sanayisini tanıması, uygulama bilgileri edinmesi ve beceri kazanması amacıyla endüstride staj yaptırılmaktadır.
+
 **Maddenin ana başlıkları:** Gıda mühendisliği bölümünün bilim dalları · Belli başlı dersler · Kullanım alanları · Tarihi · Gereken nitelikler · Kazandıkları unvan ve yaptıkları işler
 
 **Komşu kavramlar:**
@@ -84,6 +94,16 @@ Et ve etsular pastörize edilemez, faydası çok kısa süreli olur. Bu yöntemi
 ![Gıda işleme](../../assets/lessons/food_processing.webp)
 
 Gıda işleme, tarımsal veya hayvani besin hammaddelerinin gıdaya ya da daha evvel tüketilebilir gıda haline getirilmiş maddelerin başka bir gıda maddesine dönüştürülmesidir. Gıda işleme; tahılın öğütülmesinden un yapımına, evde yemek pişirmekten hazır yemek yapmak için kullanılan karmaşık sanayi yöntemlerine kadar gıda işlemesinin pek çok şeklini kapsar. Gıda işlemesiyle hasat edilmiş ekinler ya da kesilmiş hayvansal ürünlerden pazarlanabilir ve görece uzun raf ömrüne sahip yiyecekler yapılır. Hayvan yemi üretiminde de benzer yöntemler uygulanır. Birincil gıda işleme çoğu gıdaları yenilebilir yapmak için gereklidir. İkincil işleme malzemeleri ekmek gibi bilinen gıdalara dönüştürür. Üçüncül gıda işleme, çok şeker ve tuz içerdiği, çok az lifli olduğu, beslenme ihtiyaçları açısından sağlıksız olduğu, beslenmeyi ve obeziteyi artırdığı için eleştirilir.
+
+### 🔎 Sınıflandırma
+
+Birincil gıda işleme, ham buğday taneleri gibi tarımsal ürünleri ya da çiftlik hayvanlarını sonunda yiyeceğe çevirir. Bu grup kurutma, harmanlama, ayıklama, tahıl öğütme, kabuklu yemişler, kasaplık hayvanlardan et gibi antik süreçlerce üretilen malzemelerdir. Ayrıca bu konu etin kesilmesini, dondurulmasını, kemiğin sıyrılmasını, tütsülenmeyi, bitkisel yağların çıkarılmasını ve filtrenmesini, konserve yapımını, gıdanın ışınlanmasını, yumurtanın mumlanmasını ve bunların yanı sıra homojenize ve sütün pastorizasyonu yoluyla gıdanın korunmasını kapsar.
+
+Üretilen gıdalar bu kadar çok yaygın kullanılırken birincil gıda işlemesinde kirlenme ve gıda bozulma problemleri önemli halk sağlığı tehditlerine yol açabilir. Ancak, gıda bozulmazdan önce çoğu işleme şekli iyileştirilmiş gıda güvenliği ve daha uzun raf ömrü sağlar.
+
+### 🔎 Yararları ve Sakıncaları
+
+Gıda işlemenin yararları toksin ortadan kaldırma, koruma, pazarlamanın, dağıtım vazifelerinin kolaylaşması ve artan gıda tutarlılığıdır. Ayrıca, birçok gıdanın yıllık kullanılabilirliğini arttırır, hassas bozulabilir gıdaların uzun mesafelere taşınmasını sağlar, bozulma ve patojenik mikroorganizmaları yok ederek birçok gıda türünü yemeyi güvenli hale getirir. Modern gıda işleme teknikleri olmadan modern süpermarketler ve uzun yolculuklar mümkün olmayacaktır. işlenmiş gıdalar kaynaktan müşteriye uzun mesafeli nakliye için daha uygundur ve erken bozulmaya taze gıdalardan daha az duyarlıdır. İlk piyasaya çıktıklarında, bazı işlenmiş gıdalar yiyecek kıtlıklarını hafifletmeye yardım etti ve kitlelere birçok yeni yiyecek sunabildiğinden, nüfusun genel beslenmesini geliştirdi.
 
 **Maddenin ana başlıkları:** Sınıflandırma · Yararları ve Sakıncaları · Sodyum eklenmesi · Eklenen şekerler · Besin kaybı · Trans yağlar · Diğer olası dezavantajlar · Gıda işleme için performans parametreleri
 
@@ -141,4 +161,5 @@ Gıda ambalajı gıda ve içecek türleri için özel olarak tasarlanmış bir a
 - [Lisansüstü ve Akademik Kariyer — Gıda Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
 - [Sertifikasyon ve Endüstriyel Standartlar — Gıda Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
 - [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Öğrenme ve Kanıt Atölyesi](../../OGRENME_VE_KANIT_ATOLYESI.md) — tanım kartı, makale okuma ve uygulama rehberi
 - [Bölüm rehberi](README.md)
