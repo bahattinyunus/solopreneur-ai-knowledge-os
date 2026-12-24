@@ -3,6 +3,15 @@
 Bu dosya, deponun ve canlı sitenin öne çıkan değişikliklerini tarih sırasıyla tutar.
 İçerik eklemelerinin tam dökümü için `git log` kullanın.
 
+## 2026-12-23 — Sitede kavram sözlüğü ve tekrar kartları
+
+### Site (`web/`)
+- **Kavram sözlüğü** (`/sozluk`): atlasın 1.132 tanımlı kavramı A'dan Z'ye; harf seçimi, kavram ya da bölüm adıyla arama, işlendiği bölümlere ve ansiklopedi maddesine bağlantı. Bir kavram birden çok bölümde işlense de tek madde olarak listelenir.
+- **Kavram kartları** (`/tekrar`): fakülte ya da bölüm destesiyle aralıklı tekrar. Bilinen kart 1, 3, 7, 14, 30 gün arayla geri gelir; bilinmeyen kart ilk kutuya döner ve aynı oturumda yeniden sorulur. Oturum başına en çok 10 farklı kart. Yanıtlar cihazda saklanır; okuma ilerlemesi yedeğine dahil değildir. Klavye: Boşluk, 1, 2.
+- Bölüm sayfasında “Kartlarla tekrar et”; kavram dosyası kartından sitedeki sözlüğe bağlantı. Çalışma masasında yanıtlanan ve tekrar zamanı gelen kart sayısı.
+- Üst menüye “Sözlük” ve “Kartlar”; 1280 pikselin altında açılır menü.
+- Pages yayın denetimi `sozluk/index.html` ve `tekrar/index.html` sayfalarını da doğrular. Sözlük ve tekrar kuralları için 15 yeni test.
+
 ## 2026-12-23 — Kavram dosyalarında derinleşme bölümleri
 
 ### İçerik

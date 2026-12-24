@@ -18,6 +18,8 @@ import { Route as MetodolojiRouteImport } from './routes/metodoloji'
 import { Route as MonograflarRouteImport } from './routes/monograflar'
 import { Route as PanteonRouteImport } from './routes/panteon'
 import { Route as RotalarRouteImport } from './routes/rotalar'
+import { Route as SozlukRouteImport } from './routes/sozluk'
+import { Route as TekrarRouteImport } from './routes/tekrar'
 import { Route as YardimciRouteImport } from './routes/yardimci'
 import { Route as ApiYardimciRouteImport } from './routes/api/yardimci'
 import { Route as FakultelerIndexRouteImport } from './routes/fakulteler.index'
@@ -71,6 +73,16 @@ const RotalarRoute = RotalarRouteImport.update({
   path: '/rotalar',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SozlukRoute = SozlukRouteImport.update({
+  id: '/sozluk',
+  path: '/sozluk',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TekrarRoute = TekrarRouteImport.update({
+  id: '/tekrar',
+  path: '/tekrar',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const YardimciRoute = YardimciRouteImport.update({
   id: '/yardimci',
   path: '/yardimci',
@@ -117,6 +129,8 @@ export interface FileRoutesByFullPath {
   '/monograflar': typeof MonograflarRoute
   '/panteon': typeof PanteonRoute
   '/rotalar': typeof RotalarRoute
+  '/sozluk': typeof SozlukRoute
+  '/tekrar': typeof TekrarRoute
   '/yardimci': typeof YardimciRoute
   '/api/yardimci': typeof ApiYardimciRoute
   '/oku/$': typeof OkuSplatRoute
@@ -135,6 +149,8 @@ export interface FileRoutesByTo {
   '/monograflar': typeof MonograflarRoute
   '/panteon': typeof PanteonRoute
   '/rotalar': typeof RotalarRoute
+  '/sozluk': typeof SozlukRoute
+  '/tekrar': typeof TekrarRoute
   '/yardimci': typeof YardimciRoute
   '/api/yardimci': typeof ApiYardimciRoute
   '/oku/$': typeof OkuSplatRoute
@@ -154,6 +170,8 @@ export interface FileRoutesById {
   '/monograflar': typeof MonograflarRoute
   '/panteon': typeof PanteonRoute
   '/rotalar': typeof RotalarRoute
+  '/sozluk': typeof SozlukRoute
+  '/tekrar': typeof TekrarRoute
   '/yardimci': typeof YardimciRoute
   '/api/yardimci': typeof ApiYardimciRoute
   '/oku/$': typeof OkuSplatRoute
@@ -174,6 +192,8 @@ export interface FileRouteTypes {
     | '/monograflar'
     | '/panteon'
     | '/rotalar'
+    | '/sozluk'
+    | '/tekrar'
     | '/yardimci'
     | '/api/yardimci'
     | '/oku/$'
@@ -192,6 +212,8 @@ export interface FileRouteTypes {
     | '/monograflar'
     | '/panteon'
     | '/rotalar'
+    | '/sozluk'
+    | '/tekrar'
     | '/yardimci'
     | '/api/yardimci'
     | '/oku/$'
@@ -210,6 +232,8 @@ export interface FileRouteTypes {
     | '/monograflar'
     | '/panteon'
     | '/rotalar'
+    | '/sozluk'
+    | '/tekrar'
     | '/yardimci'
     | '/api/yardimci'
     | '/oku/$'
@@ -229,6 +253,8 @@ export interface RootRouteChildren {
   MonograflarRoute: typeof MonograflarRoute
   PanteonRoute: typeof PanteonRoute
   RotalarRoute: typeof RotalarRoute
+  SozlukRoute: typeof SozlukRoute
+  TekrarRoute: typeof TekrarRoute
   YardimciRoute: typeof YardimciRoute
   ApiYardimciRoute: typeof ApiYardimciRoute
   OkuSplatRoute: typeof OkuSplatRoute
@@ -303,6 +329,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RotalarRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sozluk': {
+      id: '/sozluk'
+      path: '/sozluk'
+      fullPath: '/sozluk'
+      preLoaderRoute: typeof SozlukRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tekrar': {
+      id: '/tekrar'
+      path: '/tekrar'
+      fullPath: '/tekrar'
+      preLoaderRoute: typeof TekrarRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/yardimci': {
       id: '/yardimci'
       path: '/yardimci'
@@ -365,6 +405,8 @@ const rootRouteChildren: RootRouteChildren = {
   MonograflarRoute: MonograflarRoute,
   PanteonRoute: PanteonRoute,
   RotalarRoute: RotalarRoute,
+  SozlukRoute: SozlukRoute,
+  TekrarRoute: TekrarRoute,
   YardimciRoute: YardimciRoute,
   ApiYardimciRoute: ApiYardimciRoute,
   OkuSplatRoute: OkuSplatRoute,

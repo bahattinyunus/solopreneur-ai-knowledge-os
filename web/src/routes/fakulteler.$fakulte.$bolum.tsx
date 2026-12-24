@@ -208,9 +208,14 @@ function DeptPage() {
                   Derslerin içinde karşına çıkacak görseller ve kısa notlar. Bir karta dokunarak büyütebilirsin.
                 </p>
               </div>
+              <div className="flex flex-wrap gap-x-6 gap-y-2">
+                <Link to="/tekrar" search={{ fakulte: faculty.slug, bolum: dept.slug }} className="inline-flex items-center gap-2 text-sm text-primary hover:underline">
+                  Kartlarla tekrar et <ArrowRight className="h-4 w-4" />
+                </Link>
               <Link to="/atlas" search={{ fakulte: faculty.slug }} className="inline-flex items-center gap-2 text-sm text-primary hover:underline">
                 Fakültenin atlası <ArrowRight className="h-4 w-4" />
               </Link>
+              </div>
             </div>
             <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {visuals.map((item, i) => (
@@ -243,14 +248,12 @@ function DeptPage() {
                 >
                   Kavram dosyasını aç <ArrowRight className="h-4 w-4" />
                 </Link>
-                <a
-                  href={`${GITHUB_URL}/blob/main/KAVRAM_SOZLUGU.md`}
-                  target="_blank"
-                  rel="noreferrer"
+                <Link
+                  to="/sozluk"
                   className="inline-flex h-12 items-center gap-2 rounded-md border border-border px-5 text-sm transition-colors hover:border-primary/50"
                 >
                   Kavram sözlüğü
-                </a>
+                </Link>
               </div>
             </div>
           </section>

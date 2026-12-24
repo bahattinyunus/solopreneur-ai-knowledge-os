@@ -70,6 +70,8 @@ jobs:
           test -f rotalar/index.html
           test -f masam/index.html
           test -f yardimci/index.html
+          test -f sozluk/index.html
+          test -f tekrar/index.html
           pages=$(find . -name index.html | wc -l)
           echo "Prerendered pages: $pages"
           test "$pages" -ge 3200

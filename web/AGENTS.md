@@ -56,3 +56,8 @@ use the editor.
 - GitHub Pages is the only public site: page requests to the published Lovable host are redirected there in `__root.tsx` (`LOVABLE_HOST` → `PAGES_SITE`), and that deployment exists to serve `/api/yardimci` (`ASSISTANT_ENDPOINT`, CORS for the Pages origin only). The Pages copy has no sign-in and keeps the conversation in browser storage; never call auth hooks or `loadSession` when `IS_STATIC_SITE`. Why: the user wants one site on github.io, and Pages serves files only.
 - Accounts exist only for the assistant: Lovable Auth for sign-in, and the conversation of a signed-in visitor is kept in the Lovable Cloud table `assistant_messages` through `src/lib/assistant-history.functions.ts`; reading progress stays in the browser. Why: the user chose account-saved chat, and the rest of the site must work without an account.
 - The repo's `web/` also needs `.env` (public ids only) and the lockfile whenever dependencies change. Why: the Pages build imports the auth and Cloud clients.
+
+
+## Glossary and concept cards
+- `/sozluk` and `/tekrar` use the existing per-faculty atlas files; a concept is keyed by its illustration file name. Why: the catalogue generator remains the single source, and a concept taught in several departments is listed once.
+- Card answers stay in browser storage through `src/lib/review.ts`, separate from reading progress; use `useReview` for hydration-safe reads. Why: Pages has no accounts, and spacing (1, 3, 7, 14, 30 days) is tested in that module.

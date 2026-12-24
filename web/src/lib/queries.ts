@@ -3,6 +3,8 @@ import { notFound } from "@tanstack/react-router";
 import { RAW_BASE, loadFacultyModules } from "@/lib/catalog";
 import { loadFacultyAtlas } from "@/lib/atlas";
 import { loadFacultyResearch } from "@/lib/research";
+import { FACULTIES } from "@/data/catalog.generated";
+import { buildGlossary } from "@/lib/glossary";
 
 export const facultyModulesQuery = (faculty: string) =>
   queryOptions({
@@ -56,3 +58,13 @@ export const docQuery = (path: string) =>
     },
     staleTime: 10 * 60 * 1000,
   });
+
+/** All atlas concepts; loaded only for the glossary. */
+export const glossaryQuery = () => queryOptions({
+  queryKey: ["glossary"],
+  queryFn: async () => {
+    const loaded = await Promise.all(FACULTIES.map(async (f) => [f.slug, await loadFacultyAtlas(f.slug)] as const));
+    return buildGlossary(FACULTIES, Object.fromEntries(loaded));
+  },
+  staleTime: Infinity,
+});

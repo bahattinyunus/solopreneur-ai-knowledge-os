@@ -12,6 +12,8 @@ const NAV = [
   { to: "/monograflar", label: "Monograflar" },
   { to: "/rotalar", label: "Rotalar" },
   { to: "/atlas", label: "Atlas" },
+  { to: "/sozluk", label: "Sözlük" },
+  { to: "/tekrar", label: "Kartlar" },
   { to: "/arastirma", label: "Araştırma" },
   { to: "/metodoloji", label: "Metodoloji" },
   { to: "/panteon", label: "Panteon" },
@@ -30,7 +32,7 @@ export function SiteHeader() {
           <span className="font-display text-xl font-medium tracking-tight text-foreground">ZEHRA</span>
         </Link>
 
-        <nav className="hidden items-center gap-1 lg:flex" aria-label="Ana menü">
+        <nav className="hidden items-center gap-1 xl:flex" aria-label="Ana menü">
           {NAV.map((item) => (
             <Link
               key={item.to}
@@ -50,8 +52,8 @@ export function SiteHeader() {
             className="flex h-9 items-center gap-2 rounded-md border border-border bg-card px-3 text-sm text-muted-foreground transition-colors hover:border-primary/40 hover:text-foreground"
           >
             <Search className="h-4 w-4" />
-            <span className="hidden sm:inline lg:hidden xl:inline">Müfredatta ara</span>
-            <kbd className="ml-2 hidden rounded border border-border px-1.5 font-mono text-[10px] xl:inline">
+            <span className="hidden sm:inline xl:hidden 2xl:inline">Müfredatta ara</span>
+            <kbd className="ml-2 hidden rounded border border-border px-1.5 font-mono text-[10px] 2xl:inline">
               Ctrl K
             </kbd>
           </button>
@@ -59,14 +61,14 @@ export function SiteHeader() {
             href={GITHUB_URL}
             target="_blank"
             rel="noreferrer"
-            className="hidden h-9 items-center gap-2 rounded-md px-3 text-sm text-muted-foreground transition-colors hover:text-foreground sm:flex lg:hidden xl:flex"
+            className="hidden h-9 items-center gap-2 rounded-md px-3 text-sm text-muted-foreground transition-colors hover:text-foreground sm:flex xl:hidden 2xl:flex"
           >
             <GithubIcon />
             GitHub
           </a>
           <Sheet open={menuOpen} onOpenChange={setMenuOpen}>
             <SheetTrigger
-              className="flex h-9 w-9 items-center justify-center rounded-md border border-border text-foreground lg:hidden"
+              className="flex h-9 w-9 items-center justify-center rounded-md border border-border text-foreground xl:hidden"
               aria-label="Menüyü aç"
             >
               <Menu className="h-4 w-4" />

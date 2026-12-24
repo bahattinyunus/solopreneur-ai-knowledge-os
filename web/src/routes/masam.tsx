@@ -1,6 +1,6 @@
 import { useRef, useState } from "react";
 import { createFileRoute, Link, useHydrated, useNavigate } from "@tanstack/react-router";
-import { ArrowRight, Bookmark, Check, Download, Flame, Minus, NotebookPen, Plus, Shuffle, Target, Trash2, Upload, X } from "lucide-react";
+import { ArrowRight, Bookmark, Check, Download, Flame, Layers, Minus, NotebookPen, Plus, Shuffle, Target, Trash2, Upload, X } from "lucide-react";
 import {
   AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription,
   AlertDialogFooter, AlertDialogHeader, AlertDialogTitle, AlertDialogTrigger,
@@ -13,6 +13,7 @@ import {
 import {
   GOAL_LIMIT, clearProgress, currentBackup, restoreBackup, saveLessonNote, saveWeeklyGoal, toggleLessonSaved, useProgress,
 } from "@/lib/progress";
+import { useReview } from "@/lib/review";
 import { cn } from "@/lib/utils";
 import { Container, PageHeader } from "@/components/site/page";
 
@@ -64,6 +65,9 @@ function dayLabel(day: number, count: number): string {
 function DeskPage() {
   const hydrated = useHydrated();
   const progress = useProgress();
+  const review = useReview();
+  const cardsAnswered = Object.keys(review).length;
+  const cardsDue = Object.values(review).filter((c) => c.due <= Date.now()).length;
   const navigate = useNavigate();
   const fileInput = useRef<HTMLInputElement>(null);
   const [notice, setNotice] = useState<{ tone: "ok" | "error"; text: string } | null>(null);
@@ -488,6 +492,14 @@ function DeskPage() {
             )}
           </div>
         )}
+
+        {hydrated && <section aria-labelledby="kartlar" className="mt-16 grid gap-6 rounded-lg border border-border bg-card p-6 sm:p-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center">
+          <div>
+            <h2 id="kartlar" className="flex items-center gap-2 font-display text-2xl font-medium"><Layers className="h-5 w-5 text-primary" aria-hidden="true" /> Kavram kartları</h2>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">{cardsAnswered === 0 ? "Okuduğun kavramları aralıklı tekrarla pekiştir: bildiğin kartlar seyrekleşir, bilemediklerin geri gelir." : `${formatNumber(cardsAnswered)} kartı yanıtladın; ${cardsDue ? `${formatNumber(cardsDue)} tanesinin tekrar zamanı geldi` : "bugün tekrar zamanı gelen kart yok"}.`}</p>
+          </div>
+          <Link to="/tekrar" className="inline-flex h-12 items-center gap-2 justify-self-start rounded-md border border-border bg-background px-5 text-sm hover:border-primary/50">{cardsDue ? "Tekrara başla" : "Kartları aç"} <ArrowRight className="h-4 w-4" /></Link>
+        </section>}
 
         {hydrated && (
           <section aria-labelledby="yedek" className="mt-16 rounded-lg border border-border bg-card p-6 sm:p-8">
