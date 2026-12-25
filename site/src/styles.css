@@ -1,0 +1,515 @@
+/*
+ * Tailwind v4 entry: config lives here, with no tailwind.config.js or PostCSS plugin.
+ * Keep every @import in this top block. Never @import a remote URL: web fonts are loaded
+ * with a <link> in src/routes/__root.tsx and named in the --font-* tokens below.
+ */
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-verdigris: var(--verdigris);
+  --color-ink: var(--ink);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+/* One theme: an ink-dark lake before sunrise, parchment text, a warm brass light and a cool verdigris light. */
+:root {
+  color-scheme: dark;
+  --radius: 0.5rem;
+  --ink: oklch(0.125 0.016 255);
+  --background: oklch(0.155 0.018 255);
+  --foreground: oklch(0.94 0.018 85);
+  --card: oklch(0.192 0.02 255);
+  --card-foreground: oklch(0.94 0.018 85);
+  --popover: oklch(0.205 0.022 255);
+  --popover-foreground: oklch(0.94 0.018 85);
+  --primary: oklch(0.82 0.115 82);
+  --primary-foreground: oklch(0.2 0.035 70);
+  --secondary: oklch(0.24 0.022 255);
+  --secondary-foreground: oklch(0.94 0.018 85);
+  --muted: oklch(0.225 0.02 255);
+  --muted-foreground: oklch(0.71 0.025 250);
+  --accent: oklch(0.275 0.028 255);
+  --accent-foreground: oklch(0.96 0.018 85);
+  --destructive: oklch(0.68 0.19 22);
+  --destructive-foreground: oklch(0.98 0.005 85);
+  --border: oklch(0.94 0.018 85 / 11%);
+  --input: oklch(0.94 0.018 85 / 16%);
+  --ring: oklch(0.82 0.115 82 / 60%);
+  --verdigris: oklch(0.78 0.085 185);
+  --chart-1: oklch(0.82 0.115 82);
+  --chart-2: oklch(0.78 0.085 185);
+  --chart-3: oklch(0.7 0.12 30);
+  --chart-4: oklch(0.72 0.1 300);
+  --chart-5: oklch(0.8 0.1 140);
+  --sidebar: var(--card);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: var(--accent);
+  --sidebar-accent-foreground: var(--accent-foreground);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--ring);
+  --gradient-brass: linear-gradient(135deg, oklch(0.88 0.1 88), oklch(0.72 0.12 70));
+  --gradient-dawn: linear-gradient(90deg, oklch(0.84 0.115 82), oklch(0.94 0.03 95) 50%, oklch(0.8 0.085 185));
+  --shadow-lift: 0 24px 60px -30px oklch(0 0 0 / 70%);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: color-mix(in oklab, var(--primary) 35%, transparent);
+  }
+}
+
+@utility font-display {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+  letter-spacing: -0.015em;
+}
+
+@utility eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+
+@utility bg-grid {
+  background-image:
+    linear-gradient(to right, oklch(0.94 0.018 85 / 4.5%) 1px, transparent 1px),
+    linear-gradient(to bottom, oklch(0.94 0.018 85 / 4.5%) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+@utility text-brass {
+  background-image: var(--gradient-brass);
+  background-clip: text;
+  color: transparent;
+}
+
+@utility text-dawn {
+  background-image: var(--gradient-dawn);
+  background-clip: text;
+  color: transparent;
+}
+
+/* A hairline where the warm and the cool light meet. */
+@utility rule-dawn {
+  height: 1px;
+  background-image: var(--gradient-dawn);
+  opacity: 0.55;
+}
+
+@utility shadow-lift {
+  box-shadow: var(--shadow-lift);
+}
+
+@keyframes orbit-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@utility orbit-slow {
+  transform-origin: center;
+  transform-box: fill-box;
+  animation: orbit-spin 140s linear infinite;
+}
+
+@utility orbit-reverse {
+  transform-origin: center;
+  transform-box: fill-box;
+  animation: orbit-spin 200s linear infinite reverse;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit-slow,
+  .orbit-reverse {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Long-form lesson typography (rendered Markdown). */
+.prose-uaos {
+  font-size: 1.03rem;
+  line-height: 1.8;
+  color: oklch(0.9 0.016 85);
+  overflow-wrap: break-word;
+}
+.prose-uaos > :first-child {
+  margin-top: 0;
+}
+.prose-uaos h1,
+.prose-uaos h2,
+.prose-uaos h3,
+.prose-uaos h4 {
+  font-family: var(--font-display);
+  color: var(--foreground);
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  scroll-margin-top: 6rem;
+}
+.prose-uaos h1 {
+  font-size: clamp(2rem, 4.2vw, 2.9rem);
+  font-weight: 500;
+  margin: 0 0 1.25rem;
+}
+.prose-uaos h2 {
+  scroll-margin-top: 6rem;
+  font-size: 1.7rem;
+  font-weight: 500;
+  margin: 3rem 0 1rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--border);
+}
+.prose-uaos h3 {
+  font-size: 1.28rem;
+  font-weight: 500;
+  margin: 2.2rem 0 0.75rem;
+}
+.prose-uaos h4 {
+  font-size: 1.08rem;
+  font-weight: 600;
+  margin: 1.75rem 0 0.5rem;
+}
+.prose-uaos h1 + h3 {
+  margin-top: 0;
+  color: var(--muted-foreground);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.prose-uaos p {
+  margin: 1.1rem 0;
+}
+.prose-uaos a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in oklab, var(--primary) 40%, transparent);
+  text-underline-offset: 3px;
+}
+.prose-uaos a:hover {
+  text-decoration-color: var(--primary);
+}
+.prose-uaos strong {
+  color: var(--foreground);
+  font-weight: 600;
+}
+.prose-uaos ul,
+.prose-uaos ol {
+  margin: 1.1rem 0;
+  padding-left: 1.4rem;
+}
+.prose-uaos ul {
+  list-style: disc;
+}
+.prose-uaos ol {
+  list-style: decimal;
+}
+.prose-uaos li {
+  margin: 0.4rem 0;
+}
+.prose-uaos li::marker {
+  color: var(--primary);
+}
+.prose-uaos hr {
+  display: none;
+}
+.prose-uaos blockquote {
+  margin: 1.75rem 0;
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  border-left: 2px solid var(--primary);
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: var(--foreground);
+}
+.prose-uaos blockquote p {
+  margin: 0.5rem 0;
+}
+.prose-uaos :not(pre) > code {
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+  padding: 0.12em 0.4em;
+  border-radius: 4px;
+  background: var(--muted);
+  border: 1px solid var(--border);
+  color: var(--verdigris);
+}
+.prose-uaos pre {
+  margin: 1.5rem 0;
+  padding: 1.1rem 1.25rem;
+  overflow-x: auto;
+  border-radius: var(--radius);
+  background: var(--ink);
+  border: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+.prose-uaos pre code {
+  background: none;
+  padding: 0;
+}
+.prose-uaos .table-wrap {
+  margin: 1.5rem 0;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.prose-uaos table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+.prose-uaos th {
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+  background: var(--card);
+  white-space: nowrap;
+}
+.prose-uaos th,
+.prose-uaos td {
+  padding: 0.7rem 0.9rem;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+.prose-uaos tr:last-child td {
+  border-bottom: 0;
+}
+.prose-uaos img {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  margin: 1.5rem 0;
+}
+.prose-uaos figure {
+  margin: 2rem 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--ink);
+}
+.prose-uaos figure img {
+  display: block;
+  width: 100%;
+  max-height: 30rem;
+  margin: 0;
+  border-radius: 0;
+  object-fit: contain;
+  background: var(--ink);
+}
+.prose-uaos figcaption {
+  padding: 0.65rem 1rem;
+  border-top: 1px solid var(--border);
+  background: var(--card);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+}
+/* The note that explains a lesson picture sits flush under it, as one card. */
+.prose-uaos blockquote.focus-note {
+  margin: 2rem 0;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--border);
+  border-left: 2px solid var(--primary);
+  border-radius: var(--radius);
+  background: var(--card);
+  font-family: var(--font-sans);
+  font-size: 0.95em;
+  line-height: 1.7;
+  color: oklch(0.88 0.016 85);
+}
+.prose-uaos blockquote.focus-note p:last-child em {
+  font-size: 0.8em;
+  color: var(--muted-foreground);
+}
+.prose-uaos figure:has(+ blockquote.focus-note) {
+  margin-bottom: 0;
+  border-bottom: 0;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+.prose-uaos figure + blockquote.focus-note {
+  margin-top: 0;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+.prose-uaos td img {
+  margin: 0;
+  max-height: 9rem;
+  object-fit: cover;
+}
+.prose-uaos .katex-display {
+  margin: 1.5rem 0;
+  padding: 0.5rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+.prose-uaos .mermaid-figure {
+  margin: 1.5rem 0;
+  padding: 1.25rem;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--ink);
+  text-align: center;
+}
+.prose-uaos .mermaid-figure svg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Code highlighting, mapped to the palette. */
+.hljs-comment,
+.hljs-quote {
+  color: oklch(0.6 0.02 250);
+  font-style: italic;
+}
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-built_in,
+.hljs-type {
+  color: oklch(0.82 0.115 82);
+}
+.hljs-string,
+.hljs-attr,
+.hljs-symbol,
+.hljs-addition {
+  color: oklch(0.8 0.1 140);
+}
+.hljs-number,
+.hljs-literal {
+  color: oklch(0.76 0.12 40);
+}
+.hljs-title,
+.hljs-function,
+.hljs-section,
+.hljs-name {
+  color: oklch(0.78 0.085 185);
+}
+.hljs-variable,
+.hljs-params,
+.hljs-meta {
+  color: oklch(0.82 0.06 300);
+}
+
+/* Reader text size (src/lib/reader-prefs.ts). */
+.prose-uaos[data-size="buyuk"] {
+  font-size: 1.16rem;
+}
+.prose-uaos[data-size="cok-buyuk"] {
+  font-size: 1.3rem;
+  line-height: 1.85;
+}
+
+/* Printing a lesson: dark-on-light text, no site chrome (elements carry print:hidden). */
+@media print {
+  :root {
+    --background: white;
+    --foreground: black;
+    --card: white;
+    --muted-foreground: oklch(0.35 0 0);
+    --border: oklch(0 0 0 / 20%);
+    --primary: oklch(0.45 0.1 70);
+  }
+  body {
+    background: white;
+    color: black;
+  }
+  .prose-uaos {
+    color: black;
+    font-size: 11pt;
+    line-height: 1.55;
+  }
+  .prose-uaos figure,
+  .prose-uaos blockquote.focus-note {
+    background: white;
+    color: black;
+  }
+  .prose-uaos pre,
+  .prose-uaos table,
+  .prose-uaos figure,
+  .prose-uaos blockquote {
+    break-inside: avoid;
+  }
+  .prose-uaos h2,
+  .prose-uaos h3 {
+    break-after: avoid;
+  }
+}
