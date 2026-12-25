@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Container, PageHeader } from "@/components/site/page";
+import { useAppInstall } from "@/lib/app-install";
 import { ANDROID_APP_URL, androidDownload } from "@/lib/app-links";
 
 const TITLE = "Android uygulaması — ZEHRA";
@@ -31,11 +32,18 @@ const APK_STEPS = [
   "Kurulum bitince ZEHRA'yı aç; ders ilerlemen telefonda saklanır.",
 ];
 
+const MENU_STEPS = [
+  "Bu sayfayı Android telefonunda Chrome ile aç.",
+  "Sağ üstteki üç nokta menüsüne dokun.",
+  "“Uygulamayı yükle” ya da “Ana ekrana ekle” seçeneğine dokun ve onayla.",
+];
+
 const BUTTON =
   "inline-flex min-h-12 items-center rounded-md bg-primary px-6 font-medium text-primary-foreground transition-opacity hover:opacity-90";
 
 function AppPage() {
   const download = androidDownload(ANDROID_APP_URL);
+  const { install, standalone } = useAppInstall();
   return (
     <>
       <PageHeader eyebrow="Uygulama" title="ZEHRA cebinde." lead="Android uygulamasıyla dersleri telefonunda oku, kaldığın yerden devam et." />
@@ -74,13 +82,26 @@ function AppPage() {
             </div>
           ) : (
             <div className="rounded-lg border border-border bg-card p-6">
-              <h2 className="font-display text-2xl font-medium">Android sürümü hazırlanıyor</h2>
+              <h2 className="font-display text-2xl font-medium">Telefonuna kur</h2>
               <p className="mt-3 leading-relaxed text-muted-foreground">
-                İndirme bağlantısı hazır olduğunda bu sayfada yer alacak. O zamana kadar site telefonda da aynı içerikle açılır.
+                ZEHRA'yı tek dokunuşla telefonuna kurabilirsin: ana ekranında kendi simgesiyle durur ve tam ekran açılır.
               </p>
-              <Link to="/bolumler" className="mt-4 inline-block text-primary underline underline-offset-4">
-                Bölümlere göz at
-              </Link>
+              {install ? (
+                <button type="button" onClick={install} className={`${BUTTON} mt-5`}>
+                  Uygulamayı kur
+                </button>
+              ) : standalone ? (
+                <p className="mt-5 font-medium text-foreground">Uygulama bu telefonda kurulu.</p>
+              ) : (
+                <ol className="mt-5 list-decimal space-y-3 pl-5 leading-relaxed text-muted-foreground marker:text-primary">
+                  {MENU_STEPS.map((step) => (
+                    <li key={step}>{step}</li>
+                  ))}
+                </ol>
+              )}
+              <p className="mt-5 text-sm leading-relaxed text-muted-foreground">
+                Ayrı indirilen Android sürümü (APK) hazırlanıyor; hazır olduğunda bu sayfada yer alacak.
+              </p>
             </div>
           )}
 

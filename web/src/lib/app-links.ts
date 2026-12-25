@@ -24,3 +24,17 @@ export function androidDownload(address: string): AndroidDownload {
   if (parsed.hostname === "play.google.com") return { kind: "store", url: trimmed };
   return { kind: "apk", url: trimmed };
 }
+
+/** Browser storage key that remembers the visitor closed the app strip. */
+export const APP_STRIP_DISMISSED_KEY = "zehra:uygulama-seridi-kapali";
+
+/**
+ * Whether to show the "get the app" strip: only on Android phones and tablets, never on the app page itself, never
+ * inside the installed app, and never again once the visitor has closed it.
+ */
+export function showAppStrip(input: { userAgent: string; path: string; dismissed: boolean; standalone?: boolean }): boolean {
+  if (input.dismissed || input.standalone) return false;
+  if (!/android/i.test(input.userAgent)) return false;
+  const path = input.path.replace(/\/+$/, "");
+  return !path.endsWith("/uygulama");
+}

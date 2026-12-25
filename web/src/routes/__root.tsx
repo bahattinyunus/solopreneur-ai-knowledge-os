@@ -13,12 +13,14 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { INSTALL_CAPTURE_SCRIPT } from "@/lib/app-install";
 import { STATS } from "@/lib/catalog";
 import { migrateStoredProgress } from "@/lib/progress";
 import { AuthSessionProvider } from "@lovable.dev/lovable-auth-js";
 import { loadSession } from "@/integrations/auth/session";
 import { lovable } from "@/integrations/lovable-client";
 import { AccountSync } from "@/components/site/account-sync";
+import { AppStrip } from "@/components/site/app-strip";
 import { IS_STATIC_SITE } from "@/lib/static-site";
 import { LOVABLE_HOST, PAGES_SITE } from "@/lib/assistant";
 import { requestHost } from "@/lib/request-host";
@@ -109,6 +111,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:description", content: "Disiplinlerarası öğrenme, açık bilim ve araştırma için rehberlik atlası." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "theme-color", content: "#0e1420" },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
@@ -122,7 +125,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         href: appCss,
       },
       { rel: "icon", href: `${import.meta.env.BASE_URL}favicon.svg`, type: "image/svg+xml" },
+      { rel: "manifest", href: `${import.meta.env.BASE_URL}manifest.webmanifest` },
+      { rel: "apple-touch-icon", href: `${import.meta.env.BASE_URL}apple-touch-icon.png` },
     ],
+    scripts: [{ children: INSTALL_CAPTURE_SCRIPT }],
   }),
   shellComponent: RootShell,
   component: RootComponent,
@@ -163,6 +169,7 @@ function RootComponent() {
           >
             İçeriğe geç
           </a>
+          <AppStrip />
           <SiteHeader />
           <main id="icerik" className="flex-1">
             <Outlet />
