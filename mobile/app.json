@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "ZEHRA",
+    "slug": "p1e7704614d8c4063aa46640e65fffc3c",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "p1e7704614d8c4063aa46640e65fffc3c",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "requireFullScreen": true,
+      "bundleIdentifier": "app.zehrastudycompass.rvmmsk"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "./plugins/lovable-android-min-sdk",
+      "expo-router",
+      "expo-asset",
+      "expo-status-bar",
+      "expo-web-browser",
+      "expo-image",
+      "expo-font",
+      "expo-secure-store"
+    ],
+    "android": {
+      "package": "app.zehrastudycompass.rvmmsk",
+      "versionCode": 2
+    }
+  }
+}

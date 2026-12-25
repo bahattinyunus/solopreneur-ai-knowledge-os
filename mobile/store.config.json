@@ -1,0 +1,34 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "info": {
+      "en-US": {
+        "title": "ZEHRA: Ders ve Öğrenme",
+        "subtitle": "Bölüm seç, kendi hızında ilerl",
+        "description": "Bugün hangi alana adım atıyorsun?\n\nZEHRA, öğrenmeyi sakin ve düzenli bir yola çevirir. Bir fakülte ve bölüm seçersin, ardından yedi kademelik yolu kendi hızında yürürsün.\n\nKaldığın yerden devam et\nUygulamayı açtığında en son bıraktığın ders seni bekler. Tek dokunuşla derse dönersin, sıradaki derse geçersin.\n\nBölüm bölüm ilerle\nHer bölümün dersleri sıralı biçimde önüne gelir. Bir bölümün bütün derslerini bitirdiğinde bunu net biçimde görürsün.\n\nSade ve odaklı tasarım\nGereksiz kalabalık yok. Sadece seçtiğin alan, sıradaki ders ve ilerlemen var.\n\nZEHRA ile bir sonraki adımı at.",
+        "keywords": [
+          "üniversite",
+          "fakülte",
+          "kurs",
+          "eğitim",
+          "çalışma",
+          "konu",
+          "kademe",
+          "öğren",
+          "akademik",
+          "online"
+        ],
+        "promoText": ""
+      }
+    }
+  },
+  "play": {
+    "info": {
+      "en-US": {
+        "title": "ZEHRA: Ders ve Öğrenme",
+        "shortDescription": "Fakülte ve bölüm seç, yedi kademelik yolda kendi hızında derslerle ilerle.",
+        "fullDescription": "ZEHRA, derslerini düzenli ve sakin bir şekilde takip etmen için hazırlanmış bir öğrenme uygulamasıdır. Bugün hangi alana adım atacağını seçersin, gerisini sade bir akış halleder.\n\nFakülte ve bölüm seçerek başla\nİlgilendiğin fakülteye göz at, bir bölüm seç ve o alanın derslerine geç. Her bölüm, yedi kademelik bir yol olarak ilerler. Bu yolu acele etmeden, kendi temponla yürürsün.\n\nKaldığın yerden devam et\nAna ekranda son kaldığın ders görünür. Tek dokunuşla derse dönebilir, bitirdiğinde sıradaki derse geçebilirsin. Böylece her çalışma oturumuna zaman kaybetmeden başlarsın.\n\nİlerlemeni gör\nBir bölümün bütün derslerini tamamladığında uygulama bunu sana açıkça gösterir. Son dersi bitirmek, o bölümde yolun sonuna geldiğin anlamına gelir.\n\nSade ve odaklı deneyim\nTasarım dikkatini dağıtmaz. Seçtiğin alan, sıradaki ders ve ilerleme bilgin öne çıkar. Çevrimiçi içerik için bağlantı gerekebilir; bağlantı sorunu olursa uygulama seni bilgilendirir.\n\nÖğrenmeye düzenli bir yol çizmek istiyorsan, bir bölüm seçip ilk adımı bugün atabilirsin."
+      }
+    }
+  }
+}

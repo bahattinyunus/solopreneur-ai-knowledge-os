@@ -1,0 +1,616 @@
+{
+  "apiVersion": 1,
+  "unknownEnumValue": "__unknown__",
+  "operations": [
+    {
+      "name": "deleteAccountData",
+      "method": "DELETE",
+      "path": "/api/public/account-data",
+      "file": "src/routes/api/public/account-data.ts",
+      "summary": "Removes everything the signed-in caller's account stores.",
+      "public": false,
+      "input": null,
+      "output": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+          "ok": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "ok"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "getDepartment",
+      "method": "GET",
+      "path": "/api/public/departments",
+      "file": "src/routes/api/public/departments.ts",
+      "public": true,
+      "input": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+          "faculty": {
+            "type": "string",
+            "maxLength": 120
+          },
+          "dept": {
+            "type": "string",
+            "maxLength": 120
+          }
+        },
+        "required": [
+          "faculty",
+          "dept"
+        ]
+      },
+      "output": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+          "department": {
+            "type": "object",
+            "properties": {
+              "faculty": {
+                "type": "string"
+              },
+              "facultyTitle": {
+                "type": "string"
+              },
+              "slug": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "lessons": {
+                "type": "number"
+              },
+              "image": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "faculty",
+              "facultyTitle",
+              "slug",
+              "name",
+              "lessons",
+              "image"
+            ],
+            "additionalProperties": false
+          },
+          "lessons": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "tier": {
+                  "type": "string"
+                },
+                "tierLabel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "path",
+                "title",
+                "tier",
+                "tierLabel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "department",
+          "lessons"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "getFaculty",
+      "method": "GET",
+      "path": "/api/public/faculties/$slug",
+      "file": "src/routes/api/public/faculties.$slug.ts",
+      "public": true,
+      "input": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+          "slug": {
+            "type": "string",
+            "maxLength": 120
+          }
+        },
+        "required": [
+          "slug"
+        ]
+      },
+      "output": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+          "faculty": {
+            "type": "object",
+            "properties": {
+              "slug": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              },
+              "summary": {
+                "type": "string"
+              },
+              "departments": {
+                "type": "number"
+              },
+              "lessons": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "slug",
+              "title",
+              "summary",
+              "departments",
+              "lessons"
+            ],
+            "additionalProperties": false
+          },
+          "departments": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "faculty": {
+                  "type": "string"
+                },
+                "facultyTitle": {
+                  "type": "string"
+                },
+                "slug": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "lessons": {
+                  "type": "number"
+                },
+                "image": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "faculty",
+                "facultyTitle",
+                "slug",
+                "name",
+                "lessons",
+                "image"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "faculty",
+          "departments"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "getLesson",
+      "method": "GET",
+      "path": "/api/public/lessons",
+      "file": "src/routes/api/public/lessons.ts",
+      "public": true,
+      "input": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "maxLength": 400
+          }
+        },
+        "required": [
+          "path"
+        ]
+      },
+      "output": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "faculty": {
+            "type": "string"
+          },
+          "dept": {
+            "type": "string"
+          },
+          "deptName": {
+            "type": "string"
+          },
+          "markdown": {
+            "type": "string"
+          },
+          "nextPath": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "nextTitle": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "path",
+          "title",
+          "faculty",
+          "dept",
+          "deptName",
+          "markdown",
+          "nextPath",
+          "nextTitle"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "getProfile",
+      "method": "GET",
+      "path": "/api/public/profile",
+      "file": "src/routes/api/public/profile.ts",
+      "summary": "The signed-in caller's own profile text.",
+      "public": false,
+      "input": null,
+      "output": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+          "username": {
+            "type": "string",
+            "maxLength": 30
+          },
+          "displayName": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "bio": {
+            "type": "string",
+            "maxLength": 500
+          }
+        },
+        "required": [
+          "username",
+          "displayName",
+          "bio"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "getStudyState",
+      "method": "GET",
+      "path": "/api/public/study-state",
+      "file": "src/routes/api/public/study-state.ts",
+      "summary": "The signed-in caller's saved progress; state is null when nothing was saved yet.",
+      "public": false,
+      "input": null,
+      "output": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+          "state": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "progress": {},
+                  "review": {},
+                  "updatedAt": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "progress",
+                  "review",
+                  "updatedAt"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "state"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "listFaculties",
+      "method": "GET",
+      "path": "/api/public/faculties",
+      "file": "src/routes/api/public/faculties.ts",
+      "public": true,
+      "input": null,
+      "output": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+          "faculties": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "slug": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "summary": {
+                  "type": "string"
+                },
+                "departments": {
+                  "type": "number"
+                },
+                "lessons": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "slug",
+                "title",
+                "summary",
+                "departments",
+                "lessons"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "faculties"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "saveProfile",
+      "method": "PUT",
+      "path": "/api/public/profile",
+      "file": "src/routes/api/public/profile.ts",
+      "summary": "Saves the signed-in caller's own profile text.",
+      "public": false,
+      "input": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+          "username": {
+            "type": "string",
+            "maxLength": 30
+          },
+          "displayName": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "bio": {
+            "type": "string",
+            "maxLength": 500
+          }
+        },
+        "required": [
+          "username",
+          "displayName",
+          "bio"
+        ]
+      },
+      "output": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+          "username": {
+            "type": "string",
+            "maxLength": 30
+          },
+          "displayName": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "bio": {
+            "type": "string",
+            "maxLength": 500
+          }
+        },
+        "required": [
+          "username",
+          "displayName",
+          "bio"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "saveStudyState",
+      "method": "PUT",
+      "path": "/api/public/study-state",
+      "file": "src/routes/api/public/study-state.ts",
+      "summary": "Replaces the signed-in caller's saved progress.",
+      "public": false,
+      "input": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+          "progress": {},
+          "review": {}
+        },
+        "required": [
+          "progress",
+          "review"
+        ]
+      },
+      "output": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+          "updatedAt": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "updatedAt"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "searchDepartments",
+      "method": "GET",
+      "path": "/api/public/department-search",
+      "file": "src/routes/api/public/department-search.ts",
+      "public": true,
+      "input": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+          "q": {
+            "type": "string",
+            "maxLength": 80
+          }
+        },
+        "required": [
+          "q"
+        ]
+      },
+      "output": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+          "departments": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "faculty": {
+                  "type": "string"
+                },
+                "facultyTitle": {
+                  "type": "string"
+                },
+                "slug": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "lessons": {
+                  "type": "number"
+                },
+                "image": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "faculty",
+                "facultyTitle",
+                "slug",
+                "name",
+                "lessons",
+                "image"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "departments"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "sources": {
+    "expo/lib/lovable-api-version.ts": "sha256:bbc28bb4d07a1e7199dd69f190bbfaac8cdd318c897aebaf1647153f5536ce16",
+    "src/data/catalog.generated.ts": "sha256:4623eae2d4f1c8fb84d374a4ba00874cc97e6a56d5cef2baf443f6b59ef97a21",
+    "src/data/faculties/disiplinlerarasi_alanlar.json": "sha256:def17b3030d83726d0d5e1ed41db4edaf74d084e41dbe6af12f83f29240dcd37",
+    "src/data/faculties/edebiyat_fakultesi.json": "sha256:01cc11f8330087eaaf0b1f6af7c86130b8a62ad6869bf3120c9a144d2e1498ff",
+    "src/data/faculties/egitim_fakultesi.json": "sha256:fcc8330c91e22023b00893290102e4440923bcbcb77a7e2f0a5ca2ef667b15bd",
+    "src/data/faculties/fen_fakultesi.json": "sha256:fdc53cd3d04d5e1cdb4405c528b16a70d6d6f1952e174fa818c587d79bcd8b0f",
+    "src/data/faculties/guzel_sanatlar_fakultesi.json": "sha256:3184b9e64de979fe091ec6854cd99e4512921b53101e1b004ea2281480b60267",
+    "src/data/faculties/hukuk_fakultesi.json": "sha256:296e6fa3697dff89c3f4b5807bde18a25dbb267c53b8badae26931cb199742bd",
+    "src/data/faculties/iktisadi_ve_idari_bilimler_fakultesi.json": "sha256:518cc68aade96965c3f80b37e8c518b094e3f71f154da923e2c250e8756165a4",
+    "src/data/faculties/ilahiyat_fakultesi.json": "sha256:613303f9d8d6353cc48fa6fd8f14cc6254f792b2ac63d1d9c7601968f91b3783",
+    "src/data/faculties/iletisim_fakultesi.json": "sha256:f1be3665284f64dc63824c8a9320c3c9a4c02af14d36c5282b72d5f10c348733",
+    "src/data/faculties/meslek_yuksekokullari.json": "sha256:da41ce5b627db4e9b971d9d1931705df35bcb219beb6e5997786e5a7e71077f2",
+    "src/data/faculties/mimarlik_fakultesi.json": "sha256:37394cabd69e1d97a88351f588fddba369952cc7f7e4410d0d1d2762b9db6f0a",
+    "src/data/faculties/muhendislik_fakultesi.json": "sha256:54fd0723d7f8518439f0a8a15cbbb67f79c3eb0229ce619c1fe95efd0db165f3",
+    "src/data/faculties/ortak_dersler_ve_yetkinlikler.json": "sha256:5b85442a620cfe1a41900b9dc6ecbdf0144b3ce9f94668bed7f2f53be6fa2be3",
+    "src/data/faculties/savunma_ve_guvenlik_bilimleri.json": "sha256:c41c613e5b7866e1e31ce91538bfd6fa58ca8424bbb6ad48c5efeeee1008044c",
+    "src/data/faculties/sertifika_programlari.json": "sha256:86b5169fa3ce4c9f84a816d9d3879b674dbc5f48bf5e34e9d020810c13295ec2",
+    "src/data/faculties/spor_bilimleri_fakultesi.json": "sha256:8d9431f33a511c7bd988f7502e13fc21a1e891388c3daa272eb3c6eb6e9f139b",
+    "src/data/faculties/tip_ve_saglik_bilimleri.json": "sha256:e51f329f0be23de037908f28ea4da81c632b7821592f0c40c7be63d9a777f923",
+    "src/data/faculties/turizm_fakultesi.json": "sha256:f366904bc0b92deb94b7f1bb368b26ef9980b0cd84ef730a994f4a7e2b8f318d",
+    "src/data/faculties/ziraat_fakultesi.json": "sha256:be0124cfb868db7d062a064bcc946f05fafae78698ccd32d9c109c7c3984150a",
+    "src/data/legacy-paths.json": "sha256:b69fdadd3372a24ae500d2caabb03904dec0ff1a4d5a1f3c77f84ec4c0f2a76b",
+    "src/lib/account-store.server.ts": "sha256:d9cc5fab78c045c7b43ffecd12d365363c57f5aab637a0a24c2211bc7992401f",
+    "src/lib/api-auth.server.ts": "sha256:d021271dc0a50f3a082f494753c2dd8256bb6a0cfd2b501dc6c5830a55d4ea14",
+    "src/lib/api-route.ts": "sha256:329612f84a59df70d8ffd91640bb35d99fb8adaab52d1a785ce5b2f804d4ad9c",
+    "src/lib/api-schemas/account.ts": "sha256:a8fe04803c636b2caf04b337d88fc92ccac35845e412516abc927128934b3919",
+    "src/lib/api-schemas/catalog.ts": "sha256:d0f062944b69dc2738cca9685b3d22a605144d5cda1dfddfd9bb7709fc67c0bd",
+    "src/lib/catalog.ts": "sha256:d732e6ca5526d507aebaad3f78f9940df90d86f26f87b5482a5768fd40bf7452",
+    "src/lib/legacy.ts": "sha256:b751e4ebbe87855c1a5103ae50f0f613aa11f7b61fc97d852ed86896ae7872c2",
+    "src/lib/mobile-catalog.server.ts": "sha256:e80f5fd3c350d32d73b9721ef9aa4fe521e24c1d3fe31e147448eb6142b6d0d7",
+    "src/lib/progress.ts": "sha256:1f03d3190745cdb83c5c7aed8192919d783a29ff86c3bd9926f6808dd4907777",
+    "src/lib/repo-links.ts": "sha256:2b16cc78bd9c12f5ba44e8e79e1316cd5242923bf025ed2a06ef4ffd1fdd8500",
+    "src/lib/review.ts": "sha256:1f709cbf86e97050fce5ed0342492433c930fff3c539dba542efb636539da6ca",
+    "src/lib/study-state.ts": "sha256:ed38b4694a1496506f15fe5078cdb511bb856a03d62e08ec7c1b7d8279401098",
+    "src/lib/supabase-auth-api.server.ts": "sha256:c86f204e028cd834405e3e73045f139f12f423650c89774eb2a4857ccac9904e",
+    "src/routes/api/public/account-data.ts": "sha256:5089a48d10a222558a038ff0711e889194a797b60a21b30a26a49d217f1a93fb",
+    "src/routes/api/public/department-search.ts": "sha256:671a076239426fe76ca508a3556b3988ff5eddb3c2191a7ac16207c06028c20e",
+    "src/routes/api/public/departments.ts": "sha256:41e8ba2c7a71c30ee6c077d58db7f332586e27cb1bf0114218d7cc500cee04fd",
+    "src/routes/api/public/faculties.$slug.ts": "sha256:997a1c60edf01146ffc69d694dcc5260137e0fe6cee51abfb6b7f247fa2646fc",
+    "src/routes/api/public/faculties.ts": "sha256:2dedc0e3b2f7741e0c7b3e74d04c721d6db42762ef362dacb556c498d9de1f9c",
+    "src/routes/api/public/lessons.ts": "sha256:a41d29a0e15cc38747f1856cfd21a2d0adb25d481559272c93097c7bacdc8fdd",
+    "src/routes/api/public/profile.ts": "sha256:7226e5fdc6f0998a17ba2491d6eb54f6f8d4913765328f421219eea3d6ff4afe",
+    "src/routes/api/public/study-state.ts": "sha256:b943b742104eba37357dfbfdc889bd39b8ea26b9c424f748dd944a76ab151ef5",
+    "src/routes/api/public/version.ts": "sha256:a0e9680baf0700f6716d068920d21c470034b70aa4461ab38f1d02f25bf5c49b"
+  }
+}
