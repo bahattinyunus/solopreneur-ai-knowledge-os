@@ -102,3 +102,24 @@ export function resetCards(ids: string[]) {
   for (const id of ids) delete next[id];
   write(next);
 }
+/** Combines two devices' card answers: for each card the answer that is due later, the more recent one, wins. */
+export function mergeReview(current: Review, incoming: Review): Review {
+  const out = { ...current };
+  for (const [id, state] of Object.entries(incoming)) {
+    const existing = out[id];
+    if (!existing || existing.due < state.due) out[id] = state;
+  }
+  return out;
+}
+export function readReview(): Review {
+  return read();
+}
+export function replaceReview(next: Review) {
+  write(next);
+}
+export function onReviewChange(listener: () => void): () => void {
+  listeners.add(listener);
+  return () => {
+    listeners.delete(listener);
+  };
+}

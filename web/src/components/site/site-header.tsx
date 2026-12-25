@@ -2,7 +2,9 @@ import { useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { Menu, Search } from "lucide-react";
 import { Sheet, SheetContent, SheetDescription, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
+import { useAuth } from "@/lib/auth";
 import { GITHUB_URL } from "@/lib/catalog";
+import { AccountAvatar } from "./account-avatar";
 import { BrandMark, GithubIcon } from "./brand";
 import { useSearch } from "./search";
 
@@ -23,6 +25,7 @@ const NAV = [
 export function SiteHeader() {
   const { open } = useSearch();
   const [menuOpen, setMenuOpen] = useState(false);
+  const { user, ready } = useAuth();
 
   return (
     <header className="sticky top-0 z-40 print:hidden border-b border-border bg-background/80 backdrop-blur-xl">
@@ -67,6 +70,25 @@ export function SiteHeader() {
             <GithubIcon />
             GitHub
           </a>
+          {!ready ? (
+            <span className="h-9 w-9" aria-hidden="true" />
+          ) : user ? (
+            <Link
+              to="/panel"
+              aria-label="Panelim"
+              title={user.name}
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-border transition-colors hover:border-primary/50"
+            >
+              <AccountAvatar user={user} />
+            </Link>
+          ) : (
+            <Link
+              to="/panel"
+              className="flex h-9 items-center rounded-md bg-primary px-3 text-sm font-medium whitespace-nowrap text-primary-foreground transition-opacity hover:opacity-90"
+            >
+              Giriş yap
+            </Link>
+          )}
           <Sheet open={menuOpen} onOpenChange={setMenuOpen}>
             <SheetTrigger
               className="flex h-9 w-9 items-center justify-center rounded-md border border-border text-foreground xl:hidden"
@@ -88,6 +110,13 @@ export function SiteHeader() {
                     {item.label}
                   </Link>
                 ))}
+                <Link
+                  to="/panel"
+                  onClick={() => setMenuOpen(false)}
+                  className="border-b border-border py-4 font-display text-2xl text-foreground"
+                >
+                  Panelim
+                </Link>
                 <Link
                   to="/yardimci"
                   onClick={() => setMenuOpen(false)}

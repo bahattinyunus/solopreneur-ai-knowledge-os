@@ -270,3 +270,21 @@ export function restoreBackup(raw: string): boolean {
 export function clearProgress() {
   write(EMPTY_PROGRESS);
 }
+
+/** What this device holds now; for code outside React such as the account sync. */
+export function readProgress(): Progress {
+  return read();
+}
+
+/** Puts another copy (the one kept in the visitor's account) in place of this device's progress. */
+export function replaceProgress(next: Progress) {
+  write(next);
+}
+
+/** Calls back after every change made on this device. */
+export function onProgressChange(listener: () => void): () => void {
+  listeners.add(listener);
+  return () => {
+    listeners.delete(listener);
+  };
+}

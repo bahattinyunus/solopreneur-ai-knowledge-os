@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Container, PageHeader } from "@/components/site/page";
 
 const TITLE = "Gizlilik — ZEHRA";
-const DESCRIPTION = "ZEHRA'nın github.io kopyasında çalışma kayıtlarının nerede tutulduğu ve onları nasıl yönetebileceğin.";
+const DESCRIPTION = "ZEHRA'nın github.io kopyasında çalışma kayıtlarının ve hesap bilgilerinin nerede tutulduğu ve onları nasıl yönetebileceğin.";
 
 export const Route = createFileRoute("/gizlilik")({
   head: () => ({
@@ -23,8 +23,16 @@ const SECTIONS = [
     title: "Hesap gerektirmez",
     items: [
       "Bütün dersler, sözlük, kartlar ve araştırma listeleri hesap açmadan kullanılabilir.",
-      "Bu github.io kopyasında kullanıcı hesabı ve Google girişi yoktur.",
-      "Tamamladığın dersler, notların, haftalık hedefin ve kart yanıtların yalnızca bu cihazın tarayıcısında durur.",
+      "Giriş yapmadığında tamamladığın dersler, notların, haftalık hedefin ve kart yanıtların yalnızca bu cihazın tarayıcısında durur.",
+    ],
+  },
+  {
+    title: "Google ile giriş yaparsan",
+    items: [
+      "Giriş, ZEHRA'nın ana sitesi üzerinden Google ile yapılır; Google'dan adın, e-posta adresin ve profil resmin alınır.",
+      "Tamamladığın dersler, notların, haftalık hedefin, kart yanıtların ve panelde yazdığın profil bilgileri ana sitedeki hesabında saklanır; bu kopya onlara yalnızca senin oturumunla ulaşır.",
+      "Oturumun bu tarayıcıda saklanır; panelden çıkış yaptığında silinir.",
+      "Panelindeki “Hesap verilerimi sil” düğmesi hesabında saklananların tümünü kalıcı olarak siler.",
     ],
   },
   {

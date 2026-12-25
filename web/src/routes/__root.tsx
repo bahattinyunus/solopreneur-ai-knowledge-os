@@ -18,6 +18,7 @@ import { migrateStoredProgress } from "@/lib/progress";
 import { AuthSessionProvider } from "@lovable.dev/lovable-auth-js";
 import { loadSession } from "@/integrations/auth/session";
 import { lovable } from "@/integrations/lovable-client";
+import { AccountSync } from "@/components/site/account-sync";
 import { IS_STATIC_SITE } from "@/lib/static-site";
 import { LOVABLE_HOST, PAGES_SITE } from "@/lib/assistant";
 import { requestHost } from "@/lib/request-host";
@@ -152,6 +153,7 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
+      <AccountSync />
       <AuthSessionProvider client={lovable.auth} session={session}>
       <SearchProvider>
         <div className="flex min-h-screen flex-col">
