@@ -16,6 +16,8 @@ import {
 import { useReview } from "@/lib/review";
 import { cn } from "@/lib/utils";
 import { Container, PageHeader } from "@/components/site/page";
+import { BadgeGrid } from "@/components/site/badge-grid";
+import { studyBadges } from "@/lib/badges";
 
 const TITLE = "Çalışma masam — ZEHRA";
 const DESCRIPTION =
@@ -500,6 +502,12 @@ function DeskPage() {
           </div>
           <Link to="/tekrar" className="inline-flex h-12 items-center gap-2 justify-self-start rounded-md border border-border bg-background px-5 text-sm hover:border-primary/50">{cardsDue ? "Tekrara başla" : "Kartları aç"} <ArrowRight className="h-4 w-4" /></Link>
         </section>}
+
+        {hydrated && (
+          <div className="mt-16">
+            <BadgeGrid badges={studyBadges(progress, review)} />
+          </div>
+        )}
 
         {hydrated && (
           <section aria-labelledby="yedek" className="mt-16 rounded-lg border border-border bg-card p-6 sm:p-8">

@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#141a26"/><circle cx="32" cy="32" r="25" fill="none" stroke="#e2b96b" stroke-width="2" opacity=".65"/><path d="M21 21h22L21 43h22" fill="none" stroke="#e2b96b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="m32 3 4 7h-8z" fill="#7fd1c6"/><path d="m32 61-4-7h8z" fill="#e2b96b"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#141a26"/>
+<g id="w" fill="#e2b96b"><path d="M31 53C27 41 13 37 7 23c1 13 12 21 24 30Z"/><path d="M31.4 48C31 37 20 30 25 14c-9 11-3 24 6.4 34Z"/><path d="M29.5 55.5C21 50 13 50 7 41c1 11 12 15 22.5 14.5Z"/></g>
+<g fill="#7fd1c6" transform="matrix(-1 0 0 1 64 0)"><path d="M31 53C27 41 13 37 7 23c1 13 12 21 24 30Z"/><path d="M31.4 48C31 37 20 30 25 14c-9 11-3 24 6.4 34Z"/><path d="M29.5 55.5C21 50 13 50 7 41c1 11 12 15 22.5 14.5Z"/></g>
+<path d="M32 4.5l1.5 5.4 3.6-2.5-2.5 3.6 5.4 1.5-5.4 1.5 2.5 3.6-3.6-2.5L32 20.5l-1.5-5.4-3.6 2.5 2.5-3.6-5.4-1.5 5.4-1.5-2.5-3.6 3.6 2.5Z" fill="#f4ead5"/>
+<path d="M9 58.5c9-2.5 17-2 23 1.5 6-3.5 14-4 23-1.5" fill="none" stroke="#7fd1c6" stroke-width="1.8" stroke-linecap="round"/></svg>

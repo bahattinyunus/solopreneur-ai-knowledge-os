@@ -5,6 +5,7 @@ import { BrandMark } from "./brand";
 export function SiteFooter() {
   return (
     <footer className="border-t border-border bg-ink print:hidden">
+      <div className="rule-dawn" aria-hidden="true" />
       <div className="mx-auto grid max-w-7xl gap-12 px-5 py-16 sm:px-8 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
         <div>
           <div className="flex items-center gap-2.5 text-primary">
@@ -36,6 +37,7 @@ export function SiteFooter() {
             <li><Link to="/panteon" className="hover:text-foreground">Polimatlar panteonu</Link></li>
             <li><Link to="/masam" className="hover:text-foreground">Çalışma masam</Link></li>
             <li><Link to="/yardimci" className="hover:text-foreground">ZEHRA Yardımcısı</Link></li>
+            <li><Link to="/gizlilik" className="hover:text-foreground">Gizlilik</Link></li>
           </ul>
         </div>
 

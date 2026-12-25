@@ -16,7 +16,7 @@ export function AssistantLauncher() {
   return (
     <Sheet open={open} onOpenChange={setOpen}>
       <SheetTrigger className="fixed bottom-5 right-5 z-40 flex h-12 items-center gap-2 rounded-full bg-primary pl-3.5 pr-4 text-sm font-medium text-primary-foreground shadow-lg shadow-black/40 transition-transform hover:scale-[1.03] print:hidden">
-        <BrandMark className="size-6" />
+        <BrandMark className="size-6" mono />
         Yardımcıya sor
       </SheetTrigger>
       <SheetContent side="right" className="flex w-full flex-col gap-0 border-border bg-background p-0 sm:max-w-xl">

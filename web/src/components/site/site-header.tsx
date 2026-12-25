@@ -26,6 +26,7 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-40 print:hidden border-b border-border bg-background/80 backdrop-blur-xl">
+      <div className="rule-dawn absolute inset-x-0 -bottom-px" aria-hidden="true" />
       <div className="mx-auto flex h-16 max-w-7xl items-center gap-4 px-5 sm:px-8 lg:gap-6">
         <Link to="/" className="flex shrink-0 items-center gap-2.5 text-primary" aria-label="ZEHRA ana sayfa" title="Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası">
           <BrandMark />

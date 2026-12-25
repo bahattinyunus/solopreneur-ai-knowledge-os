@@ -1,13 +1,34 @@
 import { cn } from "@/lib/utils";
 
-/** ZEHRA's compass and Z monogram, shared with the favicon. */
-export function BrandMark({ className }: { className?: string }) {
+const WING = [
+  "M31 53C27 41 13 37 7 23c1 13 12 21 24 30Z",
+  "M31.4 48C31 37 20 30 25 14c-9 11-3 24 6.4 34Z",
+  "M29.5 55.5C21 50 13 50 7 41c1 11 12 15 22.5 14.5Z",
+];
+
+/** ZEHRA's mark: a warm and a cool wing meeting under a star, shared with the favicon. */
+export function BrandMark({ className, mono = false }: { className?: string; mono?: boolean }) {
+  const warm = mono ? "fill-current" : "fill-primary";
+  const cool = mono ? "fill-current" : "fill-verdigris";
   return (
-    <svg viewBox="0 0 64 64" className={cn("h-7 w-7", className)} aria-hidden="true">
-      <circle cx="32" cy="32" r="25" fill="none" stroke="currentColor" strokeWidth="2" opacity=".65" />
-      <path d="M21 21h22L21 43h22" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="m32 3 4 7h-8z" className="fill-verdigris" />
-      <path d="m32 61-4-7h8z" fill="currentColor" />
+    <svg viewBox="0 0 64 64" className={cn("h-8 w-8", className)} aria-hidden="true">
+      <g className={warm}>
+        {WING.map((d) => <path key={d} d={d} />)}
+      </g>
+      <g className={cool} transform="matrix(-1 0 0 1 64 0)">
+        {WING.map((d) => <path key={d} d={d} />)}
+      </g>
+      <path
+        className={mono ? "fill-current" : "fill-foreground"}
+        d="M32 4.5l1.5 5.4 3.6-2.5-2.5 3.6 5.4 1.5-5.4 1.5 2.5 3.6-3.6-2.5L32 20.5l-1.5-5.4-3.6 2.5 2.5-3.6-5.4-1.5 5.4-1.5-2.5-3.6 3.6 2.5Z"
+      />
+      <path
+        d="M9 58.5c9-2.5 17-2 23 1.5 6-3.5 14-4 23-1.5"
+        fill="none"
+        className={mono ? "stroke-current" : "stroke-verdigris"}
+        strokeWidth="1.8"
+        strokeLinecap="round"
+      />
     </svg>
   );
 }

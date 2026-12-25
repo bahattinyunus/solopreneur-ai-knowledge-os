@@ -51,7 +51,7 @@ function Index() {
     <>
       {/* Hero */}
       <section className="relative isolate overflow-hidden border-b border-border">
-        <Visual name="hero" priority className="absolute inset-0 -z-10 size-full object-[72%_center]" />
+        <Visual name="safak" priority className="absolute inset-0 -z-10 size-full object-[78%_center]" />
         <div
           className="absolute inset-0 -z-10 bg-linear-to-r from-background via-background/80 to-background/10"
           aria-hidden="true"
@@ -67,7 +67,7 @@ function Index() {
               <span>MIT Lisansı</span>
             </p>
             <h1 className="mt-6 font-display text-5xl font-medium leading-[1.02] sm:text-7xl">
-              ZEHRA<span className="mt-5 block text-2xl leading-snug text-brass sm:text-3xl">Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası</span>
+              ZEHRA<span className="mt-5 block text-2xl leading-snug text-dawn sm:text-3xl">Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası</span>
             </h1>
             <p className="mt-7 max-w-xl text-lg leading-relaxed text-foreground/80">
               Bir üniversitenin bütün bölümleri, tek bir arayüzde. {STATS.departments} bölüm ve alanın her biri aynı

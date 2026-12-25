@@ -57,7 +57,7 @@
   --color-sidebar-ring: var(--sidebar-ring);
 }
 
-/* One theme: an ink-dark observatory with parchment text and brass accents. */
+/* One theme: an ink-dark lake before sunrise, parchment text, a warm brass light and a cool verdigris light. */
 :root {
   color-scheme: dark;
   --radius: 0.5rem;
@@ -96,6 +96,7 @@
   --sidebar-border: var(--border);
   --sidebar-ring: var(--ring);
   --gradient-brass: linear-gradient(135deg, oklch(0.88 0.1 88), oklch(0.72 0.12 70));
+  --gradient-dawn: linear-gradient(90deg, oklch(0.84 0.115 82), oklch(0.94 0.03 95) 50%, oklch(0.8 0.085 185));
   --shadow-lift: 0 24px 60px -30px oklch(0 0 0 / 70%);
 }
 
@@ -147,6 +148,19 @@
   background-image: var(--gradient-brass);
   background-clip: text;
   color: transparent;
+}
+
+@utility text-dawn {
+  background-image: var(--gradient-dawn);
+  background-clip: text;
+  color: transparent;
+}
+
+/* A hairline where the warm and the cool light meet. */
+@utility rule-dawn {
+  height: 1px;
+  background-image: var(--gradient-dawn);
+  opacity: 0.55;
 }
 
 @utility shadow-lift {
