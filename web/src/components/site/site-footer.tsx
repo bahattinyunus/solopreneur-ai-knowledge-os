@@ -37,6 +37,7 @@ export function SiteFooter() {
             <li><Link to="/panteon" className="hover:text-foreground">Polimatlar panteonu</Link></li>
             <li><Link to="/masam" className="hover:text-foreground">Çalışma masam</Link></li>
             <li><Link to="/yardimci" className="hover:text-foreground">ZEHRA Yardımcısı</Link></li>
+            <li><Link to="/uygulama" className="hover:text-foreground">Android uygulaması</Link></li>
             <li><Link to="/gizlilik" className="hover:text-foreground">Gizlilik</Link></li>
           </ul>
         </div>
