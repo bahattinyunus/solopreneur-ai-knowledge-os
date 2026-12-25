@@ -39,10 +39,10 @@ use the editor.
 - Lesson section ids come from `src/lib/outline.ts` (the n-th `##` heading is `bolum-n`), shared by the table of contents and the Markdown renderer. Why: both must agree without parsing the lesson twice.
 
 - A route added to the site is also added to `staticPages()` in `vite.config.ts` and checked in `.github/workflows/deploy-pages.yml` of the content repo. Why: GitHub Pages serves only prerendered files.
-- The content repo's `web/` keeps its own `package.json` and `bun.lock`; site changes are pushed there through the GitHub connector as commits on `main`, without adding dependencies unless both files are updated together. Why: CI installs with `--frozen-lockfile`.
+- The content repo's `apps/web/` keeps its own `package.json` and `bun.lock`; site changes are pushed there through the GitHub connector as commits on `main`, without adding dependencies unless both files are updated together. Why: CI installs with `--frozen-lockfile`.
 
 ## GitHub Pages build
-- The same code is also deployed as a static site from the content repo's `web/` folder: building with `GITHUB_PAGES_BASE=/<repo>/` (see `vite.config.ts`) skips nitro, prerenders every catalogue page and every lesson (read from disk via `UAOS_CONTENT_DIR`, default the folder above `web/`) into `dist/client`, and writes the app shell to `404.html` for other repo files under `/oku/*`. Why: GitHub Pages has no server and serves the site from a sub-path.
+- The same code is also deployed as a static site from the content repo's `apps/web/` folder: building with `GITHUB_PAGES_BASE=/<repo>/` (see `vite.config.ts`) skips nitro, prerenders every catalogue page and every lesson (read from disk via `UAOS_CONTENT_DIR`, default the folder above `apps/web/`) into `dist/client`, and writes the app shell to `404.html` for other repo files under `/oku/*`. Why: GitHub Pages has no server and serves the site from a sub-path.
 - Never hard-code root-absolute URLs (`href="/…"`, `/favicon.svg`); use `<Link>` or `import.meta.env.BASE_URL`. Read URL search values that change what a prerendered page shows through `useUrlFilter` (`src/lib/static-site.ts`). Why: otherwise links break under the sub-path and filtered URLs fail hydration.
 
 ## Research digest
@@ -55,7 +55,7 @@ use the editor.
 - The assistant (`/yardimci` and the side panel) answers through `POST /api/yardimci`, which runs the model with catalogue look-up tools (`src/lib/assistant.server.ts`) and streams newline-delimited JSON events; model calls go through `@lovable.dev/ai-gateway` on the server only. Why: answers must rest on the lessons and research lists, and the key never reaches the browser.
 - GitHub Pages is the only public site: page requests to the published Lovable host are redirected there in `__root.tsx` (`LOVABLE_HOST` → `PAGES_SITE`), and that deployment exists to serve `/api/yardimci` (`ASSISTANT_ENDPOINT`, CORS for the Pages origin only). The Pages copy has no sign-in and keeps the conversation in browser storage; never call auth hooks or `loadSession` when `IS_STATIC_SITE`. Why: the user wants one site on github.io, and Pages serves files only.
 - Accounts exist only for the assistant: Lovable Auth for sign-in, and the conversation of a signed-in visitor is kept in the Lovable Cloud table `assistant_messages` through `src/lib/assistant-history.functions.ts`; reading progress stays in the browser. Why: the user chose account-saved chat, and the rest of the site must work without an account.
-- The repo's `web/` also needs `.env` (public ids only) and the lockfile whenever dependencies change. Why: the Pages build imports the auth and Cloud clients.
+- The repo's `apps/web/` also needs `.env` (public ids only) and the lockfile whenever dependencies change. Why: the Pages build imports the auth and Cloud clients.
 
 
 ## Glossary and concept cards

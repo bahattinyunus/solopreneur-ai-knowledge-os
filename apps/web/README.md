@@ -24,7 +24,7 @@
 ## Geliştirme
 
 ```bash
-cd web
+cd apps/web
 bun install
 bun run dev          # http://localhost:8080
 bunx vitest run      # testler
@@ -44,7 +44,7 @@ Mini sınavlar `src/data/assessments.ts` içinde editoryal olarak hazırlanır; 
 
 ```bash
 python scripts/manage_repo.py --build-all      # depo kökünde: indeksi güncelle
-python web/scripts/generate-catalog.py         # siteye aktar
+python apps/web/scripts/generate-catalog.py         # siteye aktar
 ```
 
 Yayın akışı bunu her gönderimde kendisi çalıştırır.
@@ -57,7 +57,7 @@ Yayın akışı bunu her gönderimde kendisi çalıştırır.
 GITHUB_PAGES_BASE=/zehra-university/ bun run build   # çıktı: dist/client
 ```
 
-Bu derlemede her fakülte, bölüm ve ders önceden hazır HTML sayfası olarak üretilir; ders metinleri depodaki dosyalardan okunur (`UAOS_CONTENT_DIR`, varsayılan `web/` klasörünün üstü). Site bir alt adreste yayınlandığı için kodda `/` ile başlayan sabit adres yazılmaz; `<Link>` ya da `import.meta.env.BASE_URL` kullanılır.
+Bu derlemede her fakülte, bölüm ve ders önceden hazır HTML sayfası olarak üretilir; ders metinleri depodaki dosyalardan okunur (`UAOS_CONTENT_DIR`, varsayılan `apps/web/` klasörünün üstü). Site bir alt adreste yayınlandığı için kodda `/` ile başlayan sabit adres yazılmaz; `<Link>` ya da `import.meta.env.BASE_URL` kullanılır.
 
 Yayın akışı derlemeden sonra `scripts/generate-sitemap.py` ile `dist/client/sitemap.xml` dosyasını üretir ve `robots.txt` içine `Sitemap:` satırını ekler; site adresi akıştan gelir, koda yazılmaz.
 

@@ -78,7 +78,7 @@ git status --porcelain
 
 ### 4. Web Sitesi
 
-Site `web/` klasöründedir. Ders değişiklikleri yayın sırasında otomatik yansır; içerik katkısında arayüzü ayrıca değiştirmeniz gerekmez. Arayüz üzerinde çalışmak için [web/README.md](web/README.md) dosyasını okuyun.
+Site `apps/web/` klasöründedir. Ders değişiklikleri yayın sırasında otomatik yansır; içerik katkısında arayüzü ayrıca değiştirmeniz gerekmez. Arayüz üzerinde çalışmak için [apps/web/README.md](apps/web/README.md) dosyasını okuyun.
 
 ### 5. 🐛 Hata Düzeltme & Pull Request Standartları
 - Yazım hataları, kırık bağlantılar veya güncellenmesi gereken konular için **Issue** açabilir veya yeni bir dal (branch) üzerinden **Pull Request** gönderebilirsiniz.

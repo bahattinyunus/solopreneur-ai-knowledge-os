@@ -13,7 +13,7 @@ Yapılan değişiklikleri ve nedenlerini kısaca açıklayın.
 - [ ] Dosya isimleri standartlara uygun (küçük harf, alt çizgi).
 - [ ] Markdown formatı düzgün görünüyor.
 - [ ] Varsa kod örnekleri test edildi.
-- [ ] `GIT_KOMUTLARI.md` veya ilgili dokümanlar gözden geçirildi.
+- [ ] `docs/GIT_KOMUTLARI.md` veya ilgili dokümanlar gözden geçirildi.
 
 ## İlgili Issue
 (Varsa) Closes #IssueAdı

@@ -1,15 +1,18 @@
 # Rebuilds src/data from the content repository's index.
 #   python scripts/generate-catalog.py [content repo root]
-# Without an argument the content repo is the folder above this project (the layout on GitHub,
-# where this site lives in web/), else /tmp/repo. It reads readme.md, assets/curriculum_index.json
+# Without an argument the content repo is the nearest folder above this project that holds
+# assets/curriculum_index.json (on GitHub this site lives in apps/), else /tmp/repo. It reads readme.md, assets/curriculum_index.json
 # assets/department_images.json, assets/research/digest.json and assets/legacy_paths.json from there, and the unit types from
 # scripts/common_metadata.py.
 import json,re,collections,os,sys
 WEB=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def find_root():
     if len(sys.argv)>1: return sys.argv[1]
-    up=os.path.dirname(WEB)
-    return up if os.path.isfile(os.path.join(up,'assets','curriculum_index.json')) else '/tmp/repo'
+    up=WEB
+    for _ in range(3):
+        up=os.path.dirname(up)
+        if os.path.isfile(os.path.join(up,'assets','curriculum_index.json')): return up
+    return '/tmp/repo'
 ROOT=find_root()
 R=os.path.join(ROOT,'assets','')
 O=os.path.join(WEB,'src','data','')

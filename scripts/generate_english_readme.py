@@ -447,11 +447,11 @@ python -m unittest discover -s tests -v
 python scripts/audit_content.py --strict --department bilgisayar_muhendisligi
 
 # Website development server
-cd web
+cd apps/web
 bun install
 bun run dev
 
-# Run website tests from web/ in another terminal
+# Run website tests from apps/web/ in another terminal
 bun run test --maxWorkers=2
 ```
 
@@ -501,7 +501,8 @@ Conventional higher education locks learners into narrow vertical silos. ZEHRA u
 Explore all **{total_containers} containers**, **{total_depts} disciplines**, **{total_tiers} tiers**, **{total_course_modules} course modules**, and **{total_monographs} research monographs** online or directly from your terminal:
 
 * **Live Site:** [https://bahattinyunus.github.io/zehra-university/](https://bahattinyunus.github.io/zehra-university/), mirrored at [https://bahattinyunus.github.io/university-courses/](https://bahattinyunus.github.io/university-courses/). Browse [Faculties](https://bahattinyunus.github.io/zehra-university/fakulteler/), [Monographs](https://bahattinyunus.github.io/zehra-university/monograflar/), [Pantheon](https://bahattinyunus.github.io/zehra-university/panteon/) and [Methodology](https://bahattinyunus.github.io/zehra-university/metodoloji/).
-* **Web App (`web/`):** TanStack Start + React; rebuilt by [deploy-pages.yml](./.github/workflows/deploy-pages.yml) on every push to `main`. Lessons come from the repository Markdown. `Ctrl K` searches lesson titles; progress and saved lessons are kept on the visitor's device and can be backed up from the study desk (`/masam`). See [web/README.md](./web/README.md) and the [fallback entry](./docs/index.html).
+* **Repository layout:** lessons live in the faculty folders at the root; the three apps live under `apps/` (`web` for this site, `site` for the signed-in site, `mobile` for the phone app). See [docs/DEPO_YAPISI.md](./docs/DEPO_YAPISI.md).
+* **Web App (`apps/web/`):** TanStack Start + React; rebuilt by [deploy-pages.yml](./.github/workflows/deploy-pages.yml) on every push to `main`. Lessons come from the repository Markdown. `Ctrl K` searches lesson titles; progress and saved lessons are kept on the visitor's device and can be backed up from the study desk (`/masam`). See [apps/web/README.md](./apps/web/README.md) and the [fallback entry](./docs/index.html).
 * **Guided Learning Routes:** [Six interdisciplinary routes](https://bahattinyunus.github.io/zehra-university/rotalar/) link department stops with synthesis projects. Core lessons in computer, electrical/electronics and industrial engineering include four-question self-assessments with explanations; scores are temporary and do not grant certificates.
 * **Master Navigation Index:** Browse [`SUMMARY.md`](./SUMMARY.md) or query [`assets/curriculum_index.json`](./assets/curriculum_index.json).
 * **Full Turkish Encyclopedia:** Read the primary Turkish edition at [`readme.md`](./readme.md).

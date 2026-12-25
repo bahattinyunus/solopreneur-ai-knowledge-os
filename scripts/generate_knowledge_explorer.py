@@ -2,7 +2,7 @@
 """
 ZEHRA v5.5 — Web Portal Synchronization & Docs Entry Entrypoint.
 
-Produces only the lightweight fallback entry for the web/ site
+Produces only the lightweight fallback entry for the apps/web/ site
 and writes a lightweight Semerkant Observatory fallback entrypoint under `docs/index.html`.
 """
 
@@ -114,7 +114,7 @@ def _build_fallback_index_html(stats: dict) -> str:
   <main>
     <span class="badge">ZEHRA v5.5 · SEMERKANT RASATHANESİ</span>
     <h1>ULUĞ — Açık Bilim Gözlemevi</h1>
-    <p>Bu portal modern <strong>Vite + React</strong> altyapısı ile <code>web/</code> altından yayınlanmaktadır.</p>
+    <p>Bu portal modern <strong>Vite + React</strong> altyapısı ile <code>apps/web/</code> altından yayınlanmaktadır.</p>
     <p class="meta">{stats['containers']} Fakülte · {stats['disciplines']} Disiplin · {stats['modules']} Kademe · {stats['course_modules']} Ders Modülü · {stats['monographs']} Araştırma Monografı</p>
     <div class="actions">
       <a class="primary" href="{PAGES_URL}">ULUĞ Portalına Git →</a>

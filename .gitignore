@@ -57,21 +57,6 @@ logs/
 # Open-source reference repository clones (local only)
 open_source_refs/
 
-# Quartz 4 / Astro generated build & synced docs
-site/.astro/
-site/.quartz-cache/
-site/dist/
-site/content/
-site/public/
-site/public/data/
-site/public/assets/
-site/src/content/docs/
-site/src/data/
-site/src/assets/
-site/public/
-site/public/data/
-site/public/assets/assets/
-
 # PDF and large files (optional - uncomment if needed)
 # *.pdf
 # *.zip
@@ -82,12 +67,14 @@ site/public/assets/assets/
 # private/
 
 
-# UAOS web site (web/) build output
-web/.output/
-web/.tanstack/
-web/.nitro/
-web/.oj-cache/
-web/*.tsbuildinfo
+# Uygulamalar (apps/): derleme çıktıları ve yerel dosyalar
+apps/*/.output/
+apps/*/.tanstack/
+apps/*/.nitro/
+apps/*/.oj-cache/
+apps/*/*.tsbuildinfo
+apps/*/.expo/
+apps/*/.env.local
 
 # Araştırma gündemi önbelleği (scripts/fetch_research_digest.py)
 assets/research/.cache.json

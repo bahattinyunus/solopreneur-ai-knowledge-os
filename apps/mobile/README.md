@@ -19,5 +19,5 @@ Testler: `bun test`
 
 ## Notlar
 
-- Bu klasör github.io sitesinin derlemesine dahil değildir; site `web/` klasöründen derlenir.
+- Bu klasör github.io sitesinin derlemesine dahil değildir; site `apps/web/` klasöründen derlenir.
 - `components/lovable-*` dosyaları Lovable önizlemesi içindir; uygulamanın kendi ekranları `app/` altındadır.

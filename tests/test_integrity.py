@@ -172,14 +172,14 @@ class TestRepositoryIntegrity(unittest.TestCase):
             "docs/index.html must reference the Vite + React portal.",
         )
         for site_rel in (
-            "web/package.json",
-            "web/vite.config.ts",
-            "web/scripts/generate-catalog.py",
-            "web/src/router.tsx",
-            "web/src/routes/__root.tsx",
-            "web/src/routes/index.tsx",
-            "web/src/routes/oku.$.tsx",
-            "web/src/components/site/search.tsx",
+            "apps/web/package.json",
+            "apps/web/vite.config.ts",
+            "apps/web/scripts/generate-catalog.py",
+            "apps/web/src/router.tsx",
+            "apps/web/src/routes/__root.tsx",
+            "apps/web/src/routes/index.tsx",
+            "apps/web/src/routes/oku.$.tsx",
+            "apps/web/src/components/site/search.tsx",
         ):
             abs_site = os.path.join(ROOT_DIR, site_rel)
             self.assertTrue(

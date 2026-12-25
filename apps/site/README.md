@@ -2,12 +2,12 @@
 
 ZEHRA'nın Lovable üzerinde çalışan sitesinin kodu: https://zehra-study-compass.lovable.app
 
-`web/` klasöründeki github.io sürümünden farkı sunucu tarafının olmasıdır:
+`apps/web/` klasöründeki github.io sürümünden farkı sunucu tarafının olmasıdır:
 
 - Google ile giriş, kullanıcı paneli, profil ve ilerlemenin hesapta saklanması (Lovable Cloud).
 - Yardımcının yanıt verdiği uç nokta (`/api/yardimci`).
 - github.io sürümünün girişini sağlayan köprü sayfası (`/kopru`) ve hesap uç noktaları (`src/routes/api/public/`).
-- Telefon uygulamasının (`mobile/`) okuduğu katalog ve ders uç noktaları.
+- Telefon uygulamasının (`apps/mobile/`) okuduğu katalog ve ders uç noktaları.
 
 ## Geliştirme
 

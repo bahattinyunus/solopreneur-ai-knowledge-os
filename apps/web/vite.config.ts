@@ -16,9 +16,9 @@ import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 const pagesBase = process.env["GITHUB_PAGES_BASE"];
 // Read by src/lib/static-site.ts; Vite picks VITE_* up from the environment.
 if (pagesBase) process.env["VITE_STATIC_SITE"] = "1";
-// In the content repo this project is the web/ folder, so the lessons sit one level up: prerender
+// In the content repo this project is the apps/web/ folder, so the lessons sit two levels up: prerender
 // reads them from disk (src/lib/queries.ts) instead of fetching 2,600 files from GitHub.
-const contentDir = fileURLToPath(new URL("../", import.meta.url));
+const contentDir = fileURLToPath(new URL("../../", import.meta.url));
 if (pagesBase && !process.env["UAOS_CONTENT_DIR"] && existsSync(`${contentDir}assets/curriculum_index.json`)) {
   process.env["UAOS_CONTENT_DIR"] = contentDir;
 }

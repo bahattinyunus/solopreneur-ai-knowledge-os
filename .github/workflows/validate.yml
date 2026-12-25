@@ -68,8 +68,38 @@ jobs:
         with:
           bun-version: '1.4.5'
       - name: Install web dependencies
-        working-directory: web
+        working-directory: apps/web
         run: bun install --frozen-lockfile
       - name: Test website
-        working-directory: web
+        working-directory: apps/web
         run: bun run test --maxWorkers=2
+
+  site-tests:
+    name: Account site rules (apps/site)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: '1.4.5'
+      - name: Install site dependencies
+        working-directory: apps/site
+        run: bun install --frozen-lockfile
+      - name: Test account site
+        working-directory: apps/site
+        run: bun run test --maxWorkers=2
+
+  mobile-tests:
+    name: Phone app rules (apps/mobile)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: '1.4.5'
+      - name: Install phone app dependencies
+        working-directory: apps/mobile
+        run: bun install --frozen-lockfile
+      - name: Test phone app
+        working-directory: apps/mobile
+        run: bun test

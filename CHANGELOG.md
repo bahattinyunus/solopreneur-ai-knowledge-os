@@ -3,6 +3,14 @@
 Bu dosya, deponun ve canlı sitenin öne çıkan değişikliklerini tarih sırasıyla tutar.
 İçerik eklemelerinin tam dökümü için `git log` kullanın.
 
+## 2026-12-25 — Depo düzeni
+
+### Depo
+- Üç uygulama `apps/` altında toplandı: `apps/web` (github.io sitesi, eski `web/`), `apps/site` (girişli site), `apps/mobile` (telefon uygulaması). Aşağıdaki eski kayıtlarda geçen `web/` yolu artık `apps/web/` klasörüdür.
+- `docs/DEPO_YAPISI.md`: klasör düzeni ve kökteki dosyaların görevi. `GIT_KOMUTLARI.md` `docs/` altına taşındı; kullanılmayan `test.txt` kaldırıldı.
+- `SECURITY.md`, `.editorconfig`, `.gitattributes`, `CODEOWNERS` ve kayıt şablonu ayarları eklendi; `.gitignore` içindeki eski site kuralları temizlendi.
+- `validate.yml` artık `apps/site` ve `apps/mobile` testlerini de çalıştırır.
+
 ## 2026-12-23 — Sitede kavram sözlüğü ve tekrar kartları
 
 ### Site (`web/`)

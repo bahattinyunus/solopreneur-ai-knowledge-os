@@ -1,5 +1,5 @@
 # Writes sitemap.xml for the static (GitHub Pages) build and adds it to robots.txt.
-#   python web/scripts/generate-sitemap.py <dist/client folder> <public site URL>
+#   python apps/web/scripts/generate-sitemap.py <dist/client folder> <public site URL>
 # Every prerendered page is a folder with an index.html; the 404 shell is not a page.
 # No <lastmod>: the build has no per-page change date, and a build date would be wrong.
 import os, sys

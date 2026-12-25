@@ -145,7 +145,7 @@ Tamamlanan dersler, notlar, haftalık hedef ve 16 haftalık çalışma takvimi. 
 
 > [!TIP]
 > **Canlı site:** [https://bahattinyunus.github.io/zehra-university/](https://bahattinyunus.github.io/zehra-university/) · **Yansı adres:** [https://bahattinyunus.github.io/university-courses/](https://bahattinyunus.github.io/university-courses/)
-> Her `main` gönderiminde GitHub Actions siteyi `web/` klasöründen yeniden kurar. Dersler bu depodaki Markdown dosyalarından hazır HTML sayfaları olarak üretilir.
+> Her `main` gönderiminde GitHub Actions siteyi `apps/web/` klasöründen yeniden kurar. Dersler bu depodaki Markdown dosyalarından hazır HTML sayfaları olarak üretilir.
 
 | Sayfa | Bağlantı | İçerik |
 | :--- | :--- | :--- |
@@ -162,7 +162,7 @@ Tamamlanan dersler, notlar, haftalık hedef ve 16 haftalık çalışma takvimi. 
 
 `Ctrl K` ile bölüm, ders başlığı veya monograf arayın. Ders okuyucuda **Bu derste** bağlantıları, okuma süresi, yazı boyutu ayarı, **Kaydet** ve **Tamamlandı** düğmeleri vardır. İlerleme yalnızca kendi cihazınızda saklanır; **Çalışma Masam** sayfasından yedeğini indirip başka bir cihaza taşıyabilirsiniz. Bilgisayar, elektrik-elektronik ve endüstri mühendisliği 02 alan derslerinde dört soruluk **Bilgini kontrol et** bölümü bulunur; açıklamalı sonuç geçicidir, sertifika vermez.
 
-Yerel geliştirme: `cd web && bun install && bun run dev`. Ayrıntılar: [`web/README.md`](./web/README.md).
+Yerel geliştirme: `cd apps/web && bun install && bun run dev`. Ayrıntılar: [`apps/web/README.md`](./apps/web/README.md). Deponun klasör düzeni: [`docs/DEPO_YAPISI.md`](./docs/DEPO_YAPISI.md).
 
 ---
 
@@ -242,11 +242,11 @@ python -m unittest discover -s tests -v
 python scripts/audit_content.py --strict --department bilgisayar_muhendisligi
 
 # Site geliştirme sunucusu
-cd web
+cd apps/web
 bun install
 bun run dev
 
-# Site testlerini web/ içinde, başka bir terminalde çalıştırın
+# Site testlerini apps/web/ içinde, başka bir terminalde çalıştırın
 bun run test --maxWorkers=2
 ```
 
@@ -1080,7 +1080,7 @@ Bu kütüphanedeki verimi en üst düzeye çıkarmak için kanıtlanmış biliş
 - [x] **Faz 5:** İnteraktif CLI arama ve ağaç görselleştirme motoru (`scripts/search_curriculum.py`) ve 60 derin akademik araştırma monografı (`assets/curriculum_index.json`).
 - [x] **Faz 6:** Tüm fakülteler için monograflar ve fakülte portalları.
 - [x] **Faz 7:** 19/19 birimde 7/7 tam kademeli (`00–06`) 360 amiral portal, 2464 ders modülü, v5.5 Bilgi Gezgini ve gelişmiş CLI modül arama motoru.
-- [x] **Faz 8:** Yeni site (`web/`), hazır ders sayfaları, ders başlığında arama ve cihazda ilerleme takibi.
+- [x] **Faz 8:** Yeni site (`apps/web/`), hazır ders sayfaları, ders başlığında arama ve cihazda ilerleme takibi.
 - [ ] **Faz 9 (devam ediyor):** Bölümlerin alana özgü çözümlü örneklerle derinleştirilmesi; 43 bölümde 112 ders tamamlandı (mühendislik, hukuk, iktisat, işletme, psikoloji, hemşirelik, mimarlık, matematik, matematik öğretmenliği, beslenme ve diyetetik, gastronomi, antrenörlük, ziraat, gazetecilik, muhasebe, eczacılık, fizyoterapi, zootekni, halkla ilişkiler, konaklama işletmeciliği, spor yöneticiliği, bahçe bitkileri, aşçılık, tarla bitkileri, toprak bilimi, yiyecek-içecek işletmeciliği, turizm işletmeciliği, beden eğitimi, yeni medya, rehberlik ve psikolojik danışmanlık, fen bilgisi öğretmenliği, istatistik, fizik, kimya, astronomi ve uzay bilimleri); kapsam diğer bölümlere genişliyor.
 - [ ] **Faz 10:** Uluslararası çok dilli (EN/TR) akademik genişleme — İngilizce genel bakış ([README.en.md](./README.en.md)) yayında; uluslararası seminer serileri ve bölüm çevirileri devam ediyor.
 

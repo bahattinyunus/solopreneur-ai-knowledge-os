@@ -1,0 +1,22 @@
+* text=auto
+
+# İkili dosyalar
+*.webp binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.ico binary
+
+# Dil istatistikleri: indirilen veri ve görseller ile üretilen dosyalar sayılmaz
+datasets/** linguist-vendored
+assets/** linguist-vendored
+apps/*/src/data/** linguist-generated
+apps/*/src/routeTree.gen.ts linguist-generated
+apps/mobile/lib/api.gen.ts linguist-generated
+apps/*/bun.lock linguist-generated
+SUMMARY.md linguist-generated
+BOLUMLER.md linguist-generated
+KAVRAM_SOZLUGU.md linguist-generated
+ARASTIRMA_GUNDEMI.md linguist-generated
