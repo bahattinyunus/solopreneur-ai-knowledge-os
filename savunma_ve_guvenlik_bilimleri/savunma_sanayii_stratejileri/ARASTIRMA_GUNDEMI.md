@@ -17,6 +17,33 @@
 | 9 | [Face to face: France, Germany and the future of the European defence industry](https://doi.org/10.1080/13501763.2024.2358112) | Antonio Calcara, Luis Simón | Journal of European Public Policy | 2024 | 38 | 🔓 Açık |
 | 10 | [Swedish public procurement and the defence industry: obstacles and opportunities](https://doi.org/10.1108/jdal-12-2022-0015) | Roland Hellberg | Journal of Defense Analytics and Logistics | 2023 | 38 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Outcome‐based service contracts in the defence industry – mitigating the challenges](https://doi.org/10.1108/09564231011079084) | Irene C. L. Ng, Sai Sudhakar Nudurupati | Journal of service management | 2010 | 227 | 🔒 |
+| 2 | [Trends in the costs of weapon systems and the consequences](https://doi.org/10.1080/1024269032000123203) | David L. I. Kirkpatrick | Defence and Peace Economics | 2004 | 107 | 🔒 |
+| 3 | [The transformation and future prospects of Europe's defence industry](https://doi.org/10.1111/1468-2346.00278) | Terrence R. Guay, Robert Callum | International Affairs | 2002 | 95 | 🔒 |
+| 4 | [Defence industries in the 21st century: a comparative analysis](https://doi.org/10.1080/14702436.2017.1350105) | Çağlar Kurç, Stephanie G. Neuman | Defence Studies | 2017 | 89 | 🔓 Açık |
+| 5 | [COLLABORATION AND EUROPEAN DEFENCE INDUSTRIAL POLICY](https://doi.org/10.1080/10242690802221585) | Keith Hartley | Defence and Peace Economics | 2008 | 81 | 🔒 |
+| 6 | [The globalisation of defence industries](https://doi.org/10.1093/survival/43.2.115) | K. Hayward | Survival | 2001 | 72 | 🔒 |
+| 7 | [Challenges of defence procurement](https://doi.org/10.1080/10430719808404892) | Stefan Markowski, Peter Hall | Defence and Peace Economics | 1998 | 62 | 🔒 |
+| 8 | [Nanotechnology and Protective Clothing for Defence Personnel](https://doi.org/10.14429/dsj.58.1667) | Govindarajan Thilagavathi, A. Raja, T. Kannaian | Defence Science Journal | 2008 | 60 | 🔓 Açık |
+| 9 | [The Future of the Defence Firm](https://doi.org/10.1046/j.0023-5962.2003.00225.x) | Keith Hartley, Todd M. Sandler | Kyklos | 2003 | 55 | 🔓 Açık |
+| 10 | [Knowledge and innovation management model. Its influence on technology transfer and performance in Spanish Defence industry](https://doi.org/10.1007/s11365-019-00577-6) | Antonio Juan Briones Peñalver, Juan Andrés Bernal Conesa, Carmen de Nieves Nieto | International Entrepreneurship and Management Journal | 2019 | 52 | 🔓 Açık |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Carbon nanomaterials to combat virus: A perspective in view of COVID-19](https://doi.org/10.1016/j.cartre.2020.100019) | Joydip Sengupta, Chaudhery Mustansar Hussain | Carbon Trends | 2020 | 45 | 🔓 Açık |
+| 2 | [Current status and prospects of guidance techniques for intercepting hypersonic glide vehicles: A review](https://doi.org/10.1016/j.dt.2025.10.009) | Feng Wang, Qiankun Qu, Hao Yang ve 3 diğer | Defence Technology | 2025 | 7 | 🔓 Açık |
+| 3 | [Civil Engineering Contributions to Defense Industry Infrastructure: A Systematic Literature Review with a Focus on PT Pindad](https://doi.org/10.55927/ijar.v4i10.15510) | Ayu Andinie, I Nengah Putra Apriyanto, Aries Sudiarso | Indonesian Journal of Advanced Research | 2025 | 0 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

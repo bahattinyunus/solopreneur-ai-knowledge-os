@@ -17,6 +17,23 @@
 | 9 | [The New Inscription from Türkmenkarahöyük and its Historical Context](https://doi.org/10.1515/aofo-2021-0015) | John David Hawkins, Mark Weeden | Altorientalische Forschungen | 2021 | 42 | 🔓 Açık |
 | 10 | [The City of Babylon: A History, c. 2000 BC – AD 116](https://doi.org/10.1017/9781316479728) | Stephanie Dalley | Cambridge University Press eBooks | 2021 | 37 | 🔒 |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [New Comparative Grammar of Greek and Latin](https://doi.org/10.1093/oso/9780195083453.001.0001) | Andrew L.Sihler | — | 1995 | 875 | 🔒 |
+| 2 | [How to Kill a Dragon: Aspects of Indo-European Poetics](https://doi.org/10.1093/oso/9780195085952.001.0001) | Calvert Watkins | — | 1995 | 873 | 🔒 |
+| 3 | [The Kingdom of the Hittites](https://doi.org/10.1093/acprof:oso/9780199281329.001.0001) | Trevor Bryce | Oxford University Press eBooks | 2005 | 536 | 🔒 |
+| 4 | [Ancient Egyptian: A Linguistic Introduction](https://doi.org/10.1017/cbo9780511611865) | António Loprieno | Cambridge University Press eBooks | 1995 | 446 | 🔒 |
+| 5 | [Hittite and the Indo-European Verb](https://doi.org/10.1093/acprof:oso/9780199249053.001.0001) | Jay H. Jasanoff | Oxford University Press eBooks | 2003 | 424 | 🔒 |
+| 6 | [Anatolian historical phonology](https://doi.org/10.1163/9789004657335) | Craig Melchert | BRILL eBooks | 1994 | 312 | 🔒 |
+| 7 | [Life and Society in the Hittite World](https://doi.org/10.1093/oso/9780199241705.001.0001) | Trevor Bryce | — | 2002 | 251 | 🔒 |
+| 8 | [From Hittite to Homer: The Anatolian Background of Ancient Greek Epic](https://doi.org/10.1017/cbo9781139048736) | Mary R. Bachvarova | Cambridge University Press eBooks | 2016 | 240 | 🔒 |
+| 9 | [The World of The Neo-Hittite Kingdoms: A Political and Military History](https://doi.org/10.1093/acprof:oso/9780199218721.001.0001) | Trevor Bryce | Oxford University Press eBooks | 2012 | 225 | 🔒 |
+| 10 | [Diplomacy in Western Asia in the Early Second Millennium B.C.](https://doi.org/10.2307/4199599) | J. M. Munn-Rankin | Iraq | 1956 | 220 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

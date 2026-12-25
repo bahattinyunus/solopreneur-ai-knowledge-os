@@ -17,6 +17,38 @@
 | 9 | [Green human resource management and environmental performance: The role of green innovation and environmental strategy in a developing country](https://doi.org/10.1002/bse.3219) | Junaid Aftab, Nabila Abid, Nicola Cucari ve 1 diğer | Business Strategy and the Environment | 2022 | 704 | 🔓 Açık |
 | 10 | [An overview of smart irrigation systems using IoT](https://doi.org/10.1016/j.nexus.2022.100124) | Khaled Obaideen, Bashria A.A. Yousef, Maryam Nooman AlMallahi ve 4 diğer | Energy Nexus | 2022 | 684 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Rapid determination of free proline for water-stress studies](https://doi.org/10.1007/bf00018060) | Lynn S. Bates, R. P. Waldren, Iwan D. Teare | Plant and Soil | 1973 | 23.824 | 🔒 |
+| 2 | [Reference Crop Evapotranspiration from Temperature](https://doi.org/10.13031/2013.26773) | George H. Hargreaves, Zohrab A. Samani | Applied Engineering in Agriculture | 1985 | 5.839 | 🔒 |
+| 3 | [Fragmentation and Flow Regulation of the World's Large River Systems](https://doi.org/10.1126/science.1107887) | Christer F. Nilsson, Catherine Ann Reidy, Mats Dynesius ve 1 diğer | Science | 2005 | 4.189 | 🔒 |
+| 4 | [Satellite-based estimates of groundwater depletion in India](https://doi.org/10.1038/nature08238) | Matthew Rodell, Isabella Velicogna, James Stephen Famiglietti | Nature | 2009 | 3.374 | 🔓 Açık |
+| 5 | [Drought resistance in spring wheat cultivars. I. Grain yield responses](https://doi.org/10.1071/ar9780897) | RA Fischer, R. E. Maurer | Australian Journal of Agricultural Research | 1978 | 3.065 | 🔒 |
+| 6 | [Deficit irrigation for reducing agricultural water use](https://doi.org/10.1093/jxb/erl165) | Elías Fereres, María‐Auxiliadora Soriano | Journal of Experimental Botany | 2006 | 2.669 | 🔒 |
+| 7 | [Groundwater use for irrigation – a global inventory](https://doi.org/10.5194/hess-14-1863-2010) | Stefan J. Siebert, Jacob J. Burke, J.M. Faurès ve 4 diğer | Hydrology and earth system sciences | 2010 | 2.542 | 🔓 Açık |
+| 8 | [AquaCrop—The FAO Crop Model to Simulate Yield Response to Water: I. Concepts and Underlying Principles](https://doi.org/10.2134/agronj2008.0139s) | Pasquale Steduto, Theodore C. Hsiao, Dirk Raes ve 1 diğer | Agronomy Journal | 2009 | 2.303 | 🔒 |
+| 9 | [Estimating Potential Evapotranspiration](https://doi.org/10.1061/jrcea4.0001390) | George H. Hargreaves, Zohrab A. Samani | Journal of the Irrigation and Drainage Division | 1982 | 2.301 | 🔒 |
+| 10 | [Carbon emission from farm operations](https://doi.org/10.1016/j.envint.2004.03.005) | Rattan Lal | Environment International | 2004 | 1.754 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [IoT-Based Smart Irrigation Systems: An Overview on the Recent Trends on Sensors and IoT Systems for Irrigation in Precision Agriculture](https://doi.org/10.3390/s20041042) | Laura García, Lorena Parra, Jose Miguel Jimenez ve 2 diğer | Sensors | 2020 | 1.095 | 🔓 Açık |
+| 2 | [Rice yields and water use under alternate wetting and drying irrigation: A meta-analysis](https://doi.org/10.1016/j.fcr.2016.12.002) | Daniela Resende Carrijo, Mark Lundy, Bruce A. Linquist | Field Crops Research | 2017 | 928 | 🔓 Açık |
+| 3 | [Regulated deficit irrigation for crop production under drought stress. A review](https://doi.org/10.1007/s13593-015-0338-6) | Qiang Chai, Yantai Gan, Cai Zhao ve 4 diğer | Agronomy for Sustainable Development | 2015 | 802 | 🔓 Açık |
+| 4 | [A Review of Precision Irrigation Water-Saving Technology under Changing Climate for Enhancing Water Use Efficiency, Crop Yield, and Environmental Footprints](https://doi.org/10.3390/agriculture14071141) | Imran Ali Lakhiar, Haofang Yan, Chuan Zhang ve 9 diğer | Agriculture | 2024 | 675 | 🔓 Açık |
+| 5 | [Wastewater Reuse in Agriculture: A Review about Its Limitations and Benefits](https://doi.org/10.3390/su9101734) | María Fernanda Jaramillo-Llorente, Inés Restrepo Tarquino | Sustainability | 2017 | 663 | 🔓 Açık |
+| 6 | [The potential implications of reclaimed wastewater reuse for irrigation on the agricultural environment: The knowns and unknowns of the fate of antibiotics and antibiotic resistant bacteria and resistance genes – A review](https://doi.org/10.1016/j.watres.2017.07.004) | Anastasis Christou, Ana Agüera, Josep Maria Bayona ve 8 diğer | Water Research | 2017 | 637 | 🔓 Açık |
+| 7 | [Present status and future directions – irrigants and irrigation methods](https://doi.org/10.1111/iej.13739) | Christos Boutsioukis, María Teresa Arias‐Moliz | International Endodontic Journal | 2022 | 596 | 🔓 Açık |
+| 8 | [A Review of Environmental Contamination and Health Risk Assessment of Wastewater Use for Crop Irrigation with a Focus on Low and High-Income Countries](https://doi.org/10.3390/ijerph15050895) | Sana Khalid, Muhammad Abdul Rehman Shahid, Natasha Natasha ve 4 diğer | International Journal of Environmental Research and Public Health | 2018 | 544 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

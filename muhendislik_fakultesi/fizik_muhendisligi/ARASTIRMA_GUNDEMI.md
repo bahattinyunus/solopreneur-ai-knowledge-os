@@ -17,6 +17,38 @@
 | 9 | [Overview of the Instrumentation for the Dark Energy Spectroscopic Instrument](https://doi.org/10.3847/1538-3881/ac882b) | Behzad Abareshi, Jessica Nicole Aguilar, Steven P. Ahlen ve 97 diğer | The Astronomical Journal | 2022 | 807 | 🔓 Açık |
 | 10 | [The James Webb Space Telescope Mission](https://doi.org/10.1088/1538-3873/acd1b5) | Jonathan P. Gardner, John C. Mather, R. Abbott ve 97 diğer | Publications of the Astronomical Society of the Pacific | 2023 | 797 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [The Two Micron All Sky Survey (2MASS)](https://doi.org/10.1086/498708) | Michael F. Skrutskie, R. M. Cutri, Rae F. Stiening ve 28 diğer | The Astronomical Journal | 2006 | 13.476 | 🔓 Açık |
+| 2 | [Describing the uncertainties in experimental results](https://doi.org/10.1016/0894-1777(88)90043-x) | Robert J. Moffat | Experimental Thermal and Fluid Science | 1988 | 10.802 | 🔓 Açık |
+| 3 | [New Method for High-Accuracy Determination of the Fine-Structure Constant Based on Quantized Hall Resistance](https://doi.org/10.1103/physrevlett.45.494) | Klaus von Klitzing, G. Dorda, M. Pepper | Physical Review Letters | 1980 | 9.431 | 🔓 Açık |
+| 4 | [THE WIDE-FIELD INFRARED SURVEY EXPLORER (WISE): MISSION DESCRIPTION AND INITIAL ON-ORBIT PERFORMANCE](https://doi.org/10.1088/0004-6256/140/6/1868) | Edward L. Wright, Peter R. M. Eisenhardt, Amy K. Mainzer ve 35 diğer | The Astronomical Journal | 2010 | 9.287 | 🔓 Açık |
+| 5 | [LSST: From Science Drivers to Reference Design and Anticipated Data Products](https://doi.org/10.3847/1538-4357/ab042c) | Željko Ivezić, Steven M. Kahn, J. Anthony Tyson ve 97 diğer | The Astrophysical Journal | 2019 | 6.573 | 🔓 Açık |
+| 6 | [DAOPHOT - A computer program for crowded-field stellar photometry](https://doi.org/10.1086/131977) | Peter B. Stetson | Publications of the Astronomical Society of the Pacific | 1987 | 5.398 | 🔒 |
+| 7 | [The Infrared Array Camera (IRAC) for the Spitzer Space Telescope](https://doi.org/10.1086/422843) | Giovanni G. Fazio, Joseph L. Hora, L. E. Allen ve 62 diğer | The Astrophysical Journal Supplement Series | 2004 | 3.628 | 🔓 Açık |
+| 8 | [Parameter estimation in astronomy through application of the likelihood ratio](https://doi.org/10.1086/156922) | W. Cash | The Astrophysical Journal | 1979 | 3.589 | 🔒 |
+| 9 | [The Sloan Digital Sky Survey Photometric System](https://doi.org/10.1086/117915) | Masataka Fukugita, Takashi Ichikawa, James E. Gunn ve 3 diğer | The Astronomical Journal | 1996 | 3.437 | 🔒 |
+| 10 | [Herschel Space Observatory: An ESA facility for far-infrared and submillimetre astronomy](https://doi.org/10.1051/0004-6361/201014759) | Goeran L. Pilbratt, J. R. Riedinger, Thomas Passvogel ve 8 diğer | Astronomy and Astrophysics | 2010 | 3.432 | 🔓 Açık |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Single-photon avalanche diode imagers in biophotonics: review and outlook](https://doi.org/10.1038/s41377-019-0191-5) | Claudio E. Bruschini, Harald Homulle, Ivan Michel Antolović ve 2 diğer | Light: Science & Applications | 2019 | 661 | 🔓 Açık |
+| 2 | [Sensors for daily life: A review](https://doi.org/10.1016/j.sintl.2021.100121) | Mohd Javaid, Abid Haleem, Shanay Rab ve 2 diğer | Sensors International | 2021 | 583 | 🔓 Açık |
+| 3 | [A Survey on LiDAR Scanning Mechanisms](https://doi.org/10.3390/electronics9050741) | Thinal Raj, Fazida Hanim Hashim, Aqilah Baseri Huddin ve 2 diğer | Electronics | 2020 | 579 | 🔓 Açık |
+| 4 | [Non-line-of-sight imaging](https://doi.org/10.1038/s42254-020-0174-8) | Daniele Faccio, Andreas U. Velten, Gordon Wetzstein | Nature Reviews Physics | 2020 | 334 | 🔓 Açık |
+| 5 | [Functional Importance of Surface Texture Parameters](https://doi.org/10.3390/ma14185326) | Paweł Pawlus, Rafał Reizer, Michał Wieczorowski | Materials | 2021 | 308 | 🔓 Açık |
+| 6 | [SPADs and SiPMs Arrays for Long-Range High-Speed Light Detection and Ranging (LiDAR)](https://doi.org/10.3390/s21113839) | Federica Villa, Fabio Severini, Francesca Madonini ve 1 diğer | Sensors | 2021 | 235 | 🔓 Açık |
+| 7 | [First Principles and Machine Learning Virtual Flow Metering: A Literature Review](https://doi.org/10.1016/j.petrol.2019.106487) | Timur Bikmukhametov, Johannes Jäschke | Journal of Petroleum Science and Engineering | 2019 | 233 | 🔓 Açık |
+| 8 | [A Review of Progress and Applications of Pulsed Doppler Wind LiDARs](https://doi.org/10.3390/rs11212522) | Zhengliang Liu, Janet F. Barlow, Pak Wai Chan ve 5 diğer | Remote Sensing | 2019 | 218 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

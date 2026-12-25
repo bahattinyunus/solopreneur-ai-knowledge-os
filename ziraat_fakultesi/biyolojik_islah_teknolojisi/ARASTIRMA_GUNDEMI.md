@@ -17,6 +17,38 @@
 | 9 | [Consequences and Mitigation Strategies of Abiotic Stresses in Wheat (Triticum aestivum L.) under the Changing Climate](https://doi.org/10.3390/agronomy11020241) | Akbar Hossain, Milan Skalický, Marián Brestič ve 12 diğer | Agronomy | 2021 | 333 | 🔓 Açık |
 | 10 | [The gene TaWOX5 overcomes genotype dependency in wheat genetic transformation](https://doi.org/10.1038/s41477-021-01085-8) | Ke Wang, Lei Shi, Xiaona Liang ve 9 diğer | Nature Plants | 2022 | 327 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Enrichment of cereal grains with zinc: Agronomic or genetic biofortification?](https://doi.org/10.1007/s11104-007-9466-3) | İsmail Çakmak | Plant and Soil | 2007 | 2.841 | 🔒 |
+| 2 | [An introduction to markers, quantitative trait loci (QTL) mapping and marker-assisted selection for crop improvement: The basic concepts](https://doi.org/10.1007/s10681-005-1681-5) | B. C. Y. Collard, M. Z. Z. Jahufer, Jan Bert Brouwer ve 1 diğer | Euphytica | 2005 | 2.368 | 🔒 |
+| 3 | [Genomic Selection in Plant Breeding: Methods, Models, and Perspectives](https://doi.org/10.1016/j.tplants.2017.08.011) | José Luis Crossa, Paulino Pérez‐Rodríguez, Jaime Cuevas ve 14 diğer | Trends in Plant Science | 2017 | 2.314 | 🔓 Açık |
+| 4 | [Drought tolerance improvement in crop plants: An integrated view from breeding to genomics](https://doi.org/10.1016/j.fcr.2007.07.004) | Luigi Cattivelli, Fulvia Rizza, Franz‐W. Badeck ve 6 diğer | Field Crops Research | 2007 | 1.737 | 🔓 Açık |
+| 5 | [Speed breeding is a powerful tool to accelerate crop research and breeding](https://doi.org/10.1038/s41477-017-0083-8) | Amy Watson, Sreya Ghosh, Matthew J. Williams ve 32 diğer | Nature Plants | 2018 | 1.506 | 🔓 Açık |
+| 6 | [Biofortifying crops with essential mineral elements](https://doi.org/10.1016/j.tplants.2005.10.001) | Philip John White, Martin R. Broadley | Trends in Plant Science | 2005 | 1.123 | 🔒 |
+| 7 | [Molecular Plant Breeding as the Foundation for 21st Century Crop Improvement](https://doi.org/10.1104/pp.108.118232) | Stephen Patrick Moose, Rita Hogan Mumm | Plant Physiology | 2008 | 995 | 🔓 Açık |
+| 8 | [Inducing drought tolerance in plants: Recent advances](https://doi.org/10.1016/j.biotechadv.2009.11.005) | Muhammad Ashraf | Biotechnology Advances | 2009 | 951 | 🔒 |
+| 9 | [REVIEW: Biofortification of Durum Wheat with Zinc and Iron](https://doi.org/10.1094/cchem-87-1-0010) | İsmail Çakmak, Wolfgang Helmut Pfeiffer, Bonnie McClafferty | Cereal Chemistry | 2010 | 919 | 🔒 |
+| 10 | [Principles of Plant Breeding](https://doi.org/10.1097/00010694-196106000-00017) | Robert W. Allard | Soil Science | 1961 | 907 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Genomic Selection in Plant Breeding: Methods, Models, and Perspectives](https://doi.org/10.1016/j.tplants.2017.08.011) | José Luis Crossa, Paulino Pérez‐Rodríguez, Jaime Cuevas ve 14 diğer | Trends in Plant Science | 2017 | 2.314 | 🔓 Açık |
+| 2 | [Conventional and Molecular Techniques from Simple Breeding to Speed Breeding in Crop Plants: Recent Advances and Future Outlook](https://doi.org/10.3390/ijms21072590) | Sunny Ahmar, Rafaqat Ali Gill, Ki‐Hong Jung ve 4 diğer | International Journal of Molecular Sciences | 2020 | 715 | 🔓 Açık |
+| 3 | [Recent advancements in molecular marker-assisted selection and applications in plant breeding programmes](https://doi.org/10.1186/s43141-021-00231-1) | Nazarul Hasan, Sana Choudhary, Neha Naaz ve 2 diğer | Journal of Genetic Engineering and Biotechnology | 2021 | 678 | 🔓 Açık |
+| 4 | [Enhancing the rate of genetic gain in public-sector plant breeding programs: lessons from the breeder’s equation](https://doi.org/10.1007/s00122-019-03317-0) | Joshua Nathaniel Cobb, Roselyne U. Juma, Partha Sarathi Biswas ve 6 diğer | Theoretical and Applied Genetics | 2019 | 546 | 🔓 Açık |
+| 5 | [Breeding schemes for the implementation of genomic selection in wheat ( Triticum spp . )](https://doi.org/10.1016/j.plantsci.2015.08.021) | Filippo Maria Bassi, Alison R. Bentley, Gilles Charmet ve 2 diğer | Plant Science | 2015 | 438 | 🔓 Açık |
+| 6 | [On the Road to Breeding 4.0: Unraveling the Good, the Bad, and the Boring of Crop Quantitative Genomics](https://doi.org/10.1146/annurev-genet-120116-024846) | Jason G. Wallace, Eli Rodgers‐Melnick, Edward S. Buckler | Annual Review of Genetics | 2018 | 395 | 🔓 Açık |
+| 7 | [Understanding crop genetic diversity under modern plant breeding](https://doi.org/10.1007/s00122-015-2585-y) | Yong‐Bi Fu | Theoretical and Applied Genetics | 2015 | 362 | 🔓 Açık |
+| 8 | [Haploids: Constraints and opportunities in plant breeding](https://doi.org/10.1016/j.biotechadv.2015.07.001) | Sangam Lal Dwivedi, Anne Britt, Leena Tripathi ve 3 diğer | Biotechnology Advances | 2015 | 336 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

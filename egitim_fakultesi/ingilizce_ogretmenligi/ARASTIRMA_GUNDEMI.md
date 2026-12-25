@@ -17,6 +17,38 @@
 | 9 | [Modeling the contribution of resilience, well-being, and L2 grit to foreign language teaching enjoyment among Iranian English language teachers](https://doi.org/10.1016/j.system.2022.102890) | Ali Derakhshan, Jean‐Marc Dewaele, Mostafa Azari Noughabi | System | 2022 | 312 | 🔓 Açık |
 | 10 | [Are foreign language learners’ enjoyment and anxiety specific to the teacher? An investigation into the dynamics of learners’ classroom emotions](https://doi.org/10.14746/ssllt.2020.10.1.3) | Jean‐Marc Dewaele, Livia Dewaele | Studies in Second Language Learning and Teaching | 2020 | 311 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [An Exploration of Chinese EFL Learners' Unwillingness to Communicate and Foreign Language Anxiety](https://doi.org/10.1111/j.1540-4781.2008.00687.x) | Meihua Liu, Jane Jackson | Modern Language Journal | 2008 | 1.317 | 🔒 |
+| 2 | [The relationship between EFL learners' beliefs and learning strategy use](https://doi.org/10.1016/s0346-251x(99)00048-2) | Nae-Dong Yang | System | 1999 | 762 | 🔒 |
+| 3 | [Teachers’ perceived efficacy among English as a foreign language teachers in middle schools in Venezuela](https://doi.org/10.1016/j.tate.2005.01.001) | Carmen Teresa Chacón | Teaching and Teacher Education | 2005 | 746 | 🔓 Açık |
+| 4 | [The Use of Motivational Strategies in Language Instruction: The Case of EFL Teaching in Taiwan](https://doi.org/10.2167/illt048.0) | Hsing-Fu Cheng, Zoltán Dörnyei | Innovation in Language Learning and Teaching | 2007 | 641 | 🔒 |
+| 5 | [English achievement and student motivation in CLIL and EFL settings](https://doi.org/10.1080/17501229.2010.519030) | David Lasagabaster | Innovation in Language Learning and Teaching | 2010 | 478 | 🔒 |
+| 6 | [Chinese students' perceptions of communicative and non-communicative activities in EFL classroom](https://doi.org/10.1016/s0346-251x(01)00050-1) | Zhenhui Rao | System | 2002 | 401 | 🔒 |
+| 7 | [L1 Influence on the Acquisition of L2 Collocations: Japanese ESL Users and EFL Learners Acquiring English Collocations](https://doi.org/10.5054/tq.2010.235998) | Junko Yamashita, Nan Jiang | TESOL Quarterly | 2010 | 395 | 🔒 |
+| 8 | [The Effect of Classroom Emotions, Attitudes Toward English, and Teacher Behavior on Willingness to Communicate Among English Foreign Language Learners](https://doi.org/10.1177/0261927x19864996) | Jean‐Marc Dewaele | Journal of Language and Social Psychology | 2019 | 386 | 🔓 Açık |
+| 9 | [The Effect of Perception of Teacher Characteristics on Spanish EFL Learners’ Anxiety and Enjoyment](https://doi.org/10.1111/modl.12555) | Jean‐Marc Dewaele, ANDREA FRANCO MAGDALENA, Kazuya Saito | Modern Language Journal | 2019 | 381 | 🔓 Açık |
+| 10 | [The effects of self-assessment among young learners of English](https://doi.org/10.1177/0265532209346370) | Yuko Goto Butler, Jiyoon Lee | Language Testing | 2010 | 372 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [The Effects of Online Feedback on ESL/EFL Writing: A Meta-Analysis](https://doi.org/10.1007/s40299-021-00594-6) | Xiaoxuan Lv, Wei Ren, Yue Xie | The Asia-Pacific Education Researcher | 2021 | 138 | 🔓 Açık |
+| 2 | [The Academic Motivation and Engagement of Students in English as a Foreign Language Classes: Does Teacher Praise Matter?](https://doi.org/10.3389/fpsyg.2021.778174) | Chunju Peng | Frontiers in Psychology | 2021 | 117 | 🔓 Açık |
+| 3 | [The Role of Teachers’ Interpersonal Behaviors in Learners’ Academic Achievements](https://doi.org/10.3389/fpsyg.2022.921832) | Qian Forrest Zhang | Frontiers in Psychology | 2022 | 71 | 🔓 Açık |
+| 4 | [Investigating the Effectiveness of Problem Based Learning on Academic Achievement in EFL Classroom: A Meta-Analysis](https://doi.org/10.1007/s40299-024-00889-4) | Ali Orhan | The Asia-Pacific Education Researcher | 2024 | 67 | 🔓 Açık |
+| 5 | [The development of EFL Learners’ willingness to communicate and self-efficacy: The role of flipped learning approach with the use of social media](https://doi.org/10.3389/fpsyg.2022.1001283) | Xiangping Fan | Frontiers in Psychology | 2022 | 62 | 🔓 Açık |
+| 6 | [On the Role of Teacher-Student Rapport on English as a Foreign Language Students’ Well-Being](https://doi.org/10.3389/fpsyg.2021.822013) | Sa Li | Frontiers in Psychology | 2022 | 55 | 🔓 Açık |
+| 7 | [The role of emotional intelligence in EFL learners’ academic literacy development](https://doi.org/10.1016/j.heliyon.2023.e13110) | Lei Yang, Manfu Duan | Heliyon | 2023 | 54 | 🔓 Açık |
+| 8 | [On the Role of EFL/ESL Teachers' Emotion Regulation in Students' Academic Engagement](https://doi.org/10.3389/fpsyg.2021.758860) | Fang Wang, Zhi Ye | Frontiers in Psychology | 2021 | 52 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

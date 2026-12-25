@@ -17,6 +17,23 @@
 | 9 | [Immersive Virtual Reality Serious Games With DL-Assisted Learning in High-Rise Fire Evacuation on Fire Safety Training and Research](https://doi.org/10.3389/fpsyg.2022.786314) | Shih-Yeh Chen, Wei-Che Chien | Frontiers in Psychology | 2022 | 33 | 🔓 Açık |
 | 10 | [A Virtual Reality–Based Serious Game for Fire Safety Behavioral Skills Training](https://doi.org/10.1080/10447318.2023.2247585) | Yaqin Fu, Qi Li | International Journal of Human-Computer Interaction | 2023 | 30 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Cooperative forest fire surveillance using a team of small unmanned air vehicles](https://doi.org/10.1080/00207720500438480) | David W. Casbeer, Derek B. Kingston, Randal W. Beard ve 1 diğer | International Journal of Systems Science | 2006 | 618 | 🔓 Açık |
+| 2 | [Elite athletes: why does the ‘fire’ burn so brightly?](https://doi.org/10.1016/s1469-0292(02)00043-2) | Clifford J. Mallett, Stephanie J. Hanrahan | Psychology of sport and exercise | 2003 | 410 | 🔒 |
+| 3 | [Psychological responses of rescue workers: Fire fighters and trauma.](https://doi.org/10.1037/h0079363) | Carol S. Fullerton, James E. McCarroll, Robert J. Ursano ve 1 diğer | American Journal of Orthopsychiatry | 1992 | 297 | 🔒 |
+| 4 | [The mental health of fire-fighters: An examination of the impact of repeated trauma exposure](https://doi.org/10.1177/0004867415615217) | Samuel B. Harvey, Josie S. Milligan-Saville, Helen M. Paterson ve 5 diğer | Australian & New Zealand Journal of Psychiatry | 2015 | 269 | 🔒 |
+| 5 | [Using Serious Games and Virtual Simulation for Training in the Fire Service: A Review](https://doi.org/10.1007/s10694-014-0398-1) | F. Michael Williams-Bell, Bill Kapralos, Andrew Hogue ve 2 diğer | Fire Technology | 2014 | 266 | 🔒 |
+| 6 | [Comparing the Influence of Traumatic and Organizational Stressors on the Psychological Health of Police, Fire, and Ambulance Officers.](https://doi.org/10.1037/1072-5245.11.3.227) | Paula Ann Brough | International Journal of Stress Management | 2004 | 266 | 🔒 |
+| 7 | [Fire fighting and its influence on the body](https://doi.org/10.1080/0014013031000121968) | René Michel Rossi | Ergonomics | 2003 | 251 | 🔒 |
+| 8 | [Fire fighters: A study of stress and coping](https://doi.org/10.1111/j.1600-0447.1989.tb05253.x) | Karsten Hytten, Anders Hasle | Acta Psychiatrica Scandinavica | 1989 | 200 | 🔒 |
+| 9 | [The physical demands upon (Dutch) fire-fighters in relation to the maximum acceptable energetic workload](https://doi.org/10.1080/00140130310001643283) | Jurriaan Bos, Eric Mol, Bart Visser ve 1 diğer | Ergonomics | 2004 | 170 | 🔓 Açık |
+| 10 | [Effects of fire fighter protective ensembles on mobility and performance](https://doi.org/10.1016/j.apergo.2010.01.001) | Aitor Coca, Warren Jon Williams, Raymond J. Roberge ve 1 diğer | Applied Ergonomics | 2010 | 150 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

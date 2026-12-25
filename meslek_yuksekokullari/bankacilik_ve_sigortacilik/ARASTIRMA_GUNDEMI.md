@@ -17,6 +17,38 @@
 | 9 | [Role of FinTech Adoption for Competitiveness and Performance of the Bank: A Study of Banking Industry in UAE](https://doi.org/10.1007/s42943-021-00033-9) | Pradeep Dwivedi, Jawaher Ibrahim Alabdooli, Rajeev Dwivedi | International Journal of Global Business and Competitiveness | 2021 | 312 | 🔓 Açık |
 | 10 | [A bibliometric analysis of ESG performance in the banking industry: From the current status to future directions](https://doi.org/10.1016/j.ribaf.2022.101684) | Simona Galletta, Sebastiano Mazzù, Valeria Naciti | Research in International Business and Finance | 2022 | 307 | 🔒 |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Bank concentration, competition, and crises: First results](https://doi.org/10.1016/j.jbankfin.2005.05.010) | Thorsten Beck, Asli Demirgüç‐Kunt, Ross Eric Levine | Journal of Banking & Finance | 2005 | 1.814 | 🔒 |
+| 2 | [Blockchain application and outlook in the banking industry](https://doi.org/10.1186/s40854-016-0034-9) | Ye Guo, Liang Chen | Financial Innovation | 2016 | 1.319 | 🔓 Açık |
+| 3 | [Competition, concentration and their relationship: An empirical analysis of the banking industry](https://doi.org/10.1016/s0378-4266(02)00205-4) | Jacob A. Bikker, Katharina Haaf | Journal of Banking & Finance | 2002 | 1.239 | 🔒 |
+| 4 | [Banking Market Structure, Financial Dependence and Growth: International Evidence from Industry Data](https://doi.org/10.1111/0022-1082.00339) | Nicola Cetorelli, Michele Gambera | The Journal of Finance | 2001 | 1.096 | 🔓 Açık |
+| 5 | [Finance as a Barrier to Entry: Bank Competition and Industry Structure in Local U.S. Markets](https://doi.org/10.1111/j.1540-6261.2006.00841.x) | Nicola Cetorelli, Philip E. Strahan | The Journal of Finance | 2006 | 987 | 🔓 Açık |
+| 6 | [The Economic Effects of Technological Progress: Evidence from the Banking Industry](https://doi.org/10.1353/mcb.2003.0009) | Allen N. Berger | Journal of money, credit and banking | 2003 | 978 | 🔓 Açık |
+| 7 | [Factors underlying attitude formation towards online banking in Finland](https://doi.org/10.1108/02652320210446724) | Heikki Karjaluoto, Minna Mattila, Tapio Pento | International Journal of Bank Marketing | 2002 | 869 | 🔒 |
+| 8 | [Business culture and dishonesty in the banking industry](https://doi.org/10.1038/nature13977) | Alain Cohn, Ernst Fehr, Michel André Maréchal | Nature | 2014 | 841 | 🔒 |
+| 9 | [Production and Transaction Economies and IS Outsourcing: A Study of the U. S. Banking Industry1](https://doi.org/10.2307/249554) | Soon Ang, Detmar W. Straub | MIS Quarterly | 1998 | 838 | 🔒 |
+| 10 | [Corporate Social Responsibility in the International Banking Industry](https://doi.org/10.1007/s10551-008-9841-x) | Bert Scholtens | Journal of Business Ethics | 2008 | 837 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Utilization of artificial intelligence in the banking sector: a systematic literature review](https://doi.org/10.1057/s41264-022-00176-7) | Omar H. Fares, Irfan Butt, Seung Hwan Mark Lee | Journal of Financial Services Marketing | 2022 | 455 | 🔓 Açık |
+| 2 | [Understanding customer loyalty in banking industry: A systematic review and meta analysis](https://doi.org/10.1016/j.heliyon.2024.e36619) | Long Kim, Teerasak Jindabot, Sook Fern Yeo | Heliyon | 2024 | 163 | 🔓 Açık |
+| 3 | [The blockchain in the banking industry: a systematic review and bibliometric analysis](https://doi.org/10.1080/23311975.2024.2407681) | S.M. Masudur Rahman, Kwang‐Jing Yii, Eryadi Kordi Masli ve 1 diğer | Cogent Business & Management | 2024 | 61 | 🔓 Açık |
+| 4 | [Blockchain in the banking industry: Unravelling thematic drivers and proposing a technological framework through systematic review with bibliographic network mapping](https://doi.org/10.1049/blc2.12093) | S.M. Masudur Rahman, Abu Naser Mohammad Saif, Sadman Kabir ve 6 diğer | IET Blockchain | 2025 | 40 | 🔓 Açık |
+| 5 | [Blockchain Technology Adoption for Disrupting FinTech Functionalities: A Systematic Literature Review for Corporate Management, Supply Chain, Banking Industry, and Stock Markets](https://doi.org/10.3390/digital4030039) | Vasiliki Basdekidou, Harry Papapanagos | Digital | 2024 | 40 | 🔓 Açık |
+| 6 | [Exploring Fintech Adoption in Islamic Banking: A Systematic Literature Review](https://doi.org/10.33830/elqish.v5i2.13449.2025) | Muhammad Farras Hanif, Muhammad Faiz Andeaz Fawwaz | El-Qish: Journal of Islamic Economics | 2025 | 9 | 🔓 Açık |
+| 7 | [The Impact of Corporate Governance on Firm Performance in Banking Industry: A Systematic Literature Review](https://doi.org/10.6007/ijarafms/v13-i2/18176) | Khamsi Che Abdul Hamid | International Journal of Academic Research in Accounting Finance and Management Sciences | 2023 | 2 | 🔓 Açık |
+| 8 | [A Systematic Review and Meta-Analysis of Knowledge Management and Competitive Advantage in the Banking Industry of Ethiopia](https://doi.org/10.11648/ebm.20241001.11) | Mohammed Worku, Chalchissa Amentie | European Business & Management | 2024 | 1 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

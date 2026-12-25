@@ -17,6 +17,23 @@
 | 9 | [Optimalisasi Kualitas Pelayanan Front Office Department Di Masa New Normal Terhadap Kepuasan Tamu: Studi Kasus : The Royal Surakarta Heritage MGallery by Sofitel](https://doi.org/10.56910/nawasena.v2i2.791) | Afrilia Elizabet Sagala | NAWASENA: Jurnal Ilmiah Pariwisata | 2022 | 7 | 🔓 Açık |
 | 10 | [Point of View: Taking the Office Hour Out of the Office](https://doi.org/10.1080/0047231x.2021.12290501) | Patrick William Cafferty | The journal of college science teaching | 2021 | 7 | 🔒 |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Expanding the role of institutional research at small private universities: A case study in enrollment management using data mining](https://doi.org/10.1002/ir.188) | Christopher M. Antons, Elliot N. Maltz | New Directions for Institutional Research | 2006 | 46 | 🔒 |
+| 2 | [Improving office productivity: A technology perspective](https://doi.org/10.1109/proc.1983.12622) | Frederick H. Lochovsky | Proceedings of the IEEE | 1983 | 18 | 🔒 |
+| 3 | [Assessment of Business Educators Competency Level in Teaching Office Application And Office Technology Segments of Office Technology And Management Courses in Selected Polytechnics in North-East Nigeria](https://doi.org/10.31871/wjir.6.2.37) | Florence Oluchi Nnaji, Hauwa Bawa Pyiki | World Journal of Innovative Research | 2019 | 4 | 🔓 Açık |
+| 4 | [Research on the Office Administration Management New Ideas and Countermeasures under Fine Management Perspective](https://doi.org/10.12783/dtssehs/isetem2016/4453) | Yanyan Zhang | DEStech Transactions on Social Science, Education and Human Science | 2016 | 4 | 🔒 |
+| 5 | [Developing a Policy Manual](https://doi.org/10.1097/psn.0b013e318288470c) | Tracey A. Hotta | Plastic and Aesthetic Nursing | 2013 | 4 | 🔒 |
+| 6 | [The White House Office of Management and Administration](https://doi.org/10.1111/j.0360-4918.2001.00167.x) | Peri E. Arnold, Charles Eliot Walcott, Bradley H. Patterson | Presidential Studies Quarterly | 2001 | 4 | 🔒 |
+| 7 | [Medical Management of Obesity in Women: Office-Based Approaches to Weight Management](https://doi.org/10.1097/01.grf.0000135359.63019.22) | Donna H. Ryan, Tiffany M. Stewart | Clinical Obstetrics & Gynecology | 2004 | 3 | 🔒 |
+| 8 | [PRACTICE MANAGEMENT, HEALTH MAINTENANCE, AND THE USE OF COMPUTERS IN TODAY'S MEDICAL OFFICE](https://doi.org/10.1016/s0025-7125(05)70441-7) | Ronald J. Brooks, J. Akiva Kahn, Robin L. Smith | Medical Clinics of North America | 1996 | 3 | 🔒 |
+| 9 | [Office Administration](https://doi.org/10.1007/978-1-349-19877-1) | E. C. Eyre | — | 1989 | 3 | 🔒 |
+| 10 | [Records management for office managers](https://doi.org/10.1016/b978-0-08-102729-5.00044-x) | Guy Robertson | Elsevier eBooks | 2018 | 2 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

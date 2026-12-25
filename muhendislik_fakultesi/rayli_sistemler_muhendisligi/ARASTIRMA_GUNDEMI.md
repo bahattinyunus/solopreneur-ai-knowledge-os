@@ -17,6 +17,33 @@
 | 9 | [Safety analysis of train-track-bridge coupled braking system under earthquake](https://doi.org/10.1016/j.istruc.2023.04.086) | Ping Xiang, Hongkai Ma, Han Zhao ve 3 diğer | Structures | 2023 | 55 | 🔒 |
 | 10 | [High Speed Train Communications in 5G: Design Elements to Mitigate the Impact of Very High Mobility](https://doi.org/10.1109/mwc.001.2000034) | Gosan Noh, Bing Hui, Ilgyu Kim | IEEE Wireless Communications | 2020 | 55 | 🔒 |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Automatic Train Control System Development and Simulation for High-Speed Railways](https://doi.org/10.1109/mcas.2010.936782) | Hairong Dong, Bin Ning, Baigen Cai ve 1 diğer | IEEE Circuits and Systems Magazine | 2010 | 400 | 🔒 |
+| 2 | [Competition of high-speed train with air transport: The case of Madrid–Barcelona](https://doi.org/10.1016/j.jairtraman.2007.04.009) | Concepción Román, Raquel Espino, Juan Carlos Martín | Journal of Air Transport Management | 2007 | 266 | 🔒 |
+| 3 | [FREE FIELD VIBRATIONS DURING THE PASSAGE OF A THALYS HIGH-SPEED TRAIN AT VARIABLE SPEED](https://doi.org/10.1006/jsvi.2001.3718) | Geert Degrande, L. Schillemans | Journal of Sound and Vibration | 2001 | 237 | 🔒 |
+| 4 | [Cost-benefit analysis of the high-speed train in Spain](https://doi.org/10.1007/s001680050044) | Ginés de Rus, Vicente Inglada | The Annals of Regional Science | 1997 | 215 | 🔓 Açık |
+| 5 | [Mixed H 2 /H cruise controller design for high speed train](https://doi.org/10.1080/00207170010038703) | Ciann‐Dong Yang, Yun-Ping Sun | International Journal of Control | 2001 | 197 | 🔒 |
+| 6 | [Three-dimensional numerical modelling of ballasted railway track foundations for high-speed trains with special reference to critical speed](https://doi.org/10.1016/j.trgeo.2016.01.003) | Md. Abu Sayeed, Mohamed A. Shahin | Transportation Geotechnics | 2016 | 145 | 🔒 |
+| 7 | [Dynamic behavior of two-span continuous concrete bridges under moving high-speed train](https://doi.org/10.1016/s0045-7949(03)00054-3) | Jong-Won Kwark, Eun-Suk Choi, Yeongseok Kim ve 2 diğer | Computers & Structures | 2003 | 129 | 🔒 |
+| 8 | [Speed: the less important element of the High-Speed Train](https://doi.org/10.1016/j.jtrangeo.2012.01.024) | Moshe Givoni, David Banister | Journal of Transport Geography | 2012 | 128 | 🔓 Açık |
+| 9 | [Market effects of regional high-speed trains on the Svealand line](https://doi.org/10.1016/j.jtrangeo.2004.12.006) | Oskar Fröidh | Journal of Transport Geography | 2005 | 121 | 🔒 |
+| 10 | [Field study on the interior pressure variations in high-speed trains passing through tunnels of different lengths](https://doi.org/10.1016/j.jweia.2017.07.004) | Tanghong Liu, Xiaodong Chen, Wenhui Li ve 2 diğer | Journal of Wind Engineering and Industrial Aerodynamics | 2017 | 114 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Vibration-based bearing fault diagnosis of high-speed trains: A literature review](https://doi.org/10.1016/j.hspr.2023.11.001) | Wanchun Hu, Ge Xin, Jiayi Wu ve 4 diğer | High-speed Railway | 2023 | 70 | 🔓 Açık |
+| 2 | [A Review of Recent Research into the Causes and Control of Noise during High-Speed Train Movement](https://doi.org/10.3390/app12157508) | Hongyu Yan, Suchao Xie, Kunkun Jing ve 1 diğer | Applied Sciences | 2022 | 35 | 🔓 Açık |
+| 3 | [Seismic safety of high-speed railway train track bridge systems: research progress, disaster mechanisms, and mitigation strategies](https://doi.org/10.1016/j.jrst.2025.09.001) | Chen Zeng, Wei Guo, Lizhong Jiang ve 12 diğer | Journal of Railway Science and Technology | 2025 | 26 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

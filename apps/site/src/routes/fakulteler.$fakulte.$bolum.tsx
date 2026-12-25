@@ -7,7 +7,7 @@ import {
 import { resolveLegacyPath } from "@/lib/legacy";
 import { countDone, nextUnfinished, useProgress } from "@/lib/progress";
 import { facultyAtlasQuery, facultyModulesQuery, facultyResearchQuery } from "@/lib/queries";
-import { RESEARCH_SINCE } from "@/data/catalog.generated";
+import { RESEARCH_REVIEWS_SINCE, RESEARCH_SINCE } from "@/data/catalog.generated";
 import { GithubIcon } from "@/components/site/brand";
 import { AtlasCard } from "@/components/site/atlas-card";
 import { DeptImage } from "@/components/site/dept-image";
@@ -284,6 +284,50 @@ function DeptPage() {
                 <ResearchPulseBars pulse={research.pulse} className="mt-6" />
               </aside>
             </div>
+            {research.classics.length > 0 && (
+              <div className="mt-14">
+                <div className="flex flex-wrap items-end justify-between gap-4">
+                  <div>
+                    <p className="eyebrow">Kurucu çalışmalar</p>
+                    <h3 className="mt-3 font-display text-2xl font-medium sm:text-3xl">Alan bu çalışmaların üzerinde duruyor.</h3>
+                    <p className="mt-3 max-w-2xl text-muted-foreground">
+                      {RESEARCH_SINCE} öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel bir makalenin
+                      kaynakçasında büyük olasılıkla bunlardan birine rastlarsın.
+                    </p>
+                  </div>
+                  <Link
+                    to="/arastirma"
+                    search={{ fakulte: faculty.slug, q: dept.name, donem: "kurucu" }}
+                    className="inline-flex items-center gap-2 text-sm text-primary hover:underline"
+                  >
+                    Tüm kurucu çalışmalar <ArrowRight className="h-4 w-4" />
+                  </Link>
+                </div>
+                <ResearchList works={research.classics.slice(0, 5)} className="mt-8 lg:max-w-[calc(100%_-_21rem)]" />
+              </div>
+            )}
+            {research.reviews.length > 0 && (
+              <div className="mt-14">
+                <div className="flex flex-wrap items-end justify-between gap-4">
+                  <div>
+                    <p className="eyebrow">Açık erişimli derlemeler</p>
+                    <h3 className="mt-3 font-display text-2xl font-medium sm:text-3xl">Okumaya buradan başla.</h3>
+                    <p className="mt-3 max-w-2xl text-muted-foreground">
+                      {RESEARCH_REVIEWS_SINCE}'ten beri yayımlanmış, tam metni herkese açık derleme makaleler. Bir derleme,
+                      alanın haritasını tek okumada verir.
+                    </p>
+                  </div>
+                  <Link
+                    to="/arastirma"
+                    search={{ fakulte: faculty.slug, q: dept.name, donem: "derleme" }}
+                    className="inline-flex items-center gap-2 text-sm text-primary hover:underline"
+                  >
+                    Tüm derlemeler <ArrowRight className="h-4 w-4" />
+                  </Link>
+                </div>
+                <ResearchList works={research.reviews.slice(0, 4)} className="mt-8 lg:max-w-[calc(100%_-_21rem)]" />
+              </div>
+            )}
           </section>
         )}
 

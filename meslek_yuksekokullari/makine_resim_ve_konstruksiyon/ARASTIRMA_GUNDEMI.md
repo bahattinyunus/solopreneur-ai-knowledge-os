@@ -17,6 +17,23 @@
 | 9 | [Using Cloud-Based Augmented Reality to 3D-Enable the 2D Drawings of AISC Steel Sculpture: A Plan-Reading Educational Experiment](https://doi.org/10.1061/(asce)ei.2643-9115.0000046) | Jing Wen, Masoud Gheisari, Sambhav Jain ve 2 diğer | Journal of Civil Engineering Education | 2021 | 29 | 🔒 |
 | 10 | [Constructionist Learning Tool for Acquiring Skills in Understanding Standardised Engineering Drawings of Mechanical Assemblies in Mobile Devices](https://doi.org/10.3390/su13063305) | Fernando Jorge Fraile-Fernández, Rebeca Martínez‐García, Manuel Castejón‐Limas | Sustainability | 2021 | 27 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [The importance of drawing in the mechanical design process](https://doi.org/10.1016/0097-8493(90)90037-x) | David G. Ullman, Stephen L. Wood, David Craig | Computers & Graphics | 1990 | 499 | 🔒 |
+| 2 | [New trends on digitisation of complex engineering drawings](https://doi.org/10.1007/s00521-018-3583-1) | Carlos Francisco Moreno‐García, Eyad Elyan, Chrisina Jayne | Neural Computing and Applications | 2018 | 193 | 🔓 Açık |
+| 3 | [Intentions in and relations among design drawings](https://doi.org/10.1016/s0142-694x(00)00020-x) | Ellen Yi–Luen, Mark D. Gross, Bennett R. Neiman ve 1 diğer | Design Studies | 2000 | 185 | 🔒 |
+| 4 | [Drawing on Air: Input Techniques for Controlled 3D Line Illustration](https://doi.org/10.1109/tvcg.2007.1060) | Daniel F. Keefe, Robert C. Zeleznik, David H. Laidlaw | IEEE Transactions on Visualization and Computer Graphics | 2007 | 171 | 🔒 |
+| 5 | [Knowledge-directed interpretation of mechanical engineering drawings](https://doi.org/10.1109/34.161351) | S.H. Joseph, Tony Pridmore | IEEE Transactions on Pattern Analysis and Machine Intelligence | 1992 | 141 | 🔒 |
+| 6 | [Mathematical Structures of Line Drawings of Polyhedrons—Toward Man-Machine Communication by Means of Line Drawings](https://doi.org/10.1109/tpami.1982.4767289) | Kōkichi Sugihara | IEEE Transactions on Pattern Analysis and Machine Intelligence | 1982 | 127 | 🔒 |
+| 7 | [Celesstin: CAD conversion of mechanical drawings](https://doi.org/10.1109/2.144439) | Pascal Vaxivière, Karl Tombre | Computer | 1992 | 108 | 🔒 |
+| 8 | [From engineering drawings to 3D cad models: are we ready now?](https://doi.org/10.1016/0010-4485(95)91134-7) | Dov Dori, Karl Tombre | Computer-Aided Design | 1995 | 93 | 🔒 |
+| 9 | [Detection of text regions from digital engineering drawings](https://doi.org/10.1109/34.677283) | Zhaoyang Lu | IEEE Transactions on Pattern Analysis and Machine Intelligence | 1998 | 88 | 🔒 |
+| 10 | [Picturing Machines 1400–1700](https://doi.org/10.7551/mitpress/5380.001.0001) | Wolfgang Lefèvre | The MIT Press eBooks | 2004 | 80 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

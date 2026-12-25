@@ -17,6 +17,23 @@
 | 9 | [By Consent Alone: Marriage Law and German Romance, 1186–1210](https://doi.org/10.3138/9781487560157) | Jonathan Seelye Martin | University of Toronto Press eBooks | 2025 | 9 | 🔓 Açık |
 | 10 | [Kriegstüchtigkeit und Wehrhaftigkeit. Neue Militarisierungstendenzen im Bildungs- und Erziehungssystem?](https://doi.org/10.20377/zep-43) | Sebastian Engelmann | ZEP – Zeitschrift für internationale Bildungsforschung und Entwicklungspädagogik | 2025 | 7 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [German Romantic Literary Theory](https://doi.org/10.1017/cbo9780511519437) | Ernst Behler | Cambridge University Press eBooks | 1993 | 278 | 🔒 |
+| 2 | [German Pietism During the Eighteenth Century](https://doi.org/10.1163/9789004378421) | Stoeffler | BRILL eBooks | 1973 | 204 | 🔒 |
+| 3 | [The Rise of the Modern German Novel: Crisis and Charisma](https://doi.org/10.4159/harvard.9780674733855) | Russell A. Berman | Harvard University Press eBooks | 1986 | 141 | 🔒 |
+| 4 | [Das literarische Gesicht im Werk Heinrich von Kleists und Franz Kafkas](https://doi.org/10.36253/978-88-6655-054-9) | Claudia Vitale | Biblioteca di studi di filologia moderna | 2011 | 125 | 🔓 Açık |
+| 5 | [The German Tradition of Psychology in Literature and Thought, 1700–1840](https://doi.org/10.1017/cbo9780511485725) | Matthew Bell | Cambridge University Press eBooks | 2005 | 90 | 🔒 |
+| 6 | [Nature, Technology and Cultural Change in Twentieth-Century German Literature](https://doi.org/10.1057/9780230589629) | Axel Howarth Goodbody | Palgrave Macmillan UK eBooks | 2007 | 88 | 🔓 Açık |
+| 7 | [The Eastern Turn in Contemporary German, Swiss and Austrian Literature](https://doi.org/10.1080/09651560802316899) | Brigid Haines | Journal of Contemporary Central and Eastern Europe | 2008 | 70 | 🔒 |
+| 8 | [The Oxford Companion to German Literature](https://doi.org/10.1093/acref/9780198158967.001.0001) | Henry Garland, Mary Garland | Oxford University Press eBooks | 1997 | 68 | 🔒 |
+| 9 | [The German Gothic Novel in Anglo-German Perspective](https://doi.org/10.1163/9789401209922) | Patrick Bridgwater | BRILL eBooks | 2013 | 60 | 🔒 |
+| 10 | [Women, the Novel, and the German Nation 1771–1871: Domestic Fiction in the Fatherland](https://doi.org/10.1017/cbo9780511585623) | Todd Curtis Kontje | Cambridge University Press eBooks | 1998 | 60 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

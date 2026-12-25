@@ -17,6 +17,23 @@
 | 9 | [Prediksi Persediaan Bahan Baku untuk Produksi Percetakan Menggunakan Metode Asosiasi](https://doi.org/10.31294/p.v23i1.9597) | Agus Junaidi, Alif Rahman, Yunita Yunita | Paradigma - Jurnal Komputer dan Informatika | 2021 | 21 | 🔓 Açık |
 | 10 | [AI-assisted reliability assessment for gravure offset printing system](https://doi.org/10.1038/s41598-022-07048-z) | Anton Nailevich Gafurov, Thanh Huy Phung, Inyoung Kim ve 1 diğer | Scientific Reports | 2022 | 16 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Printing parameters and ink components affecting ultra-fine-line gravure-offset printing for electronics applications](https://doi.org/10.1016/j.jeurceramsoc.2003.11.011) | Marko Pudas, Juha Hagberg, Seppo Leppavuori | Journal of the European Ceramic Society | 2004 | 171 | 🔒 |
+| 2 | [Cholangiocarcinoma among offset colour proof-printing workers exposed to 1,2-dichloropropane and/or dichloromethane](https://doi.org/10.1136/oemed-2012-101246) | Shinji Kumagai, Norio Kurumatani, Akira Arimoto ve 1 diğer | Occupational and Environmental Medicine | 2013 | 158 | 🔒 |
+| 3 | [Liquid transfer between two separating plates for micro-gravure-offset printing](https://doi.org/10.1088/0960-1317/19/1/015025) | Hyun Wook Kang, Hyung Jin Sung, Taik‐Min Lee ve 2 diğer | Journal of Micromechanics and Microengineering | 2008 | 115 | 🔒 |
+| 4 | [Simulation of liquid transfer between separating walls for modeling micro-gravure-offset printing](https://doi.org/10.1016/j.ijheatfluidflow.2008.07.002) | Wei‐Xi Huang, Seunghyun Lee, Hyung Jin Sung ve 2 diğer | International Journal of Heat and Fluid Flow | 2008 | 100 | 🔒 |
+| 5 | [Gravure offset printing of polymer inks for conductors](https://doi.org/10.1016/j.porgcoat.2003.09.013) | Marko Pudas, Juha Hagberg, Seppo Leppavuori | Progress in Organic Coatings | 2004 | 92 | 🔒 |
+| 6 | [In situ formation of substrate release mechanisms for gas metal arc weld metal 3-D printing](https://doi.org/10.1016/j.jmatprotec.2015.06.038) | Amberlee S. Haselhuhn, Bas Wijnen, Gerald C. Anzalone ve 2 diğer | Journal of Materials Processing Technology | 2015 | 89 | 🔓 Açık |
+| 7 | [Gravure-offset-printing technique for the fabrication of solid films](https://doi.org/10.1016/s0169-4332(98)00676-x) | Markku S. Lahti, Seppo Leppavuori, V. Lantto | Applied Surface Science | 1999 | 85 | 🔒 |
+| 8 | [Development of a gravure offset printing system for the printing electrodes of flat panel display](https://doi.org/10.1016/j.tsf.2009.10.017) | Taik‐Min Lee, Jae-Ho Noh, Chung-Hwan Kim ve 2 diğer | Thin Solid Films | 2009 | 76 | 🔒 |
+| 9 | [The absorption ink transfer mechanism of gravure offset printing for electronic circuitry](https://doi.org/10.1109/tepm.2002.807728) | Marko Pudas, Juha Hagberg, Seppo Leppavuori | IEEE Transactions on Electronics Packaging Manufacturing | 2002 | 65 | 🔒 |
+| 10 | [Progress in thick-film pad printing technique for solar cells](https://doi.org/10.1016/s0927-0248(00)00119-7) | Peter Hahne, Erhard Hirth, I. Reis ve 4 diğer | Solar Energy Materials and Solar Cells | 2001 | 65 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

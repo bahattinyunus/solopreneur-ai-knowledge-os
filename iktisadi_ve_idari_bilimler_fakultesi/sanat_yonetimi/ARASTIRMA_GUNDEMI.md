@@ -17,6 +17,23 @@
 | 9 | [The Paradox of Corporate Sponsorship of Arts in the Age of Austerity](https://doi.org/10.59876/b-g491-vkgb) | Nasser Alshawaaf, Soo Hee Lee | International Journal of Arts Management | 2024 | 6 | 🔒 |
 | 10 | [Innovation in the Arts: Concepts, Theories, and Practices](https://doi.org/10.4324/9781003142393) | Jason Christopher White | Routledge eBooks | 2022 | 6 | 🔒 |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Not a dirty word: Arts entrepreneurship and higher education](https://doi.org/10.1177/1474022212465725) | Ruth Bridgstock | Arts and Humanities in Higher Education | 2012 | 346 | 🔓 Açık |
+| 2 | [Arts Marketing Performance: An Artistic-Mission-Led Approach to Evaluation](https://doi.org/10.1080/10632921.2010.525067) | Miranda Boorsma, Francesco Chiaravalloti | The Journal of Arts Management Law and Society | 2010 | 129 | 🔒 |
+| 3 | [The Arts Make a Difference](https://doi.org/10.3200/jaml.36.1.25-32) | Nick Rabkin, Robin Redmond | The Journal of Arts Management Law and Society | 2006 | 103 | 🔒 |
+| 4 | [Arts Management and Cultural Policy Research](https://doi.org/10.1057/9781137460929) | Jonathan Paquette, Eleonora Redaelli | Palgrave Macmillan UK eBooks | 2015 | 84 | 🔒 |
+| 5 | [The New Philanthropy: Its Impact on Funding Arts and Culture](https://doi.org/10.1080/10632920209596969) | Nina Kressner Cobb | The Journal of Arts Management Law and Society | 2002 | 83 | 🔒 |
+| 6 | [Management and the Arts](https://doi.org/10.4324/9781003030287) | William J. Byrnes, Foreword by Dan J. Martin | Routledge eBooks | 2008 | 81 | 🔒 |
+| 7 | [Cultural Patronage in Comparative Perspective: Public Support for the Arts in France, Germany, Norway, and Canada](https://doi.org/10.1080/10632929809597270) | Kevin V. Mulcahy | The Journal of Arts Management Law and Society | 1998 | 71 | 🔒 |
+| 8 | [Open Systems Theory for Arts and Cultural Organizations: Linking Structure and Performance](https://doi.org/10.1080/10632921.2019.1617813) | Yuha Jung, Neville K. Vakharia | The Journal of Arts Management Law and Society | 2019 | 62 | 🔒 |
+| 9 | [Arts management and the autonomy of art](https://doi.org/10.1080/10286630701856484) | Sigrid Røyseng | International Journal of Cultural Policy | 2008 | 60 | 🔒 |
+| 10 | [How Creative Are the Creative Industries? A Case of the Music Industry](https://doi.org/10.1080/10632920309596571) | Peter Tschmuck | The Journal of Arts Management Law and Society | 2003 | 58 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

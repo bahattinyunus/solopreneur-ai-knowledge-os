@@ -17,6 +17,35 @@
 | 9 | [‘Enemies of the people’: Donald Trump and the security imaginary of America First](https://doi.org/10.1177/13691481211048499) | Georg Löfflmann | The British Journal of Politics and International Relations | 2021 | 123 | 🔓 Açık |
 | 10 | [Information systems security research agenda: Exploring the gap between research and practice](https://doi.org/10.1016/j.jsis.2021.101693) | Gurpreet S. Dhillon, Kane J. Smith, Indika Dissanayake | The Journal of Strategic Information Systems | 2021 | 116 | 🔒 |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Regions and Powers: The Structure of International Security](https://doi.org/10.1017/cbo9780511491252) | Barry G. Buzan, Ole Wæver | Cambridge University Press eBooks | 2003 | 4.018 | 🔒 |
+| 2 | [Ontological Security in World Politics: State Identity and the Security Dilemma](https://doi.org/10.1177/1354066106067346) | Jennifer Mitzen | European Journal of International Relations | 2006 | 2.441 | 🔒 |
+| 3 | [The concept of security](https://doi.org/10.1017/s0260210597000053) | David A. Baldwin | Review of International Studies | 1997 | 2.152 | 🔒 |
+| 4 | [The Renaissance of Security Studies](https://doi.org/10.2307/2600471) | Stephen M. Walt | International Studies Quarterly | 1991 | 1.857 | 🔒 |
+| 5 | [Security and Terror](https://doi.org/10.1353/tae.2001.0030) | Giorgio Agamben, Carolin Emcke | Theory & Event | 2001 | 1.407 | 🔒 |
+| 6 | [Security Communities](https://doi.org/10.1017/cbo9780511598661) | Emanuel Adler, Michael N. Barnett | Cambridge University Press eBooks | 1998 | 1.230 | 🔒 |
+| 7 | [Towards a Theory of Securitization: Copenhagen and Beyond](https://doi.org/10.1177/1354066107080128) | Holger Stritzel | European Journal of International Relations | 2007 | 1.101 | 🔒 |
+| 8 | [Security! What Do You Mean? From Concept to Thick Signifier](https://doi.org/10.1177/1354066198004002004) | Jef Huysmans | European Journal of International Relations | 1998 | 897 | 🔒 |
+| 9 | [What is maritime security?](https://doi.org/10.1016/j.marpol.2014.12.005) | Christian Bueger | Marine Policy | 2014 | 840 | 🔓 Açık |
+| 10 | [The postcolonial moment in security studies](https://doi.org/10.1017/s0260210506007054) | Tarak Barkawi, Mark A. Laffey | Review of International Studies | 2006 | 834 | 🔓 Açık |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Global health security and the health-security nexus: principles, politics and praxis](https://doi.org/10.1136/bmjgh-2023-013067) | David McCoy, Stephen L. Roberts, Salma Daoudi ve 1 diğer | BMJ Global Health | 2023 | 65 | 🔓 Açık |
+| 2 | [Reconceptualising health security in post-COVID-19 world](https://doi.org/10.1136/bmjgh-2021-006520) | Sadia Mariam Malik, Amy Barlow, Benjamin E. Johnson | BMJ Global Health | 2021 | 46 | 🔓 Açık |
+| 3 | [Energy Security in Security Studies: A Systematic Review of Twenty Years of Literature](https://doi.org/10.51870/pddc2102) | Aliaksandr Novikau | Central European Journal of International and Security Studies | 2022 | 37 | 🔓 Açık |
+| 4 | [Climate change and security research: Conflict, securitisation and human agency](https://doi.org/10.1371/journal.pclm.0000072) | Alex Arnall | PLOS Climate | 2023 | 32 | 🔓 Açık |
+| 5 | [Security Regimes: Transnational and Imperial Entanglements](https://doi.org/10.1146/annurev-anthro-052721-033213) | Samar Al‐Bulushi, Sahana Ghosh, Inderpal Grewal | Annual Review of Anthropology | 2023 | 29 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

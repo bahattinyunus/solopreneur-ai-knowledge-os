@@ -17,6 +17,38 @@
 | 9 | [Hybrid CNN-LSTM Model for Short-Term Individual Household Load Forecasting](https://doi.org/10.1109/access.2020.3028281) | Musaed A. Alhussein, Khursheed Aurangzeb, Syed Irtaza Haider | IEEE Access | 2020 | 652 | 🔓 Açık |
 | 10 | [Microgrids: A review, outstanding issues and future trends](https://doi.org/10.1016/j.esr.2023.101127) | Moslem Uddin, Huadong Mo, Daoyi Dong ve 3 diğer | Energy Strategy Reviews | 2023 | 647 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Smart Grid — The New and Improved Power Grid: A Survey](https://doi.org/10.1109/surv.2011.101911.00087) | Xi Fang, Satyajayant Misra, Guoliang Xue ve 1 diğer | IEEE Communications Surveys & Tutorials | 2011 | 4.417 | 🔒 |
+| 2 | [The path of the smart grid](https://doi.org/10.1109/mpe.2009.934876) | Hassan Farhangi | IEEE Power and Energy Magazine | 2010 | 3.857 | 🔒 |
+| 3 | [Demand Side Management: Demand Response, Intelligent Energy Systems, and Smart Loads](https://doi.org/10.1109/tii.2011.2158841) | Peter Pálenský, Dietmar Dietrich | IEEE Transactions on Industrial Informatics | 2011 | 3.807 | 🔒 |
+| 4 | [Smart Grid Technologies: Communication Technologies and Standards](https://doi.org/10.1109/tii.2011.2166794) | Vehbi Çağrı Güngör, Dilan Sahin, Taşkın Koçak ve 4 diğer | IEEE Transactions on Industrial Informatics | 2011 | 3.465 | 🔓 Açık |
+| 5 | [Short-Term Residential Load Forecasting Based on LSTM Recurrent Neural Network](https://doi.org/10.1109/tsg.2017.2753802) | Weicong Kong, Zhao Yang Dong, Youwei Jia ve 3 diğer | IEEE Transactions on Smart Grid | 2017 | 3.281 | 🔒 |
+| 6 | [Demand response and smart grids—A survey](https://doi.org/10.1016/j.rser.2013.10.022) | Pierluigi Siano | Renewable and Sustainable Energy Reviews | 2013 | 3.155 | 🔒 |
+| 7 | [Autonomous Demand-Side Management Based on Game-Theoretic Energy Consumption Scheduling for the Future Smart Grid](https://doi.org/10.1109/tsg.2010.2089069) | Amir-Hamed Mohsenian-Rad, Vincent W. S. Wong, Juri Jatskevich ve 2 diğer | IEEE Transactions on Smart Grid | 2010 | 3.129 | 🔒 |
+| 8 | [4th Generation District Heating (4GDH)](https://doi.org/10.1016/j.energy.2014.02.089) | Henrik Lund, S. Werner, Robin Wiltshire ve 4 diğer | Energy | 2014 | 3.117 | 🔒 |
+| 9 | [Toward a smart grid: power delivery for the 21st century](https://doi.org/10.1109/mpae.2005.1507024) | S. Massoud Amin, Bruce F. Wollenberg | IEEE Power and Energy Magazine | 2005 | 2.080 | 🔒 |
+| 10 | [Grid of the future](https://doi.org/10.1109/mpe.2008.931384) | Ali Ipakchi, Farrokh Albuyeh | IEEE Power and Energy Magazine | 2009 | 2.053 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Smart home energy management systems: Concept, configurations, and scheduling strategies](https://doi.org/10.1016/j.rser.2016.03.047) | Bin Zhou, Wentao Li, Ka Wing Chan ve 4 diğer | Renewable and Sustainable Energy Reviews | 2016 | 1.052 | 🔓 Açık |
+| 2 | [Smart grids and renewable energy systems: Perspectives and grid integration challenges](https://doi.org/10.1016/j.esr.2024.101299) | Muhammad Khalid | Energy Strategy Reviews | 2024 | 979 | 🔓 Açık |
+| 3 | [A survey on deep learning methods for power load and renewable energy forecasting in smart microgrids](https://doi.org/10.1016/j.rser.2021.110992) | Sheraz Aslam, Herodotos Herodotou, Syed Muhammad Mohsin ve 3 diğer | Renewable and Sustainable Energy Reviews | 2021 | 817 | 🔓 Açık |
+| 4 | [On heat pumps in smart grids: A review](https://doi.org/10.1016/j.rser.2016.11.182) | David S. Fischer, Hatef Madani | Renewable and Sustainable Energy Reviews | 2016 | 601 | 🔓 Açık |
+| 5 | [Recent advancement in smart grid technology: Future prospects in the electrical power network](https://doi.org/10.1016/j.asej.2020.05.004) | Osama Majeed Butt, Muhammad Zulqarnain, Tallal Majeed Butt | Ain Shams Engineering Journal | 2020 | 577 | 🔓 Açık |
+| 6 | [Electric vehicle fleet management in smart grids: A review of services, optimization and control aspects](https://doi.org/10.1016/j.rser.2015.12.014) | Junjie Hu, Hugo Gabriel Valente Morais, Tiago M. Sousa ve 1 diğer | Renewable and Sustainable Energy Reviews | 2015 | 554 | 🔓 Açık |
+| 7 | [Energy flexibility of residential buildings: A systematic review of characterization and quantification methods and applications](https://doi.org/10.1016/j.adapen.2021.100054) | Han Li, Zhe Wang, Tianzhen Hong ve 1 diğer | Advances in Applied Energy | 2021 | 552 | 🔓 Açık |
+| 8 | [Big data analytics in smart grids: a review](https://doi.org/10.1186/s42162-018-0007-5) | Yang Zhang, Tao Huang, Ettore Francesco Bompard | Energy Informatics | 2018 | 511 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

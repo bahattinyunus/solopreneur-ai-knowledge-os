@@ -17,6 +17,23 @@
 | 9 | [Study of the Total Demagnetization Fault of an AFPM Wind Generator](https://doi.org/10.1109/tec.2020.3021215) | Alexandra C. Barmpatza, Joya C. Kappatou | IEEE Transactions on Energy Conversion | 2020 | 23 | 🔒 |
 | 10 | [Axial Flux Permanent Magnet Generators for Direct-Drive Wind Turbines - Review and Optimal Design Studies](https://doi.org/10.1109/tia.2025.3577150) | Matin Vatani, Ali Mohammadi, Donovin D. Lewis ve 2 diğer | IEEE Transactions on Industry Applications | 2025 | 22 | 🔒 |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [A Magnetic-Geared Outer-Rotor Permanent-Magnet Brushless Machine for Wind Power Generation](https://doi.org/10.1109/tia.2009.2018974) | Linni Jian, K. T. Chau, J. Z. Jiang | IEEE Transactions on Industry Applications | 2009 | 356 | 🔒 |
+| 2 | [PM Wind Generator Topologies](https://doi.org/10.1109/tia.2005.858261) | Yicheng Chen, Pragasen Pillay, Azeem Khan | IEEE Transactions on Industry Applications | 2005 | 321 | 🔓 Açık |
+| 3 | [Estimation of the mechanical energy output of the kite wind generator](https://doi.org/10.1016/j.renene.2008.11.001) | Ivan Argatov, P. Rautakorpi, Risto Silvennoinen | Renewable Energy | 2009 | 185 | 🔒 |
+| 4 | [A new three-phase doubly salient permanent magnet machine for wind power generation](https://doi.org/10.1109/tia.2005.861910) | Ying Fan, K. T. Chau, Ming Cheng | IEEE Transactions on Industry Applications | 2006 | 149 | 🔓 Açık |
+| 5 | [The reliability of distributed wind generators](https://doi.org/10.1016/0378-7796(79)90021-x) | Edward P. Kahn | Electric Power Systems Research | 1979 | 130 | 🔒 |
+| 6 | [A New Architecture for Offshore Wind Farms](https://doi.org/10.1109/tpel.2008.921194) | Anish Prasai, Jung-Sik Yim, Deepak M. Divan ve 2 diğer | IEEE Transactions on Power Electronics | 2008 | 126 | 🔒 |
+| 7 | [Transient Stability Enhancement of Doubly Fed Induction Machine-Based Wind Generator by Bridge-Type Fault Current Limiter](https://doi.org/10.1109/tec.2015.2400220) | Gilmanur Rashid, Mohd. Hasan Ali | IEEE Transactions on Energy Conversion | 2015 | 103 | 🔒 |
+| 8 | [Hybrid ANFIS‐GA‐based control scheme for performance enhancement of a grid‐connected wind generator](https://doi.org/10.1049/iet-rpg.2017.0576) | Mahmoud A. Soliman, Hany Mohamed Hasanien, Haitham Zaki Azazi ve 2 diğer | IET Renewable Power Generation | 2018 | 97 | 🔒 |
+| 9 | [A lightweight low‐speed permanent magnet electrical generator for direct‐drive wind turbines](https://doi.org/10.1002/we.333) | Markus A. Mueller, Alasdair McDonald | Wind Energy | 2009 | 76 | 🔒 |
+| 10 | [A New Control Method for Wind Energy Conversion System Using a Doubly-Fed Synchronous Generator](https://doi.org/10.1541/ieejpes.126.225) | Rion Takahashi, Junji Tamura, Motoo Futami ve 2 diğer | IEEJ Transactions on Power and Energy | 2006 | 71 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

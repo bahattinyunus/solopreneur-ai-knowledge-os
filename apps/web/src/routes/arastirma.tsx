@@ -6,29 +6,37 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Switch } from "@/components/ui/switch";
 import {
-  FACULTIES, RESEARCH_DEPTS, RESEARCH_SINCE, RESEARCH_TOTAL, RESEARCH_UPDATED, type Faculty,
+  FACULTIES, RESEARCH_CLASSICS_TOTAL, RESEARCH_DEPTS, RESEARCH_REVIEWS_SINCE, RESEARCH_REVIEWS_TOTAL, RESEARCH_SINCE, RESEARCH_TOTAL, RESEARCH_UPDATED, type Faculty,
 } from "@/data/catalog.generated";
 import { formatNumber, getFaculty } from "@/lib/catalog";
 import { facultyResearchQuery } from "@/lib/queries";
-import { researchGroups } from "@/lib/research";
+import { researchGroups, researchPeriod, type ResearchPeriod } from "@/lib/research";
 import { useUrlFilter } from "@/lib/static-site";
 import { Container, PageHeader } from "@/components/site/page";
 import { ResearchList, ResearchPulseBars } from "@/components/site/research-list";
 import { cn } from "@/lib/utils";
 
 const TITLE = "Araştırma Gündemi — ZEHRA";
-const DESCRIPTION = `${RESEARCH_DEPTS} bölüm için ${RESEARCH_SINCE}'den beri en çok atıf alan ${formatNumber(RESEARCH_TOTAL)} çalışma: yazarlar, dergiler, atıf sayıları ve açık erişim bağlantılarıyla güncel literatür.`;
+const DESCRIPTION = `${RESEARCH_DEPTS} bölüm için ${RESEARCH_SINCE}'den beri en çok atıf alan ${formatNumber(RESEARCH_TOTAL)} çalışma: yazarlar, dergiler, atıf sayıları ve açık erişim bağlantılarıyla güncel literatür; yanında alanın ${formatNumber(RESEARCH_CLASSICS_TOTAL)} kurucu çalışması ve ${formatNumber(RESEARCH_REVIEWS_TOTAL)} açık erişimli derleme.`;
+const PERIODS: [ResearchPeriod, string][] = [
+  ["guncel", `${RESEARCH_SINCE} ve sonrası`],
+  ["kurucu", "Kurucu çalışmalar"],
+  ["derleme", "Açık derlemeler"],
+];
+const donemOf = (period: ResearchPeriod): { donem?: "kurucu" | "derleme" } => (period === "guncel" ? {} : { donem: period });
 const DEFAULT_FACULTY = FACULTIES[0]?.slug ?? "";
 
 export const Route = createFileRoute("/arastirma")({
-  validateSearch: (search: Record<string, unknown>): { fakulte?: string; q?: string; acik?: boolean } => {
+  validateSearch: (search: Record<string, unknown>): { fakulte?: string; q?: string; acik?: boolean; donem?: "kurucu" | "derleme" } => {
     const fakulte = search["fakulte"];
     const q = search["q"];
     const acik = search["acik"];
+    const donem = search["donem"];
     return {
       ...(typeof fakulte === "string" && fakulte ? { fakulte } : {}),
       ...(typeof q === "string" && q ? { q } : {}),
       ...(acik === true || acik === "true" || acik === 1 ? { acik: true } : {}),
+      ...(donem === "kurucu" || donem === "derleme" ? { donem } : {}),
     };
   },
   loaderDeps: ({ search }) => ({ fakulte: search.fakulte }),
@@ -61,6 +69,7 @@ function ResearchPage() {
   const faculty = getFaculty(useUrlFilter(search.fakulte) ?? "") ?? FACULTIES[0];
   const q = useUrlFilter(search.q) ?? "";
   const openOnly = useUrlFilter(search.acik ? "1" : undefined) === "1";
+  const period = researchPeriod(useUrlFilter(search.donem));
   if (!faculty) return null;
 
   return (
@@ -69,7 +78,7 @@ function ResearchPage() {
         image="monograflar"
         eyebrow="Araştırma gündemi"
         title={`${formatNumber(RESEARCH_TOTAL)} çalışmayla güncel literatür.`}
-        lead={`Her bölüm için ${RESEARCH_SINCE}'den beri en çok atıf alan on çalışma: kim yazdı, nerede yayımlandı, kaç atıf aldı. Bir satıra dokunarak yayını açabilirsiniz.`}
+        lead={`Her bölüm için ${RESEARCH_SINCE}'den beri en çok atıf alan on çalışma, alanın ${RESEARCH_SINCE} öncesindeki kurucu çalışmaları ve tam metni açık derlemeler: kim yazdı, nerede yayımlandı, kaç atıf aldı. Bir satıra dokunarak yayını açabilirsiniz.`}
       />
 
       <Container className="py-12">
@@ -80,7 +89,7 @@ function ResearchPage() {
               <Link
                 key={f.slug}
                 to="/arastirma"
-                search={{ fakulte: f.slug }}
+                search={{ fakulte: f.slug, ...donemOf(period) }}
                 replace
                 aria-current={active ? "page" : undefined}
                 className={cn(
@@ -97,13 +106,15 @@ function ResearchPage() {
         </nav>
 
         <Suspense fallback={<p className="py-20 text-center text-muted-foreground">Yükleniyor…</p>}>
-          <ResearchFaculty faculty={faculty} q={q} openOnly={openOnly} />
+          <ResearchFaculty faculty={faculty} q={q} openOnly={openOnly} period={period} />
         </Suspense>
 
         <p className="mt-16 max-w-3xl text-sm leading-relaxed text-muted-foreground">
           Listeler OpenAlex açık verisinden otomatik derlenir{RESEARCH_UPDATED ? ` (son derleme: ${RESEARCH_UPDATED})` : ""};
           her bölüm, çekirdek kavramıyla etiketlenmiş yayınlar üzerinden taranır. Atıf sayıları zamanla değişir ve
-          geniş kavramlarda komşu alanlardan çalışmalar da listeye girebilir. Depoda her bölümün klasöründe{" "}
+          geniş kavramlarda komşu alanlardan çalışmalar da listeye girebilir. Kurucu çalışmalar, aynı kavramda{" "}
+          {RESEARCH_SINCE} öncesinde yayımlanıp bugüne dek en çok atıf alanlardır; açık derlemeler ise {RESEARCH_REVIEWS_SINCE}'ten
+          beri yayımlanmış, tam metni herkese açık derleme makalelerdir. Depoda her bölümün klasöründe{" "}
           <code className="font-mono text-xs">ARASTIRMA_GUNDEMI.md</code> dosyası aynı listeyi tutar.
         </p>
       </Container>
@@ -111,15 +122,20 @@ function ResearchPage() {
   );
 }
 
-function ResearchFaculty({ faculty, q, openOnly }: { faculty: Faculty; q: string; openOnly: boolean }) {
+function ResearchFaculty({ faculty, q, openOnly, period }: { faculty: Faculty; q: string; openOnly: boolean; period: ResearchPeriod }) {
   const navigate = Route.useNavigate();
   const { data } = useSuspenseQuery(facultyResearchQuery(faculty.slug));
-  const groups = researchGroups(faculty, data, q, openOnly);
+  const groups = researchGroups(faculty, data, q, openOnly, period);
   const shown = groups.reduce((n, g) => n + g.works.length, 0);
-  const go = (next: { q: string; acik: boolean }) =>
+  const go = (next: { q: string; acik: boolean; donem?: ResearchPeriod }) =>
     void navigate({
       to: ".",
-      search: { fakulte: faculty.slug, ...(next.q ? { q: next.q } : {}), ...(next.acik ? { acik: true } : {}) },
+      search: {
+        fakulte: faculty.slug,
+        ...(next.q ? { q: next.q } : {}),
+        ...(next.acik ? { acik: true } : {}),
+        ...donemOf(next.donem ?? period),
+      },
       replace: true,
     });
 
@@ -132,7 +148,23 @@ function ResearchFaculty({ faculty, q, openOnly }: { faculty: Faculty; q: string
             {formatNumber(shown)} çalışma · {groups.length} bölüm
           </p>
         </div>
-        <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
+        <div className="flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center lg:justify-end">
+          <div role="group" aria-label="Dönem" className="inline-flex self-start rounded-full border border-border bg-card p-1 sm:self-auto">
+            {PERIODS.map(([value, label]) => (
+              <button
+                key={value}
+                type="button"
+                aria-pressed={period === value}
+                onClick={() => go({ q, acik: openOnly, donem: value })}
+                className={cn(
+                  "h-8 rounded-full px-3.5 text-sm transition-colors",
+                  period === value ? "bg-primary text-primary-foreground" : "text-muted-foreground hover:text-foreground",
+                )}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
           <div className="flex items-center gap-2.5">
             <Switch id="acik-erisim" checked={openOnly} onCheckedChange={(acik) => go({ q, acik })} />
             <Label htmlFor="acik-erisim" className="text-sm text-muted-foreground">Yalnızca açık erişim</Label>
@@ -155,7 +187,11 @@ function ResearchFaculty({ faculty, q, openOnly }: { faculty: Faculty; q: string
         <p className="py-20 text-center text-muted-foreground">
           {q || openOnly
             ? "Bu süzgeçlerle eşleşen çalışma yok. Aramayı değiştirmeyi ya da başka bir fakülte seçmeyi deneyin."
-            : "Bu birim için henüz araştırma gündemi derlenmedi."}
+            : period === "kurucu"
+              ? "Bu birim için henüz kurucu çalışmalar derlenmedi."
+              : period === "derleme"
+                ? "Bu birim için henüz açık erişimli derleme bulunamadı."
+              : "Bu birim için henüz araştırma gündemi derlenmedi."}
         </p>
       )}
 

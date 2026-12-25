@@ -17,6 +17,38 @@
 | 9 | [Current and future strategies for wine yeast lees valorization](https://doi.org/10.1016/j.foodres.2020.109352) | Alberto De Iseppi, Giovanna Lomolino, Matteo Marangon ve 1 diğer | Food Research International | 2020 | 177 | 🔓 Açık |
 | 10 | [Phenolic Compounds as Markers of Wine Quality and Authenticity](https://doi.org/10.3390/foods9121785) | Vakarė Merkytė, Edoardo Longo, Giulia Windisch ve 1 diğer | Foods | 2020 | 163 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Climate Change and Global Wine Quality](https://doi.org/10.1007/s10584-005-4704-2) | Gregory V. Jones, Michael A. White, Owen R. Cooper ve 1 diğer | Climatic Change | 2005 | 1.654 | 🔒 |
+| 2 | [Microbial biogeography of wine grapes is conditioned by cultivar, vintage, and climate](https://doi.org/10.1073/pnas.1317377110) | Nicholas A. Bokulich, John H. Thorngate III, Paul M. Richardson ve 1 diğer | Proceedings of the National Academy of Sciences | 2013 | 1.140 | 🔓 Açık |
+| 3 | [The concept of terroir in viticulture](https://doi.org/10.1080/09571260600633135) | Cornelis van Leeuwen, Gérard Seguin | Journal of Wine Research | 2006 | 1.060 | 🔒 |
+| 4 | [Growth Stages of the Grapevine: Phenological growth stages of the grapevine (Vitis vinifera L. ssp. vinifera)—Codes and descriptions according to the extended BBCH scale](https://doi.org/10.1111/j.1755-0238.1995.tb00085.x) | D. Lorenz, Klaus Werner Eichhorn, H. Bleiholder ve 3 diğer | Australian Journal of Grape and Wine Research | 1995 | 987 | 🔓 Açık |
+| 5 | [The Impact of Climate Change on Viticulture and Wine Quality](https://doi.org/10.1017/jwe.2015.21) | Cornelis van Leeuwen, Philippe Darriet | Journal of Wine Economics | 2016 | 751 | 🔓 Açık |
+| 6 | [General Viticulture](https://doi.org/10.1525/9780520353183) | Winkler Cook, A. J. Winkler, James A. Cook ve 2 diğer | University of California Press eBooks | 1974 | 709 | 🔒 |
+| 7 | [An Update on the Impact of Climate Change in Viticulture and Potential Adaptations](https://doi.org/10.3390/agronomy9090514) | Cornelis van Leeuwen, Agnès Destrac-Irvine, Matthieu Dubernet ve 7 diğer | Agronomy | 2019 | 642 | 🔓 Açık |
+| 8 | [Managing Grapevine Trunk Diseases With Respect to Etiology and Epidemiology: Current Strategies and Future Prospects](https://doi.org/10.1094/pdis-04-17-0512-fe) | David Gramaje, J. R. Úrbez‐Torres, Mark Sosnowski | Plant Disease | 2017 | 606 | 🔓 Açık |
+| 9 | [Climate change and viticulture: A European perspective on climatology, carbon dioxide and UV-B effects](https://doi.org/10.1111/j.1755-0238.2000.tb00156.x) | HANSR SCHULTZ | Australian Journal of Grape and Wine Research | 2000 | 576 | 🔒 |
+| 10 | [Composition and Quality of Musts and Wines of California Grapes](https://doi.org/10.3733/hilg.v15n06p493) | Maynard A. Amerine, A. J. Winkler | Hilgardia | 1944 | 535 | 🔓 Açık |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Managing Grapevine Trunk Diseases With Respect to Etiology and Epidemiology: Current Strategies and Future Prospects](https://doi.org/10.1094/pdis-04-17-0512-fe) | David Gramaje, J. R. Úrbez‐Torres, Mark Sosnowski | Plant Disease | 2017 | 606 | 🔓 Açık |
+| 2 | [Grapevine Responses to Heat Stress and Global Warming](https://doi.org/10.3390/plants9121754) | Xenophon Venios, Elias Korkas, Aspasia A. Nisiotou ve 1 diğer | Plants | 2020 | 333 | 🔓 Açık |
+| 3 | [Future Climate Change Impacts on European Viticulture: A Review on Recent Scientific Advances](https://doi.org/10.3390/atmos12040495) | Fotoula E. Droulia, Ioannis Charalampopoulos | Atmosphere | 2021 | 249 | 🔓 Açık |
+| 4 | [Plasmopara viticola the Causal Agent of Downy Mildew of Grapevine: From Its Taxonomy to Disease Management](https://doi.org/10.3389/fmicb.2022.889472) | Kseniia Koledenkova, Qassim Esmaeel, Cédric Jacquard ve 3 diğer | Frontiers in Microbiology | 2022 | 225 | 🔓 Açık |
+| 5 | [Functional Properties of Grape and Wine Polyphenols](https://doi.org/10.1007/s11130-015-0518-1) | Giovanna Giovinazzo, Francesco Grieco | Plant Foods for Human Nutrition | 2015 | 186 | 🔓 Açık |
+| 6 | [Phenolic Compounds as Markers of Wine Quality and Authenticity](https://doi.org/10.3390/foods9121785) | Vakarė Merkytė, Edoardo Longo, Giulia Windisch ve 1 diğer | Foods | 2020 | 164 | 🔓 Açık |
+| 7 | [Recent advancements in understanding the terroir effect on aromas in grapes and wines](https://doi.org/10.20870/oeno-one.2020.54.4.3983) | Cornelis van Leeuwen, Jean‐Christophe Barbe, Philippe Darriet ve 12 diğer | OENO One | 2020 | 163 | 🔓 Açık |
+| 8 | [The Role of Biostimulants as Alleviators of Biotic and Abiotic Stresses in Grapevine: A Review](https://doi.org/10.3390/plants11030396) | Eliana Monteiro, Berta C. Gonçalves, Isabel Cortez ve 1 diğer | Plants | 2022 | 140 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

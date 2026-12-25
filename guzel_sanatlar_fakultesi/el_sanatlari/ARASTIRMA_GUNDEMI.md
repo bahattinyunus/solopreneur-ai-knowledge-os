@@ -17,6 +17,38 @@
 | 9 | [Sustainable development of micro firms: examining the effects of cooperation on handicraft firm's performance through innovation capability](https://doi.org/10.1108/ijoem-11-2019-0989) | Mohsin Shafi | International Journal of Emerging Markets | 2020 | 108 | 🔒 |
 | 10 | [Crafts as a key factor in local development: Bibliometric analysis](https://doi.org/10.1016/j.heliyon.2023.e13039) | David Fernández Bellver, María Belén Prados‐Peña, Ana García López ve 1 diğer | Heliyon | 2023 | 91 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Proto-industrialization: The First Phase of the Industrialization Process](https://doi.org/10.1017/s0022050700075495) | Franklin F. Mendels | The Journal of Economic History | 1972 | 841 | 🔒 |
+| 2 | [Souvenirs: Icons of meaning, commercialization and commoditization](https://doi.org/10.1016/j.tourman.2011.10.007) | Kristen K. Swanson, Dallen J. Timothy | Tourism Management | 2011 | 551 | 🔒 |
+| 3 | [Diversity of plant uses in two Caiçara communities from the Atlantic Forest coast, Brazil](https://doi.org/10.1023/a:1008920301824) | Natália Hanazaki, Jorge Yoshio Tamashiro, Hermógenes F. Leitão-Filho ve 1 diğer | Biodiversity and Conservation | 2000 | 473 | 🔒 |
+| 4 | [IMPLEMENTASI DIGITAL MARKETING TERHADAP PENINGKATAN PENJUALAN HASIL HOME INDUSTRI](https://doi.org/10.32670/coopetition.v10i1.25) | Risa Ratna Gumilang | Coopetition: Jurnal Ilmiah Manajemen | 2019 | 468 | 🔓 Açık |
+| 5 | [Preservation of Cultural Heritage Embodied in Traditional Crafts in the Developing Countries. A Case Study of Pakistani Handicraft Industry](https://doi.org/10.3390/su10051336) | Yongzhong Yang, Mohsin Shafi, Xiaoting Song ve 1 diğer | Sustainability | 2018 | 347 | 🔓 Açık |
+| 6 | [Arts and Crafts](https://doi.org/10.1086/226635) | Howard Saul Becker | American Journal of Sociology | 1978 | 335 | 🔒 |
+| 7 | [Tourist loyalty to a local cultural event: The case of Turkmen handicrafts festival](https://doi.org/10.1016/j.tourman.2015.06.027) | Arman Akhoondnejad | Tourism Management | 2015 | 327 | 🔒 |
+| 8 | [Conducting case study research in non-profit organisations](https://doi.org/10.1108/qmr-04-2013-0024) | Ardhendu Shekhar Singh | Qualitative Market Research: An International Journal | 2013 | 286 | 🔒 |
+| 9 | [The origins of swadeshi (home industry): cloth and Indian society, 1700–1930](https://doi.org/10.1017/cbo9780511819582.012) | Christopher Alan Bayly | Cambridge University Press eBooks | 1986 | 276 | 🔒 |
+| 10 | [Analysis of the cultural value of local livestock breeds: a methodology](https://doi.org/10.1046/j.1439-0388.2003.00365.x) | Gustavo C. Gandini, E. Villa | Journal of Animal Breeding and Genetics | 2003 | 272 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Crafts as a key factor in local development: Bibliometric analysis](https://doi.org/10.1016/j.heliyon.2023.e13039) | David Fernández Bellver, María Belén Prados‐Peña, Ana García López ve 1 diğer | Heliyon | 2023 | 92 | 🔓 Açık |
+| 2 | [INNOVATION IN TRADITIONAL HANDICRAFT COMPANIES TOWARDS SUSTAINABLE DEVELOPMENT. A SYSTEMATIC LITERATURE REVIEW](https://doi.org/10.3846/tede.2022.17085) | Mohsin Shafi, Katarzyna Szopik‐Depczyńska, Katarzyna Cheba ve 3 diğer | Technological and Economic Development of Economy | 2022 | 87 | 🔓 Açık |
+| 3 | [A Systematic Review of the Traditional Handicrafts Preservation Toward Sustainable Intangible Cultural Heritage](https://doi.org/10.1177/21582440251337837) | Chen Ding, Nor Atiah Ismail, Mohd Kher Hussein ve 1 diğer | SAGE Open | 2025 | 46 | 🔓 Açık |
+| 4 | [A Systematic Literature Review of Handicraft Heritage Co-design Towards Sustainable Development](https://doi.org/10.59953/paperasia.v40i5b.183) | Qin Shiwen, Zuriawati Ahmad Zahari | PaperAsia | 2024 | 7 | 🔓 Açık |
+| 5 | [An Aesthetic “Touch” for the Development of Rattan Bag Handicraft Products in Indonesia: A Systematic Literature Review](https://doi.org/10.15294/harmonia.v24i1.43311) | Dwi Cahyadi, Siti Haida Ismail, Roslina Mohammad ve 2 diğer | Harmonia: Journal of Arts Research and Education | 2024 | 7 | 🔓 Açık |
+| 6 | [Sustainable Handicrafts in the Digital Era: A Systematic Literature Review on Consumer Buying Behavior and Environmental Concerns](https://doi.org/10.52783/eel.v15i2.2924) | Nainsee Singh, Mayank Chauhan, Vinod Kumar Singh | — | 2025 | 3 | 🔓 Açık |
+| 7 | [The ‘hand-brain-emotion’ axis: a theoretical model for handicraft art-based intervention in anxiety disorders through neuroplasticity and autonomic regulation](https://doi.org/10.3389/fpsyg.2026.1786210) | Ruiqiao Guan, Wenxiao Wang, Jiaming Dai ve 1 diğer | Frontiers in Psychology | 2026 | 2 | 🔓 Açık |
+| 8 | [SUSTAINING TRADITIONAL HANDICRAFTS THROUGH VILLAGE TOURISM: A SYSTEMATIC LITERATURE REVIEW](https://doi.org/10.64672/ijifr/26.10.14.02.010) | S. Simi, Manjula K G | International Journal Of Informative and Futuristic Research | 2026 | 0 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

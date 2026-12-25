@@ -17,6 +17,33 @@
 | 9 | [Simulation of tensile behavior of tobacco leaf using the discrete element method (DEM)](https://doi.org/10.1016/j.compag.2022.107570) | Yuyuan Tian, Zhiwei Zeng, Hao Gong ve 3 diğer | Computers and Electronics in Agriculture | 2022 | 42 | 🔒 |
 | 10 | [Analysis of the relationship between color and natural pigments of tobacco leaves during curing](https://doi.org/10.1038/s41598-023-50801-1) | Meng Yang, Yuanhui Wang, Weimin Guo ve 7 diğer | Scientific Reports | 2024 | 40 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Spectral Distribution of Light in a Tobacco Canopy and Effects of End-of-Day Light Quality on Growth and Development](https://doi.org/10.1104/pp.47.6.775) | Michael John Kasperbauer | Plant Physiology | 1971 | 314 | 🔓 Açık |
+| 2 | [The influence of UV-B radiation on the physicochemical nature of tobacco (Nicotiana tabacum L.) leaf surfaces](https://doi.org/10.1093/jxb/47.1.99) | Jeremy D. Barnes, Kevin E. Percy, Nigel D. Paul ve 5 diğer | Journal of Experimental Botany | 1996 | 155 | 🔒 |
+| 3 | [Kinetin-Induced Chloroplast Maturation in Cultures of Tobacco Tissue](https://doi.org/10.1126/science.149.3690.1387) | David A. Stetler, W. M. Laetsch | Science | 1965 | 145 | 🔒 |
+| 4 | [Radioactivity of tobacco trichomes and insoluble cigarette smoke particles](https://doi.org/10.1038/249215a0) | Edward A. Martell | Nature | 1974 | 143 | 🔒 |
+| 5 | [Phloem‐specific expression of pyrophosphatase inhibits long distance transport of carbohydrates and amino acids in tobacco plants](https://doi.org/10.1111/j.1365-3040.1996.tb00225.x) | Peter Geigenberger, J. LERCHI, Mark Stitt ve 1 diğer | Plant, Cell & Environment | 1996 | 125 | 🔒 |
+| 6 | [Studies on ribonuclease in tobacco leaves I. Purification and properties](https://doi.org/10.1016/0006-3002(57)90051-3) | Walter Frisch-Niggemeyer, K.K. Reddi | Biochimica et Biophysica Acta | 1957 | 122 | 🔒 |
+| 7 | [Metabolism of Nicotine by Tobacco-feeding Insects](https://doi.org/10.1038/204300a0) | L. S. Self, F. E. Guthrie, Ernest Hodgson | Nature | 1964 | 116 | 🔒 |
+| 8 | [Incorporation of C14-amino acids into proteins of leaf disks and cell-free fractions of tobacco leaves](https://doi.org/10.1016/0003-9861(56)90187-4) | Mary L. Stephenson, Kenneth Vivian Thimann, Paul C. Zamecnik | Archives of Biochemistry and Biophysics | 1956 | 111 | 🔒 |
+| 9 | [Tobacco-Specific Nitrosamines in the Tobacco and Mainstream Smoke of U.S. Commercial Cigarettes](https://doi.org/10.1021/acs.chemrestox.6b00268) | Selvin H. Edwards, Lana M. Rossiter, Kenneth M. Taylor ve 4 diğer | Chemical Research in Toxicology | 2016 | 110 | 🔓 Açık |
+| 10 | [Identification and comparative expression analysis of odorant binding protein genes in the tobacco cutworm Spodoptera litura](https://doi.org/10.1038/srep13800) | Shaohua Gu, Jing‐Jiang Zhou, Shang Gao ve 4 diğer | Scientific Reports | 2015 | 100 | 🔓 Açık |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Shaping the future of tobacco through microbial insights: a review of advances and applications](https://doi.org/10.3389/fbioe.2025.1548323) | Wei Hu, Jiaxing Yuan, Jiaxiang Fei ve 5 diğer | Frontiers in Bioengineering and Biotechnology | 2025 | 10 | 🔓 Açık |
+| 2 | [Comparative effects of alternate tobacco products and traditional tobacco smoking on various organ/systems: A guide to regulators and health policy makers](https://doi.org/10.1016/j.toxrep.2025.102100) | Saheed Olanrewaju Afolabi, Solomon O. Olaoye, Nyamgee Amase ve 1 diğer | Toxicology Reports | 2025 | 6 | 🔓 Açık |
+| 3 | [Antifungal products and associated mechanisms of action in the fight against Didymella segeticola responsible for tea and tobacco leaf spot diseases](https://doi.org/10.1016/j.pestbp.2026.107168) | Christian Bailly | Pesticide Biochemistry and Physiology | 2026 | 0 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

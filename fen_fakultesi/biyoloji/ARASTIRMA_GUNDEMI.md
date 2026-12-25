@@ -17,6 +17,38 @@
 | 9 | [clusterProfiler 4.0: A universal enrichment tool for interpreting omics data](https://doi.org/10.1016/j.xinn.2021.100141) | Tianzhi Wu, Erqiang Hu, Shuangbin Xu ve 11 diğer | The Innovation | 2021 | 16.900 | 🔓 Açık |
 | 10 | [Integrated analysis of multimodal single-cell data](https://doi.org/10.1016/j.cell.2021.04.048) | Yuhan Hao, Stephanie Hao, Erica Andersen‐Nissen ve 22 diğer | Cell | 2021 | 15.908 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2](https://doi.org/10.1186/s13059-014-0550-8) | Michael I. Love, Wolfgang K. Huber, Simon Anders | Genome biology | 2014 | 99.828 | 🔓 Açık |
+| 2 | [Hallmarks of Cancer: The Next Generation](https://doi.org/10.1016/j.cell.2011.02.013) | Douglas Hanahan, Robert A. Weinberg | Cell | 2011 | 80.611 | 🔓 Açık |
+| 3 | [Gapped BLAST and PSI-BLAST: a new generation of protein database search programs](https://doi.org/10.1093/nar/25.17.3389) | Stephen F. Altschul, Thomas L. Madden, A A Schäffer ve 4 diğer | Nucleic Acids Research | 1997 | 79.362 | 🔓 Açık |
+| 4 | [CLUSTAL W: improving the sensitivity of progressive multiple sequence alignment through sequence weighting, position-specific gap penalties and weight matrix choice](https://doi.org/10.1093/nar/22.22.4673) | Julie Thompson, Desmond G. Higgins, Toby James Gibson | Nucleic Acids Research | 1994 | 69.966 | 🔓 Açık |
+| 5 | [The neighbor-joining method: a new method for reconstructing phylogenetic trees.](https://doi.org/10.1093/oxfordjournals.molbev.a040454) | Naruya Saitou, Masatoshi Nei | Molecular Biology and Evolution | 1987 | 67.347 | 🔓 Açık |
+| 6 | [Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles](https://doi.org/10.1073/pnas.0506580102) | Aravind Subramanian, Pablo Tamayo, Vamsi K. Mootha ve 8 diğer | Proceedings of the National Academy of Sciences | 2005 | 55.425 | 🔓 Açık |
+| 7 | [Cytoscape: A Software Environment for Integrated Models of Biomolecular Interaction Networks](https://doi.org/10.1101/gr.1239303) | Paul T. Shannon, Andrew Markiel, Owen W. Ozier ve 6 diğer | Genome Research | 2003 | 53.152 | 🔓 Açık |
+| 8 | [MAFFT Multiple Sequence Alignment Software Version 7: Improvements in Performance and Usability](https://doi.org/10.1093/molbev/mst010) | Kazutaka Katoh, Daron M. Standley | Molecular Biology and Evolution | 2013 | 49.157 | 🔓 Açık |
+| 9 | [CONFIDENCE LIMITS ON PHYLOGENIES: AN APPROACH USING THE BOOTSTRAP](https://doi.org/10.1111/j.1558-5646.1985.tb00420.x) | Joseph Felsenstein | Evolution | 1985 | 48.697 | 🔓 Açık |
+| 10 | [Gene Ontology: tool for the unification of biology](https://doi.org/10.1038/75556) | Michael Ashburner, Catherine A. Ball, Judith A. Blake ve 17 diğer | Nature Genetics | 2000 | 47.564 | 🔓 Açık |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [The biology, function, and biomedical applications of exosomes](https://doi.org/10.1126/science.aau6977) | Raghu Kalluri, Valerie S. LeBleu | Science | 2020 | 12.211 | 🔓 Açık |
+| 2 | [Shedding light on the cell biology of extracellular vesicles](https://doi.org/10.1038/nrm.2017.125) | Guillaume van Niel, Gisela D’Angelo, Graça Raposo | Nature Reviews Molecular Cell Biology | 2018 | 9.116 | 🔓 Açık |
+| 3 | [Ferroptosis: mechanisms, biology and role in disease](https://doi.org/10.1038/s41580-020-00324-8) | Xuejun Jiang, Brent R. Stockwell, Marcus Conrad | Nature Reviews Molecular Cell Biology | 2021 | 8.501 | 🔓 Açık |
+| 4 | [Ferroptosis: A Regulated Cell Death Nexus Linking Metabolism, Redox Biology, and Disease](https://doi.org/10.1016/j.cell.2017.09.021) | Brent R. Stockwell, José Pedro Friedmann Angeli, Hülya Bayır ve 24 diğer | Cell | 2017 | 8.470 | 🔓 Açık |
+| 5 | [Hallmarks of aging: An expanding universe](https://doi.org/10.1016/j.cell.2022.11.001) | Carlos López-Otín, María A. Blasco, Linda Partridge ve 2 diğer | Cell | 2023 | 8.400 | 🔓 Açık |
+| 6 | [From Dietary Fiber to Host Physiology: Short-Chain Fatty Acids as Key Bacterial Metabolites](https://doi.org/10.1016/j.cell.2016.05.041) | Ara Koh, Filipe De Vadder, Petia Kovatcheva‐Datchary ve 1 diğer | Cell | 2016 | 8.160 | 🔓 Açık |
+| 7 | [Molecular mechanisms of cell death: recommendations of the Nomenclature Committee on Cell Death 2018](https://doi.org/10.1038/s41418-017-0012-4) | Lorenzo Galluzzi, Ilio Vitale, Stuart A. Aaronson ve 97 diğer | Cell Death and Differentiation | 2018 | 7.883 | 🔓 Açık |
+| 8 | [mTOR Signaling in Growth, Metabolism, and Disease](https://doi.org/10.1016/j.cell.2017.02.004) | Robert A. Saxton, David M. Sabatini | Cell | 2017 | 7.481 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

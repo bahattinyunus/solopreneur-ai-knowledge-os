@@ -17,6 +17,33 @@
 | 9 | [Radar Energy Warfare and the Challenges of Stealth Technology](https://doi.org/10.1007/978-3-030-40619-6) | Bahman Zohuri | Springer eBooks | 2020 | 73 | 🔒 |
 | 10 | [Improving anti-jamming decision-making strategies for cognitive radar via multi-agent deep reinforcement learning](https://doi.org/10.1016/j.dsp.2023.103952) | Wen Qiang Jiang, Yihui Ren, Yanping Wang | Digital Signal Processing | 2023 | 67 | 🔒 |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [The advanced multifunction RF concept](https://doi.org/10.1109/tmtt.2005.843485) | G.C. Tavik, C.L. Hilterbrick, James B. Evins ve 8 diğer | IEEE Transactions on Microwave Theory and Techniques | 2005 | 405 | 🔒 |
+| 2 | [A survey of radar ECM and ECCM](https://doi.org/10.1109/7.395232) | Li Neng-Jing, Zhang Yi-Ting | IEEE Transactions on Aerospace and Electronic Systems | 1995 | 353 | 🔒 |
+| 3 | [Electronic warfare systems](https://doi.org/10.1109/22.989948) | Anthony E. Spezio | IEEE Transactions on Microwave Theory and Techniques | 2002 | 317 | 🔓 Açık |
+| 4 | [Digital Techniques for Wideband Receivers](https://doi.org/10.1049/sbra005e) | James Tsui | Institution of Engineering and Technology eBooks | 2004 | 234 | 🔒 |
+| 5 | [Introduction to RF Stealth](https://doi.org/10.1049/sbra120e) | David Lynch | Institution of Engineering and Technology eBooks | 2004 | 162 | 🔒 |
+| 6 | [Reconfigurable planar filters](https://doi.org/10.1109/mmm.2009.933590) | Jia‐Sheng Hong | IEEE Microwave Magazine | 2009 | 159 | 🔒 |
+| 7 | [Fifty years of instantaneous frequency measurement](https://doi.org/10.1049/iet-rsn.2011.0177) | P.W. East | IET Radar, Sonar & Navigation | 2012 | 153 | 🔒 |
+| 8 | [Pulse Doppler Radar: Principles, technology, applications](https://doi.org/10.1049/sbra024e) | Clive M. Alabaster | Institution of Engineering and Technology eBooks | 2012 | 121 | 🔒 |
+| 9 | [Microwave Receivers with Electronic Warfare Applications](https://doi.org/10.1049/sbra017e) | James Tsui | Institution of Engineering and Technology eBooks | 2005 | 117 | 🔒 |
+| 10 | [Modeling and analyzing interference signal in a complex electromagnetic environment](https://doi.org/10.1186/s13638-015-0498-8) | Chuntong Liu, Rong-jing Wu, Zhen-xin He ve 3 diğer | EURASIP Journal on Wireless Communications and Networking | 2016 | 115 | 🔓 Açık |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Multifunction RF Systems for Naval Platforms](https://doi.org/10.3390/s18072076) | Peter W. Moo, David D. J. DiFilippo | Sensors | 2018 | 54 | 🔓 Açık |
+| 2 | [Cognitive Electronic Warfare In The Continuous Control Missions Of Unmanned Aerial Vehicles: A Comprehensive Review From An Artificial Intelligence Perspective](https://doi.org/10.17134/khosbd.1909594) | Onur Battal, Mert Karahan | Savunma Bilimleri Dergisi | 2026 | 0 | 🔓 Açık |
+| 3 | ["A Mini-Review on the Environmental Physiological Impact of Electronic Warfare on Public Health"](https://doi.org/10.26717/bjstr.2022.47.007476) | Elaine M. Hull | Biomedical Journal of Scientific & Technical Research | 2022 | 0 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

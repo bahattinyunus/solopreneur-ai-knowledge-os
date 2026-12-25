@@ -17,6 +17,38 @@
 | 9 | [Transitioning organizations to post-quantum cryptography](https://doi.org/10.1038/s41586-022-04623-2) | David Joseph, Rafael Misoczki, Marc Manzano ve 7 diğer | Nature | 2022 | 484 | 🔒 |
 | 10 | [Quantum Key Distribution: A Networking Perspective](https://doi.org/10.1145/3402192) | Miralem Mehić, Marcin Niemiec, Stefan Raß ve 8 diğer | ACM Computing Surveys | 2020 | 473 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Quantum cryptography based on Bell’s theorem](https://doi.org/10.1103/physrevlett.67.661) | Artur K. Ekert | Physical Review Letters | 1991 | 13.350 | 🔒 |
+| 2 | [Quantum entanglement](https://doi.org/10.1103/revmodphys.81.865) | Ryszard Horodecki, Paweł Horodecki, Michał Horodecki ve 1 diğer | Reviews of Modern Physics | 2009 | 13.167 | 🔓 Açık |
+| 3 | [Quantum Computation and Quantum Information: 10th Anniversary Edition](https://doi.org/10.1017/cbo9780511976667) | Michael A. Nielsen, Isaac L. Chuang | Cambridge University Press eBooks | 2012 | 11.076 | 🔒 |
+| 4 | [Quantum cryptography](https://doi.org/10.1103/revmodphys.74.145) | Nicolas Gisin, Grégoire Ribordy, Wolfgang Tittel ve 1 diğer | Reviews of Modern Physics | 2002 | 10.263 | 🔓 Açık |
+| 5 | [Quantum cryptography: Public key distribution and coin tossing](https://doi.org/10.1016/j.tcs.2014.05.025) | Charles H. Bennett, Gilles Brassard | Theoretical Computer Science | 2014 | 6.120 | 🔓 Açık |
+| 6 | [The security of practical quantum key distribution](https://doi.org/10.1103/revmodphys.81.1301) | Valerio Scarani, Helle Bechmann-Pasquinucci, Nicolas J. Cerf ve 3 diğer | Reviews of Modern Physics | 2009 | 4.732 | 🔓 Açık |
+| 7 | [Simple Proof of Security of the BB84 Quantum Key Distribution Protocol](https://doi.org/10.1103/physrevlett.85.441) | Peter W. Shor, John P. Preskill | Physical Review Letters | 2000 | 3.767 | 🔓 Açık |
+| 8 | [Quantum cryptography using any two nonorthogonal states](https://doi.org/10.1103/physrevlett.68.3121) | Charles H. Bennett | Physical Review Letters | 1992 | 3.594 | 🔒 |
+| 9 | [Quantum cryptography without Bell’s theorem](https://doi.org/10.1103/physrevlett.68.557) | Charles H. Bennett, Gilles Brassard, N. David Mermin | Physical Review Letters | 1992 | 3.060 | 🔒 |
+| 10 | [Decoy State Quantum Key Distribution](https://doi.org/10.1103/physrevlett.94.230504) | Hoi‐Kwong Lo, Xiongfeng Ma, Kai Chen | Physical Review Letters | 2005 | 2.825 | 🔓 Açık |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Quantum algorithms: an overview](https://doi.org/10.1038/npjqi.2015.23) | Ashley Montanaro | npj Quantum Information | 2016 | 1.682 | 🔓 Açık |
+| 2 | [Private quantum computation: an introduction to blind quantum computing and related protocols](https://doi.org/10.1038/s41534-017-0025-3) | Joseph F. Fitzsimons | npj Quantum Information | 2017 | 431 | 🔓 Açık |
+| 3 | [Advances in device-independent quantum key distribution](https://doi.org/10.1038/s41534-023-00684-x) | Víctor Zapatero, Tim van Leent, Rotem Arnon-Friedman ve 4 diğer | npj Quantum Information | 2023 | 265 | 🔓 Açık |
+| 4 | [Exploring Post-Quantum Cryptography: Review and Directions for the Transition Process](https://doi.org/10.3390/technologies12120241) | Kanza Cherkaoui Dekkaki, Igor Alexander Bello Tasic, Maria‐Dolores Cano | Technologies | 2024 | 164 | 🔓 Açık |
+| 5 | [Post-Quantum Security: Opportunities and Challenges](https://doi.org/10.3390/s23218744) | Silong Li, Yuxiang Chen, Lin Chen ve 5 diğer | Sensors | 2023 | 150 | 🔓 Açık |
+| 6 | [Artificial intelligence and quantum cryptography](https://doi.org/10.1186/s40543-024-00416-6) | Petar Radanliev | Journal of Analytical Science & Technology | 2024 | 147 | 🔓 Açık |
+| 7 | [Post-Quantum and Code-Based Cryptography—Some Prospective Research Directions](https://doi.org/10.3390/cryptography5040038) | Chithralekha Balamurugan, Kalpana Singh, Ganeshvani Ganesan ve 1 diğer | Cryptography | 2021 | 123 | 🔓 Açık |
+| 8 | [Quantum Cryptography for Future Networks Security: A Systematic Review](https://doi.org/10.1109/access.2024.3504815) | Durr-E-Shahwar, Muhammad Imran, Ahmed B. Altamimi ve 3 diğer | IEEE Access | 2024 | 120 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

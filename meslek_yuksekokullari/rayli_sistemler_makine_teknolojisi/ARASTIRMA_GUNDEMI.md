@@ -17,6 +17,23 @@
 | 9 | [Fatigue life assessment methods for railway vehicle bogie frames](https://doi.org/10.1016/j.engfailanal.2020.104725) | Ruixian Xiu, Maksym Spiryagin, Qing Wu ve 2 diğer | Engineering Failure Analysis | 2020 | 99 | 🔒 |
 | 10 | [Disturbance observer-based sliding mode control of active vertical suspension for high-speed rail vehicles](https://doi.org/10.1080/00423114.2024.2305296) | Huailong Shi, Jing Zeng, Jinying Guo | Vehicle System Dynamics | 2024 | 96 | 🔒 |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [HIGH-SPEED RAILWAY LINES ON SOFT GROUND: DYNAMIC BEHAVIOUR AT CRITICAL TRAIN SPEED](https://doi.org/10.1006/jsvi.1999.2647) | Christian Madshus, Amir Massoud Kaynia | Journal of Sound and Vibration | 2000 | 497 | 🔒 |
+| 2 | [Vehicle-Bridge Interaction Element for Dynamic Analysis](https://doi.org/10.1061/(asce)0733-9445(1997)123:11(1512)) | Y.B. Yang, J. D. Yau | Journal of Structural Engineering | 1997 | 441 | 🔒 |
+| 3 | [VERTICAL DYNAMIC INTERACTION BETWEEN TRAIN AND TRACK INFLUENCE OF WHEEL AND TRACK IMPERFECTIONS](https://doi.org/10.1006/jsvi.1995.0566) | Jens C. O. Nielsen, Annika Igeland | Journal of Sound and Vibration | 1995 | 391 | 🔒 |
+| 4 | [ANALYSES OF DYNAMIC RESPONSE OF VEHICLE AND TRACK COUPLING SYSTEM WITH RANDOM IRREGULARITY OF TRACK VERTICAL PROFILE](https://doi.org/10.1006/jsvi.2002.5107) | Xiaoyan Lei, Nao-Aki NODA | Journal of Sound and Vibration | 2002 | 388 | 🔒 |
+| 5 | [Innovative design for wheeled locomotion in rough terrain](https://doi.org/10.1016/s0921-8890(02)00240-3) | Roland Siegwart, Pierre Lamon, T. Estier ve 2 diğer | Robotics and Autonomous Systems | 2002 | 322 | 🔒 |
+| 6 | [A dynamic model for the vertical interaction of the rail track and wagon system](https://doi.org/10.1016/s0020-7683(01)00224-4) | Yan Quan Sun, Manicka Dhanasekar | International Journal of Solids and Structures | 2002 | 271 | 🔒 |
+| 7 | [Experimental investigation into ground vibrations induced by very high speed trains on a non-ballasted track](https://doi.org/10.1016/j.soildyn.2015.02.002) | Wanming Zhai, Kai Wei, Xiaolin Song ve 1 diğer | Soil Dynamics and Earthquake Engineering | 2015 | 265 | 🔓 Açık |
+| 8 | [Improved design of dynamic vibration absorber by using the inerter and its application in vehicle suspension](https://doi.org/10.1016/j.jsv.2015.06.045) | Yujie Shen, Long Chen, Xiaofeng Yang ve 2 diğer | Journal of Sound and Vibration | 2015 | 232 | 🔒 |
+| 9 | [Intelligent Fault Diagnosis of the High-Speed Train With Big Data Based on Deep Neural Networks](https://doi.org/10.1109/tii.2017.2683528) | Hexuan Hu, Tang Bo, Xuejiao Gong ve 2 diğer | IEEE Transactions on Industrial Informatics | 2017 | 231 | 🔒 |
+| 10 | [Dynamic interaction between a lumped mass vehicle and a discretely supported continuous rail track](https://doi.org/10.1016/s0045-7949(96)00401-4) | Wanming Zhai, Zhenqi Cai | Computers & Structures | 1997 | 227 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

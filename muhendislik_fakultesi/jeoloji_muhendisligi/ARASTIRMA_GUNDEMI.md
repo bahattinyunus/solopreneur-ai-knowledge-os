@@ -17,6 +17,23 @@
 | 9 | [Microplastic distribution within core sediments of beach and its responses to anthropogenic activities](https://doi.org/10.1016/j.marpolbul.2021.113256) | Rashid Pervez, Yonghong Wang | Marine Pollution Bulletin | 2021 | 42 | 🔒 |
 | 10 | [Vertical distribution and contamination assessment of heavy metals in sediment cores of ship breaking area of Bangladesh](https://doi.org/10.1007/s10653-021-00919-w) | Mohammad Belal Hossain, Umme Hani Runu, Md. Milon Sarker ve 2 diğer | Environmental Geochemistry and Health | 2021 | 39 | 🔒 |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [210Pb sediment radiochronology: An integrated formulation and classification of dating models](https://doi.org/10.1016/j.gca.2010.12.024) | Joan-Albert Sánchez-Cabeza, Ana Carolina Ruíz-Fernández | Geochimica et Cosmochimica Acta | 2012 | 732 | 🔒 |
+| 2 | [Magnetic susceptibility of lake sediments](https://doi.org/10.4319/lo.1975.20.5.0687) | Roy Thompson, Richard William Battarbee, Patrick E O'Sullivan ve 1 diğer | Limnology and Oceanography | 1975 | 467 | 🔓 Açık |
+| 3 | [Bisphenol Analogues in Sediments from Industrialized Areas in the United States, Japan, and Korea: Spatial and Temporal Distributions](https://doi.org/10.1021/es303191g) | Chunyang Liao, Fang Liu, Hyo‐Bang Moon ve 3 diğer | Environmental Science & Technology | 2012 | 380 | 🔒 |
+| 4 | [THE EXCHANGE OF PHOSPHATE BETWEEN ESTUARINE WATER AND SEDIMENTS1](https://doi.org/10.4319/lo.1965.10.2.0167) | Lawrence R. Pomero, Ernest E. Smith, Carol M. Grant | Limnology and Oceanography | 1965 | 370 | 🔓 Açık |
+| 5 | [Sediment Porewater Partitioning of Polycyclic Aromatic Hydrocarbons in Three Cores from Boston Harbor, Massachusetts](https://doi.org/10.1021/es00006a016) | Susan E. McGroddy, John W. Farrington | Environmental Science & Technology | 1995 | 358 | 🔒 |
+| 6 | [Sedimentary Polycyclic Aromatic Hydrocarbons: The Historical Record](https://doi.org/10.1126/science.198.4319.829) | Ronald A. Hites, Robert E. Laflamme, John W. Farrington | Science | 1977 | 356 | 🔒 |
+| 7 | [Sediment Cores from the East Pacific](https://doi.org/10.1080/11035895309454862) | Gustaf Arrhenius | Geologiska Föreningen i Stockholm Förhandlingar | 1953 | 325 | 🔒 |
+| 8 | [A SHORT CORE SAMPLER FOR SUBAQUEOUS DEPOSITS](https://doi.org/10.4319/lo.1969.14.1.0145) | F. J. H. Mackereth | Limnology and Oceanography | 1969 | 298 | 🔒 |
+| 9 | [Partitioning Behavior of Per- and Polyfluoroalkyl Compounds between Pore Water and Sediment in Two Sediment Cores from Tokyo Bay, Japan](https://doi.org/10.1021/es901213s) | Lutz Ahrens, Nobuyoshi Yamashita, Leo W. Y. Yeung ve 4 diğer | Environmental Science & Technology | 2009 | 294 | 🔒 |
+| 10 | [New techniques in sediment core analysis: an introduction](https://doi.org/10.1144/gsl.sp.2006.267.01.01) | R.G. Rothwell, Frank R. Rack | Geological Society, London, Special Publications | 2006 | 292 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

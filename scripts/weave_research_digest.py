@@ -4,7 +4,9 @@
 `assets/research/digest.json` (bkz. `fetch_research_digest.py`) her bölüm için
 2020'den beri en çok atıf alan çalışmaları tutar. Bu betik:
 
-* her bölüme `ARASTIRMA_GUNDEMI.md` dosyasını,
+* her bölüme `ARASTIRMA_GUNDEMI.md` dosyasını (varsa `assets/research/classics.json`
+  içindeki 2020 öncesi kurucu çalışmalar ve `reviews.json` içindeki açık erişimli
+  derlemelerle birlikte; bkz. `fetch_research_classics.py`, `fetch_open_reviews.py`),
 * bölüm rehberine `<!-- uaos:arastirma -->` özet bloğunu,
 * 05 kademe dersine (üçüncü ana başlıktan önce) `<!-- uaos:literatur -->`
   "Güncel Literatür Taraması" bloğunu,
@@ -25,6 +27,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DIGEST = ROOT / "assets" / "research" / "digest.json"
+CLASSICS = ROOT / "assets" / "research" / "classics.json"
+REVIEWS = ROOT / "assets" / "research" / "reviews.json"
 INDEX = ROOT / "assets" / "curriculum_index.json"
 PAGE = "ARASTIRMA_GUNDEMI.md"
 SUMMARY = re.compile(r"\n*<!-- uaos:arastirma -->.*?<!-- /uaos:arastirma -->\n*", re.S)
@@ -50,7 +54,21 @@ def work_line(work: dict) -> str:
     return f"[{cell(work['title'])}]({work['doi']}) — {cell(authors(work))}.{venue} {work['year']} · {number(work['cited'])} atıf"
 
 
-def dept_page(name: str, entry: dict, digest: dict) -> str:
+def works_table(works: list[dict]) -> list[str]:
+    rows = [
+        "| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |",
+        "| ---: | :--- | :--- | :--- | :---: | ---: | :---: |",
+    ]
+    for i, w in enumerate(works, 1):
+        rows.append(
+            f"| {i} | [{cell(w['title'])}]({w['doi']}) | {cell(authors(w))} | {cell(w['venue']) or '—'} | "
+            f"{w['year']} | {number(w['cited'])} | {'🔓 Açık' if w['open'] else '🔒'} |"
+        )
+    return rows
+
+
+def dept_page(name: str, entry: dict, digest: dict, classics: list[dict] | None = None,
+              reviews: list[dict] | None = None, reviews_since: int = 2015) -> str:
     since = digest["since"]
     rows = [
         f"# 📡 {name} — Araştırma Gündemi",
@@ -61,14 +79,27 @@ def dept_page(name: str, entry: dict, digest: dict) -> str:
         "",
         f"## 🔥 {since}'den Beri En Çok Atıf Alan Çalışmalar",
         "",
-        "| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |",
-        "| ---: | :--- | :--- | :--- | :---: | ---: | :---: |",
     ]
-    for i, w in enumerate(entry["works"], 1):
-        rows.append(
-            f"| {i} | [{cell(w['title'])}]({w['doi']}) | {cell(authors(w))} | {cell(w['venue']) or '—'} | "
-            f"{w['year']} | {number(w['cited'])} | {'🔓 Açık' if w['open'] else '🔒'} |"
-        )
+    rows += works_table(entry["works"])
+    if classics:
+        rows += [
+            "",
+            f"## 🏛️ Alanın Kurucu Çalışmaları ({since} Öncesi)",
+            "",
+            f"Aynı kavramda {since} öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. "
+            "Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.",
+            "",
+        ]
+        rows += works_table(classics)
+    if reviews:
+        rows += [
+            "",
+            f"## 🔓 Açık Erişimli Derlemeler ({reviews_since}'ten Beri)",
+            "",
+            "Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.",
+            "",
+        ]
+        rows += works_table(reviews)
     rows += ["", "## 📈 Araştırma Nabzı", "",
              "Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:", "",
              "| Kavram | İngilizce karşılığı | Yayın sayısı |", "| :--- | :--- | ---: |"]
@@ -185,6 +216,9 @@ def main() -> int:
     args = ap.parse_args()
 
     digest = json.loads(DIGEST.read_text(encoding="utf-8"))
+    classics = json.loads(CLASSICS.read_text(encoding="utf-8"))["departments"] if CLASSICS.exists() else {}
+    review_file = json.loads(REVIEWS.read_text(encoding="utf-8")) if REVIEWS.exists() else {"departments": {}}
+    reviews, reviews_since = review_file["departments"], review_file.get("since", 2015)
     index = json.loads(INDEX.read_text(encoding="utf-8"))
     names = {d["path"]: d["name"] for d in index}
     containers = {d["container"]: d["container_title"] for d in index}
@@ -209,7 +243,8 @@ def main() -> int:
             continue
         entry = None if args.remove else digest["departments"].get(path)
         pages += entry is not None
-        write(folder / PAGE, dept_page(names[path], entry, digest) if entry else None)
+        write(folder / PAGE, dept_page(names[path], entry, digest, (classics.get(path) or {}).get("works"),
+                                      (reviews.get(path) or {}).get("works"), reviews_since) if entry else None)
         readme = folder / "README.md"
         if readme.exists():
             write(readme, weave_readme(readme.read_text(encoding="utf-8"), summary_block(entry, digest["since"]) if entry else None))

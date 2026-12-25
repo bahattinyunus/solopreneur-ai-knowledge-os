@@ -70,17 +70,28 @@ res_path=R+'research/digest.json'
 res=json.load(open(res_path,encoding='utf8')) if os.path.isfile(res_path) else {'departments':{},'since':2020,'generated':''}
 research=collections.defaultdict(dict)
 names={x['path']:x['name'] for x in idx}
+# Founding works (assets/research/classics.json, written by scripts/fetch_research_classics.py): same row shape, key 'k'.
+cls_path=R+'research/classics.json'
+cls=json.load(open(cls_path,encoding='utf8')) if os.path.isfile(cls_path) else {'departments':{}}
+rev_path=R+'research/reviews.json'
+rev=json.load(open(rev_path,encoding='utf8')) if os.path.isfile(rev_path) else {'departments':{},'since':2015}
+def work_rows(works):
+    return [[w['title'],w['year'],w['cited'],w['doi'].replace('https://doi.org/',''),w['venue'],', '.join(w['authors'])+(' ve %d diğer'%w['more'] if w['more'] else ''),1 if w['open'] else 0] for w in works]
 for path,e in res['departments'].items():
     if path not in names: continue
     fac,dept=path.split('/')
     research[fac][dept]={'a':e['anchor'],'c':e['concept'],'p':[[p['title'],p['en'],p['works']] for p in e['pulse']],
-        'w':[[w['title'],w['year'],w['cited'],w['doi'].replace('https://doi.org/',''),w['venue'],', '.join(w['authors'])+(' ve %d diğer'%w['more'] if w['more'] else ''),1 if w['open'] else 0] for w in e['works']]}
+        'w':work_rows(e['works'])}
+    if path in cls['departments']: research[fac][dept]['k']=work_rows(cls['departments'][path]['works'])
+    if path in rev['departments']: research[fac][dept]['r']=work_rows(rev['departments'][path]['works'])
 os.makedirs(O+'research',exist_ok=True)
 for f in os.listdir(O+'research'): os.remove(O+'research/'+f)
 for k,v in research.items():
     json.dump(v,open(O+'research/%s.json'%k,'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 research_total=sum(len(d['w']) for f in research.values() for d in f.values())
 research_depts=sum(len(f) for f in research.values())
+reviews_total=sum(len(d.get('r',[])) for f in research.values() for d in f.values())
+classics_total=sum(len(d.get('k',[])) for f in research.values() for d in f.values())
 # The home page shows the most-cited work of these departments.
 RESEARCH_PICKS='muhendislik_fakultesi/yazilim_muhendisligi fen_fakultesi/biyoloji fen_fakultesi/astronomi_ve_uzay_bilimleri disiplinlerarasi_alanlar/prompt_muhendisligi disiplinlerarasi_alanlar/kuantum_iletisim_ve_kriptografi mimarlik_fakultesi/sehir_ve_bolge_planlama'.split()
 tops=[]
@@ -114,6 +125,8 @@ ts+='export const ATLAS_TOTAL = %d;\n'%atlas_total
 ts+='export const ATLAS_HIGHLIGHTS: [file: string, title: string][] = '+json.dumps(highlights,ensure_ascii=False,separators=(',',':'))+';\n'
 ts+='/** Research digest: works listed, departments covered, first year counted, and the day it was compiled. */\n'
 ts+='export const RESEARCH_TOTAL = %d;\nexport const RESEARCH_DEPTS = %d;\nexport const RESEARCH_SINCE = %d;\nexport const RESEARCH_UPDATED = %s;\n'%(research_total,research_depts,res['since'],json.dumps(res['generated']))
+ts+='/** Founding works listed: the most-cited works published before RESEARCH_SINCE. */\nexport const RESEARCH_CLASSICS_TOTAL = %d;\n'%classics_total
+ts+='/** Open-access review articles listed, and the first year counted. */\nexport const RESEARCH_REVIEWS_TOTAL = %d;\nexport const RESEARCH_REVIEWS_SINCE = %d;\n'%(reviews_total,rev.get('since',2015))
 ts+='export const RESEARCH_HIGHLIGHTS: [title: string, year: number, cited: number, doi: string, faculty: string, dept: string, deptName: string][] = '+json.dumps(tops,ensure_ascii=False,separators=(',',':'))+';\n'
 ts+='/** Departments that have a concept dossier (KAVRAM_DOSYASI.md). */\nexport const DOSSIER_TOTAL = %d;\n'%len(dossiers)
 ts+='export const PANTHEON: PantheonGroup[] = '+json.dumps(pan,ensure_ascii=False,separators=(',',':'))+';\n'

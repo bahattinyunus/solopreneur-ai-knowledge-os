@@ -17,6 +17,23 @@
 | 9 | [Advanced squirrel algorithm‐trained neural network for efficient spectrum sensing in cognitive radio‐based air traffic control application](https://doi.org/10.1049/cmu2.12111) | Geoffrey Eappen, T. Shankar, Rajagopal Nilavalan | IET Communications | 2021 | 11 | 🔓 Açık |
 | 10 | [Design and implementation of a virtual on-line lab on optical communications](https://doi.org/10.1080/03043797.2023.2173558) | Dimitris Uzunidis, Gerasimos K. Pagiatakis | European Journal of Engineering Education | 2023 | 10 | 🔒 |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Integrating Communication and Engineering Education: A Look at Curricula, Courses, and Support Systems](https://doi.org/10.1002/j.2168-9830.2003.tb00776.x) | Julie Dyke Ford, Linda Ann Riley | Journal of Engineering Education | 2003 | 176 | 🔒 |
+| 2 | [The ICT skills gap in Spain: Industry expectations versus university preparation](https://doi.org/10.1002/cae.20467) | Ariadna Lloréns García, Xavier Llinàs‐Audet, Antoni Ras ve 1 diğer | Computer Applications in Engineering Education | 2013 | 43 | 🔓 Açık |
+| 3 | [Microwave Active Devices and Circuits for Communication](https://doi.org/10.1007/978-981-13-3004-9) | Subhash Chandra Bera | Lecture Notes in Electrical Engineering | 2018 | 39 | 🔒 |
+| 4 | [System-oriented communications engineering curriculum: teaching design concepts with SDR platforms](https://doi.org/10.1109/mcom.2014.6815913) | Marina Petrova, Andreas Achtzehn, Petri Mähönen | IEEE Communications Magazine | 2014 | 35 | 🔒 |
+| 5 | [Does it Matter Which Comes First in a Curriculum for Engineering Students — Theory or Practice?](https://doi.org/10.7227/ijeee.47.2.8) | Arthur James Swart | International Journal of Electrical Engineering Education | 2010 | 34 | 🔒 |
+| 6 | [Engineering curriculum versus industry needs-a case study](https://doi.org/10.1109/13.865213) | Shlomo Waks, M. Frank | IEEE Transactions on Education | 2000 | 30 | 🔒 |
+| 7 | [On the Thermoelectric Power in Superlattices of III–V Semiconductors under Magnetic Quantization](https://doi.org/10.1002/pssb.2221700144) | Kamakhya Prasad Ghatak, Atmadeep Ghoshal | physica status solidi (b) | 1992 | 28 | 🔒 |
+| 8 | [Modern methods for optimal spatio-temporal signal processing in active, passive, and combined active-passive radio-engineering systems](https://doi.org/10.1134/s1064226914020090) | Valerii Konstantinovich Volosyuk, Yu. V. Gulyaev, Victor Filippovich Kravchenko ve 3 diğer | Journal of Communications Technology and Electronics | 2014 | 26 | 🔒 |
+| 9 | [Telecommunications Switching Principles](https://doi.org/10.7551/mitpress/6706.001.0001) | Michael T. Hills | The MIT Press eBooks | 1979 | 23 | 🔒 |
+| 10 | [Electromagnetic Theory for Telecommunications](https://doi.org/10.1017/upo9788175968370) | C. S. Liu, V. K. Tripathi | Foundation Books | 2007 | 22 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

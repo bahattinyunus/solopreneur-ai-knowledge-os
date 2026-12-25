@@ -17,6 +17,23 @@
 | 9 | [Mesopotamian Slavery](https://doi.org/10.1007/978-3-031-13260-5_2) | Seth Richardson | Springer eBooks | 2023 | 37 | 🔓 Açık |
 | 10 | [Translating cuneiform symbols using artificial neural network](https://doi.org/10.12928/telkomnika.v19i2.16134) | Arwa Hamed Salih Hamdany, Raid Rafi Omar Al-Nima, Lubab H. Albak | TELKOMNIKA (Telecommunication Computing Electronics and Control) | 2021 | 32 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [The Seleukid Royal Economy: The Finances and Financial Administration of the Seleukid Empire](https://doi.org/10.1017/cbo9780511482694) | G. G. Aperghis | Cambridge University Press eBooks | 2004 | 321 | 🔒 |
+| 2 | [In Vitro Determination of Midfoot Motion](https://doi.org/10.1177/107110078901000305) | Tye J. Ouzounian, Michael J. Shereff | Foot & Ankle | 1989 | 289 | 🔒 |
+| 3 | [Translation and analysis of a cuneiform text forming part of a Babylonian treatise on epilepsy](https://doi.org/10.1017/s0025727300050651) | James V. Kinnier Wilson, Edward Henry Reynolds | Medical History | 1990 | 269 | 🔓 Açık |
+| 4 | [The beginnings of drug therapy: Ancient mesopotamian medicine](https://doi.org/10.1358/dnp.2002.15.3.840015) | J.K. Borchardt | Drug News & Perspectives | 2002 | 226 | 🔒 |
+| 5 | [Bronze Age Bureaucracy: Writing and the Practice of Government in Assyria](https://doi.org/10.1017/cbo9781107338937) | John Nicholas Postgate | Cambridge University Press eBooks | 2013 | 212 | 🔓 Açık |
+| 6 | [Astral Sciences in Mesopotamia](https://doi.org/10.1163/9789004294134) | Hermann Hunger, David Edwin Pingree | BRILL eBooks | 1999 | 211 | 🔒 |
+| 7 | [The Cults of Uruk and Babylon: The Temple Ritual Texts as Evidence for Hellenistic Cult Practice](https://doi.org/10.1163/9789047412335) | Marc J.H. Linssen | BRILL eBooks | 2004 | 207 | 🔒 |
+| 8 | [Astronomical Cuneiform Texts](https://doi.org/10.1007/978-1-4612-5507-9) | Otto E. Neugebauer | Sources in the History of Mathematics and Physical Sciences | 1955 | 206 | 🔒 |
+| 9 | [Ancestors, Authors, and Canonicity](https://doi.org/10.2307/1359284) | Wilfred George Lambert | Journal of Cuneiform Studies | 1957 | 196 | 🔒 |
+| 10 | [Prediction of Midfoot Instability in the Subtle Lisfranc Injury: Comparison of Magnetic Resonance Imaging with Intraoperative Findings](https://doi.org/10.2106/jbjs.h.01075) | Steven M. Raikin, Ilan Elias, Sachin Dheer ve 3 diğer | Journal of Bone and Joint Surgery | 2009 | 193 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

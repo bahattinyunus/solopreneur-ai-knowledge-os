@@ -17,6 +17,35 @@
 | 9 | [Causal nexus between air transportation and economic growth in BRICS countries](https://doi.org/10.1016/j.jairtraman.2022.102335) | Rafaqet Ali, Khuda Bakhsh, Muhammad Asim Yasin | Journal of Air Transport Management | 2022 | 49 | 🔒 |
 | 10 | [The economics of Africa's floriculture air-cargo supply chain](https://doi.org/10.1016/j.jtrangeo.2020.102789) | Kenneth John Button | Journal of Transport Geography | 2020 | 48 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Performance based clustering for benchmarking of US airports](https://doi.org/10.1016/j.tra.2003.11.001) | Joseph Sarkis, Srinivas Talluri | Transportation Research Part A: Policy and Practice | 2004 | 259 | 🔒 |
+| 2 | [Air cargo operations: Literature review and comparison with practices](https://doi.org/10.1016/j.trc.2015.03.028) | Bo Feng, Yanzhi Li, Zuo‐Jun Max Shen | Transportation Research Part C: Emerging Technologies | 2015 | 255 | 🔒 |
+| 3 | [Air cargo as an economic development engine: A note on opportunities and constraints](https://doi.org/10.1016/j.jairtraman.2005.06.002) | John D. Kasarda, Jonathan D. Green | Journal of Air Transport Management | 2005 | 216 | 🔒 |
+| 4 | [Air cargo revenue management: Characteristics and complexities](https://doi.org/10.1016/0377-2217(95)00329-0) | Raja G. Kasilingam | European Journal of Operational Research | 1997 | 194 | 🔒 |
+| 5 | [Issues on liberalization of air cargo services in international aviation](https://doi.org/10.1016/s0969-6997(02)00008-x) | Anming Zhang, Yimin Zhang | Journal of Air Transport Management | 2002 | 160 | 🔒 |
+| 6 | [Air cargo expansion and economic growth: Finding the empirical link](https://doi.org/10.1016/j.jairtraman.2008.09.016) | Yu-Hern Chang, Yu-Wei Chang | Journal of Air Transport Management | 2008 | 154 | 🔒 |
+| 7 | [Analysis of an international air-cargo hub: the case of Hong Kong](https://doi.org/10.1016/s0969-6997(02)00066-2) | Anming Zhang | Journal of Air Transport Management | 2003 | 151 | 🔒 |
+| 8 | [Evaluating competitiveness of air cargo express services](https://doi.org/10.1016/j.tre.2008.09.004) | Yonghwa Park, Jung Kyu Choi, Anming Zhang | Transportation Research Part E: Logistics and Transportation Review | 2008 | 145 | 🔒 |
+| 9 | [The underlying drivers and future development of air cargo](https://doi.org/10.1016/j.jairtraman.2016.07.002) | Franziska Kupfer, Hilde Meersman, Evy Onghena ve 1 diğer | Journal of Air Transport Management | 2016 | 119 | 🔒 |
+| 10 | [Choice of air cargo transshipment airport: an application to air cargo traffic to/from Northeast Asia](https://doi.org/10.1016/j.jairtraman.2004.08.004) | Hiroshi Ōhashi, Tae-Seung Kim, Tae Hoon Oum ve 1 diğer | Journal of Air Transport Management | 2004 | 119 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Logistics Planning of Autonomous Air Cargo Vehicles with Deep Learning Methods: A Literature Review](https://doi.org/10.3390/app151910709) | Muhammed Sefa Gör, Cafer Çelik | Applied Sciences | 2025 | 6 | 🔓 Açık |
+| 2 | [Artificial intelligence-driven design and deployment of autonomous eVTOL drones for urban air mobility: a comprehensive review of challenges, technologies, and integration strategies](https://doi.org/10.1007/s13272-026-00985-9) | Miniyenkosi Ngcukayitobi | CEAS Aeronautical Journal | 2026 | 4 | 🔓 Açık |
+| 3 | [Optimizing Air Cargo Logistics Management to Improve Supply Chain Efficiency, Speed, and Reliability in Indonesia: A Structured Narrative Review](https://doi.org/10.63922/ijebir.v6i01.8696) | Bayu Riyadi Widhiyanto, Grace Vita Vidyani, Betty Nila Purnamasari | International Journal of Economics, Business and Innovation Research | 2026 | 0 | 🔓 Açık |
+| 4 | [Decision factors of air cargo freight forwarders for transport service providers in different geographic regions: a systematic literature review](https://doi.org/10.1016/j.trpro.2026.01.013) | Floris de Haan, Robert N. Mayer, Berkcan Uyan | Transportation research procedia | 2026 | 0 | 🔓 Açık |
+| 5 | [Aircraft cargo loading planning: a systematic literature review](https://doi.org/10.1504/ijlsm.2025.149881) | Ali Osman Kuşakçı, Mahat Ibrahim, Baboucarr Mbowe ve 2 diğer | International Journal of Logistics Systems and Management | 2025 | 0 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

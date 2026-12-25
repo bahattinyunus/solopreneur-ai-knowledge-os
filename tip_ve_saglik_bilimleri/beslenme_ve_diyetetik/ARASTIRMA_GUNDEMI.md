@@ -17,6 +17,38 @@
 | 9 | [Connecting copper and cancer: from transition metal signalling to metalloplasia](https://doi.org/10.1038/s41568-021-00417-2) | Eva J. Ge, Ashley Ian Bush, Angela Casini ve 21 diğer | Nature reviews. Cancer | 2021 | 1.430 | 🔓 Açık |
 | 10 | [Parenting interventions to promote early child development in the first three years of life: A global systematic review and meta-analysis](https://doi.org/10.1371/journal.pmed.1003602) | Joshua Jeong, Emily E. Franchett, Clariana Vitória Ramos de Oliveira ve 2 diğer | PLoS Medicine | 2021 | 1.394 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Food Security: The Challenge of Feeding 9 Billion People](https://doi.org/10.1126/science.1185383) | H. Charles J. Godfray, John Rex Beddington, I. R. Crute ve 7 diğer | Science | 2010 | 15.554 | 🔒 |
+| 2 | [Food in the Anthropocene: the EAT–Lancet Commission on healthy diets from sustainable food systems](https://doi.org/10.1016/s0140-6736(18)31788-4) | Walter Churchill Willett, Johan Rockström, Brent Loken ve 34 diğer | The Lancet | 2019 | 14.458 | 🔓 Açık |
+| 3 | [Maternal and child undernutrition and overweight in low-income and middle-income countries](https://doi.org/10.1016/s0140-6736(13)60937-x) | Robert E. Black, Cesar Gomes Victora, Susan P. Walker ve 8 diğer | The Lancet | 2013 | 11.592 | 🔒 |
+| 4 | [Solutions for a cultivated planet](https://doi.org/10.1038/nature10452) | Jonathan A. Foley, Navin Ramankutty, Kate A. Brauman ve 18 diğer | Nature | 2011 | 10.975 | 🔓 Açık |
+| 5 | [Global food demand and the sustainable intensification of agriculture](https://doi.org/10.1073/pnas.1116437108) | David G. Tilman, Christian Balzer, Jason D. Hill ve 1 diğer | Proceedings of the National Academy of Sciences | 2011 | 9.692 | 🔓 Açık |
+| 6 | [Dietary Modulation of the Human Colonic Microbiota: Introducing the Concept of Prebiotics](https://doi.org/10.1093/jn/125.6.1401) | Glenn R. Gibson, Marcel B. Roberfroid | Journal of Nutrition | 1995 | 9.627 | 🔒 |
+| 7 | [Selenium: Biochemical Role as a Component of Glutathione Peroxidase](https://doi.org/10.1126/science.179.4073.588) | John T. Rotruck, Alun Lloyd Pope, Howard E. Ganther ve 3 diğer | Science | 1973 | 8.874 | 🔒 |
+| 8 | [Reducing food’s environmental impacts through producers and consumers](https://doi.org/10.1126/science.aaq0216) | Joseph Poore, Thomas Nemecek | Science | 2018 | 8.397 | 🔓 Açık |
+| 9 | [Maternal and child undernutrition: global and regional exposures and health consequences](https://doi.org/10.1016/s0140-6736(07)61690-0) | Robert E. Black, Lindsay Helen Allen, Zulfiqar Ahmed Bhutta ve 5 diğer | The Lancet | 2008 | 8.083 | 🔒 |
+| 10 | [A standardised static in vitro digestion method suitable for food – an international consensus](https://doi.org/10.1039/c3fo60702j) | Mans Minekus, Marie Alminger, Paula Alvito ve 26 diğer | Food & Function | 2014 | 6.895 | 🔓 Açık |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Food in the Anthropocene: the EAT–Lancet Commission on healthy diets from sustainable food systems](https://doi.org/10.1016/s0140-6736(18)31788-4) | Walter Churchill Willett, Johan Rockström, Brent Loken ve 34 diğer | The Lancet | 2019 | 14.458 | 🔓 Açık |
+| 2 | [Expert consensus document: The International Scientific Association for Probiotics and Prebiotics (ISAPP) consensus statement on the definition and scope of prebiotics](https://doi.org/10.1038/nrgastro.2017.75) | Glenn R. Gibson, Robert W. Hutkins, Mary Ellen Sanders ve 9 diğer | Nature Reviews Gastroenterology & Hepatology | 2017 | 6.779 | 🔓 Açık |
+| 3 | [Early childhood development coming of age: science through the life course](https://doi.org/10.1016/s0140-6736(16)31389-7) | Maureen M. Black, Susan P. Walker, Lia C. H. Fernald ve 11 diğer | The Lancet | 2016 | 4.305 | 🔓 Açık |
+| 4 | [Vitamin C and Immune Function](https://doi.org/10.3390/nu9111211) | Anitra C. Carr, Silvia Maggini | Nutrients | 2017 | 2.947 | 🔓 Açık |
+| 5 | [Meat consumption, health, and the environment](https://doi.org/10.1126/science.aam5324) | H. Charles J. Godfray, Paul N Aveyard, Tara Garnett ve 7 diğer | Science | 2018 | 2.764 | 🔓 Açık |
+| 6 | [One-Carbon Metabolism in Health and Disease](https://doi.org/10.1016/j.cmet.2016.08.009) | Gregory S. Ducker, Joshua D. Rabinowitz | Cell Metabolism | 2016 | 2.554 | 🔓 Açık |
+| 7 | [Nurturing care: promoting early childhood development](https://doi.org/10.1016/s0140-6736(16)31390-3) | Pia Rebello Britto, Stephen James Lye, Kerrie Proulx ve 15 diğer | The Lancet | 2016 | 2.540 | 🔓 Açık |
+| 8 | [Childhood stunting: a global perspective](https://doi.org/10.1111/mcn.12231) | Mercedes de Onís, Francesco Branca | Maternal and Child Nutrition | 2016 | 2.349 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

@@ -17,6 +17,38 @@
 | 9 | [Critical discourse analysis and its critics](https://doi.org/10.1075/prag.21.4.01bre) | Ruth Breeze | Pragmatics Quarterly Publication of the International Pragmatics Association (IPrA) | 2022 | 435 | 🔓 Açık |
 | 10 | [Beyond the threshold: Exploring English language proficiency, linguistic challenges, and academic language skills of Japanese students in an English medium instruction programme](https://doi.org/10.1177/1362168820965510) | Ikuya Aizawa, Heath Rose, Gene Thompson ve 1 diğer | Language Teaching Research | 2020 | 411 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Women, Fire, and Dangerous Things](https://doi.org/10.7208/chicago/9780226471013.001.0001) | George P. Lakoff | University of Chicago Press eBooks | 1987 | 16.985 | 🔒 |
+| 2 | [Metaphors We Live By](https://doi.org/10.7208/chicago/9780226470993.001.0001) | George P. Lakoff, Mark L. Johnson | University of Chicago Press eBooks | 2003 | 14.894 | 🔒 |
+| 3 | [Principles of Critical Discourse Analysis](https://doi.org/10.1177/0957926593004002006) | Teun A. van Dijk | Discourse & Society | 1993 | 8.530 | 🔒 |
+| 4 | [Structure-mapping: A theoretical framework for analogy](https://doi.org/10.1207/s15516709cog0702_3) | Dedre Gentner | Cognitive Science | 1983 | 7.312 | 🔓 Açık |
+| 5 | [The contemporary theory of metaphor](https://doi.org/10.1017/cbo9781139173865.013) | George P. Lakoff | Cambridge University Press eBooks | 1993 | 7.306 | 🔓 Açık |
+| 6 | [A new readability yardstick.](https://doi.org/10.1037/h0057532) | Rudolph Flesch | Journal of Applied Psychology | 1948 | 7.109 | 🔒 |
+| 7 | [The Online Disinhibition Effect](https://doi.org/10.1089/1094931041291295) | John R. Suler | CyberPsychology & Behavior | 2004 | 7.079 | 🔒 |
+| 8 | [Language, Power and Pedagogy: Bilingual Children in the Crossfire](https://doi.org/10.21832/9781853596773) | Jim Cummins | Multilingual Matters eBooks | 2000 | 7.052 | 🔒 |
+| 9 | [Ways with Words: Language, life, and work in communities and classrooms](https://doi.org/10.1017/cbo9780511841057) | Shirley Brice Heath | Cambridge University Press eBooks | 1983 | 6.645 | 🔒 |
+| 10 | [Variation across Speech and Writing](https://doi.org/10.1017/cbo9780511621024) | Douglas Biber | Cambridge University Press eBooks | 1988 | 6.355 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [A systematic review of English medium instruction in higher education](https://doi.org/10.1017/s0261444817000350) | Ernesto Macaro, Samantha M. Curle, Jack Pun ve 2 diğer | Language Teaching | 2017 | 2.349 | 🔓 Açık |
+| 2 | [A Systematic Review of Emoji: Current Research and Future Perspectives](https://doi.org/10.3389/fpsyg.2019.02221) | Qiyu Bai, Qi Dan, Zhe Mu ve 1 diğer | Frontiers in Psychology | 2019 | 745 | 🔓 Açık |
+| 3 | [Chronotopes, Scales, and Complexity in the Study of Language in Society](https://doi.org/10.1146/annurev-anthro-102214-014035) | Jan Blommaert | Annual Review of Anthropology | 2015 | 729 | 🔓 Açık |
+| 4 | [Situation models, mental simulations, and abstract concepts in discourse comprehension](https://doi.org/10.3758/s13423-015-0864-x) | Rolf Antonius Zwaan | Psychonomic Bulletin & Review | 2015 | 407 | 🔓 Açık |
+| 5 | [Examining Pedagogical Translanguaging: A Systematic Review of the Literature](https://doi.org/10.3390/languages6040180) | Marina Yurievna Prilutskaya | Languages | 2021 | 268 | 🔓 Açık |
+| 6 | [The Effects of Metaphorical Framing on Political Persuasion: A Systematic Literature Review](https://doi.org/10.1080/10926488.2017.1297623) | Amber Boeynaems, Christian F. Burgers, Elly A. Konijn ve 1 diğer | Metaphor and Symbol | 2017 | 256 | 🔓 Açık |
+| 7 | [Metaphor: Bridging embodiment to abstraction](https://doi.org/10.3758/s13423-015-0861-0) | Anja Jamrozik, Marguerite McQuire, Eileen R. Cardillo ve 1 diğer | Psychonomic Bulletin & Review | 2016 | 234 | 🔓 Açık |
+| 8 | [An Integrated Review of Emoticons in Computer-Mediated Communication](https://doi.org/10.3389/fpsyg.2016.02061) | Nerea Aldunate, Roberto González‐Ibáñez | Frontiers in Psychology | 2017 | 224 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

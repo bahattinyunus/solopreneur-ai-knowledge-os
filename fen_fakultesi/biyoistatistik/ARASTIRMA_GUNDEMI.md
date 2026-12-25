@@ -17,6 +17,38 @@
 | 9 | [How much should we trust staggered difference-in-differences estimates?](https://doi.org/10.1016/j.jfineco.2022.01.004) | Andrew Baker, David F. Larcker, Charles C. Y. Wang | Journal of Financial Economics | 2022 | 3.871 | 🔓 Açık |
 | 10 | [Sample size determination and power analysis using the G*Power software](https://doi.org/10.3352/jeehp.2021.18.17) | Hyun Kang | Journal of Educational Evaluation for Health Professions | 2021 | 3.791 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Random Forests](https://doi.org/10.1023/a:1010933404324) | Leo Breiman | Machine Learning | 2001 | 180.476 | 🔒 |
+| 2 | [Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing](https://doi.org/10.1111/j.2517-6161.1995.tb02031.x) | Yoav Benjamini, Yosef Hochberg | Journal of the Royal Statistical Society Series B (Statistical Methodology) | 1995 | 128.125 | 🔒 |
+| 3 | [The moderator-mediator variable distinction in social psychological research: Conceptual, strategic, and statistical considerations.](https://doi.org/10.1037/0022-3514.51.6.1173) | Reuben M. Baron, David A. Kenny | Journal of Personality and Social Psychology | 1986 | 114.289 | 🔒 |
+| 4 | [Fitting Linear Mixed-Effects Models Using lme4](https://doi.org/10.18637/jss.v067.i01) | Douglas M. Bates, Martin Maechler, Benjamin M. Bolker ve 1 diğer | Journal of Statistical Software | 2015 | 108.673 | 🔓 Açık |
+| 5 | [A new look at the statistical model identification](https://doi.org/10.1109/tac.1974.1100705) | Hirotugu Akaike | IEEE Transactions on Automatic Control | 1974 | 63.198 | 🔒 |
+| 6 | [Regression Shrinkage and Selection Via the Lasso](https://doi.org/10.1111/j.2517-6161.1996.tb02080.x) | Robert John Tibshirani | Journal of the Royal Statistical Society Series B (Statistical Methodology) | 1996 | 62.832 | 🔒 |
+| 7 | [Estimating the Dimension of a Model](https://doi.org/10.1214/aos/1176344136) | Gideon Schwarz | The Annals of Statistics | 1978 | 57.697 | 🔓 Açık |
+| 8 | [Nonparametric Estimation from Incomplete Observations](https://doi.org/10.1080/01621459.1958.10501452) | Edward L. Kaplan, Paul Meier | Journal of the American Statistical Association | 1958 | 52.809 | 🔒 |
+| 9 | [Regression Models and Life-Tables](https://doi.org/10.1111/j.2517-6161.1972.tb00899.x) | David Roxbee Cox | Journal of the Royal Statistical Society Series B (Statistical Methodology) | 1972 | 49.962 | 🔒 |
+| 10 | [Statistical power analyses using G*Power 3.1: Tests for correlation and regression analyses](https://doi.org/10.3758/brm.41.4.1149) | Franz Faul, Edgar Erdfelder, Axel Buchner ve 1 diğer | Behavior Research Methods | 2009 | 49.281 | 🔓 Açık |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Principal component analysis: a review and recent developments](https://doi.org/10.1098/rsta.2015.0202) | Ian T. Jolliffe, Jorge F. C. L. Cadima | Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences | 2016 | 15.622 | 🔓 Açık |
+| 2 | [Moving towards best practice when using inverse probability of treatment weighting (IPTW) using the propensity score to estimate causal treatment effects in observational studies](https://doi.org/10.1002/sim.6607) | Peter C. Austin, Elizabeth A. Stuart | Statistics in Medicine | 2015 | 5.114 | 🔓 Açık |
+| 3 | [Information bias in health research: definition, pitfalls, and adjustment methods](https://doi.org/10.2147/jmdh.s104807) | Alaa Althubaiti | Journal of Multidisciplinary Healthcare | 2016 | 3.955 | 🔓 Açık |
+| 4 | [Nomograms in oncology: more than meets the eye](https://doi.org/10.1016/s1470-2045(14)71116-7) | Vinod P. Balachandran, Mithat Gönen, Jesse Joshua Smith ve 1 diğer | The Lancet Oncology | 2015 | 3.329 | 🔓 Açık |
+| 5 | [A systematic review shows no performance benefit of machine learning over logistic regression for clinical prediction models](https://doi.org/10.1016/j.jclinepi.2019.02.004) | Evangelia Christodoulou, Jie Ma, Gary S. Collins ve 3 diğer | Journal of Clinical Epidemiology | 2019 | 2.825 | 🔓 Açık |
+| 6 | [Principal component analysis](https://doi.org/10.1038/s43586-022-00184-w) | Michael John Greenacre, Patrick J. F. Groenen, Trevor J. Hastie ve 3 diğer | Nature Reviews Methods Primers | 2022 | 2.675 | 🔓 Açık |
+| 7 | [Variable selection – A review and recommendations for the practicing statistician](https://doi.org/10.1002/bimj.201700067) | Georg Heinze, Christine Wallisch, Daniela Dunkler | Biometrical Journal | 2018 | 2.029 | 🔓 Açık |
+| 8 | [Receiver operating characteristic curve: overview and practical use for clinicians](https://doi.org/10.4097/kja.21209) | Francis Sahngun Nahm | Korean Journal of Anesthesiology | 2022 | 1.998 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

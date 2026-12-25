@@ -17,6 +17,38 @@
 | 9 | [Network Pharmacology Approach for Medicinal Plants: Review and Assessment](https://doi.org/10.3390/ph15050572) | Fatima Noor, Muhammad Tahir ul Qamar, Usman Ali Ashfaq ve 3 diğer | Pharmaceuticals | 2022 | 720 | 🔓 Açık |
 | 10 | [A Comprehensive Review on the Biological, Agricultural and Pharmaceutical Properties of Secondary Metabolites Based-Plant Origin](https://doi.org/10.3390/ijms24043266) | Hazem Salaheldin Elshafie, Ippolito Camele, Amira Ahmed Mohamed | International Journal of Molecular Sciences | 2023 | 713 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Phytochemical constituents of some Nigerian medicinal plants](https://doi.org/10.5897/ajb2005.000-3127) | Hilary O. Edeoga, Donatus Ebere Okwu, B. O. Mbaebie | African Journal of Biotechnology | 2005 | 3.580 | 🔓 Açık |
+| 2 | [Antioxidant activity and phenolic compounds of 112 traditional Chinese medicinal plants associated with anticancer](https://doi.org/10.1016/j.lfs.2003.09.047) | Yi‐Zhong Cai, Qiong Luo, Mei Sun ve 1 diğer | Life Sciences | 2004 | 3.440 | 🔓 Açık |
+| 3 | [Moringa oleifera: a food plant with multiple medicinal uses](https://doi.org/10.1002/ptr.2023) | Farooq Anwar, Sajid Latif, Muhammad Ashraf ve 1 diğer | Phytotherapy Research | 2006 | 2.966 | 🔓 Açık |
+| 4 | [Drug discovery from medicinal plants](https://doi.org/10.1016/j.lfs.2005.09.012) | Marcy J. Balunas, Alan Douglas Kinghorn | Life Sciences | 2005 | 2.475 | 🔒 |
+| 5 | [Medicinal plants and antimicrobial activity](https://doi.org/10.1016/j.jep.2005.04.025) | José-Luis Ríos, Ma Carmen Recio | Journal of Ethnopharmacology | 2005 | 2.444 | 🔒 |
+| 6 | [Historical review of medicinal plants′ usage](https://doi.org/10.4103/0973-7847.95849) | Biljana Petrovska | Pharmacognosy Reviews/Bioinformatics Trends/Pharmacognosy review | 2012 | 2.428 | 🔓 Açık |
+| 7 | [Extraction, Isolation And Characterization Of Bioactive Compounds From Plants’ Extracts](https://doi.org/10.4314/ajtcam.v8i1.60483) | Sreenivasan Sasidharan, Yeng Chen, D. Saravanan ve 2 diğer | African Journal of Traditional, Complementary and Alternative Medicines | 2010 | 2.424 | 🔓 Açık |
+| 8 | [Medicinal plants of India with anti-diabetic potential](https://doi.org/10.1016/s0378-8741(02)00059-4) | J.K Grover, S. Yadav, Vaibhav Vats | Journal of Ethnopharmacology | 2002 | 2.329 | 🔒 |
+| 9 | [Efficacy, safety, quality control, marketing and regulatory guidelines for herbal medicines (phytotherapeutic agents)](https://doi.org/10.1590/s0100-879x2000000200004) | João Batista Calixto | Brazilian Journal of Medical and Biological Research | 2000 | 1.925 | 🔓 Açık |
+| 10 | [A review on therapeutic potential of Nigella sativa: A miracle herb](https://doi.org/10.1016/s2221-1691(13)60075-1) | Aftab Ahmad, Asif Husain, Mohd Mujeeb ve 5 diğer | Asian Pacific Journal of Tropical Biomedicine | 2013 | 1.864 | 🔓 Açık |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [The effect of developmental and environmental factors on secondary metabolites in medicinal plants](https://doi.org/10.1016/j.plaphy.2020.01.006) | Yanqun Li, Dexin Kong, Ying Fu ve 2 diğer | Plant Physiology and Biochemistry | 2020 | 1.679 | 🔓 Açık |
+| 2 | [Natural Antioxidants in Foods and Medicinal Plants: Extraction, Assessment and Resources](https://doi.org/10.3390/ijms18010096) | Dong-Ping Xu, Ya Li, Xiao Meng ve 5 diğer | International Journal of Molecular Sciences | 2017 | 1.574 | 🔓 Açık |
+| 3 | [Towards Advances in Medicinal Plant Antimicrobial Activity: A Review Study on Challenges and Future Perspectives](https://doi.org/10.3390/microorganisms9102041) | Natalia Vaou, Elisavet Stavropoulou, Chrysoula Chrysa Voidarou ve 2 diğer | Microorganisms | 2021 | 1.465 | 🔓 Açık |
+| 4 | [Modes of Action of Herbal Medicines and Plant Secondary Metabolites](https://doi.org/10.3390/medicines2030251) | Michaël Wink | Medicines | 2015 | 1.369 | 🔓 Açık |
+| 5 | [Cultivation, Genetic, Ethnopharmacology, Phytochemistry and Pharmacology of Moringa oleifera Leaves: An Overview](https://doi.org/10.3390/ijms160612791) | Alessandro Leone, Alberto Spada, Alberto Battezzati ve 3 diğer | International Journal of Molecular Sciences | 2015 | 1.286 | 🔓 Açık |
+| 6 | [Medicinal plants: Past history and future perspective](https://doi.org/10.15171/jhp.2018.01) | Fatemeh Jamshidi-kia, Zahra Lorigooini, Hossein Amini-Khoei | Journal of Herbmed Pharmacology | 2018 | 1.279 | 🔓 Açık |
+| 7 | [Antidiabetic Potential of Medicinal Plants and Their Active Components](https://doi.org/10.3390/biom9100551) | Bahare Salehi, Athar Ata, Nanjangud V. Anil Kumar ve 21 diğer | Biomolecules | 2019 | 977 | 🔓 Açık |
+| 8 | [Flavonoids a Bioactive Compound from Medicinal Plants and Its Therapeutic Applications](https://doi.org/10.1155/2022/5445291) | Arpita Roy, Ariba Khan, Irfan S. Ahmad ve 6 diğer | BioMed Research International | 2022 | 950 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

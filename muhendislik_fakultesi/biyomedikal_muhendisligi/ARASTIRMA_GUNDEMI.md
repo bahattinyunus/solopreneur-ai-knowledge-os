@@ -17,6 +17,38 @@
 | 9 | [Engineering organoids](https://doi.org/10.1038/s41578-021-00279-y) | Moritz Hofer, Matthias P. Lütolf | Nature Reviews Materials | 2021 | 1.416 | 🔓 Açık |
 | 10 | [Advances in drug delivery systems, challenges and future directions](https://doi.org/10.1016/j.heliyon.2023.e17488) | Tobechukwu Christian Ezike, Ugochukwu Solomon Okpala, Ufedo Lovet Onoja ve 12 diğer | Heliyon | 2023 | 1.357 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Porosity of 3D biomaterial scaffolds and osteogenesis](https://doi.org/10.1016/j.biomaterials.2005.02.002) | Vassilis Karageorgiou, David Lee Kaplan | Biomaterials | 2005 | 7.536 | 🔒 |
+| 2 | [Scaffolds in tissue engineering bone and cartilage](https://doi.org/10.1016/s0142-9612(00)00121-6) | Dietmar Werner Hutmacher | Biomaterials | 2000 | 5.849 | 🔒 |
+| 3 | [Photoplethysmography and its application in clinical physiological measurement](https://doi.org/10.1088/0967-3334/28/3/r01) | John Allen | Physiological Measurement | 2007 | 5.069 | 🔒 |
+| 4 | [Biomaterials & scaffolds for tissue engineering](https://doi.org/10.1016/s1369-7021(11)70058-x) | Fergal J. O’Brien | Materials Today | 2011 | 4.456 | 🔓 Açık |
+| 5 | [Elastography: A Quantitative Method for Imaging the Elasticity of Biological Tissues](https://doi.org/10.1177/016173469101300201) | J. Ophir, I. Céspedes, H. Ponnekanti ve 2 diğer | Ultrasonic Imaging | 1991 | 4.358 | 🔒 |
+| 6 | [An overview of tissue and whole organ decellularization processes](https://doi.org/10.1016/j.biomaterials.2011.01.057) | Peter M. Crapo, Thomas W. Gilbert, Stephen F. Badylak | Biomaterials | 2011 | 4.075 | 🔓 Açık |
+| 7 | [Perfusion-decellularized matrix: using nature's platform to engineer a bioartificial heart](https://doi.org/10.1038/nm1684) | Harald C. Ott, Thomas S. Matthiesen, Saik-Kia Goh ve 4 diğer | Nature Medicine | 2008 | 2.950 | 🔒 |
+| 8 | [Surface treatments of titanium dental implants for rapid osseointegration](https://doi.org/10.1016/j.dental.2006.06.025) | Laurent Le Guéhennec, Assem Soueidan, Pierre Layrolle ve 1 diğer | Dental Materials | 2006 | 2.943 | 🔒 |
+| 9 | [Electrospun nanofibrous structure: A novel scaffold for tissue engineering](https://doi.org/10.1002/jbm.10167) | Wan‐Ju Li, Cato T. Laurencin, Edward J. Caterson ve 2 diğer | Journal of Biomedical Materials Research | 2002 | 2.745 | 🔒 |
+| 10 | [Decellularization of tissues and organs](https://doi.org/10.1016/j.biomaterials.2006.02.014) | Thomas W. Gilbert, Tiffany L. Sellaro, Stephen F. Badylak | Biomaterials | 2006 | 2.671 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [3D bioactive composite scaffolds for bone tissue engineering](https://doi.org/10.1016/j.bioactmat.2017.10.001) | Gareth S. Turnbull, Jon V. Clarke, Frederic Picard ve 5 diğer | Bioactive Materials | 2017 | 1.629 | 🔓 Açık |
+| 2 | [Injectable hydrogels for cartilage and bone tissue engineering](https://doi.org/10.1038/boneres.2017.14) | Mei Liu, Xin Zeng, Chao Ma ve 6 diğer | Bone Research | 2017 | 1.340 | 🔓 Açık |
+| 3 | [Porous scaffolds for bone regeneration](https://doi.org/10.1016/j.jsamd.2020.01.007) | Naghmeh Abbasi, Stephen M. Hamlet, Robert Matthew Love ve 1 diğer | Journal of Science: Advanced Materials and Devices | 2020 | 1.105 | 🔓 Açık |
+| 4 | [Self-Healing Injectable Hydrogels for Tissue Regeneration](https://doi.org/10.1021/acs.chemrev.2c00179) | Pascal Bertsch, Mani Diba, David J. Mooney ve 1 diğer | Chemical Reviews | 2022 | 1.022 | 🔓 Açık |
+| 5 | [Application of Collagen Scaffold in Tissue Engineering: Recent Advances and New Perspectives](https://doi.org/10.3390/polym8020042) | Chanjuan Dong, Yonggang Lv | Polymers | 2016 | 973 | 🔓 Açık |
+| 6 | [A review of clinical photoacoustic imaging: Current and future trends](https://doi.org/10.1016/j.pacs.2019.100144) | Amalina Binte Ebrahim Attia, Ghayathri Balasundaram, Mohesh Moothanchery ve 4 diğer | Photoacoustics | 2019 | 969 | 🔓 Açık |
+| 7 | [In situ forming injectable hydrogels for drug delivery and wound repair](https://doi.org/10.1016/j.addr.2018.03.007) | Robert Dimatteo, Nicole J. Darling, Tatiana Segura | Advanced Drug Delivery Reviews | 2018 | 964 | 🔓 Açık |
+| 8 | [Biomaterials for bone tissue engineering scaffolds: a review](https://doi.org/10.1039/c9ra05214c) | Huawei Qu, Hongya Fu, Zhenyu Han ve 1 diğer | RSC Advances | 2019 | 956 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

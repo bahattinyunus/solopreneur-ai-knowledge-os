@@ -17,6 +17,38 @@
 | 9 | [Emergency Department Visits for Suspected Suicide Attempts Among Persons Aged 12–25 Years Before and During the COVID-19 Pandemic — United States, January 2019–May 2021](https://doi.org/10.15585/mmwr.mm7024e1) | Ellen Elizabeth Yard, Lakshmi Radhakrishnan, Michael F. Ballesteros ve 14 diğer | MMWR Morbidity and Mortality Weekly Report | 2021 | 673 | 🔓 Açık |
 | 10 | [Increase in suicide following an initial decline during the COVID-19 pandemic in Japan](https://doi.org/10.1038/s41562-020-01042-z) | Takanao Tanaka, Shohei Okamoto | Nature Human Behaviour | 2021 | 661 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Violence, Peace, and Peace Research](https://doi.org/10.1177/002234336900600301) | Johan Galtung | Journal of Peace Research | 1969 | 13.596 | 🔒 |
+| 2 | [Standardised Nordic questionnaires for the analysis of musculoskeletal symptoms](https://doi.org/10.1016/0003-6870(87)90010-x) | Ilkka Kuorinka, B. Jonsson, Åsa Kilbom ve 4 diğer | Applied Ergonomics | 1987 | 6.789 | 🔒 |
+| 3 | [Falls in older people: epidemiology, risk factors and strategies for prevention](https://doi.org/10.1093/ageing/afl084) | Laurence Z. Rubenstein | Age and Ageing | 2006 | 4.229 | 🔒 |
+| 4 | [Mobbing and Psychological Terror at Workplaces](https://doi.org/10.1891/0886-6708.5.2.119) | Heinz Leymann | Violence and Victims | 1990 | 2.799 | 🔒 |
+| 5 | [School Bullying Among Adolescents in the United States: Physical, Verbal, Relational, and Cyber](https://doi.org/10.1016/j.jadohealth.2009.03.021) | Jing Wang, Ronald J. Iannotti, Tonja R. Nansel | Journal of Adolescent Health | 2009 | 2.748 | 🔓 Açık |
+| 6 | [Traumatic Brain Injury–Related Emergency Department Visits, Hospitalizations, and Deaths — United States, 2007 and 2013](https://doi.org/10.15585/mmwr.ss6609a1) | Christopher A. Taylor, Jeneita M. Bell, Matthew J. Breiding ve 1 diğer | MMWR Surveillance Summaries | 2017 | 2.652 | 🔓 Açık |
+| 7 | [Poly-victimization: A neglected component in child victimization](https://doi.org/10.1016/j.chiabu.2006.06.008) | David Finkelhor, Richard K. Ormrod, Heather A. Turner | Child Abuse & Neglect | 2007 | 2.623 | 🔒 |
+| 8 | [Perceptions of safety at work: A framework for linking safety climate to safety performance, knowledge, and motivation.](https://doi.org/10.1037/1076-8998.5.3.347) | Mark Anthony Griffin, Andrew F. Neal | Journal of Occupational Health Psychology | 2000 | 2.530 | 🔒 |
+| 9 | [The impact of organizational climate on safety climate and individual behavior](https://doi.org/10.1016/s0925-7535(00)00008-4) | Andrew F. Neal, Mark Anthony Griffin, P. Hart | Safety Science | 2000 | 2.463 | 🔒 |
+| 10 | [Workplace safety: A meta-analysis of the roles of person and situation factors.](https://doi.org/10.1037/a0016172) | Michael S. Christian, Jill C. Bradley, J. Craig Wallace ve 1 diğer | Journal of Applied Psychology | 2009 | 2.316 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Gender differences in suicidal behavior in adolescents and young adults: systematic review and meta-analysis of longitudinal studies](https://doi.org/10.1007/s00038-018-1196-1) | Andrea Miranda-Mendizábal, Pere Castellví, Oleguer Parés‐Badell ve 15 diğer | International Journal of Public Health | 2019 | 1.121 | 🔓 Açık |
+| 2 | [Health impact assessment of active transportation: A systematic review](https://doi.org/10.1016/j.ypmed.2015.04.010) | Natalie Mueller, David Rojas‐Rueda, Tom Cole‐Hunter ve 7 diğer | Preventive Medicine | 2015 | 1.069 | 🔓 Açık |
+| 3 | [What is the Relationship between Risky Outdoor Play and Health in Children? A Systematic Review](https://doi.org/10.3390/ijerph120606423) | Mariana J. Brussoni, Rebecca Gibbons, Casey Ellen Gray ve 12 diğer | International Journal of Environmental Research and Public Health | 2015 | 851 | 🔓 Açık |
+| 4 | [Workers' health and productivity under occupational heat strain: a systematic review and meta-analysis](https://doi.org/10.1016/s2542-5196(18)30237-7) | Andreas D. Flouris, Petros C. Dinas, Leonidas G. Ioannou ve 4 diğer | The Lancet Planetary Health | 2018 | 787 | 🔓 Açık |
+| 5 | [Migrant Workers and Their Occupational Health and Safety](https://doi.org/10.1146/annurev-publhealth-040617-013714) | Sally C. Moyce, Marc B. Schenker | Annual Review of Public Health | 2018 | 715 | 🔓 Açık |
+| 6 | [Epidemiology of injuries in professional football: a systematic review and meta-analysis](https://doi.org/10.1136/bjsports-2018-099577) | Alejandro López‐Valenciano, Iñaki Ruiz‐Pérez, José Alberto García ve 4 diğer | British Journal of Sports Medicine | 2019 | 672 | 🔓 Açık |
+| 7 | [The Effect of Long Working Hours and Overtime on Occupational Health: A Meta-Analysis of Evidence from 1998 to 2018](https://doi.org/10.3390/ijerph16122102) | Ka Po Wong, Alan H. S. Chan, Shing-Chung Ngan | International Journal of Environmental Research and Public Health | 2019 | 614 | 🔓 Açık |
+| 8 | [Intimate Partner Violence in Transgender Populations: Systematic Review and Meta-analysis of Prevalence and Correlates](https://doi.org/10.2105/ajph.2020.305774) | Sarah M. Peitzmeier, Mannat Malik, Shanna Katz Kattari ve 4 diğer | American Journal of Public Health | 2020 | 573 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

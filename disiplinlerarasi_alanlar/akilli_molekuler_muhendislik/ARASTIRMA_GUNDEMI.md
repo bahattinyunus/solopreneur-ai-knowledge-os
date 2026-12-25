@@ -17,6 +17,38 @@
 | 9 | [Ethylene Glycol-Based Side Chain Length Engineering in Polythiophenes and its Impact on Organic Electrochemical Transistor Performance](https://doi.org/10.1021/acs.chemmater.0c02041) | Maximilian Moser, Lisa R. Savagian, Achilleas Savva ve 11 diğer | Chemistry of Materials | 2020 | 207 | 🔓 Açık |
 | 10 | [Giant Rylene Imide-Based Electron Acceptors for Organic Photovoltaics](https://doi.org/10.1021/acs.accounts.0c00677) | Ningning Liang, Dong Meng, Zhaohui Wang | Accounts of Chemical Research | 2021 | 205 | 🔒 |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Dye-sensitized solar cells with 13% efficiency achieved through the molecular engineering of porphyrin sensitizers](https://doi.org/10.1038/nchem.1861) | Simon Mathew, Aswani Yella, Peng Gao ve 7 diğer | Nature Chemistry | 2014 | 4.956 | 🔓 Açık |
+| 2 | [Self-assembling organic nanotubes based on a cyclic peptide architecture](https://doi.org/10.1038/366324a0) | M. Reza Ghadiri, Juan R. Granja, Ronald A. Milligan ve 2 diğer | Nature | 1993 | 1.953 | 🔒 |
+| 3 | [Side Chain Engineering in Solution-Processable Conjugated Polymers](https://doi.org/10.1021/cm4020805) | Jianguo Mei, Zhenan Bao | Chemistry of Materials | 2013 | 1.174 | 🔒 |
+| 4 | [Metal–Organic Frameworks as A Tunable Platform for Designing Functional Molecular Materials](https://doi.org/10.1021/ja308229p) | Cheng Wang, Demin Liu, Wenbin Lin | Journal of the American Chemical Society | 2013 | 1.057 | 🔓 Açık |
+| 5 | [Templating and structural engineering in organic–inorganic perovskites](https://doi.org/10.1039/b007070j) | David B. Mitzi | Journal of the Chemical Society, Dalton Transactions | 2001 | 1.023 | 🔒 |
+| 6 | [Molecular Engineering of the Band Gap of π‐Conjugated Systems: Facing Technological Applications](https://doi.org/10.1002/marc.200700345) | Jean Roncali | Macromolecular Rapid Communications | 2007 | 929 | 🔒 |
+| 7 | [Polymeric biomaterials](https://doi.org/10.1016/s1359-6454(99)00299-2) | Linda Gay Griffith | Acta Materialia | 2000 | 867 | 🔒 |
+| 8 | [Rational Molecular Design for Achieving Persistent and Efficient Pure Organic Room-Temperature Phosphorescence](https://doi.org/10.1016/j.chempr.2016.08.010) | Weijun Zhao, Zikai He, Jacky W. Y. Lam ve 6 diğer | Chem | 2016 | 853 | 🔓 Açık |
+| 9 | [Spectral Engineering in π-Conjugated Polymers with Intramolecular Donor−Acceptor Interactions](https://doi.org/10.1021/ar100043u) | Pierre M. Beaujuge, Chad M. Amb, John R. Reynolds | Accounts of Chemical Research | 2010 | 685 | 🔒 |
+| 10 | [Emerging biological materials through molecular self-assembly](https://doi.org/10.1016/s0734-9750(02)00026-5) | Shuguang Zhang | Biotechnology Advances | 2002 | 657 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Dithienothiophenes at Work: Access to Mechanosensitive Fluorescent Probes, Chalcogen-Bonding Catalysis, and Beyond](https://doi.org/10.1021/acs.chemrev.9b00279) | Karolína Straková, Lea Assies, Antoine Goujon ve 3 diğer | Chemical Reviews | 2019 | 191 | 🔓 Açık |
+| 2 | [Molecular Engineering of Conjugated Polymers for Solar Cells: An Updated Report](https://doi.org/10.1002/adma.201601391) | Shengqiang Xiao, Qianqian Zhang, Wei You | Advanced Materials | 2016 | 160 | 🔓 Açık |
+| 3 | [Molecular and Morphological Engineering of Organic Electrode Materials for Electrochemical Energy Storage](https://doi.org/10.1007/s41918-022-00152-8) | Zhenzhen Wu, Qirong Liu, Yang Pan ve 5 diğer | Electrochemical Energy Reviews | 2022 | 108 | 🔓 Açık |
+| 4 | [Fibrin Matrices as (Injectable) Biomaterials: Formation, Clinical Use, and Molecular Engineering](https://doi.org/10.1002/mabi.201900283) | Iwan Vaughan Roberts, Deena M. Bukhary, Christopher Y. Leon‐Valdivieso ve 1 diğer | Macromolecular Bioscience | 2019 | 74 | 🔓 Açık |
+| 5 | [Tetracyanobutadiene Bridged Push‐Pull Chromophores: Development of New Generation Optoelectronic Materials](https://doi.org/10.1002/tcr.202200208) | Yuvraj Patil, Holger Butenschön, Rajneesh Misra | The Chemical Record | 2022 | 46 | 🔓 Açık |
+| 6 | [Strain engineering of two-dimensional materials for energy storage and conversion applications](https://doi.org/10.20517/cs.2023.34) | Xing Peng, Long Chen, Yifan Liu ve 5 diğer | Chemical Synthesis | 2023 | 45 | 🔓 Açık |
+| 7 | [Rational Design of Stimuli‐Responsive Inorganic 2D Materials via Molecular Engineering: Toward Molecule‐Programmable Nanoelectronics](https://doi.org/10.1002/adma.202305546) | José Muñoz | Advanced Materials | 2023 | 45 | 🔓 Açık |
+| 8 | [Alkyl-πengineering in state control toward versatile optoelectronic soft materials](https://doi.org/10.1088/1468-6996/16/1/014805) | Fengniu Lu, Takashi Nakanishi | Science and Technology of Advanced Materials | 2015 | 44 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

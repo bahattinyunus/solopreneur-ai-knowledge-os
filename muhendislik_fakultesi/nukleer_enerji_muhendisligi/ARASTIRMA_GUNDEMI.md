@@ -17,6 +17,38 @@
 | 9 | [A review of in-pile fuel safety tests of TRISO fuel forms and future testing opportunities in non-HTGR applications](https://doi.org/10.1016/j.jnucmat.2020.152139) | Nicholas R. Brown | Journal of Nuclear Materials | 2020 | 120 | 🔒 |
 | 10 | [Current state and prospect on the development of advanced nuclear fuel system materials: A review](https://doi.org/10.1016/j.matre.2021.01.002) | Di Yun, Chenyang Lu, Zhangjian Zhou ve 5 diğer | Materials Reports: Energy | 2021 | 109 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Selection of fuel cladding material for nuclear fission reactors](https://doi.org/10.1016/j.engfailanal.2011.06.010) | C.R.F. Azevedo | Engineering Failure Analysis | 2011 | 421 | 🔓 Açık |
+| 2 | [Deliberately small reactors and the second nuclear era](https://doi.org/10.1016/j.pnucene.2009.01.003) | Daniel T. Ingersoll | Progress in Nuclear Energy | 2009 | 319 | 🔒 |
+| 3 | [Reactor physic and reprocessing scheme for innovative molten salt reactor system](https://doi.org/10.1016/j.jfluchem.2008.07.009) | Sylvie Delpech, E. Merle, Daniel Heuer ve 5 diğer | Journal of Fluorine Chemistry | 2008 | 266 | 🔒 |
+| 4 | [Towards sustainable nuclear energy: Putting nuclear physics to work](https://doi.org/10.1016/j.anucene.2008.06.004) | A. J. Koning, Dimitri Alexandre Rochman | Annals of Nuclear Energy | 2008 | 225 | 🔒 |
+| 5 | [Life cycle and management of carbon-14 from nuclear power generation](https://doi.org/10.1016/j.pnucene.2005.04.002) | Man‐Sung Yim, François Caron | Progress in Nuclear Energy | 2005 | 203 | 🔒 |
+| 6 | [Design and R&D Progress of China Lead-Based Reactor for ADS Research Facility](https://doi.org/10.1016/j.eng.2016.01.023) | Yican Wu | Engineering | 2016 | 184 | 🔓 Açık |
+| 7 | [Materials Challenges for Generation IV Nuclear Energy Systems](https://doi.org/10.13182/nt08-a3961) | Todd R. Allen, Kumar Sridharan, Lizhen Tan ve 4 diğer | Nuclear Technology | 2008 | 171 | 🔒 |
+| 8 | [Achievement of Reactor-Outlet Coolant Temperature of 950.DEG.C. in HTTR](https://doi.org/10.1080/18811248.2004.9726354) | Seigo Fujikawa, Hideyuki HAYASHI, Toshio Nakazawa ve 4 diğer | Journal of Nuclear Science and Technology | 2004 | 166 | 🔓 Açık |
+| 9 | [Coupled thermohydraulic-neutronic instabilities in boiling water nuclear reactors: a review of the state of the art](https://doi.org/10.1016/0029-5493(93)90061-d) | Jose A. March-Leuba, JoséM. Rey | Nuclear Engineering and Design | 1993 | 165 | 🔒 |
+| 10 | [ko-measurements and related nuclear data compilation for (n, γ) reactor neutron activation analysis](https://doi.org/10.1007/bf02518906) | Andras P. Simonits, Luc J. Moens, F. De Corte ve 3 diğer | Journal of Radioanalytical and Nuclear Chemistry | 1980 | 142 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Motivation for utilizing new high-performance advanced materials in nuclear energy systems](https://doi.org/10.1016/j.cossms.2016.10.004) | Steven John Zinkle, Kurt A. Terrani, Lance Lewis Snead | Current Opinion in Solid State and Materials Science | 2016 | 127 | 🔓 Açık |
+| 2 | [Burnable absorbers in nuclear reactors – A review](https://doi.org/10.1016/j.nucengdes.2022.111726) | Jordan Andrew Evans, Mark David DeHart, Kevan Dean Weaver ve 1 diğer | Nuclear Engineering and Design | 2022 | 107 | 🔓 Açık |
+| 3 | [A review of heat-pipe modeling and simulation approaches in nuclear systems design and analysis](https://doi.org/10.1016/j.anucene.2021.108393) | Cole Mueller, Pavel Valeryevich Tsvetkov | Annals of Nuclear Energy | 2021 | 77 | 🔓 Açık |
+| 4 | [A Future with Machine Learning: Review of Condition Assessment of Structures and Mechanical Systems in Nuclear Facilities](https://doi.org/10.3390/en16062628) | Harleen Kaur Sandhu, Saran Srikanth Bodda, Abhinav Gupta | Energies | 2023 | 65 | 🔓 Açık |
+| 5 | [A review of nuclear electric fission space reactor technologies for achieving high-power output and operating with HALEU fuel](https://doi.org/10.1016/j.pnucene.2023.104815) | Aiden Peakman, Ben Lindley | Progress in Nuclear Energy | 2023 | 57 | 🔓 Açık |
+| 6 | [Research Progress of Steels for Nuclear Reactor Pressure Vessels](https://doi.org/10.3390/ma15248761) | Linjun Zhou, Jie Dai, Yang Li ve 4 diğer | Materials | 2022 | 45 | 🔓 Açık |
+| 7 | [Convective Heat Transfer in PWR, BWR, CANDU, SMR, and MSR Nuclear Reactors—A Review](https://doi.org/10.3390/en17153652) | Daria Sikorska, Julia Brzozowska, Agata Pawełkiewicz ve 3 diğer | Energies | 2024 | 22 | 🔓 Açık |
+| 8 | [Research Advances in the Application of the Supercritical CO2 Brayton Cycle to Reactor Systems: A Review](https://doi.org/10.3390/en16217367) | Yuhui Xiao, Yuan Zhou, Yuan Yuan ve 2 diğer | Energies | 2023 | 21 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

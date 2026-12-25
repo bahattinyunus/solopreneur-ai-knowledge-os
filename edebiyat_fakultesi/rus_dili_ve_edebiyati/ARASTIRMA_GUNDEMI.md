@@ -17,6 +17,33 @@
 | 9 | [LITERARY ANALYSIS OF ULUGBEK HAMDAMOV'S WORKS IN UZBEK LITERATURE](https://doi.org/10.5281/zenodo.13880027) | Зоя Жангабай Сарсенбаева | Talqin va tadqiqotlar | 2024 | 24 | 🔓 Açık |
 | 10 | [L’Isola che (non) c’è: La letteratura russa per l’infanzia in Italia (1945-1991)](https://doi.org/10.36253/979-12-215-0034-9) | Giulia De Florio | Biblioteca di Studi slavistici | 2022 | 24 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Russian Literature and Empire: Conquest of the Caucasus from Pushkin to Tolstoy](https://doi.org/10.1017/cbo9780511554094) | Susan Layton | Cambridge University Press eBooks | 1995 | 312 | 🔒 |
+| 2 | [A History of Russian Symbolism](https://doi.org/10.1017/cbo9780511519611) | Avril Pyman | Cambridge University Press eBooks | 1994 | 148 | 🔒 |
+| 3 | [Russian Village Prose: The Radiant Past](https://doi.org/10.2307/j.ctt7ss5t) | Kathleen Frances Parthe | Princeton University Press eBooks | 1992 | 133 | 🔒 |
+| 4 | [The Cambridge Introduction to Russian Literature](https://doi.org/10.1017/cbo9780511816956) | Caryl G. Emerson | Cambridge University Press eBooks | 2008 | 100 | 🔒 |
+| 5 | [Soviet Russian Literature since Stalin](https://doi.org/10.1017/cbo9780511554063) | Deming Bronson Brown | Cambridge University Press eBooks | 1978 | 95 | 🔒 |
+| 6 | [The Quantity of Style: Imaginary Consumption in the New Russia](https://doi.org/10.1177/02632760022051419) | Serguei Alex. Oushakine | Theory, Culture & Society | 2000 | 66 | 🔒 |
+| 7 | [The Changing Meanings of Russian Love: Emotional Socialism and Therapeutic Culture on the Post-Soviet Screen](https://doi.org/10.1007/s12119-014-9261-2) | Julia Lerner | Sexuality & Culture | 2015 | 64 | 🔒 |
+| 8 | [The House in Russian Literature: A Mythopoetic Exploration](https://doi.org/10.1163/9789042029156) | Joost van Baak | BRILL eBooks | 2009 | 60 | 🔒 |
+| 9 | [The Last Years of Soviet Russian Literature: Prose Fiction 1975–1991](https://doi.org/10.1017/cbo9780511554056) | Deming Bronson Brown | Cambridge University Press eBooks | 1993 | 58 | 🔒 |
+| 10 | [The Theater in Soviet Russia](https://doi.org/10.7312/gorc94260) | Nikolai A. Gorchakov | Columbia University Press eBooks | 1957 | 58 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Meta-Analysis of the Problem of Rehabilitation of Chemically Dependent Persons in Russian and Foreign Literature](https://doi.org/10.17150/2411-6262.2024.15(1).258-269) | Ivan Dergach | Baikal Research Journal | 2024 | 2 | 🔓 Açık |
+| 2 | [A Systematic Literature Review (SLR): Impact of The Russian – Ukraine Conflict](https://doi.org/10.59613/global.v2i5.161) | Daffa Arkaan Faturrohman, Mhd Patrio Yusapta, Adi Teguh Suprapto ve 1 diğer | Global International Journal of Innovative Research | 2024 | 0 | 🔓 Açık |
+| 3 | [SYSTEMATIC REVIEW OF STUDIES IN FOREIGN AND RUSSIAN LITERATURE ON THE IMPACT OF EMOTIONAL STATES ON WRITING CHARACTERISTICS](https://doi.org/10.25629/hc.2023.12.08) | И.В. Гайдамашко, Artem Viktorovich Belinskiy | Человеческий капитал | 2023 | 0 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

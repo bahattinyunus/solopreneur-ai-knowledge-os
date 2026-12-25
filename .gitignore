@@ -78,3 +78,5 @@ apps/*/.env.local
 
 # Araştırma gündemi önbelleği (scripts/fetch_research_digest.py)
 assets/research/.cache.json
+assets/research/.classics-cache.json
+assets/research/.reviews-cache.json

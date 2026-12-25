@@ -17,6 +17,38 @@
 | 9 | [Artificial intelligence (AI) applications for marketing: A literature-based study](https://doi.org/10.1016/j.ijin.2022.08.005) | Abid Haleem, Mohd Javaid, Mohammad Asim Qadri ve 2 diğer | International Journal of Intelligent Networks | 2022 | 1.901 | 🔓 Açık |
 | 10 | [Social media marketing strategy: definition, conceptualization, taxonomy, validation, and future agenda](https://doi.org/10.1007/s11747-020-00733-3) | Fangfang Li, Jorma Antero Larimo, Leonidas C. Leonidou | Journal of the Academy of Marketing Science | 2020 | 1.893 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [SERVQUAL: A multiple-Item Scale for measuring consumer perceptions of service quality](https://doi.org/10.5281/zenodo.14579729) | A. Parasuraman, Leonard L. Berry, Valarie A. Zeithaml | Zenodo (CERN European Organization for Nuclear Research) | 1988 | 42.572 | 🔓 Açık |
+| 2 | [A Conceptual Model of Service Quality and Its Implications for Future Research](https://doi.org/10.1177/002224298504900403) | A. Parasuraman, Valarie A. Zeithaml, Leonard L. Berry | Journal of Marketing | 1985 | 34.881 | 🔒 |
+| 3 | [Users of the world, unite! The challenges and opportunities of Social Media](https://doi.org/10.1016/j.bushor.2009.09.003) | Andreas Kaplan, Michael Haenlein | Business Horizons | 2009 | 34.267 | 🔒 |
+| 4 | [The Commitment-Trust Theory of Relationship Marketing](https://doi.org/10.1177/002224299405800302) | Robert M. Morgan, Shelby D. Hunt | Journal of Marketing | 1994 | 33.277 | 🔒 |
+| 5 | [Consumer Perceptions of Price, Quality, and Value: A Means-End Model and Synthesis of Evidence](https://doi.org/10.1177/002224298805200302) | Valarie A. Zeithaml | Journal of Marketing | 1988 | 29.077 | 🔒 |
+| 6 | [Conceptualizing, Measuring, and Managing Customer-Based Brand Equity](https://doi.org/10.1177/002224299305700101) | Kevin Lane Keller | Journal of Marketing | 1993 | 24.942 | 🔒 |
+| 7 | [A Cognitive Model of the Antecedents and Consequences of Satisfaction Decisions](https://doi.org/10.1177/002224378001700405) | Richard L. Oliver | Journal of Marketing Research | 1980 | 22.867 | 🔒 |
+| 8 | [Evolving to a New Dominant Logic for Marketing](https://doi.org/10.1509/jmkg.68.1.1.24036) | Stephen Louis Vargo, Robert F. Lusch | Journal of Marketing | 2004 | 21.831 | 🔒 |
+| 9 | [Toward a New Conception of the Environment-Competitiveness Relationship](https://doi.org/10.1257/jep.9.4.97) | Michael E. Porter, Claas van der Linde | The Journal of Economic Perspectives | 1995 | 18.076 | 🔓 Açık |
+| 10 | [Whence Consumer Loyalty?](https://doi.org/10.1177/00222429990634s105) | Richard L. Oliver | Journal of Marketing | 1999 | 17.971 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Factors Affecting Green Purchase Behaviour and Future Research Directions](https://doi.org/10.1016/j.ism.2015.04.001) | Yatish Joshi, Zillur Rahman | International Strategic Management Review | 2015 | 2.691 | 🔓 Açık |
+| 2 | [Concepts and forms of greenwashing: a systematic review](https://doi.org/10.1186/s12302-020-0300-3) | Sebastião Vieira de Freitas Netto, Marcos Felipe Falcão Sobral, Ana Regina Bezerra Ribeiro ve 1 diğer | Environmental Sciences Europe | 2020 | 2.671 | 🔓 Açık |
+| 3 | [Sustainability‐oriented Innovation: A Systematic Review](https://doi.org/10.1111/ijmr.12068) | Richard J. Adams, Sally Jeanrenaud, John Bessant ve 2 diğer | International Journal of Management Reviews | 2015 | 2.352 | 🔓 Açık |
+| 4 | [Social media in marketing: A review and analysis of the existing literature](https://doi.org/10.1016/j.tele.2017.05.008) | Ali Abdallah Alalwan, Nripendra Pratap Rana, Yogesh Kumar Dwivedi ve 1 diğer | Telematics and Informatics | 2017 | 2.121 | 🔓 Açık |
+| 5 | [Social media influencer marketing: A systematic review, integrative framework and future research agenda](https://doi.org/10.1111/ijcs.12647) | Demetris Vrontis, Anna Makrides, Michael Christofi ve 1 diğer | International Journal of Consumer Studies | 2021 | 2.100 | 🔓 Açık |
+| 6 | [Artificial intelligence (AI) applications for marketing: A literature-based study](https://doi.org/10.1016/j.ijin.2022.08.005) | Abid Haleem, Mohd Javaid, Mohammad Asim Qadri ve 2 diğer | International Journal of Intelligent Networks | 2022 | 1.907 | 🔓 Açık |
+| 7 | [Understanding anthropomorphism in service provision: a meta-analysis of physical robots, chatbots, and other AI](https://doi.org/10.1007/s11747-020-00762-y) | Markus Blut, Cheng Wang, Nancy V. Wünderlich ve 1 diğer | Journal of the Academy of Marketing Science | 2021 | 1.643 | 🔓 Açık |
+| 8 | [Artificial intelligence in marketing: Systematic review and future research direction](https://doi.org/10.1016/j.jjimei.2020.100002) | Sanjeev Verma, Rohit Sharma, Subhamay Deb ve 1 diğer | International Journal of Information Management Data Insights | 2021 | 1.448 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

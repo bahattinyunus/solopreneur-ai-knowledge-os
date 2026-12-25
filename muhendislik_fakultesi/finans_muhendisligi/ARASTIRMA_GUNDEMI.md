@@ -17,6 +17,23 @@
 | 9 | [Stock exchange trading optimization algorithm: a human-inspired method for global optimization](https://doi.org/10.1007/s11227-021-03943-w) | Hojjat Emami | The Journal of Supercomputing | 2021 | 100 | 🔓 Açık |
 | 10 | [A Bibliometric Analysis of Fintech Trends and Digital Finance](https://doi.org/10.3389/fenvs.2021.796495) | Said Khalfa Brika | Frontiers in Environmental Science | 2022 | 95 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Optimization Methods in Finance](https://doi.org/10.1017/cbo9780511753886) | Gérard Cornuéjols, Reha H. Tütüncü | Cambridge University Press eBooks | 2006 | 388 | 🔒 |
+| 2 | [Generating Well-Distributed Sets of Pareto Points for Engineering Design Using Physical Programming](https://doi.org/10.1023/a:1021179727569) | Achille Messac, Christopher A. Mattson | Optimization and Engineering | 2002 | 268 | 🔒 |
+| 3 | [Financial Engineering in Corporate Finance: An Overview](https://doi.org/10.2307/3665764) | John D. Finnerty | Financial Management | 1988 | 239 | 🔒 |
+| 4 | [What Is Engineering Asset Management?](https://doi.org/10.1007/978-1-84996-178-3_1) | Joe E. Amadi-Echendu, Roger J. Willett, Kerry A. Brown ve 5 diğer | Engineering Asset Management Review | 2010 | 158 | 🔓 Açık |
+| 5 | [Meta-Heuristics Optimization Algorithms in Engineering, Business, Economics, and Finance](https://doi.org/10.4018/978-1-4666-2086-5) | Pandian Vasant | IGI Global eBooks | 2013 | 152 | 🔒 |
+| 6 | [Financial Engineering and Computation: Principles, Mathematics, Algorithms](https://doi.org/10.1017/cbo9780511546839) | Yuh‐Dauh Lyuu | Cambridge University Press eBooks | 2001 | 150 | 🔒 |
+| 7 | [Conditional value‐at‐risk beyond finance: a survey](https://doi.org/10.1111/itor.12726) | Carlo Filippi, Gianfranco Guastaroba, Maria Grazia Speranza | International Transactions in Operational Research | 2019 | 140 | 🔒 |
+| 8 | [Tools for Computational Finance](https://doi.org/10.1007/978-1-4471-2993-6) | Rüdiger U. Seydel | Universitext | 2012 | 125 | 🔒 |
+| 9 | [Tools for Financial Innovation: Neoclassical versus Behavioral Finance](https://doi.org/10.1111/j.1540-6288.2006.00129.x) | Robert J. Shiller | Financial Review | 2006 | 122 | 🔒 |
+| 10 | [Joint chance constrained programming for hydro reservoir management](https://doi.org/10.1007/s11081-013-9236-4) | Wim Stefanus van Ackooij, René Henrion, Andris Möller ve 1 diğer | Optimization and Engineering | 2013 | 116 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

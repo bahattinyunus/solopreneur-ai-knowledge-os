@@ -17,6 +17,38 @@
 | 9 | [No Grand Pronouncements Here...: Reflections on Cancel Culture and Digital Media Participation](https://doi.org/10.1177/1527476420918828) | Eve Ng | Television & New Media | 2020 | 447 | 🔒 |
 | 10 | [“You Need At Least One Picture Daily, if Not, You’re Dead”: Content Creators and Platform Evolution in the Social Media Ecology](https://doi.org/10.1177/2056305120944624) | Arturo Arriagada, Francisco S. Ibáñez | Social Media + Society | 2020 | 429 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [The dynamics of innovation: from National Systems and “Mode 2” to a Triple Helix of university–industry–government relations](https://doi.org/10.1016/s0048-7333(99)00055-4) | Henry Etzkowitz, Loet Leydesdorff | Research Policy | 2000 | 14.775 | 🔒 |
+| 2 | [Introduction: epistemic communities and international policy coordination](https://doi.org/10.1017/s0020818300001442) | Peter M. Haas | International Organization | 1992 | 11.002 | 🔒 |
+| 3 | [Diplomacy and domestic politics: the logic of two-level games](https://doi.org/10.1017/s0020818300027697) | Robert D. Putnam | International Organization | 1988 | 10.351 | 🔒 |
+| 4 | [Resources, Agency, Achievements: Reflections on the Measurement of Women's Empowerment](https://doi.org/10.1111/1467-7660.00125) | Naila Kabeer | Development and Change | 1999 | 9.048 | 🔒 |
+| 5 | [A Pedagogy of Multiliteracies: Designing Social Futures](https://doi.org/10.17763/haer.66.1.17370n67v22j160u) | The New London Group | Harvard Educational Review | 1996 | 8.976 | 🔒 |
+| 6 | [The Revised Conflict Tactics Scales (CTS2): Development and Preliminary Psychometric Data](https://doi.org/10.1177/019251396017003001) | Murray Arnold Straus, Sherry Lynne Hamby, Sue Boney‐McCoy ve 1 diğer | Journal of Family Issues | 1996 | 8.129 | 🔒 |
+| 7 | [Acculturation: Living successfully in two cultures](https://doi.org/10.1016/j.ijintrel.2005.07.013) | John Widdup Berry | International Journal of Intercultural Relations | 2005 | 6.019 | 🔒 |
+| 8 | [Does Trust Matter? Exploring the Effects of Interorganizational and Interpersonal Trust on Performance](https://doi.org/10.1287/orsc.9.2.141) | Akbar Zaheer, Bill McEvily, Vincenzo Perrone | Organization Science | 1998 | 5.468 | 🔒 |
+| 9 | [A vertical dyad linkage approach to leadership within formal organizations](https://doi.org/10.1016/0030-5073(75)90005-7) | Fred Dansereau, George Bear Graen, William James Haga | Organizational Behavior and Human Performance | 1975 | 4.439 | 🔓 Açık |
+| 10 | [Negotiating the swamp: the opportunity and challenge of reflexivity in research practice](https://doi.org/10.1177/146879410200200205) | Linda Finlay | Qualitative Research | 2002 | 4.192 | 🔓 Açık |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Health and climate change: policy responses to protect public health](https://doi.org/10.1016/s0140-6736(15)60854-6) | Nick Watts, William Neil Adger, Paolo Agnolucci ve 42 diğer | The Lancet | 2015 | 2.591 | 🔓 Açık |
+| 2 | [Science, technology and the future of small autonomous drones](https://doi.org/10.1038/nature14542) | Dario Floreano, Robert J. Wood | Nature | 2015 | 1.861 | 🔓 Açık |
+| 3 | [Weaving knowledge systems in IPBES, CBD and beyond—lessons learned for sustainability](https://doi.org/10.1016/j.cosust.2016.12.005) | Maria Tengö, Rosemary Hill, Pernilla Malmer ve 5 diğer | Current Opinion in Environmental Sustainability | 2017 | 1.198 | 🔓 Açık |
+| 4 | [Working on working together. A systematic review on how healthcare professionals contribute to interprofessional collaboration](https://doi.org/10.1080/13561820.2019.1636007) | Evert Schot, Lars G. Tummers, Mirko Noordegraaf | Journal of Interprofessional Care | 2019 | 830 | 🔓 Açık |
+| 5 | [Urgent action to combat climate change and its impacts (SDG 13): transforming agriculture and food systems](https://doi.org/10.1016/j.cosust.2018.06.005) | Bruce Campbell, James Hansen, Janie Rioux ve 3 diğer | Current Opinion in Environmental Sustainability | 2018 | 480 | 🔓 Açık |
+| 6 | [Online Teaching in K-12 Education in the United States: A Systematic Review](https://doi.org/10.3102/00346543221105550) | Carla C. Johnson, Janet B. Walton, Lacey Strickler ve 1 diğer | Review of Educational Research | 2022 | 301 | 🔓 Açık |
+| 7 | [Ecosystem services and nature’s contribution to people: negotiating diverse values and trade-offs in land systems](https://doi.org/10.1016/j.cosust.2019.05.001) | Erle C. Ellis, Unai Pascual, Ole Mertz | Current Opinion in Environmental Sustainability | 2019 | 298 | 🔓 Açık |
+| 8 | [Partnerships as third spaces for professional practice in initial teacher education: A scoping review](https://doi.org/10.1016/j.tate.2021.103338) | Viviana Daza, Gréta Björk Guðmundsdóttir, Andreas Lund | Teaching and Teacher Education | 2021 | 293 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

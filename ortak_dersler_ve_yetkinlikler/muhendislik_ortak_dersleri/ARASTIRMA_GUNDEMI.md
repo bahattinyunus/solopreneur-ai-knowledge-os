@@ -17,6 +17,33 @@
 | 9 | [Multimodal framework integrating multiple large language model agents for intelligent geotechnical design](https://doi.org/10.1016/j.autcon.2025.106257) | Haitao Xu, Ning Zhang, Zhen‐Yu Yin ve 1 diğer | Automation in Construction | 2025 | 62 | 🔒 |
 | 10 | [P-Lane Master: Bench-Independent Coordinate Layer for G–Σ–P–L](https://doi.org/10.5281/zenodo.17779937) | Richardson, William J. | Zenodo (CERN European Organization for Nuclear Research) | 2025 | 58 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Morphological Astronomy](https://doi.org/10.1007/978-3-642-87544-1) | Fritz Zwicky | Springer eBooks | 1957 | 601 | 🔒 |
+| 2 | [ACM code of ethics and professional conduct](https://doi.org/10.1145/129875.129885) | Ronald E. Anderson | Communications of the ACM | 1992 | 255 | 🔓 Açık |
+| 3 | [Future directions in engineering ethics research: Microethics, macroethics and the role of professional societies](https://doi.org/10.1007/s11948-001-0062-2) | Joseph R. Herkert | Science and Engineering Ethics | 2001 | 250 | 🔒 |
+| 4 | [Sur l'énergie utilisable](https://doi.org/10.1051/jphystap:018890080050101) | Gouy | Journal de Physique Théorique et Appliquée | 1889 | 207 | 🔓 Açık |
+| 5 | [Software engineering code of ethics](https://doi.org/10.1145/265684.265699) | Don Gotterbarn, Keith Miller, Simon Rogerson | Communications of the ACM | 1997 | 201 | 🔓 Açık |
+| 6 | [Ethics in Engineering Practice and Research](https://doi.org/10.1017/cbo9780511806193) | Caroline Whitbeck, Woodie C. Flowers | Cambridge University Press eBooks | 1998 | 188 | 🔒 |
+| 7 | [Social Impacts of Computing: Codes of Professional Ethics](https://doi.org/10.1177/089443939201000402) | Ronald E. Anderson | Social Science Computer Review | 1992 | 183 | 🔒 |
+| 8 | [Geoethics and geological culture: awareness, responsibility and challenges](https://doi.org/10.4401/ag-6099) | Silvia Peppoloni, Giuseppe Di Capua | Annals of Geophysics | 2012 | 159 | 🔓 Açık |
+| 9 | [Methods for synthesis of informational and technical structures of critical application object’s control system](https://doi.org/10.20998/2522-9052.2018.1.04) | Andrey Kovalenko, Heorhii Kuchuk | Advanced Information Systems | 2018 | 142 | 🔓 Açık |
+| 10 | [Development and applications of trenchless technology in China](https://doi.org/10.1016/j.tust.2007.08.003) | Baosong Ma, Mohammad Najafi | Tunnelling and Underground Space Technology | 2007 | 141 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Shifting ethical priorities and the architectural profession: a systematic review of recent research and its alignment with contemporary professional codes of conduct](https://doi.org/10.1108/arch-10-2023-0270) | Charles Gillon, Michael J. Ostwald, Hazel Easthope | International Journal of Architectural Research Archnet-IJAR | 2024 | 10 | 🔓 Açık |
+| 2 | [The Development of the Pipe Jacking Guidance Technology](https://doi.org/10.3390/app15042137) | Di Qiu, Lu Wang, Yutong Zu ve 1 diğer | Applied Sciences | 2025 | 8 | 🔓 Açık |
+| 3 | [Geoethics: The Role of Geoscientists in Shaping a Responsible Future](https://doi.org/10.1146/annurev-earth-032524-123956) | Silvia Peppoloni, Giuseppe Di Capua | Annual Review of Earth and Planetary Sciences | 2026 | 7 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

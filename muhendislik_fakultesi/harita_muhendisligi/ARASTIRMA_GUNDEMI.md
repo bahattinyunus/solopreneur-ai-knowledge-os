@@ -17,6 +17,23 @@
 | 9 | [3D modeling of historical measurement instruments using photogrammetric and laser scanning techniques](https://doi.org/10.1016/j.daach.2023.e00286) | Muhammed Enes Atik, Zaide Duran, Mustafa Yanalak ve 2 diğer | Digital Applications in Archaeology and Cultural Heritage | 2023 | 24 | 🔒 |
 | 10 | [Refining the survey model of the LADM ISO 19152–2: Land registration](https://doi.org/10.1016/j.landusepol.2024.107125) | Eftychia Kalogianni, Efi Dimopoulou, Hans-Christoph Gruler ve 4 diğer | Land Use Policy | 2024 | 20 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [The Surveyor's Area Formula](https://doi.org/10.1080/07468342.1986.11972974) | Bart Braden | College Mathematics Journal | 1986 | 433 | 🔒 |
+| 2 | [Observations of the lunar regolith and the Earth from the television camera on Surveyor 7](https://doi.org/10.1029/jb074i025p06081) | Eugene Merle Shoemaker, Raymond M. Batson, H. E. Holt ve 3 diğer | Journal of Geophysical Research Atmospheres | 1969 | 123 | 🔒 |
+| 3 | [Quantity Surveying Practice](https://doi.org/10.1007/978-1-349-14402-0) | Ivor H. Seeley | Bloomsbury Publishing Plc eBooks | 1997 | 102 | 🔒 |
+| 4 | [CLASSIFICATION OF SOILS BY NUMERICAL METHODS](https://doi.org/10.1111/j.1365-2389.1966.tb01454.x) | J. H. Rayner | Journal of Soil Science | 1966 | 92 | 🔒 |
+| 5 | [Building Economics](https://doi.org/10.1007/978-1-349-13757-2) | Ivor H. Seeley | — | 1996 | 91 | 🔒 |
+| 6 | [Assessing large-scale surveyor variability in the historic forest data of the original U.S. Public Land Survey](https://doi.org/10.1139/x01-108) | Kristen Manies, David J. Mladenoff, Erik V. Nordheim | Canadian Journal of Forest Research | 2001 | 80 | 🔒 |
+| 7 | [Chemical Analysis of the Moon at the Surveyor VII Landing Site: Preliminary Results](https://doi.org/10.1126/science.162.3849.117) | Anthony L. Turkevich, Ernest J. Franzgrote, James H. Patterson | Science | 1968 | 70 | 🔒 |
+| 8 | [Analysis and implications of the sequence of ridge jumps that eliminated the Surveyor Transform Fault](https://doi.org/10.1029/jb080i035p04815) | John Shai-Fu Shih, Péter Molnár | Journal of Geophysical Research Atmospheres | 1975 | 69 | 🔒 |
+| 9 | [Spaces of hospitality](https://doi.org/10.1080/0969725042000272753) | Heidrun Friese, translated by james keye | Angelaki | 2004 | 64 | 🔒 |
+| 10 | [The use of the land survey record to reconstruct pre‐European vegetation patterns in the Darling Downs, Queensland, Australia](https://doi.org/10.1046/j.1365-2699.1997.00148.x) | Roderick John Fensham, Russell James Fairfax | Journal of Biogeography | 1997 | 60 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

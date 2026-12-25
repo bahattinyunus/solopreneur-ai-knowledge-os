@@ -17,6 +17,23 @@
 | 9 | [Computer vision with deep learning for ship draft reading](https://doi.org/10.1117/1.oe.60.2.024105) | Bangping Wang, Zhiming Liu, Haoran Wang | Optical Engineering | 2021 | 18 | 🔒 |
 | 10 | [A fast generalization method of multibeam echo soundings for nautical charting](https://doi.org/10.1007/s41651-021-00096-5) | Linyi Yu, Jiawei Du, Renjian Zhai ve 2 diğer | Journal of Geovisualization and Spatial Analysis | 2021 | 14 | 🔒 |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Water slope and discharge in the Amazon River estimated using the shuttle radar topography mission digital elevation model](https://doi.org/10.1029/2005gl023836) | Gina LeFavour, D. E. Alsdorf | Geophysical Research Letters | 2005 | 198 | 🔒 |
+| 2 | [Ghost reefs: Nautical charts document large spatial scale of coral reef loss over 240 years](https://doi.org/10.1126/sciadv.1603155) | Loren E. McClenachan, Grace O’Connor, Benjamin P. Neal ve 2 diğer | Science Advances | 2017 | 81 | 🔓 Açık |
+| 3 | [The Continental Shelf Beyond 200 Nautical Miles: Delineation, Delimitation and Dispute Settlement](https://doi.org/10.1163/9789004296848) | Bjarni Már Magnússon | Brill – Nijhoff eBooks | 2015 | 65 | 🔒 |
+| 4 | [Delimitation of Seaward Areas Under National Jurisdiction](https://doi.org/10.2307/2194453) | Samuel Whittemore Boggs | American Journal of International Law | 1951 | 44 | 🔒 |
+| 5 | [Nautical Radar Measurements in Europe: Applications of WaMos II as a Sensor for Sea State, Current and Bathymetry](https://doi.org/10.1007/978-1-4020-6772-3_33) | Katrin G. Hessner, José Carlos Nieto Borge, Paul Simon Bell | Springer eBooks | 2008 | 43 | 🔓 Açık |
+| 6 | [Coastal zone sensitivity mapping and its role in marine environmental management](https://doi.org/10.1016/0025-326x(92)90193-a) | Philip Tortell | Marine Pollution Bulletin | 1992 | 41 | 🔒 |
+| 7 | [Blunders, Errors and Entanglements: Scrutinizing the Cantino Planisphere with a Cartometric Eye](https://doi.org/10.1080/03085694.2012.673762) | Joaquim Alves Gaspar | Imago Mundi | 2012 | 40 | 🔒 |
+| 8 | [A multi-agent System Approach for Feature-driven Generalization of isobathymetric Line](https://doi.org/10.1007/978-3-642-19143-5_27) | Xunruo Zhang, Éric Guilbert | Lecture Notes in Geoinformation and Cartography | 2011 | 35 | 🔒 |
+| 9 | [A Voronoi-Based Approach to Generating Depth-Contours for Hydrographic Charts](https://doi.org/10.1080/01490419.2014.902882) | Ravi Peters, Hugo Ledoux, Martijn Meijers | Marine Geodesy | 2014 | 33 | 🔓 Açık |
+| 10 | [The Voyage of Synesius](https://doi.org/10.1017/s0373463306003900) | Yaacov Kahanov | Journal of Navigation | 2006 | 33 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

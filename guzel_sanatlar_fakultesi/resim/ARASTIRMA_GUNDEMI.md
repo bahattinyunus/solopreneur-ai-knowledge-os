@@ -17,6 +17,38 @@
 | 9 | [Deep learning approaches to pattern extraction and recognition in paintings and drawings: an overview](https://doi.org/10.1007/s00521-021-05893-z) | Giovanna Castellano, Gennaro Vessio | Neural Computing and Applications | 2021 | 179 | 🔓 Açık |
 | 10 | [A Digital Reconstruction of a Historical Building and Virtual Reintegration of Mural Paintings to Create an Interactive and Immersive Experience in Virtual Reality](https://doi.org/10.3390/app10020597) | Ovidia Soto-Martín, Alba Fuentes-Porto, Jorge Martín‐Gutiérrez | Applied Sciences | 2020 | 162 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [The Truth in Painting](https://doi.org/10.7208/chicago/9780226807690.001.0001) | Jacques Derrida, Geoffrey Bennington, Ian McLeod | University of Chicago Press eBooks | 1987 | 1.481 | 🔒 |
+| 2 | [Biology of the Mouse Histocompatibility-2 Complex](https://doi.org/10.1007/978-3-642-48287-8) | Jan Klein | Springer eBooks | 1975 | 1.148 | 🔒 |
+| 3 | [Neural Correlates of Beauty](https://doi.org/10.1152/jn.00696.2003) | Hideaki Kawabata, Semir Zeki | Journal of Neurophysiology | 2004 | 1.125 | 🔒 |
+| 4 | [Patterns of Intention: On the Historical Explanation of Pictures](https://doi.org/10.37862/aaeportal.00091) | Michael Baxandall | Yale University Press eBooks | 1985 | 962 | 🔒 |
+| 5 | [U-Th dating of carbonate crusts reveals Neandertal origin of Iberian cave art](https://doi.org/10.1126/science.aap7778) | Dirk L. Hoffmann, Christopher D. Standish, Marcos García-Diez ve 11 diğer | Science | 2018 | 849 | 🔓 Açık |
+| 6 | [Learning Concepts and Categories: Is Spacing the “Enemy of Induction”?](https://doi.org/10.1111/j.1467-9280.2008.02127.x) | Nate Kornell, Robert A. Bjork | Psychological Science | 2008 | 819 | 🔒 |
+| 7 | [Vision and Painting](https://doi.org/10.1007/978-1-349-08367-1) | Norman Bryson | Palgrave Macmillan UK eBooks | 1983 | 782 | 🔒 |
+| 8 | [There Are No Visual Media](https://doi.org/10.1177/1470412905054673) | William J. Mitchell | Journal of Visual Culture | 2005 | 652 | 🔓 Açık |
+| 9 | [Painting as an Art](https://doi.org/10.1515/9780691252308) | Richard Wollheim | Princeton University Press eBooks | 1987 | 603 | 🔒 |
+| 10 | [Antixenosis-A New Term Proposed to Define Painter's "Nonpreference" Modality of Resistance](https://doi.org/10.1093/besa/24.2.175) | Marcos Kogan, E. F. Ortman | Bulletin of the Entomological Society of America | 1978 | 574 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Artificial intelligence in fine arts: A systematic review of empirical research](https://doi.org/10.1016/j.chbah.2023.100004) | Atte Oksanen, Anica Cvetkovic, Nalan Akin ve 4 diğer | Computers in Human Behavior: Artificial Humans | 2023 | 286 | 🔓 Açık |
+| 2 | [Deep learning approaches to pattern extraction and recognition in paintings and drawings: an overview](https://doi.org/10.1007/s00521-021-05893-z) | Giovanna Castellano, Gennaro Vessio | Neural Computing and Applications | 2021 | 179 | 🔓 Açık |
+| 3 | [Non-Invasive and Non-Destructive Examination of Artistic Pigments, Paints, and Paintings by Means of X-Ray Methods](https://doi.org/10.1007/s41061-016-0079-2) | Koen Henri Janssens, Geert Van der Snickt, Frederik Vanmeert ve 9 diğer | Topics in Current Chemistry | 2016 | 110 | 🔓 Açık |
+| 4 | [A survey of adaptive resonance theory neural network models for engineering applications](https://doi.org/10.1016/j.neunet.2019.09.012) | Leonardo Enzo Brito da Silva, Islam Elnabarawy, Donald C. Wunsch | Neural Networks | 2019 | 105 | 🔓 Açık |
+| 5 | [Analytical and mathematical methods for revealing hidden details in ancient manuscripts and paintings: A review](https://doi.org/10.1016/j.jare.2019.01.003) | Anna Tonazzini, Emanuele Salerno, Zienab A. Abdel‐Salam ve 8 diğer | Journal of Advanced Research | 2019 | 104 | 🔓 Açık |
+| 6 | [A Critical Review on the Analysis of Metal Soaps in Oil Paintings](https://doi.org/10.1002/open.202100166) | Francesca Caterina Izzo, Matilde Kratter, Austin Nevin ve 1 diğer | ChemistryOpen | 2021 | 98 | 🔓 Açık |
+| 7 | [Computational aesthetics and applications](https://doi.org/10.1186/s42492-018-0006-1) | Yihang Bo, Jinhui Yu, Kang Zhang | Visual Computing for Industry, Biomedicine, and Art | 2018 | 89 | 🔓 Açık |
+| 8 | [Pigments—the palette of organic colourants in wall paintings](https://doi.org/10.1007/s12520-021-01392-3) | Maurizio Aceto | Archaeological and Anthropological Sciences | 2021 | 73 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

@@ -17,6 +17,38 @@
 | 9 | [Nanoparticles for Cancer Therapy: Current Progress and Challenges](https://doi.org/10.1186/s11671-021-03628-6) | Shreelaxmi Gavas, Sameer Quazi, Tomasz M. M Karpiński | Nanoscale Research Letters | 2021 | 1.299 | 🔓 Açık |
 | 10 | [Progressing nanotechnology to improve targeted cancer treatment: overcoming hurdles in its clinical implementation](https://doi.org/10.1186/s12943-023-01865-0) | Mohammad Chehelgerdi, Matin Chehelgerdi, Omer Qutaiba B. Allela ve 14 diğer | Molecular Cancer | 2023 | 1.288 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Nano based drug delivery systems: recent developments and future prospects](https://doi.org/10.1186/s12951-018-0392-8) | Jayanta Kumar Patra, Gitishree Das, Leonardo Fernandes Fraceto ve 9 diğer | Journal of Nanobiotechnology | 2018 | 7.977 | 🔓 Açık |
+| 2 | [Cancer nanomedicine: progress, challenges and opportunities](https://doi.org/10.1038/nrc.2016.108) | Jinjun Shi, Philip W. Kantoff, Richard Wooster ve 1 diğer | Nature reviews. Cancer | 2016 | 6.705 | 🔓 Açık |
+| 3 | [DLS and zeta potential – What they are and what they are not?](https://doi.org/10.1016/j.jconrel.2016.06.017) | Sourav Bhattacharjee | Journal of Controlled Release | 2016 | 6.077 | 🔒 |
+| 4 | [Liposomal drug delivery systems: From concept to clinical applications](https://doi.org/10.1016/j.addr.2012.09.037) | Theresa M. Allen, Pieter R. Cullis | Advanced Drug Delivery Reviews | 2012 | 5.976 | 🔒 |
+| 5 | [Analysis of nanoparticle delivery to tumours](https://doi.org/10.1038/natrevmats.2016.14) | Stefan Wilhelm, Anthony J. Tavares, Qin Dai ve 4 diğer | Nature Reviews Materials | 2016 | 5.746 | 🔓 Açık |
+| 6 | [Silver Nanoparticles: Synthesis, Characterization, Properties, Applications, and Therapeutic Approaches](https://doi.org/10.3390/ijms17091534) | Xifeng Zhang, Zhi-guo Liu, Wei Shen ve 1 diğer | International Journal of Molecular Sciences | 2016 | 3.813 | 🔓 Açık |
+| 7 | [Delivering nanomedicine to solid tumors](https://doi.org/10.1038/nrclinonc.2010.139) | Rakesh K. Jain, Triantafyllos Stylianopoulos | Nature Reviews Clinical Oncology | 2010 | 3.693 | 🔓 Açık |
+| 8 | [To exploit the tumor microenvironment: Passive and active tumor targeting of nanocarriers for anti-cancer drug delivery](https://doi.org/10.1016/j.jconrel.2010.08.027) | Fabienne Danhier, Olivier Féron, Véronique Préat | Journal of Controlled Release | 2010 | 3.348 | 🔒 |
+| 9 | [Cancer nanotechnology: The impact of passive and active targeting in the era of modern cancer biology](https://doi.org/10.1016/j.addr.2013.11.009) | Nicolas Bertrand, Jun Wu, Xiaoyang Xu ve 2 diğer | Advanced Drug Delivery Reviews | 2013 | 3.312 | 🔓 Açık |
+| 10 | [Nanoparticles in Medicine: Therapeutic Applications and Developments](https://doi.org/10.1038/sj.clpt.6100400) | Liangfang Zhang, Frank Gu, Juliana M. Chan ve 3 diğer | Clinical Pharmacology & Therapeutics | 2007 | 3.285 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Nano based drug delivery systems: recent developments and future prospects](https://doi.org/10.1186/s12951-018-0392-8) | Jayanta Kumar Patra, Gitishree Das, Leonardo Fernandes Fraceto ve 9 diğer | Journal of Nanobiotechnology | 2018 | 7.977 | 🔓 Açık |
+| 2 | [Cancer nanomedicine: progress, challenges and opportunities](https://doi.org/10.1038/nrc.2016.108) | Jinjun Shi, Philip W. Kantoff, Richard Wooster ve 1 diğer | Nature reviews. Cancer | 2016 | 6.705 | 🔓 Açık |
+| 3 | [Analysis of nanoparticle delivery to tumours](https://doi.org/10.1038/natrevmats.2016.14) | Stefan Wilhelm, Anthony J. Tavares, Qin Dai ve 4 diğer | Nature Reviews Materials | 2016 | 5.746 | 🔓 Açık |
+| 4 | [Silver Nanoparticles: Synthesis, Characterization, Properties, Applications, and Therapeutic Approaches](https://doi.org/10.3390/ijms17091534) | Xifeng Zhang, Zhi-guo Liu, Wei Shen ve 1 diğer | International Journal of Molecular Sciences | 2016 | 3.813 | 🔓 Açık |
+| 5 | [Metal nanoparticles: understanding the mechanisms behind antibacterial activity](https://doi.org/10.1186/s12951-017-0308-z) | Yael N. Slavin, Jason Asnis, Urs O. Häfeli ve 1 diğer | Journal of Nanobiotechnology | 2017 | 2.938 | 🔓 Açık |
+| 6 | [Liposomes as nanomedical devices](https://doi.org/10.2147/ijn.s68861) | Giuseppina Bozzuto, Agnese Molinari | International Journal of Nanomedicine | 2015 | 2.860 | 🔓 Açık |
+| 7 | [The History of Nanoscience and Nanotechnology: From Chemical–Physical Applications to Nanomedicine](https://doi.org/10.3390/molecules25010112) | Samer Bayda, Muhammad Adeel, Tiziano Tuccinardi ve 2 diğer | Molecules | 2019 | 2.775 | 🔓 Açık |
+| 8 | [Lipid Nanoparticles–From Liposomes to mRNA Vaccine Delivery, a Landscape of Research Diversity and Advancement](https://doi.org/10.1021/acsnano.1c04996) | Rumiana Tenchov, Robert E. Bird, Allison E. Curtze ve 1 diğer | ACS Nano | 2021 | 2.563 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Faculty } from "@/data/catalog.generated";
-import { doiUrl, pulseWidths, researchGroups, type FacultyResearch, type ResearchWork } from "@/lib/research";
+import { doiUrl, pulseWidths, researchGroups, researchPeriod, type FacultyResearch, type ResearchWork } from "@/lib/research";
 
 const work = (title: string, open = false, authors = "A. Yazar", venue = "Dergi"): ResearchWork => ({
   title, year: 2022, cited: 100, doi: `10.1/${title}`, venue, authors, open,
@@ -23,8 +23,10 @@ const data: FacultyResearch = {
     concept: "C1",
     pulse: [],
     works: [work("Quantum advantage", true, "J. Preskill", "Nature"), work("Dark matter review")],
+    classics: [work("On the electrodynamics of moving bodies")],
+    reviews: [],
   },
-  kimya: { anchor: "Kataliz", concept: "C2", pulse: [], works: [work("Single-atom catalysis")] },
+  kimya: { anchor: "Kataliz", concept: "C2", pulse: [], works: [work("Single-atom catalysis")], classics: [], reviews: [work("Catalysis reviewed", true)] },
 };
 
 describe("research digest", () => {
@@ -47,6 +49,25 @@ describe("research digest", () => {
     const groups = researchGroups(faculty, data, "", true);
     expect(groups.map((g) => g.dept.slug)).toEqual(["fizik"]);
     expect(groups[0]?.works.map((w) => w.title)).toEqual(["Quantum advantage"]);
+  });
+
+  it("shows the founding works instead when that period is picked, skipping departments without any", () => {
+    const groups = researchGroups(faculty, data, "", false, "kurucu");
+    expect(groups.map((g) => g.dept.slug)).toEqual(["fizik"]);
+    expect(groups[0]?.works.map((w) => w.title)).toEqual(["On the electrodynamics of moving bodies"]);
+  });
+
+  it("shows the open-access reviews when that period is picked", () => {
+    const groups = researchGroups(faculty, data, "", false, "derleme");
+    expect(groups.map((g) => g.dept.slug)).toEqual(["kimya"]);
+    expect(groups[0]?.works.map((w) => w.title)).toEqual(["Catalysis reviewed"]);
+  });
+
+  it("reads the period from the address and falls back to the recent digest", () => {
+    expect(researchPeriod("kurucu")).toBe("kurucu");
+    expect(researchPeriod("derleme")).toBe("derleme");
+    expect(researchPeriod("baska")).toBe("guncel");
+    expect(researchPeriod(undefined)).toBe("guncel");
   });
 
   it("gives the largest concept a full bar and keeps small ones visible", () => {

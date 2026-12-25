@@ -17,6 +17,23 @@
 | 9 | [Integrated demand-side management and timetabling for an urban rail transit line: A Benders decomposition approach](https://doi.org/10.1016/j.trb.2025.103351) | Lixing Yang, Yahan Lu, Jiateng Yin ve 1 diğer | Transportation Research Part B: Methodological | 2025 | 15 | 🔓 Açık |
 | 10 | [A Two-Step Optimization Framework for Real-Time Train Rescheduling in an Urban Rail Transit Line](https://doi.org/10.1109/tits.2025.3541275) | Boyi Su, Fangsheng Wang, Shuai Su ve 2 diğer | IEEE Transactions on Intelligent Transportation Systems | 2025 | 14 | 🔒 |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Reaction of House Prices to a New Rapid Transit Line: Chicago's Midway Line, 1983–1999](https://doi.org/10.1111/j.1080-8620.2004.00099.x) | Daniel P. McMillen, John F. McDonald | Real Estate Economics | 2004 | 462 | 🔒 |
+| 2 | [An adaptive neighborhood search metaheuristic for the integrated railway rapid transit network design and line planning problem](https://doi.org/10.1016/j.cor.2016.08.008) | David Canca, Alicia De-Los-Santos, Gilbert Laporte ve 1 diğer | Computers & Operations Research | 2016 | 135 | 🔒 |
+| 3 | [Analysis of an idealized system of demand adaptive paired-line hybrid transit](https://doi.org/10.1016/j.trb.2017.05.004) | Peng Will Chen, Yu Marco Nie | Transportation Research Part B: Methodological | 2017 | 124 | 🔓 Açık |
+| 4 | [Integrated Railway Rapid Transit Network Design and Line Planning problem with maximum profit](https://doi.org/10.1016/j.tre.2019.04.007) | David Canca, Alicia De-Los-Santos, Gilbert Laporte ve 1 diğer | Transportation Research Part E: Logistics and Transportation Review | 2019 | 115 | 🔒 |
+| 5 | [In-train air quality assessment of the railway transit system in Beijing: A note](https://doi.org/10.1016/j.trd.2006.11.001) | Tiantian Li, Yuhua Bai, Zhaorong Liu ve 1 diğer | Transportation Research Part D: Transport and Environment | 2007 | 78 | 🔒 |
+| 6 | [Underground or aboveground? Making the choice for urban mass transit systems](https://doi.org/10.1016/s0886-7798(03)00104-4) | ITA | Tunnelling and Underground Space Technology | 2003 | 45 | 🔒 |
+| 7 | [Why BART but no LART? The political economy of rail rapid transit planning in the Los Angeles and San Francisco metropolitan areas, 1945–57](https://doi.org/10.1080/02665438708725637) | Sy Adler | Planning Perspectives | 1987 | 35 | 🔒 |
+| 8 | [‘Pray for transit’: Seeking transportation justice in metropolitan Atlanta](https://doi.org/10.1177/0042098018779756) | Alex A. Karner, Richard Duckworth | Urban Studies | 2018 | 34 | 🔒 |
+| 9 | [Should Transit Serve the CBD or a Diverse Array of Destinations? A Case Study Comparison of Two Transit Systems](https://doi.org/10.5038/2375-0901.15.1.1) | Jeffrey R. Brown, Gregory Lee Thompson | Journal of Public Transportation | 2012 | 26 | 🔓 Açık |
+| 10 | [Impact of Urban Rapid Transit on Residential Property Values: An Empirical Analysis of the Shanghai Housing Market](https://doi.org/10.2753/ces1097-1475430203) | Lin Wang | Chinese Economy | 2010 | 26 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

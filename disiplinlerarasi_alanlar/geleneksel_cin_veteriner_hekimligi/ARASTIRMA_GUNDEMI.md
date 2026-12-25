@@ -17,6 +17,38 @@
 | 9 | [Research Advances on Matrine](https://doi.org/10.3389/fchem.2022.867318) | Xiaoying Sun, Li-Yi Jia, Zheng Rong ve 15 diğer | Frontiers in Chemistry | 2022 | 111 | 🔓 Açık |
 | 10 | [Novel Opportunity to Reverse Antibiotic Resistance: To Explore Traditional Chinese Medicine With Potential Activity Against Antibiotics-Resistance Bacteria](https://doi.org/10.3389/fmicb.2020.610070) | Ting Su, Ye Qiu, Xuesi Hua ve 5 diğer | Frontiers in Microbiology | 2020 | 97 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [ETCM: an encyclopaedia of traditional Chinese medicine](https://doi.org/10.1093/nar/gky987) | Haiyu Xu, Yanqiong Zhang, Zhenming Liu ve 10 diğer | Nucleic Acids Research | 2018 | 877 | 🔓 Açık |
+| 2 | [SymMap: an integrative database of traditional Chinese medicine enhanced by symptom mapping](https://doi.org/10.1093/nar/gky1021) | Yang Wu, Feilong Zhang, Kuo Yang ve 10 diğer | Nucleic Acids Research | 2018 | 618 | 🔓 Açık |
+| 3 | [The role of herbs and spices in cancer prevention](https://doi.org/10.1016/j.jnutbio.2007.11.003) | Christie Kaefer, John A. Milner | The Journal of Nutritional Biochemistry | 2008 | 596 | 🔓 Açık |
+| 4 | [The antioxidant activity of Chinese herbs for eczema and of placebo herbs — I](https://doi.org/10.1016/s0378-8741(97)01510-9) | Andrew J. Kirby, Richard J. Schmidt | Journal of Ethnopharmacology | 1997 | 427 | 🔒 |
+| 5 | [Identification of aristolochic acid in Chinese herbs](https://doi.org/10.1016/s0140-6736(94)90964-4) | Maurice H Vanhaelen, Renée Vanhaelen‐Fastré, Paul Pui‐Hay But ve 1 diğer | The Lancet | 1994 | 372 | 🔒 |
+| 6 | [The use of immunostimulating herbs in fish. An overview of research](https://doi.org/10.1007/s10695-009-9304-z) | Galina Jeney, Guojun Yin, László Ardó ve 1 diğer | Fish Physiology and Biochemistry | 2009 | 320 | 🔒 |
+| 7 | [Chinese herbs nephropathy: A clue to Balkan endemic nephropathy?](https://doi.org/10.1038/ki.1994.220) | Jean‐Pierre Cosyns, Michel Y. Jadoul, Jean‐Paul Squifflet ve 3 diğer | Kidney International | 1994 | 319 | 🔓 Açık |
+| 8 | [Nephropathy caused by Chinese herbs in the UK](https://doi.org/10.1016/s0140-6736(99)03380-2) | Graham M. Lord, Rajat Tagore, H. Terence Cook ve 2 diğer | The Lancet | 1999 | 289 | 🔒 |
+| 9 | [Misuse of Herbal Remedies: The Case of an Outbreak of Terminal Renal Failure in Belgium (Chinese Herbs Nephropathy)](https://doi.org/10.1089/acm.1998.4.1-9) | Jean‐Louis Vanherweghem | The Journal of Alternative and Complementary Medicine | 1998 | 241 | 🔒 |
+| 10 | [Anti‐influenza agents from plants and traditional Chinese medicine](https://doi.org/10.1002/ptr.1892) | Xiaoyan Wang, Wei Jia, Aihua Zhao ve 1 diğer | Phytotherapy Research | 2006 | 235 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Traditional Chinese Medicine in nonalcoholic fatty liver disease: molecular insights and therapeutic perspectives](https://doi.org/10.1186/s13020-021-00469-4) | Xian-min Dai, Jiayi Feng, Yi Chen ve 4 diğer | Chinese Medicine | 2021 | 116 | 🔓 Açık |
+| 2 | [Anticancer drug discovery from Chinese medicinal herbs](https://doi.org/10.1186/s13020-018-0192-y) | Mu‐Yang Huang, Lele Zhang, Jian Ding ve 1 diğer | Chinese Medicine | 2018 | 115 | 🔓 Açık |
+| 3 | [Antimicrobial activities and mechanisms of extract and components of herbs in East Asia](https://doi.org/10.1039/d2ra02389j) | Jingru Liang, Xuan Huang, Guo Ma | RSC Advances | 2022 | 113 | 🔓 Açık |
+| 4 | [Research Advances on Matrine](https://doi.org/10.3389/fchem.2022.867318) | Xiaoying Sun, Li-Yi Jia, Zheng Rong ve 15 diğer | Frontiers in Chemistry | 2022 | 111 | 🔓 Açık |
+| 5 | [A Systematic Review of the Anti‐Inflammatory and Immunomodulatory Properties of 16 Essential Oils of Herbs](https://doi.org/10.1155/2020/8878927) | Xu Zuo, Yinuo Gu, Chao Wang ve 4 diğer | Evidence-based Complementary and Alternative Medicine | 2020 | 76 | 🔓 Açık |
+| 6 | [Bioactive Compounds and Extracts from Traditional Herbs and Their Potential Anti-Inflammatory Health Effects](https://doi.org/10.3390/medicines5030076) | Antonio Serrano, Gaspar Ros, Gema Nieto | Medicines | 2018 | 75 | 🔓 Açık |
+| 7 | [Gut Microbiota, a Potential New Target for Chinese Herbal Medicines in Treating Diabetes Mellitus](https://doi.org/10.1155/2019/2634898) | Boxun Zhang, Rensong Yue, Yuan Chen ve 5 diğer | Evidence-based Complementary and Alternative Medicine | 2019 | 64 | 🔓 Açık |
+| 8 | [Traditional Chinese herbs and natural products in hyperuricemia-induced chronic kidney disease](https://doi.org/10.3389/fphar.2022.971032) | Letian Yang, Bo Wang, Liang Ma ve 1 diğer | Frontiers in Pharmacology | 2022 | 60 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

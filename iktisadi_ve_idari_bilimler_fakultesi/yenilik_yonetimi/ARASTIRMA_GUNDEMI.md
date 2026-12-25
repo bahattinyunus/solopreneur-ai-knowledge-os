@@ -17,6 +17,38 @@
 | 9 | [Facilitating innovation in FinTech: a review and research agenda](https://doi.org/10.1007/s11846-022-00531-x) | Ahmad Alaassar, Anne‐Laure Mention, Tor Helge Aas | Review of Managerial Science | 2022 | 144 | 🔓 Açık |
 | 10 | [Teachers as transformative agents in changing school culture](https://doi.org/10.1016/j.tate.2022.103888) | Hanna Reinius, Ida Kaukinen, Tiina Korhonen ve 2 diğer | Teaching and Teacher Education | 2022 | 130 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Ambidexterity as a dynamic capability: Resolving the innovator's dilemma](https://doi.org/10.1016/j.riob.2008.06.002) | Charles A. O’Reilly, Michael L. Tushman | Research in Organizational Behavior | 2008 | 3.733 | 🔓 Açık |
+| 2 | [Generic knowledge strategies in the U.S. pharmaceutical industry](https://doi.org/10.1002/smj.4250171111) | Paul E. Bierly, Alok Chakrabarti | Strategic Management Journal | 1996 | 1.136 | 🔒 |
+| 3 | [The Innovator's Dilemma](https://doi.org/10.15358/9783800676071) | Clayton M. Christensen | Vahlen eBooks | 2011 | 958 | 🔒 |
+| 4 | [THE KEY TO SUCCESS IN INNOVATION PART I: THE ART OF INTERESSEMENT](https://doi.org/10.1142/s1363919602000550) | Madeleine Akrich, Michel Callon, Bruno Latour ve 1 diğer | International Journal of Innovation Management | 2002 | 951 | 🔒 |
+| 5 | [The bright and dark sides of individual and group innovation: a Special Issue introduction](https://doi.org/10.1002/job.242) | Onne Janssen, Evert Van de Vliert, Michael Alun West | Journal of Organizational Behavior | 2004 | 896 | 🔒 |
+| 6 | [On the Division of Profit in Sequential Innovation](https://doi.org/10.2307/2556033) | Jerry R. Green, Suzanne Scotchmer | The RAND Journal of Economics | 1995 | 858 | 🔒 |
+| 7 | [Sequential innovation, patents, and imitation](https://doi.org/10.1111/j.1756-2171.2009.00081.x) | James Bessen, Eric S. Maskin | The RAND Journal of Economics | 2009 | 735 | 🔒 |
+| 8 | [How to Capture Value from Innovation: Shaping Intellectual Property and Industry Architecture](https://doi.org/10.2307/41166428) | Gary Paul Pisano, David J. Teece | California Management Review | 2007 | 682 | 🔒 |
+| 9 | [Patent Policy and Costly Imitation](https://doi.org/10.2307/2555432) | Nancy Theresa Gallini | The RAND Journal of Economics | 1992 | 665 | 🔒 |
+| 10 | [Knowledge sharing: Investigating appropriate leadership roles and collaborative culture](https://doi.org/10.1016/j.tourman.2006.08.006) | Jen‐Te Yang | Tourism Management | 2006 | 621 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Analytical Similarity Assessment of Biosimilars: Global Regulatory Landscape, Recent Studies and Major Advancements in Orthogonal Platforms](https://doi.org/10.3389/fbioe.2022.832059) | Neh Nupur, Srishti Joshi, Davy Gulliarme ve 1 diğer | Frontiers in Bioengineering and Biotechnology | 2022 | 130 | 🔓 Açık |
+| 2 | [Sustainable user innovation from a policy perspective: a systematic literature review](https://doi.org/10.1016/j.jclepro.2016.05.092) | Kristian Roed Nielsen, Lucia A. Reisch, John B. Thøgersen | Journal of Cleaner Production | 2016 | 96 | 🔓 Açık |
+| 3 | [An overview of patents on therapeutic monoclonal antibodies in Europe: are they a hurdle to biosimilar market entry?](https://doi.org/10.1080/19420862.2020.1743517) | Evelien Moorkens, Arnold G. Vulto, Isabelle Huys | mAbs | 2020 | 62 | 🔓 Açık |
+| 4 | [Idea Flows and Economic Growth](https://doi.org/10.1146/annurev-economics-063016-104414) | Francisco Buera, Robert E. Lucas | Annual Review of Economics | 2018 | 55 | 🔓 Açık |
+| 5 | [Waiving in vivo studies for monoclonal antibody biosimilar development: National and global challenges](https://doi.org/10.1080/19420862.2016.1145331) | Kathryn L. Chapman, Akosua Adjei, Paul Baldrick ve 12 diğer | mAbs | 2016 | 44 | 🔓 Açık |
+| 6 | [Practical Guidance on Biosimilars, With a Focus on Latin America: What Do Rheumatologists Need to Know?](https://doi.org/10.1097/rhu.0000000000000881) | Valderílio Feijó Azevedo, Alejandra Magdalena Babini, Carlo Vinicio Caballero-Uribe ve 3 diğer | JCR: Journal of Clinical Rheumatology | 2018 | 24 | 🔓 Açık |
+| 7 | [Biosimilars in inflammatory bowel disease: A review of post-marketing experience](https://doi.org/10.3748/wjg.v23.i2.197) | Simona Deiana, Tommaso Gabbani, Vito Annese | World Journal of Gastroenterology | 2017 | 24 | 🔓 Açık |
+| 8 | [The Use of Generic Medications for Glaucoma](https://doi.org/10.1155/2020/1651265) | Andrew J. Tatham | Journal of Ophthalmology | 2020 | 19 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

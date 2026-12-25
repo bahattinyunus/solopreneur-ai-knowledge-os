@@ -17,6 +17,23 @@
 | 9 | [The coloniality of queer theory: The effects of “homonormativity” on transnational Taiwan’s path to equality](https://doi.org/10.1177/13634607211047518) | Ying-Chao Kao | Sexualities | 2021 | 66 | 🔒 |
 | 10 | [Cultural transformation: religious moderation from manuscripts heritage to living tradition in Indonesia and Malaysia](https://doi.org/10.1080/2331186x.2025.2556891) | M Samsul Hady, Roibin, Angga Teguh Prastyo ve 7 diğer | Cogent Education | 2025 | 65 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Colonial Fantasies: Towards a Feminist Reading of Orientalism](https://doi.org/10.1017/cbo9780511583445) | Meyda Yeğenoğlu | Cambridge University Press eBooks | 1998 | 1.598 | 🔒 |
+| 2 | [Nesting Orientalisms: The Case of Former Yugoslavia](https://doi.org/10.2307/2501399) | Milica Bakić-Hayden | Slavic Review | 1995 | 1.179 | 🔒 |
+| 3 | [The Eurocentric Conception of World Politics: Western International Theory, 1760–2010](https://doi.org/10.1017/cbo9781139096829) | John M. Hobson | Cambridge University Press eBooks | 2012 | 963 | 🔒 |
+| 4 | [Caste, Society and Politics in India from the Eighteenth Century to the Modern Age](https://doi.org/10.1017/chol9780521264341) | Susan Bayly | Cambridge University Press eBooks | 1999 | 895 | 🔒 |
+| 5 | [Cold War Orientalism: Asia in the Middlebrow Imagination, 1945-1961](https://doi.org/10.1525/9780520936256) | Christina Klein | University of California Press eBooks | 2003 | 826 | 🔒 |
+| 6 | [Orientalism Reconsidered](https://doi.org/10.2307/1354282) | Edward William Said | Cultural Critique | 1985 | 808 | 🔒 |
+| 7 | [Writing Post-Orientalist Histories of the Third World: Perspectives from Indian Historiography](https://doi.org/10.1017/s0010417500016534) | Gyan Prakash | Comparative Studies in Society and History | 1990 | 727 | 🔒 |
+| 8 | [The Specter of Orientalism in Europe: From Exotic Other to Stigmatized Brother](https://doi.org/10.1353/anq.2006.0032) | Michał Buchowski | Anthropological Quarterly | 2006 | 580 | 🔒 |
+| 9 | [Europe's eastern expansion and the reinscription of otherness in East-Central Europe](https://doi.org/10.1191/0309132504ph498oa) | Merje Kuus | Progress in Human Geography | 2004 | 556 | 🔒 |
+| 10 | [Sexual Politics, Orientalism and Multicultural Citizenship in the Netherlands](https://doi.org/10.1177/0038038510375740) | Paul Mepschen, Jan Willem Duyvendak, Evelien Tonkens | Sociology | 2010 | 532 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

@@ -17,6 +17,38 @@
 | 9 | [LITERASI DIGITAL SEBAGAI PENGUATAN PENDIDIKAN KARAKTER MENUJU ERA SOCIETY 5.0](https://doi.org/10.24235/edueksos.v10i2.8096) | Bambang Yuniarto, Rivo Panji Yudha | Edueksos Jurnal Pendidikan Sosial & Ekonomi | 2021 | 225 | 🔓 Açık |
 | 10 | [The views of teachers in England on an action-oriented climate change curriculum](https://doi.org/10.1080/13504622.2021.1937576) | Paul A. Howard‐Jones, David Sands, Justin S. Dillon ve 1 diğer | Environmental Education Research | 2021 | 206 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [The Forbidden Modern: Civilization and Veiling](https://doi.org/10.3998/mpub.10254) | Nilüfer Göle | University of Michigan Press eBooks | 1996 | 1.171 | 🔒 |
+| 2 | [The Effectiveness of Games for Educational Purposes: A Review of Recent Research](https://doi.org/10.1177/1046878192233001) | Josephine M. Randel, Barbara A. Morris, Chris Wetzel ve 1 diğer | Simulation & Gaming | 1992 | 1.078 | 🔒 |
+| 3 | [Eleven Principles of Effective Character Education](https://doi.org/10.1080/0305724960250110) | Thomas Lickona | Journal of Moral Education | 1996 | 1.004 | 🔓 Açık |
+| 4 | [Social Education in the Classroom: The Dynamics of the Hidden Curriculum](https://doi.org/10.1080/00933104.1979.10506048) | Henry Armand Giroux, Anthony N. Penna | Theory & Research in Social Education | 1979 | 771 | 🔒 |
+| 5 | [Discussing Controversial Public Issues in Secondary Social Studies Classrooms: Learning from Skilled Teachers](https://doi.org/10.1080/00933104.2002.10473177) | Diana Heß | Theory & Research in Social Education | 2002 | 453 | 🔒 |
+| 6 | [Constructivism as a Theoretical Foundation for the Use of Technology in Social Studies](https://doi.org/10.1080/00933104.2003.10473216) | Peter E. Doolittle, David L. Hicks | Theory & Research in Social Education | 2003 | 421 | 🔒 |
+| 7 | [Student Views About Learning Math and Social Studies](https://doi.org/10.3102/00028312028001089) | Susan S. Stodolsky, Scott Salk, Barbara Glaessner | American Educational Research Journal | 1991 | 394 | 🔒 |
+| 8 | [Rethinking the Social Studies Curriculum in the Context of Globalization: Education for Global Citizenship in the U.S.](https://doi.org/10.1080/00933104.2006.10473313) | John P. Myers | Theory & Research in Social Education | 2006 | 309 | 🔒 |
+| 9 | [What Social Scientists Have Learned About Civic Education: A Review of the Literature](https://doi.org/10.1080/0161956x.2019.1553601) | David E. Campbell | Peabody Journal of Education | 2019 | 292 | 🔒 |
+| 10 | [Primary Sources in History: Breaking through the Myths](https://doi.org/10.1177/003172170508601006) | Keith C. Barton | Phi Delta Kappan | 2005 | 291 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Social Skills in Early Childhood and Primary Schools: A Systematic Review](https://doi.org/10.26811/peuradeun.v11i2.930) | Moh Salimi, Muna Fauziah | Jurnal Ilmiah Peuradeun | 2023 | 43 | 🔓 Açık |
+| 2 | [A Systematic Review of Studies on Augmented Reality Based Applications in Primary Education](https://doi.org/10.7575/aiac.ijels.v.10n.2p.110) | Hakan Çetin | International Journal of Education and Literacy Studies | 2022 | 30 | 🔓 Açık |
+| 3 | [Analysis of the Effectiveness of Using Problem Based Learning (PBL) Model in Social Studies Learning in Elementary School: A Systematic Literature Review](https://doi.org/10.23887/jlls.v8i2.92709) | Novita Sari, Elizar Elizar, Sumarno Sumarno | Journal for Lesson and Learning Studies | 2025 | 19 | 🔓 Açık |
+| 4 | [Trends in Research on Teaching and Learning Spatial Cognition in Elementary Social Studies in Japan: A Systematic Review from 1989 to 2019](https://doi.org/10.4157/geogrevjapanb.94.49) | Takumi Watanabe, Hiroaki Sakaue, Yu Osaka ve 1 diğer | Geographical review of Japan series B | 2021 | 10 | 🔓 Açık |
+| 5 | [Social Studies Teacher’s Perception in the Use of Educational Websites in Online Teaching in the Philippines: A Systematic Literature Review](https://doi.org/10.47191/ijmra/v5-i2-30) | Jeanel C Gregorio | INTERNATIONAL JOURNAL OF MULTIDISCIPLINARY RESEARCH AND ANALYSIS | 2022 | 5 | 🔓 Açık |
+| 6 | [Place-based learning in social studies education: a systematic review of implementation, outcomes, and enabling conditions](https://doi.org/10.32698/03012) | Salvetri Salvetri, Jeki Haryanto | Journal of Educational and Learning Studies | 2026 | 1 | 🔓 Açık |
+| 7 | [Technology Integration Challenges in Elementary School Social Studies Education: A Systematic Literature Review](https://doi.org/10.56630/mes.v5i1.353) | Unga Utari, Unga Utami | Madako Elementary School | 2026 | 1 | 🔓 Açık |
+| 8 | [Artificial Intelligence in Social Studies Education: A Systematic Review](https://doi.org/10.53047/josse.143) | Hıdır Karaduman, Zehra Nur Ekşi | Sosyal Bilimler ve Eğitim Dergisi | 2026 | 0 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

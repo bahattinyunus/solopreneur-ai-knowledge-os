@@ -17,6 +17,38 @@
 | 9 | [Immersive technology: A meta-analysis of augmented/virtual reality applications and their impact on tourism experience](https://doi.org/10.1016/j.tourman.2022.104534) | Xiaojun Fan, Xinyu Jiang, Nianqi Deng | Tourism Management | 2022 | 789 | 🔒 |
 | 10 | [The Effects of Virtual Reality, Augmented Reality, and Mixed Reality as Training Enhancement Methods: A Meta-Analysis](https://doi.org/10.1177/0018720820904229) | Alexandra D. Kaplan, Jessica K. Cruit, Mica Robertson Endsley ve 3 diğer | Human Factors The Journal of the Human Factors and Ergonomics Society | 2020 | 787 | 🔒 |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [A Survey of Augmented Reality](https://doi.org/10.1162/pres.1997.6.4.355) | Ronald T. Azuma | PRESENCE Virtual and Augmented Reality | 1997 | 14.821 | 🔓 Açık |
+| 2 | [Recent advances in augmented reality](https://doi.org/10.1109/38.963459) | Ronald T. Azuma, Yohan Baillot, Reinhold Behringer ve 3 diğer | IEEE Computer Graphics and Applications | 2001 | 5.563 | 🔒 |
+| 3 | [Current status, opportunities and challenges of augmented reality in education](https://doi.org/10.1016/j.compedu.2012.10.024) | Hsin‐Kai Wu, Silvia Wen‐Yu Lee, Hsin‐Yi Chang ve 1 diğer | Computers & Education | 2012 | 3.710 | 🔒 |
+| 4 | [Advantages and challenges associated with augmented reality for education: A systematic review of the literature](https://doi.org/10.1016/j.edurev.2016.11.002) | Murat Akçayır, Gökçe Akçayır | Educational Research Review | 2016 | 3.511 | 🔒 |
+| 5 | [The Future of Retailing](https://doi.org/10.1016/j.jretai.2016.12.008) | Dhruv Grewal, Anne L. Roggeveen, Jens Nordfält | Journal of Retailing | 2017 | 2.326 | 🔓 Açık |
+| 6 | [A Survey of Augmented Reality Technologies, Applications and Limitations](https://doi.org/10.20870/ijvr.2010.9.2.2767) | D. W. F. van Krevelen, Ronald Poelman | International Journal of Virtual Reality | 2010 | 2.287 | 🔓 Açık |
+| 7 | [Augmented reality technologies, systems and applications](https://doi.org/10.1007/s11042-010-0660-6) | Julie Carmigniani, Borko Furht, Marco Anisetti ve 3 diğer | Multimedia Tools and Applications | 2010 | 2.221 | 🔒 |
+| 8 | [Augmented Reality Trends in Education : A Systematic Review of Research and Applications](https://doi.org/10.30191/ets.201410_17(4).0009) | Jorge Bacca-Acosta, Silvia Baldiris, Ramón Fabregat ve 2 diğer | Educational Technology & Society | 2014 | 2.137 | 🔓 Açık |
+| 9 | [Affordances and Limitations of Immersive Participatory Augmented Reality Simulations for Teaching and Learning](https://doi.org/10.1007/s10956-008-9119-1) | Matt Dunleavy, Chris Dede, Rebecca Mitchell | Journal of Science Education and Technology | 2008 | 2.076 | 🔒 |
+| 10 | [The impact of virtual, augmented and mixed reality technologies on the customer experience](https://doi.org/10.1016/j.jbusres.2018.10.050) | Carlos Flavián, Sergio Ibáñez‐Sánchez, Carlos Orús | Journal of Business Research | 2018 | 2.046 | 🔓 Açık |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Augmented reality and virtual reality displays: emerging technologies and future perspectives](https://doi.org/10.1038/s41377-021-00658-8) | Jianghao Xiong, En‐Lin Hsiang, Ziqian He ve 2 diğer | Light: Science & Applications | 2021 | 1.624 | 🔓 Açık |
+| 2 | [New realities: a systematic literature review on virtual reality and augmented reality in tourism research](https://doi.org/10.1080/13683500.2017.1417359) | Ryan Yung, Catheryn S.C. Khoo-Lattimore | Current Issues in Tourism | 2017 | 1.384 | 🔓 Açık |
+| 3 | [A systematic review of augmented reality applications in maintenance](https://doi.org/10.1016/j.rcim.2017.06.002) | Riccardo Palmarini, John Ahmet Erkoyuncu, Rajkumar Roy ve 1 diğer | Robotics and Computer-Integrated Manufacturing | 2017 | 1.013 | 🔓 Açık |
+| 4 | [Systematic review on the effectiveness of augmented reality applications in medical training](https://doi.org/10.1007/s00464-016-4800-6) | Esther Z. Barsom, Maurits Graafland, Marlies P. Schijven | Surgical Endoscopy | 2016 | 845 | 🔓 Açık |
+| 5 | [Unlocking the Potential: A Comprehensive Evaluation of Augmented Reality and Virtual Reality in Education](https://doi.org/10.3390/electronics12183953) | Mohammed A. M. AlGerafi, Yueliang Zhou, Mohamed Oubibi ve 1 diğer | Electronics | 2023 | 764 | 🔓 Açık |
+| 6 | [Augmented, Mixed, and Virtual Reality-Based Head-Mounted Devices for Medical Education: Systematic Review](https://doi.org/10.2196/29080) | Sandra Barteit, Lucia Lanfermann, Till Winfried Bärnighausen ve 2 diğer | JMIR Serious Games | 2021 | 731 | 🔓 Açık |
+| 7 | [The impact of augmented reality on cognitive load and performance: A systematic review](https://doi.org/10.1111/jcal.12617) | Josef Buchner, Katja Buntins, Michael Kerres | Journal of Computer Assisted Learning | 2021 | 625 | 🔓 Açık |
+| 8 | [Ten years of augmented reality in education: A meta-analysis of (quasi-) experimental studies to investigate the impact](https://doi.org/10.1016/j.compedu.2022.104641) | Hsin‐Yi Chang, Theerapong Binali, Jyh‐Chong Liang ve 4 diğer | Computers & Education | 2022 | 617 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

@@ -17,6 +17,38 @@
 | 9 | [EEG Based Emotion Recognition: A Tutorial and Review](https://doi.org/10.1145/3524499) | Xiang Li, Yazhou Zhang, Prayag Tiwari ve 6 diğer | ACM Computing Surveys | 2022 | 687 | 🔓 Açık |
 | 10 | [Physics-Informed Attention Temporal Convolutional Network for EEG-Based Motor Imagery Classification](https://doi.org/10.1109/tii.2022.3197419) | Hamdi Altaheri, Ghulam Muhammad, Mansour M. Alsulaiman | IEEE Transactions on Industrial Informatics | 2022 | 685 | 🔒 |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Event-related EEG/MEG synchronization and desynchronization: basic principles](https://doi.org/10.1016/s1388-2457(99)00141-8) | Gert Pfurtscheller, F. H. da Silva Lopes | Clinical Neurophysiology | 1999 | 8.877 | 🔒 |
+| 2 | [EEG alpha and theta oscillations reflect cognitive and memory performance: a review and analysis](https://doi.org/10.1016/s0165-0173(98)00056-3) | Wolfgang Klimesch | Brain Research Reviews | 1999 | 8.411 | 🔒 |
+| 3 | [DEAP: A Database for Emotion Analysis ;Using Physiological Signals](https://doi.org/10.1109/t-affc.2011.15) | Sander Koelstra, Christian Mühl, Mohammad Soleymani ve 6 diğer | IEEE Transactions on Affective Computing | 2011 | 6.113 | 🔓 Açık |
+| 4 | [A new method for off-line removal of ocular artifact](https://doi.org/10.1016/0013-4694(83)90135-9) | Gabriele Gratton, Michael G. H. Coles, Emanuel Donchin | Electroencephalography and Clinical Neurophysiology | 1983 | 5.614 | 🔒 |
+| 5 | [Deep learning with convolutional neural networks for EEG decoding and visualization](https://doi.org/10.1002/hbm.23730) | Robin Tibor Schirrmeister, Jost Tobias Springenberg, Lukas D. J. Fiederer ve 6 diğer | Human Brain Mapping | 2017 | 4.985 | 🔓 Açık |
+| 6 | [EEG alpha oscillations: The inhibition–timing hypothesis](https://doi.org/10.1016/j.brainresrev.2006.06.003) | Wolfgang Klimesch, Paul Sauseng, Simon Hanslmayr | Brain Research Reviews | 2006 | 4.637 | 🔒 |
+| 7 | [Brainstorm: A User-Friendly Application for MEG/EEG Analysis](https://doi.org/10.1155/2011/879716) | François Tadel, Sylvain Baillet, John C. Mosher ve 2 diğer | Computational Intelligence and Neuroscience | 2011 | 4.173 | 🔓 Açık |
+| 8 | [Shaping Functional Architecture by Oscillatory Alpha Activity: Gating by Inhibition](https://doi.org/10.3389/fnhum.2010.00186) | Ole B. Jensen, Ali Mazaheri | Frontiers in Human Neuroscience | 2010 | 3.923 | 🔓 Açık |
+| 9 | [Removing electroencephalographic artifacts by blind source separation](https://doi.org/10.1111/1469-8986.3720163) | Tzyy‐Ping Jung, Scott Makeig, Colin Humphries ve 4 diğer | Psychophysiology | 2000 | 3.808 | 🔒 |
+| 10 | [The N1 Wave of the Human Electric and Magnetic Response to Sound: A Review and an Analysis of the Component Structure](https://doi.org/10.1111/j.1469-8986.1987.tb00311.x) | Risto Näätänen, Terence W. Picton | Psychophysiology | 1987 | 3.799 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [A review of classification algorithms for EEG-based brain–computer interfaces: a 10 year update](https://doi.org/10.1088/1741-2552/aab2f2) | Fabien Lotte, Laurent Bougrain, Andrzej S Cichocki ve 4 diğer | Journal of Neural Engineering | 2018 | 2.997 | 🔓 Açık |
+| 2 | [Deep learning for electroencephalogram (EEG) classification tasks: a review](https://doi.org/10.1088/1741-2552/ab0ab5) | Alexander Craik, Yongtian He, Jose Luis Contreras-Vidal | Journal of Neural Engineering | 2019 | 2.314 | 🔓 Açık |
+| 3 | [Deep learning-based electroencephalography analysis: a systematic review](https://doi.org/10.1088/1741-2552/ab260c) | Yannick Roy, Hubert J. Banville, Isabela Albuquerque ve 3 diğer | Journal of Neural Engineering | 2019 | 2.144 | 🔓 Açık |
+| 4 | [EEG microstates as a tool for studying the temporal dynamics of whole-brain neuronal networks: A review](https://doi.org/10.1016/j.neuroimage.2017.11.062) | Christoph Martin Michel, Thomas W. Koenig | NeuroImage | 2017 | 1.608 | 🔓 Açık |
+| 5 | [EEG artifact removal—state-of-the-art and guidelines](https://doi.org/10.1088/1741-2560/12/3/031001) | José Antonio Urigüen, Begonya García-Zapirain | Journal of Neural Engineering | 2015 | 1.233 | 🔓 Açık |
+| 6 | [Magnetoencephalography for brain electrophysiology and imaging](https://doi.org/10.1038/nn.4504) | Sylvain Baillet | Nature Neuroscience | 2017 | 1.230 | 🔓 Açık |
+| 7 | [EEG Frequency Bands in Psychiatric Disorders: A Review of Resting State Studies](https://doi.org/10.3389/fnhum.2018.00521) | Jennifer Jane Newson, Tara C. Thiagarajan | Frontiers in Human Neuroscience | 2019 | 1.088 | 🔓 Açık |
+| 8 | [Removal of Artifacts from EEG Signals: A Review](https://doi.org/10.3390/s19050987) | Jiang Xiao, Gui‐Bin Bian, Zean Tian | Sensors | 2019 | 1.065 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

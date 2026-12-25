@@ -17,6 +17,38 @@
 | 9 | [Object Motion Guided Human Motion Synthesis](https://doi.org/10.1145/3618333) | Jiaman Li, Jiajun Wu, C. Karen Liu | ACM Transactions on Graphics | 2023 | 345 | 🔓 Açık |
 | 10 | [The Development and Effectiveness of Motion Graphic Animation Videos to Improve Primary School Students’ Sciences Learning Outcomes](https://doi.org/10.29333/iji.2020.13416a) | Muhammad Hanif | International Journal of Instruction | 2020 | 311 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Flocks, herds and schools: A distributed behavioral model](https://doi.org/10.1145/37402.37406) | Craig W. Reynolds | ACM SIGGRAPH Computer Graphics | 1987 | 7.870 | 🔒 |
+| 2 | [The Uncanny Valley [From the Field]](https://doi.org/10.1109/mra.2012.2192811) | Masahiro Mori, Karl Fredric MacDorman, Norri Kageki | IEEE Robotics & Automation Magazine | 2012 | 5.269 | 🔒 |
+| 3 | [D³ Data-Driven Documents](https://doi.org/10.1109/tvcg.2011.185) | Michael Bostock, Vadim Ogievetsky, Jeffrey Heer | IEEE Transactions on Visualization and Computer Graphics | 2011 | 3.914 | 🔒 |
+| 4 | [Animation: can it facilitate?](https://doi.org/10.1006/ijhc.2002.1017) | Barbara Tversky, Julie Bauer Morrison, Mireille Bétrancourt | International Journal of Human-Computer Studies | 2002 | 2.192 | 🔒 |
+| 5 | [DeepMimic: example-guided deep reinforcement learning of physics-based character skills](https://doi.org/10.1145/3197517.3201311) | Xue Bin Peng, Pieter Abbeel, Sergey Levine ve 1 diğer | ACM Transactions on Graphics | 2018 | 2.020 | 🔓 Açık |
+| 6 | [The promise of multimedia learning: using the same instructional design methods across different media](https://doi.org/10.1016/s0959-4752(02)00016-6) | Richard E. Mayer | Learning and Instruction | 2003 | 1.972 | 🔒 |
+| 7 | [Interactive evolutionary computation: fusion of the capabilities of EC optimization and human evaluation](https://doi.org/10.1109/5.949485) | Hideyuki Takagi | Proceedings of the IEEE | 2001 | 1.589 | 🔓 Açık |
+| 8 | [Elastically deformable models](https://doi.org/10.1145/37402.37427) | Demetri Terzopoulos, John C. Platt, Alan H. Barr ve 1 diğer | ACM SIGGRAPH Computer Graphics | 1987 | 1.540 | 🔓 Açık |
+| 9 | [Animating rotation with quaternion curves](https://doi.org/10.1145/325165.325242) | Ken Shoemake | ACM SIGGRAPH Computer Graphics | 1985 | 1.451 | 🔒 |
+| 10 | [Instructional animation versus static pictures: A meta-analysis](https://doi.org/10.1016/j.learninstruc.2007.09.013) | Tim Niclas Höffler, Detlev Leutner | Learning and Instruction | 2007 | 1.383 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Multimedia tools in the teaching and learning processes: A systematic review](https://doi.org/10.1016/j.heliyon.2020.e05312) | Musbau Dogo Abdulrahaman, Nasir Faruk, Abdulkarim Ayopo Oloyede ve 6 diğer | Heliyon | 2020 | 1.318 | 🔓 Açık |
+| 2 | [Does animation enhance learning? A meta-analysis](https://doi.org/10.1016/j.compedu.2016.06.005) | Sandra Berney, Mireille Bétrancourt | Computers & Education | 2016 | 543 | 🔓 Açık |
+| 3 | [Forests are critically important to global pollinator diversity and enhance pollination in adjacent crops](https://doi.org/10.1111/brv.12947) | Michael D. Ulyshen, Katherine R. Urban‐Mead, James B. Dorey ve 1 diğer | Biological Reviews | 2023 | 205 | 🔓 Açık |
+| 4 | [The effectiveness of video animations as information tools for patients and the general public: A systematic review](https://doi.org/10.3389/fdgth.2022.1010779) | Thirimon Moe‐Byrne, Ella Evans, Nadia Benhebil ve 1 diğer | Frontiers in Digital Health | 2022 | 135 | 🔓 Açık |
+| 5 | [Psychological Impact and Influence of Animation on Viewer’s Visual Attention and Cognition: A Systematic Literature Review, Open Challenges, and Future Research Directions](https://doi.org/10.1155/2022/8802542) | C. K. Praveen, Kathiravan Srinivasan | Computational and Mathematical Methods in Medicine | 2022 | 129 | 🔓 Açık |
+| 6 | [Designing Immersive Virtual Environments for Human Behavior Research](https://doi.org/10.3389/frvir.2021.603750) | Jun Rong Jeffrey Neo, Andrea Stevenson Won, Mardelle McCuskey Shepley | Frontiers in Virtual Reality | 2021 | 100 | 🔓 Açık |
+| 7 | [The effectiveness of video animations in the education of healthcare practitioners and student practitioners: a systematic review of trials](https://doi.org/10.1007/s40037-022-00736-6) | Peter Knapp, Nadia Benhebil, Ella Evans ve 1 diğer | Perspectives on Medical Education | 2022 | 99 | 🔓 Açık |
+| 8 | [A systematic review of eye‐tracking‐based research on animated multimedia learning](https://doi.org/10.1111/jcal.12629) | Atakan Coşkun, Kürşat Çağıltay | Journal of Computer Assisted Learning | 2021 | 89 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

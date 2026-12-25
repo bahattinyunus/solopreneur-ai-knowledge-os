@@ -17,6 +17,38 @@
 | 9 | [A review of health effects associated with exposure to jet engine emissions in and around airports](https://doi.org/10.1186/s12940-020-00690-y) | Katja Maria Bendtsen, Elizabeth Bengtsen, Anne Thoustrup Saber ve 1 diğer | Environmental Health | 2021 | 147 | 🔓 Açık |
 | 10 | [Experimental investigation on the performance of pure ammonia engine based on reactivity controlled turbulent jet ignition](https://doi.org/10.1016/j.fuel.2022.127116) | Zongkuan Liu, Lei Zhou, Haiqiao Wei | Fuel | 2022 | 131 | 🔒 |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Alloy design for aircraft engines](https://doi.org/10.1038/nmat4709) | Tresa M. Pollock | Nature Materials | 2016 | 965 | 🔒 |
+| 2 | [The Formation of Exhaust Condensation Trails by Jet Aircraft](https://doi.org/10.1175/1520-0477-34.1.14) | Herbert S. Appleman | Bulletin of the American Meteorological Society | 1953 | 482 | 🔒 |
+| 3 | [A review of acoustic imaging methods using phased microphone arrays: Part of the “Aircraft Noise Generation and Assessment” Special Issue](https://doi.org/10.1007/s13272-019-00383-4) | Roberto Merino-Martínez, Pieter Sijtsma, Mirjam Snellen ve 22 diğer | CEAS Aeronautical Journal | 2019 | 448 | 🔓 Açık |
+| 4 | [Effect of model uncertainty on failure detection: the threshold selector](https://doi.org/10.1109/9.14432) | Abbas Emami-Naeini, M. M. Akhter, Stephen M. Rock | IEEE Transactions on Automatic Control | 1988 | 431 | 🔒 |
+| 5 | [Ultrahigh-Temperature Materials for Jet Engines](https://doi.org/10.1557/mrs2003.189) | Ji‐Cheng Zhao, Jack H. Westbrook | MRS Bulletin | 2003 | 327 | 🔓 Açık |
+| 6 | [Overview of the National Jet Fuels Combustion Program](https://doi.org/10.2514/1.j055361) | Meredith B. Colket, Joshua S. Heyne, Mark Rumizen ve 15 diğer | AIAA Journal | 2017 | 310 | 🔒 |
+| 7 | [Jet Engine Coatings for Resisting Volcanic Ash Damage](https://doi.org/10.1002/adma.201004783) | Julie M. Drexler, Andrew D. Gledhill, Kentaro Shinoda ve 4 diğer | Advanced Materials | 2011 | 264 | 🔒 |
+| 8 | [Screech suppression in supersonic jets](https://doi.org/10.2514/3.8059) | Thomas D. Norum | AIAA Journal | 1983 | 261 | 🔒 |
+| 9 | [The Evolution of Thermal Barrier Coatings in Gas Turbine Engine Applications](https://doi.org/10.1115/1.2906801) | Susan Manning Meier, Dinesh K. Gupta | Journal of Engineering for Gas Turbines and Power | 1994 | 251 | 🔒 |
+| 10 | [Dynamic neural network-based fault diagnosis of gas turbine engines](https://doi.org/10.1016/j.neucom.2012.06.050) | S. Sina Tayarani-Bathaie, Z.N. Sadough Vanini, Khashayar Khorasani | Neurocomputing | 2013 | 246 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [A review of health effects associated with exposure to jet engine emissions in and around airports](https://doi.org/10.1186/s12940-020-00690-y) | Katja Maria Bendtsen, Elizabeth Bengtsen, Anne Thoustrup Saber ve 1 diğer | Environmental Health | 2021 | 148 | 🔓 Açık |
+| 2 | [Recent research progress on airbreathing aero-engine control algorithm](https://doi.org/10.1016/j.jppr.2022.02.003) | Chengkun Lv, Juntao Chang, Wen Bo Bao ve 1 diğer | Propulsion and Power Research | 2022 | 103 | 🔓 Açık |
+| 3 | [A review of impinging jets during rocket launching](https://doi.org/10.1016/j.paerosci.2019.05.007) | Chongwen Jiang, Tianyixing Han, Zhenxun Gao ve 1 diğer | Progress in Aerospace Sciences | 2019 | 92 | 🔓 Açık |
+| 4 | [Exploring Prognostic and Diagnostic Techniques for Jet Engine Health Monitoring: A Review of Degradation Mechanisms and Advanced Prediction Strategies](https://doi.org/10.3390/en16062711) | Maria Grazia De Giorgi, Nicola Menga, Antonio Ficarella | Energies | 2023 | 55 | 🔓 Açık |
+| 5 | [Applications of machine learning to the analysis of engine in-cylinder flow and thermal process: A review and outlook](https://doi.org/10.1016/j.applthermaleng.2022.119633) | Fengnian Zhao, David L. S. Hung | Applied Thermal Engineering | 2022 | 40 | 🔓 Açık |
+| 6 | [Under-Expanded Jets in Advanced Propulsion Systems—A Review of Latest Theoretical and Experimental Research Activities](https://doi.org/10.3390/en16186471) | Francesco Duronio, Carlo Villante, Angelo De Vita | Energies | 2023 | 38 | 🔓 Açık |
+| 7 | [Research Progress on Active Secondary Jet Technology in Supersonic Flow Field of Aerospace Propulsion Systems](https://doi.org/10.3390/fluids8120313) | Hao Jie Zhu, Haizhou Guo, Junjie Sun ve 2 diğer | Fluids | 2023 | 14 | 🔓 Açık |
+| 8 | [A Review of Marine Dual-Fuel Engine New Combustion Technology: Turbulent Jet-Controlled Premixed-Diffusion Multi-Mode Combustion](https://doi.org/10.3390/en18153903) | Jianlin Cao, Zebang Liu, Hao Shi ve 3 diğer | Energies | 2025 | 11 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

@@ -17,6 +17,23 @@
 | 9 | [Writing Class: Precarious Labour in Contemporary Swedish Literature](https://doi.org/10.60156/kriterium.73) | Magnus Nilsson | — | 2025 | 4 | 🔓 Açık |
 | 10 | [Francophone Literature in the Low Countries (1200-1600)](https://doi.org/10.5117/9789463721080) | Alisa van de Haar, Dirk Schoenaers | Routledge eBooks | 2025 | 3 | 🔒 |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [The Anti-Courtier Trend in Sixteenth Century French Literature](https://doi.org/10.47421/droz30106) | — | Librairie Droz eBooks | 1966 | 66 | 🔒 |
+| 2 | [Francophone Literatures: An Introductory Survey](https://doi.org/10.1093/oso/9780198715078.001.0001) | Belinda Elizabeth Jack | — | 1996 | 32 | 🔒 |
+| 3 | [Mandeville and France: The Reception of The Fable of the Bees in France and its Influence on the French Enlightenment](https://doi.org/10.1093/fs/knv153) | Elena Muceni | French Studies | 2015 | 28 | 🔒 |
+| 4 | [American Learners of French and their Stereotypes of the French Language and People: A Survey and its Implications for Teaching](https://doi.org/10.1353/tfr.2011.0149) | Isabelle Drewelow | The French Review | 2011 | 24 | 🔒 |
+| 5 | [Faulkner in France](https://doi.org/10.1163/24056480-00103007) | Gisèle Sapiro | Journal of World Literature | 2016 | 21 | 🔒 |
+| 6 | [The Cambridge Introduction to French Literature](https://doi.org/10.1017/cbo9781139047210) | Brian Nelson | Cambridge University Press eBooks | 2015 | 20 | 🔒 |
+| 7 | [L’importation de la littérature française : un triple détournement de capital. Réflexions à partir d’une étude de réception journalistique en Suède](https://doi.org/10.58221/mosp.v110i3.7828) | Mickaëlle Cedergren, Ylva Lindberg | Moderna Språk | 2016 | 14 | 🔓 Açık |
+| 8 | ["De sens rassis": Essays in Honor of Rupert T. Pickens](https://doi.org/10.1163/9789401201872) | Keith Busby, Bernard Guidot, Logan E. Whalen | BRILL eBooks | 2005 | 13 | 🔒 |
+| 9 | ["The Song of the Migrating Bird": For a World Literature in French: (Translated from the French by Dominic Thomas)](https://doi.org/10.1093/fmls/cqp009) | Alain Mabanckou | Forum for Modern Language Studies | 2008 | 8 | 🔒 |
+| 10 | [Postcolonial Poetics: l'exception francophone?](https://doi.org/10.1080/09639481003714773) | Mary Pat Gallagher | Modern & Contemporary France | 2010 | 6 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

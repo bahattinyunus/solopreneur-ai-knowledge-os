@@ -17,6 +17,38 @@
 | 9 | [Development of a theory-informed questionnaire to assess the acceptability of healthcare interventions](https://doi.org/10.1186/s12913-022-07577-3) | Mandeep Sekhon, Martin Cartwright, Jill J. Francis | BMC Health Services Research | 2022 | 725 | 🔓 Açık |
 | 10 | [The prevalence of stress, anxiety and depression within front-line healthcare workers caring for COVID-19 patients: a systematic review and meta-regression](https://doi.org/10.1186/s12960-020-00544-1) | Nader Salari, Habibolah Khazaie, Amin Hosseinian Far ve 6 diğer | Human Resources for Health | 2020 | 700 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Fostering implementation of health services research findings into practice: a consolidated framework for advancing implementation science](https://doi.org/10.1186/1748-5908-4-50) | Laura J. Damschroder, David Clark Aron, Rosalind E. Keith ve 3 diğer | Implementation Science | 2009 | 15.990 | 🔓 Açık |
+| 2 | [Validation of the theoretical domains framework for use in behaviour change and implementation research](https://doi.org/10.1186/1748-5908-7-37) | James E. Cane, Denise A O’Connor, Susan Michie | Implementation Science | 2012 | 5.296 | 🔓 Açık |
+| 3 | [Acceptability of healthcare interventions: an overview of reviews and development of a theoretical framework](https://doi.org/10.1186/s12913-017-2031-8) | Mandeep Sekhon, Martin Cartwright, Jill J. Francis | BMC Health Services Research | 2017 | 4.453 | 🔓 Açık |
+| 4 | [A guide to using the Theoretical Domains Framework of behaviour change to investigate implementation problems](https://doi.org/10.1186/s13012-017-0605-9) | Lou Atkins, Jill J. Francis, Rafat Islam ve 9 diğer | Implementation Science | 2017 | 4.157 | 🔓 Açık |
+| 5 | [The Epidemiology of Obesity: A Big Picture](https://doi.org/10.1007/s40273-014-0243-x) | Adela Hruby, Frank B. Hu | PharmacoEconomics | 2014 | 3.894 | 🔓 Açık |
+| 6 | [A theory of organizational readiness for change](https://doi.org/10.1186/1748-5908-4-67) | Bryan Jeffrey Weiner | Implementation Science | 2009 | 3.696 | 🔓 Açık |
+| 7 | [Psychometric assessment of three newly developed implementation outcome measures](https://doi.org/10.1186/s13012-017-0635-3) | Bryan Jeffrey Weiner, Cara C. Lewis, Cameo F. Stanick ve 5 diğer | Implementation Science | 2017 | 3.047 | 🔓 Açık |
+| 8 | [Knowledge translation of research findings](https://doi.org/10.1186/1748-5908-7-50) | Jeremy Grimshaw, Martin Paul Eccles, John N. Lavis ve 2 diğer | Implementation Science | 2012 | 2.794 | 🔓 Açık |
+| 9 | [Implementation strategies: recommendations for specifying and reporting](https://doi.org/10.1186/1748-5908-8-139) | Enola K. Proctor, Byron J. Powell, J. Curtis McMillen | Implementation Science | 2013 | 2.648 | 🔓 Açık |
+| 10 | [Conducting Discrete Choice Experiments to Inform Healthcare Decision Making: A User??s Guide](https://doi.org/10.2165/00019053-200826080-00004) | Emily Lancsar, Jordan J. Louviere | PharmacoEconomics | 2008 | 1.978 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [A systematic review of the use of the Consolidated Framework for Implementation Research](https://doi.org/10.1186/s13012-016-0437-z) | M. Alexis Kirk, Caitlin Kelley, Nicholas R. Yankey ve 3 diğer | Implementation Science | 2015 | 1.530 | 🔓 Açık |
+| 2 | [EQ-5D and the EuroQol Group: Past, Present and Future](https://doi.org/10.1007/s40258-017-0310-5) | Nancy J. Devlin, Richard G. Brooks | Applied Health Economics and Health Policy | 2017 | 1.373 | 🔓 Açık |
+| 3 | [Factors that influence the implementation of e-health: a systematic review of systematic reviews (an update)](https://doi.org/10.1186/s13012-016-0510-7) | Jamie Ross, Fiona A. Stevenson, Rosa Lau ve 1 diğer | Implementation Science | 2016 | 1.213 | 🔓 Açık |
+| 4 | [Context matters in implementation science: a scoping review of determinant frameworks that describe contextual determinants for implementation outcomes](https://doi.org/10.1186/s12913-019-4015-3) | Per Nilsén, Susanne Bernhardsson | BMC Health Services Research | 2019 | 1.122 | 🔓 Açık |
+| 5 | [Social media use in healthcare: A systematic review of effects on patients and on their relationship with healthcare professionals](https://doi.org/10.1186/s12913-016-1691-0) | Edin Smailhodžić, Wyanda Hooijsma, Albert Boonstra ve 1 diğer | BMC Health Services Research | 2016 | 982 | 🔓 Açık |
+| 6 | [Discrete Choice Experiments in Health Economics: Past, Present and Future](https://doi.org/10.1007/s40273-018-0734-2) | Vikas Soekhai, Esther Wilhelmina de Bekker-Grob, Alan R. Ellis ve 1 diğer | PharmacoEconomics | 2018 | 861 | 🔓 Açık |
+| 7 | [The prevalence of stress, anxiety and depression within front-line healthcare workers caring for COVID-19 patients: a systematic review and meta-regression](https://doi.org/10.1186/s12960-020-00544-1) | Nader Salari, Habibolah Khazaie, Amin Hosseinian Far ve 6 diğer | Human Resources for Health | 2020 | 702 | 🔓 Açık |
+| 8 | [Achieving change in primary care—causes of the evidence to practice gap: systematic reviews of reviews](https://doi.org/10.1186/s13012-016-0396-4) | Rosa Lau, Fiona A. Stevenson, Bie Nio Ong ve 9 diğer | Implementation Science | 2015 | 623 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

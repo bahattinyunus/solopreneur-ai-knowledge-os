@@ -17,6 +17,23 @@
 | 9 | [Security Guard Scheduling System Using Genetic Algorithm and Tournament Selection](https://doi.org/10.30871/jaic.v5i2.3464) | Ilham Firman Ashari, Ardi Gaya Manalu, Rahmat Setiawan ve 3 diğer | Journal of Applied Informatics and Computing | 2021 | 6 | 🔓 Açık |
 | 10 | [“Shrink back is not my intention”: a qualitative exploration of Chinese security guards’ experiences with bystander CPR](https://doi.org/10.1186/s12889-024-20888-w) | Mingzhu Yang, Junyang Song, Yuanyuan Jin ve 1 diğer | BMC Public Health | 2024 | 5 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Entropy-Functional-Based Online Adaptive Decision Fusion Framework With Application to Wildfire Detection in Video](https://doi.org/10.1109/tip.2012.2183141) | Osman Gunay, Behçet Uğur Töreyın, Kıvanç Köse ve 1 diğer | IEEE Transactions on Image Processing | 2012 | 104 | 🔓 Açık |
+| 2 | [Citizen satisfaction with private security guards in the Netherlands: Perceptions of an ambiguous occupation](https://doi.org/10.1177/1477370809359264) | R. van Steden, Mahesh K. Nalla | European Journal of Criminology | 2010 | 91 | 🔒 |
+| 3 | [prison guard predators: an analysis of inmates who established inappropriate relationships with prison staff, 1995-1998](https://doi.org/10.1080/01639620390117237) | Robert M. Worley, James W. Marquart, Janet L. Mullings | Deviant Behavior | 2003 | 77 | 🔒 |
+| 4 | [In the Club: Ecstasy Use and Supply in a London Nightclub](https://doi.org/10.1177/0038038505050537) | Bill Sanders | Sociology | 2005 | 70 | 🔒 |
+| 5 | [Pandora's box: Women guards in men's prisons](https://doi.org/10.1016/0047-2352(85)90082-0) | Ben M. Crouch | Journal of Criminal Justice | 1985 | 67 | 🔒 |
+| 6 | [Patrol officers and public reassurance: a comparative evaluation of police officers, PCSOs, ACSOs and private security guards](https://doi.org/10.1080/10439463.2013.784300) | Richard Rowland, Richard Timothy Coupe | Policing & Society | 2013 | 61 | 🔒 |
+| 7 | [English for airport ground staff](https://doi.org/10.1016/j.esp.2011.06.002) | Joan Cutting | English for Specific Purposes | 2011 | 55 | 🔒 |
+| 8 | [“It’s for their own good”: Techniques of neutralization and security guard violence against psychiatric patients](https://doi.org/10.1177/1462474516635884) | Matthew S. Johnston, Jennifer M. Kilty | Punishment & Society | 2016 | 54 | 🔒 |
+| 9 | [Preserving Employee Dignity During the Termination Interview: An Empirical Examination](https://doi.org/10.1007/s10551-008-9862-5) | Matthew Steven Wood, Steven J. Karau | Journal of Business Ethics | 2008 | 47 | 🔒 |
+| 10 | [Working as a Security Guard: the Limits of Professionalisation in a Low Status Occupation](https://doi.org/10.1080/21528586.2013.802539) | Thabang Sefalafala, Edward C. Webster | South African Review of Sociology | 2013 | 35 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

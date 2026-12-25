@@ -17,6 +17,23 @@
 | 9 | [Morir en Isla Vista. Novela del Destierro by Víctor Fuentes](https://doi.org/10.1353/hpn.2023.0027) | Erick Dickey | Hispania | 2023 | 1 | 🔒 |
 | 10 | [The Influence of the Picaresque Novel in the Work of Camilo José Cela: Lazarillo de Tormes and the Family of Pascual Duarte as a Sample](https://doi.org/10.37648/ijrssh.v13i01.028) | Mithal Ahmed Abed | International Journal of Research in Social Sciences and Humanities | 2023 | 1 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Francisco's Folly: Picturing Reality in Galdos' La de Bringas](https://doi.org/10.2307/473786) | Hazel Gold | Hispanic Review | 1986 | 73 | 🔒 |
+| 2 | [Vargas Llosa y "Las travesuras de la niña mala", Gabriel García Márquez y "Memoria de mis putas tristes": ¿epígonos de sí mismos?](https://doi.org/10.5209/rev_alhi.2011.v40.37418) | Ma Esperanza Domínguez Castro | Anales de Literatura Hispanoamericana | 2011 | 28 | 🔓 Açık |
+| 3 | [Metafiction in Spanish Sentimental Romances](https://doi.org/10.1080/14753820.1989.11434964) | E. Michael Gerli | Bulletin of Hispanic Studies | 1989 | 18 | 🔒 |
+| 4 | [Metamorphosis as Revolt: Cervantes' Persiles y Sigismunda and Carpentier's El reino de este mundo](https://doi.org/10.2307/473024) | Frederick A. de Armas | Hispanic Review | 1981 | 13 | 🔒 |
+| 5 | [Galdos' Literary Creativity: D. Jose Ido del Sagrario](https://doi.org/10.2307/471161) | William Hutchinson Shoemaker | Hispanic Review | 1951 | 13 | 🔒 |
+| 6 | [Biblioteca escolar, lectura y literatura infantil y juvenil:selección de títulos actuales en español y portugués (2005-2015)/School library, reading and Children's and Young’s Literature:selection of current titles in Spanish and Portuguese (2005-2015)](https://doi.org/10.17398/1988-8430.25.5) | Moisés Selfa i Sastre, Ângela Balça, Paulo Costa | Tejuelo. Didáctica de la Lengua y la Literatura. Educación | 2016 | 12 | 🔓 Açık |
+| 7 | [La Trilogía de la memoria: un acercamiento al teatro de Laila Ripoll](https://doi.org/10.1080/14682737.2016.1200859) | Jorge Avilés Diz | Hispanic Research Journal | 2016 | 9 | 🔒 |
+| 8 | [Los intelectuales y la Guerra Civil: los casos de Unamuno y Baroja](https://doi.org/10.1387/hc.4111) | Alberto Reig Tapia | Historia Contemporánea | 2007 | 9 | 🔓 Açık |
+| 9 | [Vida y obra de Galdos (1843-1920)](https://doi.org/10.2307/469520) | H. Chonon Berkowitz, Joaquín Casalduero | Hispanic Review | 1944 | 9 | 🔒 |
+| 10 | [Emilio Mario, Galdos y la reforma escenica del XIX](https://doi.org/10.2307/474141) | Roberto García Sánchez | Hispanic Review | 1984 | 8 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

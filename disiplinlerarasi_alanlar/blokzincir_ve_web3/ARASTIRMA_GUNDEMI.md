@@ -17,6 +17,38 @@
 | 9 | [A Survey on Blockchain Interoperability: Past, Present, and Future Trends](https://doi.org/10.1145/3471140) | Rafael Belchior, André Vasconcelos, Sérgio Luís Proença Duarte Guerreiro ve 1 diğer | ACM Computing Surveys | 2021 | 1.104 | 🔓 Açık |
 | 10 | [Blockchain without Waste: Proof-of-Stake](https://doi.org/10.1093/rfs/hhaa075) | Fahad Saleh | Review of Financial Studies | 2020 | 1.089 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Blockchain technology and its relationships to sustainable supply chain management](https://doi.org/10.1080/00207543.2018.1533261) | Sara Saberi, Mahtab Kouhizadeh, Joseph Sarkis ve 1 diğer | International Journal of Production Research | 2018 | 5.990 | 🔒 |
+| 2 | [Blockchain challenges and opportunities: a survey](https://doi.org/10.1504/ijwgs.2018.095647) | Zibin Zheng, Shaoan Xie, Hong‐Ning Dai ve 2 diğer | International Journal of Web and Grid Services | 2018 | 5.286 | 🔒 |
+| 3 | [A systematic literature review of blockchain-based applications: Current status, classification and open issues](https://doi.org/10.1016/j.tele.2018.11.006) | Fran Casino, Thomas K. Dasaklis, Constantinos Patsakis | Telematics and Informatics | 2018 | 3.952 | 🔓 Açık |
+| 4 | [1 Blockchain’s roles in meeting key supply chain management objectives](https://doi.org/10.1016/j.ijinfomgt.2017.12.005) | Nir B Kshetri | International Journal of Information Management | 2017 | 3.415 | 🔓 Açık |
+| 5 | [Where Is Current Research on Blockchain Technology?—A Systematic Review](https://doi.org/10.1371/journal.pone.0163477) | Jesse Yli-Huumo, Deokyoon Ko, Sujin Choi ve 2 diğer | PLoS ONE | 2016 | 3.249 | 🔓 Açık |
+| 6 | [Blockchain technology in the energy sector: A systematic review of challenges and opportunities](https://doi.org/10.1016/j.rser.2018.10.014) | Merlinda Andoni, Valentin Robu, David Flynn ve 5 diğer | Renewable and Sustainable Energy Reviews | 2018 | 3.119 | 🔓 Açık |
+| 7 | [IoT security: Review, blockchain solutions, and open challenges](https://doi.org/10.1016/j.future.2017.11.022) | Minhaj Ahmad Khan, Khaled Mohamed Salah | Future Generation Computer Systems | 2017 | 3.115 | 🔒 |
+| 8 | [On blockchain and its integration with IoT. Challenges and opportunities](https://doi.org/10.1016/j.future.2018.05.046) | Ana Reyna, Cristian Martín, Jaime Chen ve 2 diğer | Future Generation Computer Systems | 2018 | 2.498 | 🔓 Açık |
+| 9 | [A survey on the security of blockchain systems](https://doi.org/10.1016/j.future.2017.08.020) | Xiaoqi Li, Peng Jiang, Ting Chen ve 2 diğer | Future Generation Computer Systems | 2017 | 2.313 | 🔓 Açık |
+| 10 | [Blockchain technology: principles and applications](https://doi.org/10.4337/9781784717766.00019) | Marc Pilkington | Edward Elgar Publishing eBooks | 2016 | 2.108 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [A systematic literature review of blockchain-based applications: Current status, classification and open issues](https://doi.org/10.1016/j.tele.2018.11.006) | Fran Casino, Thomas K. Dasaklis, Constantinos Patsakis | Telematics and Informatics | 2018 | 3.952 | 🔓 Açık |
+| 2 | [Where Is Current Research on Blockchain Technology?—A Systematic Review](https://doi.org/10.1371/journal.pone.0163477) | Jesse Yli-Huumo, Deokyoon Ko, Sujin Choi ve 2 diğer | PLoS ONE | 2016 | 3.249 | 🔓 Açık |
+| 3 | [Blockchain technology in the energy sector: A systematic review of challenges and opportunities](https://doi.org/10.1016/j.rser.2018.10.014) | Merlinda Andoni, Valentin Robu, David Flynn ve 5 diğer | Renewable and Sustainable Energy Reviews | 2018 | 3.119 | 🔓 Açık |
+| 4 | [Blockchain distributed ledger technologies for biomedical and health care applications](https://doi.org/10.1093/jamia/ocx068) | Tsung-Ting Kuo, Hyeoneui Kim, Lucila Ohno-Machado | Journal of the American Medical Informatics Association | 2017 | 1.787 | 🔓 Açık |
+| 5 | [Understanding blockchain technology for future supply chains: a systematic literature review and research agenda](https://doi.org/10.1108/scm-03-2018-0148) | Yingli Wang, Jeong Hugh Han, Paul Beynon‐Davies | Supply Chain Management: An International Journal | 2018 | 1.738 | 🔓 Açık |
+| 6 | [Blockchain Technology in Healthcare: A Systematic Review](https://doi.org/10.3390/healthcare7020056) | Cornelius C. Agbo, Qusay H. Mahmoud, Johan Eklund | Healthcare | 2019 | 1.578 | 🔓 Açık |
+| 7 | [Accounting and auditing with blockchain technology and artificial Intelligence: A literature review](https://doi.org/10.1016/j.accinf.2022.100598) | Hongdan Han, Radha K. Shiwakoti, Robin Jarvis ve 2 diğer | International Journal of Accounting Information Systems | 2022 | 1.190 | 🔓 Açık |
+| 8 | [Blockchain applications in supply chains, transport and logistics: a systematic review of the literature](https://doi.org/10.1080/00207543.2019.1650976) | Mehrdokht Pournader, Yangyan Shi, Stefan A. Seuring ve 1 diğer | International Journal of Production Research | 2019 | 1.113 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

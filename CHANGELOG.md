@@ -3,6 +3,20 @@
 Bu dosya, deponun ve canlı sitenin öne çıkan değişikliklerini tarih sırasıyla tutar.
 İçerik eklemelerinin tam dökümü için `git log` kullanın.
 
+## 2026-12-25 — Kurucu çalışmalar ve açık erişimli derlemeler
+
+### İçerik
+- **Alanın kurucu çalışmaları**: 332 bölümün her biri için, çıpa kavramında 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan on çalışma (toplam 3.318). `assets/research/classics.json`.
+- **Açık erişimli derlemeler**: 296 bölüm için 2015'ten beri yayımlanmış, tam metni herkese açık ve en çok atıf alan sekiz derleme makale (toplam 2.248). `assets/research/reviews.json`.
+- Her bölümün `ARASTIRMA_GUNDEMI.md` sayfasına iki yeni tablo eklendi. Kaynak: OpenAlex (CC0).
+
+### Araçlar
+- `scripts/fetch_research_classics.py` ve `scripts/fetch_open_reviews.py`: bölüm başına bir istekle derler, yanıtları önbellekte tutar. `weave_research_digest.py` iki listeyi de bölüm sayfalarına yazar.
+
+### Site (`apps/web`, `apps/site`)
+- Bölüm sayfasında “Kurucu çalışmalar” ve “Açık erişimli derlemeler” listeleri.
+- Araştırma gündeminde dönem seçimi: 2020 ve sonrası, kurucu çalışmalar, açık derlemeler (`?donem=kurucu`, `?donem=derleme`).
+
 ## 2026-12-25 — Depo düzeni
 
 ### Depo

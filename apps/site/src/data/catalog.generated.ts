@@ -14,6 +14,11 @@ export const RESEARCH_TOTAL = 3316;
 export const RESEARCH_DEPTS = 332;
 export const RESEARCH_SINCE = 2020;
 export const RESEARCH_UPDATED = "2026-12-22";
+/** Founding works listed: the most-cited works published before RESEARCH_SINCE. */
+export const RESEARCH_CLASSICS_TOTAL = 3318;
+/** Open-access review articles listed, and the first year counted. */
+export const RESEARCH_REVIEWS_TOTAL = 2248;
+export const RESEARCH_REVIEWS_SINCE = 2015;
 export const RESEARCH_HIGHLIGHTS: [title: string, year: number, cited: number, doi: string, faculty: string, dept: string, deptName: string][] = [["SciPy 1.0: fundamental algorithms for scientific computing in Python",2020,59021,"10.1038/s41592-019-0686-2","muhendislik_fakultesi","yazilim_muhendisligi","Yazılım Mühendisliği"],["Highly accurate protein structure prediction with AlphaFold",2021,53089,"10.1038/s41586-021-03819-2","fen_fakultesi","biyoloji","Biyoloji"],["Planck 2018 results: VI. Cosmological parameters",2020,36935,"10.1051/0004-6361/201833910","fen_fakultesi","astronomi_ve_uzay_bilimleri","Astronomi ve Uzay Bilimleri"],["Survey of Hallucination in Natural Language Generation",2023,13932,"10.1145/3571730","disiplinlerarasi_alanlar","prompt_muhendisligi","Prompt Mühendisliği"],["Advances in quantum cryptography",2020,3171,"10.1364/aop.361502","disiplinlerarasi_alanlar","kuantum_iletisim_ve_kriptografi","Kuantum İletişim ve Kriptografi"],["Introducing the “15-Minute City”: Sustainability, Resilience and Place Identity in Future Post-Pandemic Cities",2021,3060,"10.3390/smartcities4010006","mimarlik_fakultesi","sehir_ve_bolge_planlama","Şehir ve Bölge Planlama"]];
 /** Departments that have a concept dossier (KAVRAM_DOSYASI.md). */
 export const DOSSIER_TOTAL = 360;

@@ -17,6 +17,23 @@
 | 9 | [Regional innovation systems: what can we learn from 25 years of scientific achievements?](https://doi.org/10.1080/00343404.2020.1782878) | Cristina Fernandes, Luis Manuel do Carmo Farinha, João J. Ferreira ve 2 diğer | Regional Studies | 2020 | 144 | 🔓 Açık |
 | 10 | [From ‘entrepreneurial’ to ‘engaged’ universities: social innovation for regional development in the Global South](https://doi.org/10.1080/00343404.2020.1749586) | Elisa Thomas, Rhiannon Pugh | Regional Studies | 2020 | 137 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Proximity and Localization](https://doi.org/10.1080/0034340052000320842) | André Torre, Alain Rallet | Regional Studies | 2005 | 2.103 | 🔒 |
+| 2 | [Do Institutions Matter for Regional Development?](https://doi.org/10.1080/00343404.2012.748978) | Andrés Rodríguez‐Pose | Regional Studies | 2013 | 1.896 | 🔒 |
+| 3 | [The 21st-Century Metropolis: New Geographies of Theory](https://doi.org/10.1080/00343400701809665) | Ananya Roy | Regional Studies | 2008 | 1.780 | 🔒 |
+| 4 | [Smart Specialization, Regional Growth and Applications to European Union Cohesion Policy](https://doi.org/10.1080/00343404.2013.799769) | Philip McCann, Raquel Ortega‐Argilés | Regional Studies | 2013 | 1.487 | 🔓 Açık |
+| 5 | [Constructing Regional Advantage: Platform Policies Based on Related Variety and Differentiated Knowledge Bases](https://doi.org/10.1080/00343404.2010.543126) | Björn Asheim, Ron A. Boschma, Philip Nicholas Cooke | Regional Studies | 2011 | 1.447 | 🔓 Açık |
+| 6 | [Cool Projects, Boring Institutions: Temporary Collaboration in Social Context](https://doi.org/10.1080/00343400220122025) | Gernot Grabher | Regional Studies | 2002 | 1.107 | 🔒 |
+| 7 | [Relatedness as driver of regional diversification: a research agenda](https://doi.org/10.1080/00343404.2016.1254767) | Ron A. Boschma | Regional Studies | 2016 | 1.097 | 🔓 Açık |
+| 8 | [Collective Learning, Tacit Knowledge and Regional Innovative Capacity](https://doi.org/10.1080/713693555) | Clive Lawson, Edward Lorenz | Regional Studies | 1999 | 1.069 | 🔒 |
+| 9 | [Regional Innovation Systems: Theory, Empirics and Policy](https://doi.org/10.1080/00343404.2011.596701) | Björn Asheim, Helen Lawton Smith, Christine Oughton | Regional Studies | 2011 | 1.065 | 🔒 |
+| 10 | [Regional Competitiveness: An Elusive yet Key Concept?](https://doi.org/10.1080/0034340042000320816) | Michael Kitson, Ron Martin, Peter Tyler | Regional Studies | 2004 | 1.006 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

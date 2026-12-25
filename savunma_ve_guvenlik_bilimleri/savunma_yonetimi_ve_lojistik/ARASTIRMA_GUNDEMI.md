@@ -17,6 +17,23 @@
 | 9 | [Supply Chain Resilience in Military Operations: A Case Study Exploring Command and Control](https://doi.org/10.31374/sjms.356) | Lasse Elvemo | Scandinavian Journal of Military Studies | 2025 | 21 | 🔓 Açık |
 | 10 | [Моделювання транспортної логістики військових вантажів з урахуванням збитків, які виникають у зоні бойових дій через запізнення у постачанні](https://doi.org/10.32620/reks.2022.2.05) | Oleg Fedorovich, O. Uruskyi, Ігор Борисович Чепков ve 4 diğer | Radioelectronic and Computer Systems | 2022 | 21 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Emergency relief logistics: an evaluation of military, non-military and composite response models](https://doi.org/10.1080/13675560500407325) | Stephen Pettit, Anthony Kenneth Charles Beresford | International Journal of Logistics Research and Applications | 2005 | 296 | 🔒 |
+| 2 | [Logistics evolution: a comparison of military and commercial logistics thought](https://doi.org/10.1108/09574091211226948) | Stephen M. Rutner, María Aviles, Scott R. Cox | The International Journal of Logistics Management | 2012 | 132 | 🔒 |
+| 3 | [Value Stream Analysis in Military Logistics: The Improvement in Order Processing Procedure](https://doi.org/10.3390/app10010106) | Raquel Acero, Marta Torralba, Roberto Pérez-Moya ve 1 diğer | Applied Sciences | 2019 | 83 | 🔓 Açık |
+| 4 | [Military Logistics: Insights for Business Logistics](https://doi.org/10.1108/09600039210015356) | Michael A. McGinnis | International Journal of Physical Distribution & Logistics Management | 1992 | 60 | 🔒 |
+| 5 | [Think again – supplying war: reappraising military logistics and its centrality to strategy and war](https://doi.org/10.1080/01402390.2015.1104669) | Mark Erbel, Christopher Kinsey | Journal of Strategic Studies | 2015 | 51 | 🔓 Açık |
+| 6 | [The Military as an Economic Actor](https://doi.org/10.1057/9781403944009) | Jörn Brömmelhörster, Wolf-Christian Paes | Palgrave Macmillan UK eBooks | 2003 | 45 | 🔒 |
+| 7 | [Operational defense sourcing: organizing military logistics in Afghanistan](https://doi.org/10.1108/ijpdlm-11-2011-0198) | Christiaan Davids, Robert J.M. Beeres, Paul C. van Fenema | International Journal of Physical Distribution & Logistics Management | 2013 | 35 | 🔒 |
+| 8 | [Modelling defence logistics networks](https://doi.org/10.1007/s10009-007-0052-z) | Guy Edward Gallasch, Nimrod Lilith, Jonathan Billington ve 3 diğer | International Journal on Software Tools for Technology Transfer | 2007 | 25 | 🔒 |
+| 9 | [АЛГОРИТМ ФУНКЦІОНУВАННЯ СИСТЕМИ ЛОГІСТИЧНОГО ЗАБЕЗПЕЧЕННЯ](https://doi.org/10.33099/2311-7249/2019-35-2-87-92) | Volodymyr Dachkovskyi, Олександр Миколайович Сампір | Сучасні інформаційні технології у сфері безпеки та оборони | 2019 | 20 | 🔓 Açık |
+| 10 | [Framework for a dynamic and responsive: Time separated – lean-agile spare parts replenishment system in army](https://doi.org/10.1108/ijppm-07-2014-0113) | Pankaj Sharma, Makarand S. Kulkarni | International Journal of Productivity and Performance Management | 2016 | 20 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

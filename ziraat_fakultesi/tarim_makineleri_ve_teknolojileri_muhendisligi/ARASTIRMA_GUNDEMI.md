@@ -17,6 +17,38 @@
 | 9 | [Analysis of a Parallel Hybrid Electric Tractor for Agricultural Applications](https://doi.org/10.3390/en13123055) | Francesco Mocera, Aurelio Somà | Energies | 2020 | 121 | 🔓 Açık |
 | 10 | [An indirect method for bridge mode shapes identification based on wavelet analysis](https://doi.org/10.1002/stc.2630) | Xudong Jian, Ye Xia, Limin Sun | Structural Control and Health Monitoring | 2020 | 120 | 🔒 |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Real-time image processing for crop/weed discrimination in maize fields](https://doi.org/10.1016/j.compag.2010.12.011) | Xavier Paolo Burgos-Artizzu, Ángela Ribeiro, María Guijarro ve 1 diğer | Computers and Electronics in Agriculture | 2011 | 408 | 🔓 Açık |
+| 2 | [James Young Simpson: The Controversy Surrounding the Presentation of His Air Tractor (1848–1849)](https://doi.org/10.1177/014107689308601116) | D. Eustace | Journal of the Royal Society of Medicine | 1993 | 376 | 🔓 Açık |
+| 3 | [Rural masculinity in transition: Gender images in tractor advertisements](https://doi.org/10.1016/0743-0167(95)00007-a) | Berit Brandth | Journal of Rural Studies | 1995 | 337 | 🔒 |
+| 4 | [Low-back disorders in agricultural tractor drivers exposed to whole-body vibration and postural stress](https://doi.org/10.1016/0003-6870(94)90004-3) | Massimo Bovenzi, Alberto Betta | Applied Ergonomics | 1994 | 331 | 🔒 |
+| 5 | [Mechanization in Ghana: Emerging demand, and the search for alternative supply models](https://doi.org/10.1016/j.foodpol.2014.05.013) | Xinshen Diao, Frances Cossar, Nazaire Houssou ve 1 diğer | Food Policy | 2014 | 304 | 🔓 Açık |
+| 6 | [RESHAPING THE LANDSCAPE: THE IMPACT AND DIFFUSION OF THE TRACTOR IN AMERICAN AGRICULTURE, 1910–1960](https://doi.org/10.1017/s0022050701030042) | Alan L. Olmstead, Paul W. Rhode | The Journal of Economic History | 2001 | 301 | 🔒 |
+| 7 | [Changes in some physical properties of a clay soil in Central Italy following the passage of rubber tracked and wheeled tractors of medium power](https://doi.org/10.1016/s0167-1987(03)00105-3) | Marcello Pagliai, A. Marsili, Pieranna Servadio ve 2 diğer | Soil and Tillage Research | 2003 | 293 | 🔒 |
+| 8 | [A long-range polarization-controlled optical tractor beam](https://doi.org/10.1038/nphoton.2014.242) | Vladlen G. Shvedov, Artur R. Davoyan, Cyril Hnatovsky ve 2 diğer | Nature Photonics | 2014 | 273 | 🔓 Açık |
+| 9 | [A tractor-mounted scanning LIDAR for the non-destructive measurement of vegetative volume and surface area of tree-row plantations: A comparison with conventional destructive measurements](https://doi.org/10.1016/j.biosystemseng.2008.10.009) | Joan R. Rosell-Polo, Ricardo Sanz, Jordi Llorens ve 12 diğer | Biosystems Engineering | 2008 | 256 | 🔓 Açık |
+| 10 | [Whole-body vibration: Evaluation of emission and exposure levels arising from agricultural tractors](https://doi.org/10.1016/j.jterra.2006.01.006) | Andrew J. Scarlett, J.S. Price, R.M. Stayner | Journal of Terramechanics | 2006 | 243 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Exhaust gases emissions from agricultural tractors: State of the art and future perspectives for machinery operators](https://doi.org/10.1016/j.biosystemseng.2019.07.011) | Daniela Lovarelli, Jacopo Bacenetti | Biosystems Engineering | 2019 | 97 | 🔓 Açık |
+| 2 | [Modelling and Control Methods in Path Tracking Control for Autonomous Agricultural Vehicles: A Review of State of the Art and Challenges](https://doi.org/10.3390/app13127155) | Quanyu Wang, Jin He, Caiyun Lu ve 5 diğer | Applied Sciences | 2023 | 64 | 🔓 Açık |
+| 3 | [Safety Vision of Agricultural Tractors: An Engineering Perspective Based on Recent Studies (2009–2019)](https://doi.org/10.3390/safety6010001) | Mario Fargnoli, Mara Lombardi | Safety | 2019 | 52 | 🔓 Açık |
+| 4 | [Technologies and Equipment of Mechanized Blossom Thinning in Orchards: A Review](https://doi.org/10.3390/agronomy13112753) | Xiaohui Lei, Quanchun Yuan, Tao Xyu ve 6 diğer | Agronomy | 2023 | 34 | 🔓 Açık |
+| 5 | [Stability Analysis of a Semi-Trailer Articulated Vehicle: A Review](https://doi.org/10.30939/ijastech..855733) | Sunday BAKO | International Journal of Automotive Science And Technology | 2021 | 32 | 🔓 Açık |
+| 6 | [Towards sustainable farming: A state of art review on electrification of a farm tractor](https://doi.org/10.1016/j.rineng.2025.104403) | Chandrasekhar Reddy Gade, W. Razia Sultana, V. Sunitha | Results in Engineering | 2025 | 28 | 🔓 Açık |
+| 7 | [Mechanical distribution of beneficial arthropods in greenhouse and open field: A review](https://doi.org/10.4081/jae.2018.785) | Rita Papa, Giuseppe Ezio MANETTO, Emanuele Cerruto ve 1 diğer | Journal of Agricultural Engineering | 2018 | 18 | 🔓 Açık |
+| 8 | [Lateral Overturning and Backward Rollover of Agricultural Tractors: A Review](https://doi.org/10.3390/agriculture14030334) | Moon-Kyeong Jang, Seung-Jun Kim, Beom-Soo Shin ve 1 diğer | Agriculture | 2024 | 12 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

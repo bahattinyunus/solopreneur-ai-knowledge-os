@@ -17,6 +17,37 @@
 | 9 | [Allegorical Program for the Interior Decoration of the Kuskovo Palace: A Case Study of Interpretation](https://doi.org/10.18688/aa2313-6-47) | Anastasia D. Kochetkova | Actual Problems of Theory and History of Art | 2023 | 53 | 🔓 Açık |
 | 10 | [3D Scanning/Printing: A Technological Stride in Sculpture](https://doi.org/10.3390/technologies10010009) | G.-Fivos Sargentis, Evangelia I. Frangedaki, Michalis Chiotinis ve 4 diğer | Technologies | 2022 | 47 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Sculpture in the Expanded Field](https://doi.org/10.2307/778224) | Rosalind E. Krauss | October | 1979 | 1.540 | 🔒 |
+| 2 | [Sound attenuation by sculpture](https://doi.org/10.1038/378241a0) | R. Martínez‐Sala, J. Sancho, J. V. Sánchez-Pérez ve 3 diğer | Nature | 1995 | 963 | 🔒 |
+| 3 | [Epidermal and seed surface characters of plants: systematic applicability and some evolutionary aspects](https://doi.org/10.1111/j.1756-1051.1981.tb00704.x) | Wilhelm Barthlott | Nordic Journal of Botany | 1981 | 948 | 🔒 |
+| 4 | [The Local Scripts of Archaic Greece](https://doi.org/10.1093/oso/9780198140610.001.0001) | Lilian H. Jeffery | — | 1990 | 744 | 🔒 |
+| 5 | [Understanding Arts-Based Methods in Managerial Development](https://doi.org/10.5465/amle.2009.37012179) | Steven S. Taylor, Donna Ladkin | Academy of Management Learning and Education | 2009 | 597 | 🔒 |
+| 6 | [Art and its Objects](https://doi.org/10.1017/cbo9781316286777) | Richard Wollheim | Cambridge University Press eBooks | 2015 | 415 | 🔒 |
+| 7 | [People as sculptors versus sculpture: the roles of personality and personal control in organizations](https://doi.org/10.1017/cbo9780511625459.014) | Nancy E. Bell, Barry M. Staw | Cambridge University Press eBooks | 1989 | 412 | 🔒 |
+| 8 | [Göbekli Tepe – the Stone Age Sanctuaries. New results of ongoing excavations with a special focus on sculptures and high reliefs](https://doi.org/10.4312/dp.37.21) | Klaus Schmidt | Documenta Praehistorica | 2010 | 409 | 🔓 Açık |
+| 9 | [Roman Sculpture](https://doi.org/10.37862/aaeportal.00185) | Diana E. E. Kleiner | Yale University Press eBooks | 1992 | 395 | 🔒 |
+| 10 | [The Imperial Reliefs from the Sebasteion at Aphrodisias](https://doi.org/10.2307/300577) | Roland R. R. Smith | The Journal of Roman Studies | 1987 | 376 | 🔒 |
+
+## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)
+
+Tam metni herkese açık, en çok atıf alan derleme makaleler. Alana yeni giriyorsanız okumaya buradan başlayın.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [What Fate for Plastics in Artworks? An Overview of Their Identification and Degradative Behaviour](https://doi.org/10.3390/polym13060883) | Massimo Lazzari, Daniela Reggio | Polymers | 2021 | 33 | 🔓 Açık |
+| 2 | [Research on the Analysis and Application of Polymer Materials in Contemporary Sculpture Art Creation](https://doi.org/10.3390/polym15122727) | Chao Gao, Feng Wang, Xiaobing Hu ve 1 diğer | Polymers | 2023 | 23 | 🔓 Açık |
+| 3 | [Public sculptures as heritage agents in contested urban spaces: a systematic review of identity, memory, and resignification](https://doi.org/10.1080/23311983.2025.2603405) | Miguel Posso Yépez, Marco Hernández-Martínez, Gabriela Arciniegas-Romero ve 1 diğer | Cogent Arts and Humanities | 2025 | 5 | 🔓 Açık |
+| 4 | [Twenty Years of Advances in Material Identification of Polychrome Sculptures](https://doi.org/10.3390/coatings16020156) | Weilin Zeng, Xinyou Liu, Liang Xu | Coatings | 2026 | 4 | 🔓 Açık |
+| 5 | [Francis Haskell, Nicholas Penny, "Taste and the antique". The lure of classical sculpture 1500–1900, ed. II New Haven 1982. - [Rezension]](https://doi.org/10.11588/artdok.00003175) | Jerzy Miziołek | heiDOK – The Heidelberg Document Repository (Heidelberg University) | 2015 | 1 | 🔓 Açık |
+| 6 | [Big Data Integration in Sculpture: A Systematic Review and Case Study](https://doi.org/10.2991/978-94-6463-562-1_39) | Weizhi Yang, Chowwalit Chookhampaeng, Jiraporn Chano ve 1 diğer | Advances in computer science research | 2024 | 0 | 🔓 Açık |
+| 7 | [Set in Stone: The Face in Medieval Sculpture (New York, The Metropolitan Museum of Art, 26.11.2006–19.02.2007) [Rezension]](https://doi.org/10.11588/artdok.00007862) | Rebecca Müller | Publication Server of Goethe University Frankfurt am Main (Goethe University Frankfurt) | 2022 | 0 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

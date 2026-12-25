@@ -17,6 +17,23 @@
 | 9 | [Literary translation and communication](https://doi.org/10.3389/fcomm.2022.1073773) | Yifeng Sun | Frontiers in Communication | 2022 | 47 | 🔓 Açık |
 | 10 | [Transcultural memory and literary translation: Mapping the Field (with a case study on Lydie Salvayre’s Pas pleurer and its Spanish translation)](https://doi.org/10.1177/1750698020988766) | Claudia Jünke | Memory Studies | 2021 | 46 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Towards a Methodology for Investigating the Style of a Literary Translator](https://doi.org/10.1075/target.12.2.04bak) | Mona Baker | Target International Journal of Translation Studies | 2000 | 1.003 | 🔒 |
+| 2 | [Literary Translation: A Practical Guide](https://doi.org/10.21832/9781853595639) | Clifford E. Landers | Multilingual Matters eBooks | 2001 | 557 | 🔒 |
+| 3 | [Globalization and cultural diversity in the book market: The case of literary translations in the US and in France](https://doi.org/10.1016/j.poetic.2010.05.001) | Gisèle Sapiro | Poetics | 2010 | 362 | 🔒 |
+| 4 | [What Level of Quality Can Neural Machine Translation Attain on Literary Text?](https://doi.org/10.1007/978-3-319-91241-7_12) | Antonio Toral, Andy Way | Machine translation | 2018 | 343 | 🔓 Açık |
+| 5 | [In Search of the Third Code: An Investigation of Norms in Literary Translation](https://doi.org/10.7202/003775ar) | Linn Øverås | Meta: Journal des traducteurs | 2002 | 284 | 🔓 Açık |
+| 6 | [Translated Literature: System, Norm, Performance: Toward a TT-Oriented Approach to Literary Translation](https://doi.org/10.2307/1772482) | Gideon Toury | Poetics Today | 1981 | 176 | 🔒 |
+| 7 | [Ethical issues regarding machine(-assisted) translation of literary texts](https://doi.org/10.1080/0907676x.2018.1520907) | Kristiina Taivalkoski-Shilov | Perspectives | 2018 | 158 | 🔓 Açık |
+| 8 | [An Approach to Translation Criticism: Emma and Madame Bovary in translation](https://doi.org/10.1075/btl.95) | Lance Hewson | Benjamins Translation Library | 2011 | 152 | 🔒 |
+| 9 | [Fiction from the Periphery: How Dutch Writers Enter the Field of English-Language Literature](https://doi.org/10.1177/1749975515576940) | Nicky van Es, Johan Heilbron | Cultural Sociology | 2015 | 125 | 🔒 |
+| 10 | [Machine-assisted translation of literary text: A case study](https://doi.org/10.1075/ts.4.2.04tor) | Antonio Toral, Andy Way | Translation Spaces | 2015 | 121 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

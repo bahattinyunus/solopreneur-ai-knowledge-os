@@ -17,6 +17,23 @@
 | 9 | [Wet pressing and product quality: Review of previous pilot machine trials](https://doi.org/10.32964/tj19.7.369) | J. David McDonald | TAPPI Journal | 2020 | 5 | 🔒 |
 | 10 | [Research Progress on Machine Vision Detection Technology for Foreign Fibers in Cotton](https://doi.org/10.3390/agronomy16030295) | Guogang Gao, Fangshen Zhang, Lihua Huang ve 3 diğer | Agronomy | 2026 | 4 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [In situ monitoring of FDM machine condition via acoustic emission](https://doi.org/10.1007/s00170-015-7809-4) | Haixi Wu, Yan Wang, Zhonghua Yu | The International Journal of Advanced Manufacturing Technology | 2015 | 195 | 🔒 |
+| 2 | [Fundamentals of Paper Drying – Theory and Application from Industrial Perspective](https://doi.org/10.5772/21594) | Ajit K | InTech eBooks | 2011 | 68 | 🔓 Açık |
+| 3 | [Some ways to decrease fibre suspension flocculation and improve sheet formation](https://doi.org/10.3183/npprj-2006-21-01-p036-043) | Huawei Yan, Tom Lindström, Maria Christiernin | Nordic Pulp & Paper Research Journal | 2006 | 66 | 🔒 |
+| 4 | [The First Paper-making Machine](https://doi.org/10.1016/b978-0-08-001975-8.50006-0) | Robert Henderson Clapperton | Elsevier eBooks | 1967 | 61 | 🔒 |
+| 5 | [A novel Heat Exchanger Network Bridge Retrofit method using the Modified Energy Transfer Diagram](https://doi.org/10.1016/j.energy.2018.05.019) | Nathan S. Lal, Timothy Gordon Walmsley, Michael R.W. Walmsley ve 2 diğer | Energy | 2018 | 47 | 🔒 |
+| 6 | [Energy efficiency improvement of dryer section heat recovery systems in paper machines – A case study](https://doi.org/10.1016/j.applthermaleng.2009.06.022) | Leena Sivill, Pekka Ahtila | Applied Thermal Engineering | 2009 | 43 | 🔓 Açık |
+| 7 | [Interactive Solution Approach to a Multiobjective Optimization Problem in a Paper Machine Headbox Design](https://doi.org/10.1023/a:1022453820000) | Jari P. Hämäläinen, Kaisa Miettinen, Pasi Tarvainen ve 1 diğer | Journal of Optimization Theory and Applications | 2003 | 42 | 🔒 |
+| 8 | [Fragility and robustness: a case study on paper machine headbox control](https://doi.org/10.1109/37.823222) | J. Paattilammi, Pertti M. Mäkilä | IEEE Control Systems | 2000 | 39 | 🔒 |
+| 9 | [Performance assessment of multivariate control loops on a paper‐machine headbox](https://doi.org/10.1002/cjce.5450750121) | Biao Huang, Sirish L. Shah, K. Ezra Kwok ve 1 diğer | The Canadian Journal of Chemical Engineering | 1997 | 36 | 🔒 |
+| 10 | [The second-law optimal operation of a paper drying machine](https://doi.org/10.1016/j.ces.2005.12.030) | Anita Zvolinschi, Eivind Johannessen, Signe Kjelstrup | Chemical Engineering Science | 2006 | 33 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

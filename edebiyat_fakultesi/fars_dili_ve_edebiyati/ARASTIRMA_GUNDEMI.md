@@ -17,6 +17,23 @@
 | 9 | [Conceptualizations of gratitude: A comparative analysis of English and Persian dissertation acknowledgements written by Persian authors](https://doi.org/10.1080/07268602.2023.2229259) | Ali Dabbagh, Mohammad R. Hashemi | Australian Journal of Linguistics | 2023 | 12 | 🔒 |
 | 10 | [The Evolution of Iranian Carpet Designs with the Influence of Islam and Chinese art; Ilkhanid, Timurid, Safavid](https://doi.org/10.7596/taksad.v9i1.2560) | Ladan Abouali, Jianlin Ni, Jake Kaner | Journal of History Culture and Art Research | 2020 | 11 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [THE RISE OF THE NEW PERSIAN LANGUAGE](https://doi.org/10.1017/chol9780521200936.021) | Gilbert Lazard | Cambridge University Press eBooks | 1975 | 74 | 🔒 |
+| 2 | [Allegorical Gardens in the Persian Poetic Tradition: Nezami, Rumi, Hafez](https://doi.org/10.1017/s0020743800029019) | Julie Scott Meisami | International Journal Middle East Studies | 1985 | 68 | 🔒 |
+| 3 | [Alexander the Great in the Persian Tradition: History, Myth and Legend in Medieval Iran](https://doi.org/10.5040/9781350985230) | Haila Manteghi | I.B.Tauris eBooks | 2018 | 56 | 🔒 |
+| 4 | [Safavid Literature: Progress or Decline](https://doi.org/10.1080/00210867408701465) | Ehsan Yarshater | Iranian Studies | 1974 | 53 | 🔒 |
+| 5 | [Rethinking the Ottoman Imitation of Persian Poetry](https://doi.org/10.1080/00210862.2017.1310616) | Murat Umut Inan | Iranian Studies | 2017 | 52 | 🔒 |
+| 6 | [On indirect reports and language games: Evidence from Persian](https://doi.org/10.4396/222) | Alessandro Capone, Mohammad Ali Salmani Nodoushan | Rivista Italiana di Filosofia del Linguaggio | 2014 | 36 | 🔓 Açık |
+| 7 | [FRESH WORDS FOR A FRESH WORLD: TĀZA-GŪ'Ī AND THE POETICS OF NEWNESS IN EARLY MODERN INDO-PERSIAN POETRY](https://doi.org/10.1080/17448720701733872) | Rajeev Kinra | Sikh Formations | 2007 | 34 | 🔒 |
+| 8 | [ZOROASTRIAN PAHLAVĪ WRITINGS](https://doi.org/10.1017/chol9780521246934.019) | J. P. de Menasce | Cambridge University Press eBooks | 1983 | 33 | 🔒 |
+| 9 | [Redrawing the Boundaries of 'Ajam in Early Modern Persian Literary Histories](https://doi.org/10.1057/9781137013408_3) | Sunil Sharma | Palgrave Macmillan US eBooks | 2012 | 30 | 🔒 |
+| 10 | [The “Emblem of the Manifestation of the Iranian Spirit”: Hafiz and the Rise of the National Cult of Persian Poetry](https://doi.org/10.1080/00210860802518327) | Ali Ferdowsi | Iranian Studies | 2008 | 29 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

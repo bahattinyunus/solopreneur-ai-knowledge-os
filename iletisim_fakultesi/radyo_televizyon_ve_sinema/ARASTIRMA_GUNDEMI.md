@@ -17,6 +17,23 @@
 | 9 | [Autonomous Formation and Annealing of Colloidal Crystals Induced by Light‐Powered Oscillations of Active Particles](https://doi.org/10.1002/syst.201900061) | Alicia Altemose, Aaron J. Harris, Ayusman Sen | ChemSystemsChem | 2020 | 12 | 🔓 Açık |
 | 10 | [PERANCANGAN MOTION GRAPHIC SEBAGAI MEDIA KOMUNIKASI KESEHATAN DAN KESELAMATAN KERJA BAGI PEKERJA OPERASIONAL DI PELABUHAN TELUK BAYUR DI PT SEA ASIH LINES PADANG](https://doi.org/10.54314/jssr.v5i2.921) | Yonky Pernando, Kaharuddin Kaharuddin | JOURNAL OF SCIENCE AND SOCIAL RESEARCH | 2022 | 11 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [Advances in picture coding](https://doi.org/10.1109/proc.1985.13183) | H.G. Musmann, Peter Pirsch, Hans-Joachim Grallert | Proceedings of the IEEE | 1985 | 812 | 🔒 |
+| 2 | [An empirical study of the determinants of revenues and marketing expenditures in the motion picture industry](https://doi.org/10.1007/bf01080227) | Jay Prag, James Casavant | Journal of Cultural Economics | 1994 | 404 | 🔒 |
+| 3 | [Bose-Einstein Dynamics and Adaptive Contracting in the Motion Picture Industry](https://doi.org/10.2307/2235197) | Arthur De Vany, W. David Walls | The Economic Journal | 1996 | 391 | 🔒 |
+| 4 | [An Empirical Investigation of Signaling in the Motion Picture Industry](https://doi.org/10.1509/jmkr.43.2.287) | Suman Basuroy, Kalpesh Kaushik Desai, Debabrata Talukdar | Journal of Marketing Research | 2006 | 368 | 🔒 |
+| 5 | [The Hidden History of Product Placement](https://doi.org/10.1207/s15506878jobem5004_1) | Jay Newell, Charles Thomas Salmon, Susan Marina Chang | Journal of Broadcasting & Electronic Media | 2006 | 357 | 🔒 |
+| 6 | [Predicting the Performance of Motion Pictures](https://doi.org/10.1207/s15327736me0704_1) | Scott Sochay | Journal of Media Economics | 1994 | 316 | 🔒 |
+| 7 | [A laboratory study of psychological stress produced by a motion picture film.](https://doi.org/10.1037/h0093861) | Richard S. Lazarus, Joseph C. Speisman, Arnold M. Mordkoff ve 1 diğer | The Psychological Monographs | 1962 | 316 | 🔒 |
+| 8 | [The City as Studio; The World as Back Lot: The Impact of Vertical Disintegration on the Location of the Motion Picture Industry](https://doi.org/10.1068/d040305) | Susan Christopherson, Michael Storper | Environment and Planning D: Society and Space | 1986 | 307 | 🔒 |
+| 9 | [Motion Picture Restoration](https://doi.org/10.1007/978-1-4471-3485-5) | Anil C. Kokaram | Springer eBooks | 1998 | 233 | 🔒 |
+| 10 | [Quicker, Faster, Darker: Changes in Hollywood Film over 75 Years](https://doi.org/10.1068/i0441aap) | James E. Cutting, Kaitlin L. Brunick, Jordan Edmund DeLong ve 2 diğer | i-Perception | 2011 | 224 | 🔓 Açık |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

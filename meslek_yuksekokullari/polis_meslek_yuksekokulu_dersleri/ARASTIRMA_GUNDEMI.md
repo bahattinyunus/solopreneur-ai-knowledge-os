@@ -17,6 +17,23 @@
 | 9 | [Policing and public health calls for service in Philadelphia](https://doi.org/10.1186/s40163-021-00141-0) | Jerry H. Ratcliffe | Crime Science | 2021 | 80 | 🔓 Açık |
 | 10 | [Facial recognition systems in policing and racial disparities in arrests](https://doi.org/10.1016/j.giq.2022.101753) | Thaddeus L. Johnson, Natasha N. Johnson, Denise McCurdy ve 1 diğer | Government Information Quarterly | 2022 | 78 | 🔓 Açık |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [An Analysis of the New York City Police Department's “Stop-and-Frisk” Policy in the Context of Claims of Racial Bias](https://doi.org/10.1198/016214506000001040) | Andrew E. Gelman, Jeffrey A. Fagan, Alex Kiss | Journal of the American Statistical Association | 2007 | 1.033 | 🔓 Açık |
+| 2 | [Police Socialization: A Longitudinal Examination of Job Attitudes in an Urban Police Department](https://doi.org/10.2307/2391695) | John Van Maanen | Administrative Science Quarterly | 1975 | 1.030 | 🔒 |
+| 3 | [COPS and crime](https://doi.org/10.1016/j.jpubeco.2006.05.014) | William N. Evans, Emily Greene Owens | Journal of Public Economics | 2006 | 478 | 🔒 |
+| 4 | [Police culture, individualism, and community policing: Evidence from two police departments](https://doi.org/10.1080/07418820000094671) | Eugene A. Paoline, Stephanie M. Myers, Robert E. Worden | Justice Quarterly | 2000 | 475 | 🔒 |
+| 5 | [Zero Tolerance: A Case Study of Police Policies and Practices in New York City](https://doi.org/10.1177/0011128799045002001) | Judith Greene | Crime & Delinquency | 1999 | 395 | 🔒 |
+| 6 | [Using Terror Alert Levels to Estimate the Effect of Police on Crime](https://doi.org/10.1086/426877) | Jonathan Klick, Alexander T. Tabarrok | The Journal of Law and Economics | 2005 | 383 | 🔓 Açık |
+| 7 | [Predictions put into practice: a quasi-experimental evaluation of Chicago’s predictive policing pilot](https://doi.org/10.1007/s11292-016-9272-0) | Jessica M. Saunders, Priscillia Hunt, John S. Hollywood | Journal of Experimental Criminology | 2016 | 358 | 🔒 |
+| 8 | [LAW ENFORCEMENT IN A TIME OF COMMUNITY POLICING](https://doi.org/10.1111/j.1745-9125.1995.tb01189.x) | Stephen D. Mastrofski, Robert E. Worden, Jeffrey B. Snipes | Criminology | 1995 | 349 | 🔒 |
+| 9 | [Police stressors: Variations in perception among police personnel](https://doi.org/10.1016/0047-2352(95)00012-f) | John M. Violanti, Fred Aron | Journal of Criminal Justice | 1995 | 339 | 🔒 |
+| 10 | [The Effect of Trees on Crime in Portland, Oregon](https://doi.org/10.1177/0013916510383238) | Geoffrey H. Donovan, Jeffrey P. Prestemon | Environment and Behavior | 2010 | 338 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

@@ -17,6 +17,23 @@
 | 9 | [Continuity and Change: Strategy and Technology in the Royal Navy, 1890–1918](https://doi.org/10.1093/ehr/ceaa194) | David Gethin Morgan-Owen | The English Historical Review | 2020 | 5 | 🔓 Açık |
 | 10 | [Economic Warfare and the Sea: Grand Strategies for Maritime Powers, 1650-1945](https://doi.org/10.3828/liverpool/9781789621594.001.0001) | Odegard, Erik, David Gethin Morgan-Owen, Louis Halewood | Liverpool University Press eBooks | 2020 | 5 | 🔒 |
 
+## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)
+
+Aynı kavramda 2020 öncesinde yayımlanıp bugüne dek en çok atıf alan çalışmalar. Güncel listedeki makalelerin kaynakçalarında sık sık bunlara rastlarsınız.
+
+| # | Çalışma | Yazarlar | Yayın | Yıl | Atıf | Erişim |
+| ---: | :--- | :--- | :--- | :---: | ---: | :---: |
+| 1 | [The Law of Naval Warfare at the Turn of two Centuries](https://doi.org/10.2307/2555231) | J. Ashley Roach | American Journal of International Law | 2000 | 68 | 🔒 |
+| 2 | [Medieval Naval Warfare 1000-1500](https://doi.org/10.4324/9780203206560) | Susan Rose | Routledge eBooks | 2001 | 65 | 🔒 |
+| 3 | [Technology and the Evolution of Naval Warfare](https://doi.org/10.2307/2538594) | Karl Lautenschläger | International Security | 1983 | 37 | 🔒 |
+| 4 | [Applying Lanchester's linear law to model the Ardennes campaign](https://doi.org/10.1002/nav.1040) | Patrick Shicheng Chen, Peterson C. Julian | Naval Research Logistics (NRL) | 2001 | 28 | 🔒 |
+| 5 | [Seapower and Naval Warfare, 1650-1830](https://doi.org/10.4324/9780203029497) | Richard Harding, Richard Harding | Routledge eBooks | 1999 | 28 | 🔒 |
+| 6 | [Warfare in the Ancient World: From the Bronze Age to the Fall of Rome](https://doi.org/10.5040/9798216033875) | Stefan G. Chrissanthos | Greenwood Publishing Group Inc. eBooks | 2008 | 27 | 🔒 |
+| 7 | [Battle](https://doi.org/10.1017/chol9780521782739.008) | Everett L. Wheeler, Barry Strauss | Cambridge University Press eBooks | 1920 | 27 | 🔒 |
+| 8 | [The `Military Revolution' Afloat: The Era of the Anglo-Dutch Wars and the Transition to Modern Warfare at Sea](https://doi.org/10.1177/096834459700400201) | Michael A. Palmer | War in History | 1997 | 25 | 🔒 |
+| 9 | [Maritime Interception and the Law of Naval Operations: A Study of Legal Bases and Legal Regimes in Maritime Interception Operations](https://doi.org/10.1007/978-94-6265-249-1) | Martin Fink | T.M.C. Asser Press eBooks | 2018 | 23 | 🔒 |
+| 10 | [Sir John Fisher’s Naval Revolution Reconsidered: Winston Churchill at the Admiralty, 1911-1914](https://doi.org/10.1177/0968344511401489) | Christopher M. Bell | War in History | 2011 | 21 | 🔒 |
+
 ## 📈 Araştırma Nabzı
 
 Bölümün dört çekirdek kavramının OpenAlex'te dizinlenen toplam yayın sayısı:

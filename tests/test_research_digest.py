@@ -45,6 +45,23 @@ class TestFormatting(unittest.TestCase):
         self.assertIn("https://openalex.org/C84418412", page)
         self.assertIn("q=%22Digital+forensics%22&as_ylo=2020", page)
 
+    def test_department_page_adds_the_founding_works_when_there_are_any(self):
+        classic = {**WORK, "title": "The founding paper", "year": 1998, "cited": 77280}
+        page = dept_page("Adli Bilişim Mühendisliği", ENTRY, DIGEST, [classic] * 3)
+        self.assertIn("## 🏛️ Alanın Kurucu Çalışmaları (2020 Öncesi)", page)
+        self.assertEqual(page.count("| [The founding paper]"), 3)
+        self.assertIn("| 1998 | 77.280 |", page)
+        self.assertLess(page.index("Kurucu Çalışmaları"), page.index("## 📈 Araştırma Nabzı"))
+        self.assertNotIn("Kurucu Çalışmaları", dept_page("Adli Bilişim Mühendisliği", ENTRY, DIGEST))
+
+    def test_department_page_adds_the_open_reviews_after_the_founding_works(self):
+        review = {**WORK, "title": "An open review", "year": 2019}
+        page = dept_page("Adli Bilişim Mühendisliği", ENTRY, DIGEST, [WORK] * 3, [review] * 4, 2015)
+        self.assertIn("## 🔓 Açık Erişimli Derlemeler (2015'ten Beri)", page)
+        self.assertEqual(page.count("| [An open review]"), 4)
+        self.assertLess(page.index("Kurucu Çalışmaları"), page.index("Açık Erişimli Derlemeler"))
+        self.assertLess(page.index("Açık Erişimli Derlemeler"), page.index("## 📈 Araştırma Nabzı"))
+
 
 class TestWeaving(unittest.TestCase):
     def test_literature_goes_before_the_third_heading(self):
