@@ -5,46 +5,86 @@
 
 > *“Doğa yalnızca en sade ve en derin yasalarla konuşur; deney ise tek hakemdir.” — **Richard Feynman***
 
-Bu modül, **Ekolojik Restorasyon** akademik birikimini küresel ölçekte geçerli standartlara, akreditasyonlara, mesleki sertifikasyonlara ve doğrulanabilir bir kariyer portfolyosuna dönüştürmek için hazırlanmıştır.
+Bu modül, **Ekolojik Restorasyon** akademik birikimini; uluslararası restorasyon ilkelerine (SER), biyoçeşitlilik veri ve doğrulama standartlarına, karbon/doğa kredisi metodolojilerine, çevresel etki değerlendirmesi (ÇED) ve kurumsal ESG/TNFD raporlama çerçevelerine dönüştürmek için hazırlanmıştır.
 
 ---
 
-## 1. Küresel Standartlar ve Sertifikasyon Matrisi
+## 1. Küresel Ekolojik Restorasyon Standartları ve Sertifikasyon Matrisi
 
 | Kategori | Standart / Sertifikasyon | Kurum | Kapsam ve Endüstriyel Değer |
 | :--- | :--- | :--- | :--- |
-| **Kalite & Kalibrasyon** | **ISO/IEC 17025** | ISO/IEC | Test ve ölçüm laboratuvar yeterliliği. |
-| **Araştırma Veri Standardı** | **FAIR / Darwin Core** | Force11 / TDWG | Biyoçeşitlilik ve doğa bilimleri açık veri standardı. |
-| **Çevresel Değerlendirme** | **ISO 14001 / EIA (ÇED)** | ISO / ÇŞİDB | Çevresel etki değerlendirmesi ve izleme. |
-| **Laboratuvar Güvenliği** | **OSHA 29 CFR 1910.1450 / GHS** | OSHA / BM | Kimyasal ve fiziksel laboratuvar emniyeti. |
-| **Doğa Koruma** | **IUCN Kırmızı Liste Kriterleri** | IUCN | Tür koruma statüsü değerlendirme protokolü. |
-| **Atıf ve Yayın Etiği** | **COPE İlkeleri** | COPE | Bilimsel yayın ve veri dürüstlüğü standardı. |
+| **Restorasyon Çerçevesi** | **SER International Standards (2nd ed.) & 5-Star Recovery Wheel** | SER | Referans ekosistem tanımı, ekolojik bütünlük ve iyileşme ölçümü standardı. |
+| **Mesleki Sertifikasyon** | **CERP / CERPIT (Certified Ecological Restoration Practitioner)** | SER | Alan deneyimi ve eğitim odaklı uluslararası restorasyon uygulayıcı belgesi. |
+| **Tür ve Ekosistem Riski** | **IUCN Red List & Red List of Ecosystems (RLE)** | IUCN | Tür/habitat koruma statüsü ve restorasyon önceliklendirme protokolü. |
+| **Biyoçeşitlilik Açık Verisi** | **Darwin Core & FAIR / GBIF** | TDWG / Force11 | Arazi gözlemlerinin küresel ölçekte yeniden kullanılabilir üstveri formatı. |
+| **Karbon & Doğa Piyasaları** | **Verra VCS (VM0047), Gold Standard & TNFD** | Verra / GS / TNFD | Doğrulanabilir karbon tutumu, ek-sellik (additionality) ve kurumsal doğa-risk bildirimi. |
+| **Çevre Yönetimi & Lab** | **ISO 14001, ISO/IEC 17025 & ÇED (EIA)** | ISO / ÇŞİDB | Çevresel yönetim sistemi, toprak/su laboratuvar kalibrasyonu ve mevzuat uyumu. |
 
 ---
 
 ## 2. Örnek Sertifikasyon ve Sınav Hazırlık Planı
 
-1. **Temel Kuram ve Yasalar (%30):** Korunum ilkeleri, yapı ve denge mekanizmaları.
-2. **Deney ve Arazi Yöntemleri (%25):** Örnekleme, kalibrasyon ve güvenlik.
-3. **Veri ve Hata Analizi (%25):** Belirsizlik yayılımı, grafikleme ve hipotez testi.
-4. **Sentez ve Bilim Etiği (%20):** Literatür yorumu, tekrarlanabilirlik ve çevresel etki.
+1. **Restorasyon Ekolojisi ve Referans Sistem (%30):** Süksesyon, trofik kaskadlar, toprak mikrobiyomu, hidrolojik bağlantısallık ve istilacı tür yönetimi.
+2. **Saha Örneklemesi, CBS ve Uzaktan Algılama (%25):** Transekt/kadrat örneklemesi, biyoçeşitlilik indeksleri (Shannon, Simpson, Bray-Curtis), NDVI/EVI zaman serileri ve LiDAR tabanlı biyokütle tahmini.
+3. **İzleme, Doğrulama ve Karbon Muhasebesi (%25):** BACI (Before-After-Control-Impact) deney tasarımı, taban çizgisi (baseline), sızıntı (leakage) ve kalıcılık (permanence) hesabı.
+4. **Hukuk, Paydaş Katılımı ve Biyoetik (%20):** ÇED mevzuatı, yerel topluluk rızası (FPIC), IUCN ilkeleri ve doğa temelli çözümlerin (NbS) sosyo-ekonomik sürdürülebilirliği.
 
 ---
 
-## 3. Profesyonel Portfolyo Kontrol Listesi
+## 3. Çözümlü Vaka Analizi: Bozulmuş Sulak Alan Restorasyonunda Çeşitlilik ve Karbon Doğrulaması
 
-- [ ] **Standart Laboratuvar/Saha Raporu:** Amaç, yöntem, ham veri, hata analizi ve tartışma.
-- [ ] **Python/R Analiz Defteri:** Tekrarlanabilir grafikler ve istatistiksel testler.
-- [ ] **Literatür Sentez Poster/Özeti:** Güncel araştırmaları birleştiren görsel sunum.
-- [ ] **Çevresel/Etik Değerlendirme Notu:** Çalışmanın risk ve sürdürülebilirlik çerçevesi.
+**Senaryo:** Tarım amaçlı kurutulmuş $120\text{ ha}$ büyüklüğündeki bir sulak alanın yeniden ıslatılması (rewetting) projesi başlatılmıştır. Restorasyon öncesi (T0) ve 3 yıl sonrası (T3) kuş/bitki örnekleme verileri aşağıdadır:
+
+| Tür Grubu | T0 (Bozulmuş Alan) Birey Sayısı | T3 (Restorasyon Sonrası) Birey Sayısı |
+| :--- | :---: | :---: |
+| Tür A (Yaygın istilacı/tarım türü) | $80$ | $25$ |
+| Tür B (Yerli sulak alan bitkisi) | $10$ | $25$ |
+| Tür C (Sazlık/habitat göstergesi) | $10$ | $25$ |
+| Tür D (Nadir/endemik göçmen türü) | $0$ | $25$ |
+
+**Nicel Değerlendirme (Shannon Çeşitlilik İndeksi $H' = -\sum p_i \ln p_i$):**
+- **T0 ($N = 100$):** $p = [0.80, 0.10, 0.10, 0.00]$.
+  $$H'_{T0} = -\left(0.80\ln 0.80 + 0.10\ln 0.10 + 0.10\ln 0.10\right) \approx 0.1785 + 0.2303 + 0.2303 = \mathbf{0.639}$$
+- **T3 ($N = 100$):** $p = [0.25, 0.25, 0.25, 0.25]$.
+  $$H'_{T3} = -4 \times (0.25 \ln 0.25) = \ln 4 \approx \mathbf{1.386}$$
+- **Ekolojik Yorum ve MRV Denetimi:** Shannon indeksi $\%117$ artmış, Pielou eşitlik indeksi $J' = H' / \ln S$ değeri $0.58$'den $1.00$'a yükselmiş ve istilacı baskınlık kırılmıştır. Ancak karbon kredisi doğrulaması (Verra/Gold Standard) için yalnızca bitki çeşitliliği yeterli değildir: (i) kontrol parseli ile **BACI tasarımı** üzerinden doğal yağış dalgalanmasının etkisi ayrıştırılmalı, (ii) su tablası yükseltilmesine bağlı **metan ($\text{CH}_4$) emisyon artışı** net $\text{CO}_2\text{e}$ dengesinden düşülmeli ve (iii) komşu parsellerde yeni kurutma kaynaklı **sızıntı (leakage)** kontrol edilmelidir.
 
 ---
 
-## 4. Ekolojik Restorasyon Kariyer Merdiveni
+## 4. Profesyonel Portfolyo Kontrol Listesi
+
+- [ ] **BACI İzleme ve Raporlama Şablonu:** Restorasyon öncesi/sonrası ve referans alanı karşılaştıran Python/R analiz defteri (Shannon, Bray-Curtis, güç analizi).
+- [ ] **CBS / Uydu Zaman Serisi Haritası:** QGIS/Google Earth Engine ile NDVI, NDWI veya arazi örtüsü değişimi analizi.
+- [ ] **Darwin Core Veri Paketi:** Örnek saha gözlemlerinin zorunlu alanlarla (`occurrenceID`, `scientificName`, `decimalLatitude`, `eventDate`) temizlenmiş CSV ve üstveri dosyası.
+- [ ] **SER 5-Yıldız İyileşme Tekerleği ve Risk Notu:** Proje alanının 6 ekolojik özniteliği (tür bileşimi, yapısal çeşitlilik, ekosistem işlevi, dış değişimler, tehdit yokluğu, fiziksel koşullar) üzerinden öz-değerlendirmesi.
+
+---
+
+## 5. Ekolojik Restorasyon Kariyer Merdiveni
 
 | Seviye | Unvan Örnekleri | Temel Sorumluluk ve Etki Alanı |
 | :--- | :--- | :--- |
-| **Giriş (L3–L4)** | Araştırma / Saha / Laboratuvar Uzmanı | Numune toplama, ölçüm, veri girişi ve ön analiz. |
-| **Kıdemli (L5)** | Senior Scientist / Specialist | Proje tasarımı, laboratuvar sorumluluğu ve yayın üretimi. |
-| **Lider (L6)** | Araştırma Grubu / Merkez Lideri | Fon/proje yönetimi (TÜBİTAK/Horizon) ve strateji. |
-| **Üst Düzey (L7+)** | Baş Araştırmacı / Profesör | Bilim dalında öncü kuram ve ulusal/küresel program liderliği. |
+| **Giriş (L3–L4)** | Field Ecologist / GIS & Monitoring Specialist | Arazi örneklemesi, toprak/su analizi ve Darwin Core veri girişi. |
+| **Kıdemli (L5)** | Senior Restoration Ecologist (CERP) | Restorasyon planlaması, BACI tasarımı ve ÇED/izleme yönetimi. |
+| **Lider (L6)** | Biodiversity / Nature-based Solutions Lead | Verra/TNFD doğrulama, fon (Horizon/GEF/TÜBİTAK) ve paydaş yönetimi. |
+| **Üst Düzey (L7+)** | Principal Ecologist / Chief Sustainability Officer | Havza/ulusal ölçekte ekosistem koruma ve iklim stratejisi. |
+
+---
+
+## 6. Kaynakça
+
+- Gann, G. D., et al. (2019). International principles and standards for the practice of ecological restoration (2nd ed.). *Restoration Ecology*, 27(S1), S1–S46.
+- IUCN. (2020). *IUCN Global Standard for Nature-based Solutions*. Gland, Switzerland.
+- Wieczorek, J., et al. (2012). Darwin Core: An evolving community-developed biodiversity data standard. *PLoS ONE*, 7(1), e29715.
+- Taskforce on Nature-related Financial Disclosures (TNFD). (2023). *Recommendations of the TNFD (LEAP Approach)*.
+- Verra. (2023). *VM0047: Afforestation, Reforestation, and Revegetation Methodology*.
+
+---
+
+## 7. Öz-Değerlendirme Soruları
+
+1. Bir restorasyon projesinde tek bir "öncesi-sonrası" ölçümü yerine neden kontrol ve referans alanı içeren **BACI** (Before-After-Control-Impact) tasarımı gerekir?
+2. Ağaçlandırma/sulak alan restorasyonu projelerinde karbon kredisi doğrulaması yapılırken **eksellik (additionality)**, **sızıntı (leakage)** ve **kalıcılık (permanence)** riskleri nasıl kanıtlanır?
+3. Kurutulmuş bir turbalık veya sulak alan yeniden ıslatıldığında karbondioksit salımı düşerken metan ($\text{CH}_4$) emisyonunun artabilmesi net iklim etkisini nasıl hesaplamayı gerektirir?
+4. SER'in 5-Yıldız İyileşme Tekerleği (5-Star Recovery Wheel) yalnızca tür zenginliğini (S) saymaktan neden daha kapsamlı bir başarı ölçütüdür?
+5. Bir saha araştırmasının GBIF/FAIR ilkeleriyle uyumlu sayılması için `Darwin Core` kapsamında hangi temel üstveri alanlarının doldurulması zorunludur?

@@ -307,7 +307,7 @@
     "path": "muhendislik_fakultesi/bilgisayar_muhendisligi",
     "research_papers": [
       {
-        "bytes": 6759,
+        "bytes": 6890,
         "filename": "arastirma_dagitik_sistemler_ve_konsensus_protokolleri.md",
         "focus": "Paxos, Raft, Byzantine Fault Tolerance (BFT), CAP Teoremi",
         "path": "muhendislik_fakultesi/bilgisayar_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_dagitik_sistemler_ve_konsensus_protokolleri.md",
@@ -787,7 +787,7 @@
     "path": "muhendislik_fakultesi/biyomedikal_muhendisligi",
     "research_papers": [
       {
-        "bytes": 4109,
+        "bytes": 4177,
         "filename": "arastirma_organ_on_a_chip_ve_biyo_hibrit_implantlar.md",
         "focus": "Mikroakışkan Stokes Akışı, TEER Empedansı, Nöral Arayüzler",
         "path": "muhendislik_fakultesi/biyomedikal_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_organ_on_a_chip_ve_biyo_hibrit_implantlar.md",
@@ -1554,7 +1554,7 @@
     "path": "muhendislik_fakultesi/elektrik_elektronik_muhendisligi",
     "research_papers": [
       {
-        "bytes": 15202,
+        "bytes": 15378,
         "filename": "arastirma_silikon_fotonik_ve_kuantum_haberlesme_mimari.md",
         "focus": "Silikon Fotonik (SiPh), Mach–Zehnder Modülatörleri, Kuantum Anahtar Dağıtımı (BB84 / CV-QKD), 6G Terahertz (THz) Kanal Modellemesi ve Yeniden Yapılandırılabilir Akıllı Yüzeyler (RIS)",
         "path": "muhendislik_fakultesi/elektrik_elektronik_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_silikon_fotonik_ve_kuantum_haberlesme_mimari.md",
@@ -1886,7 +1886,7 @@
     "path": "muhendislik_fakultesi/endustri_muhendisligi",
     "research_papers": [
       {
-        "bytes": 9581,
+        "bytes": 9697,
         "filename": "arastirma_stokastik_optimizasyon_ve_tedarik_zinciri_dayanikliligi.md",
         "focus": "İki Aşamalı Stokastik Programlama, Benders Ayrıştırması, Sağlam (Robust) ve Dağılımsal Sağlam Optimizasyon (DRO), Koşullu Riske Maruz Değer (CVaR) ve Tedarik Zinciri Dalgalanma Etkisi (Ripple Effect)",
         "path": "muhendislik_fakultesi/endustri_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_stokastik_optimizasyon_ve_tedarik_zinciri_dayanikliligi.md",
@@ -2212,7 +2212,7 @@
     "path": "muhendislik_fakultesi/enerji_sistemleri_muhendisligi",
     "research_papers": [
       {
-        "bytes": 8918,
+        "bytes": 9019,
         "filename": "arastirma_yeni_nesil_nukleer_smr_ve_sebeke_olcekli_enerji_depolama.md",
         "focus": "IV. Nesil Küçük Modüler Reaktörler (SMR), Pasif Güvenlik ve Doğal Sirkülasyon, Katı Hal Lityum-Metal Bataryalar, Uzun Süreli Enerji Depolama (LDES) ve Yüksek Yenilenebilir Paylı Şebeke Ataleti",
         "path": "muhendislik_fakultesi/enerji_sistemleri_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_yeni_nesil_nukleer_smr_ve_sebeke_olcekli_enerji_depolama.md",
@@ -2396,7 +2396,7 @@
     "path": "muhendislik_fakultesi/finans_muhendisligi",
     "research_papers": [
       {
-        "bytes": 8880,
+        "bytes": 9000,
         "filename": "arastirma_stokastik_kalkulus_ve_algoritmik_piyasa_mikroyapisi.md",
         "focus": "Itô Kalkülüsü, Black–Scholes–Merton Kısmi Diferansiyel Denklemi, Heston Stokastik Volatilite Modeli, Almgren–Chriss Optimal İcra ve Limit Emir Defteri (LOB) Mikroyapısı",
         "path": "muhendislik_fakultesi/finans_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_stokastik_kalkulus_ve_algoritmik_piyasa_mikroyapisi.md",
@@ -3319,7 +3319,7 @@
     "path": "muhendislik_fakultesi/havacilik_ve_uzay_muhendisligi",
     "research_papers": [
       {
-        "bytes": 5643,
+        "bytes": 5761,
         "filename": "arastirma_hipersonik_itki_ve_orbital_mekanik.md",
         "focus": "Scramjet Termodinamiği, Rayleigh Akışı, Hohmann Transferi",
         "path": "muhendislik_fakultesi/havacilik_ve_uzay_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_hipersonik_itki_ve_orbital_mekanik.md",
@@ -4525,7 +4525,7 @@
     "path": "muhendislik_fakultesi/kontrol_ve_otomasyon_muhendisligi",
     "research_papers": [
       {
-        "bytes": 4343,
+        "bytes": 4414,
         "filename": "arastirma_otonom_suru_robotigi_ve_slam_navigasyonu.md",
         "focus": "Graf Laplasyen Konsensüsü, SE(3) Faktör Grafları, LiDAR SLAM",
         "path": "muhendislik_fakultesi/kontrol_ve_otomasyon_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_otonom_suru_robotigi_ve_slam_navigasyonu.md",
@@ -4845,7 +4845,7 @@
     "path": "muhendislik_fakultesi/makine_muhendisligi",
     "research_papers": [
       {
-        "bytes": 11711,
+        "bytes": 11865,
         "filename": "arastirma_hesaplamali_akiskanlar_dinamigi_ve_topoloji_optimizasyonu.md",
         "focus": "Navier–Stokes Denklemleri, RANS / LES / DNS Türbülans Modellemesi, Sonlu Hacimler Yöntemi (FVM), SIMP Topoloji Optimizasyonu ve Metal Eklemeli İmalat (LPBF)",
         "path": "muhendislik_fakultesi/makine_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_hesaplamali_akiskanlar_dinamigi_ve_topoloji_optimizasyonu.md",
@@ -5172,7 +5172,7 @@
     "path": "muhendislik_fakultesi/mekatronik_muhendisligi",
     "research_papers": [
       {
-        "bytes": 5304,
+        "bytes": 5406,
         "filename": "arastirma_insansi_robotik_ve_dinamik_denge_kontrolu.md",
         "focus": "ZMP, Lineer Ters Sarkaç (LIPM), DCM Yakalama, WBC",
         "path": "muhendislik_fakultesi/mekatronik_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_insansi_robotik_ve_dinamik_denge_kontrolu.md",
@@ -5645,7 +5645,7 @@
     "path": "muhendislik_fakultesi/nukleer_enerji_muhendisligi",
     "research_papers": [
       {
-        "bytes": 4313,
+        "bytes": 4389,
         "filename": "arastirma_manyetik_sinirlamali_fuzyon_ve_tokamak_termodinamigi.md",
         "focus": "Grad-Shafranov Plazma Dengesi, Lawson Kriteri, HTS/REBCO",
         "path": "muhendislik_fakultesi/nukleer_enerji_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_manyetik_sinirlamali_fuzyon_ve_tokamak_termodinamigi.md",
@@ -6409,7 +6409,7 @@
     "path": "muhendislik_fakultesi/siber_guvenlik_muhendisligi",
     "research_papers": [
       {
-        "bytes": 4406,
+        "bytes": 4499,
         "filename": "arastirma_post_kuantum_kriptografi_ve_sifir_guven.md",
         "focus": "ML-KEM/Kyber Kafes Kriptosu, eBPF Çekirdek Koruması",
         "path": "muhendislik_fakultesi/siber_guvenlik_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_post_kuantum_kriptografi_ve_sifir_guven.md",
@@ -7038,7 +7038,7 @@
     "path": "muhendislik_fakultesi/yapay_zeka_ve_veri_muhendisligi",
     "research_papers": [
       {
-        "bytes": 6488,
+        "bytes": 6610,
         "filename": "arastirma_modern_llm_mimarileri_ve_akil_yurutme.md",
         "focus": "RoPE, FlashAttention-3, Mixture-of-Experts, Test-Time Compute",
         "path": "muhendislik_fakultesi/yapay_zeka_ve_veri_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_modern_llm_mimarileri_ve_akil_yurutme.md",
@@ -7224,7 +7224,7 @@
     "path": "muhendislik_fakultesi/yazilim_muhendisligi",
     "research_papers": [
       {
-        "bytes": 4783,
+        "bytes": 4879,
         "filename": "arastirma_formal_dogrulama_ve_guvenilir_sistem_mimarisi.md",
         "focus": "TLA+, LTL/CTL Model Checking, Hoare Mantığı, seL4 Mikroçekirdek",
         "path": "muhendislik_fakultesi/yazilim_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_formal_dogrulama_ve_guvenilir_sistem_mimarisi.md",
@@ -7410,7 +7410,7 @@
     "path": "fen_fakultesi/astronomi_ve_uzay_bilimleri",
     "research_papers": [
       {
-        "bytes": 4813,
+        "bytes": 4890,
         "filename": "arastirma_yercekimsel_dalga_astronomisi_ve_karadelik_termodinamigi.md",
         "focus": "Kuadrupol Formülü, Karadelik Birleşmeleri, Hawking Entropisi",
         "path": "fen_fakultesi/astronomi_ve_uzay_bilimleri/04_Arastirma_ve_Bitirme/arastirma_yercekimsel_dalga_astronomisi_ve_karadelik_termodinamigi.md",
@@ -7725,7 +7725,7 @@
     "path": "fen_fakultesi/biyoloji",
     "research_papers": [
       {
-        "bytes": 4239,
+        "bytes": 4297,
         "filename": "arastirma_protein_katlanmasi_alphafold_ve_yapisal_biyoloji.md",
         "focus": "AlphaFold Evoformer, Değişmez Nokta Dikkati (IPA), RFdiffusion",
         "path": "fen_fakultesi/biyoloji/04_Arastirma_ve_Bitirme/arastirma_protein_katlanmasi_alphafold_ve_yapisal_biyoloji.md",
@@ -8044,7 +8044,7 @@
     "path": "fen_fakultesi/fizik",
     "research_papers": [
       {
-        "bytes": 3272,
+        "bytes": 3335,
         "filename": "arastirma_standart_model_ve_sicim_teorisi_ufuklari.md",
         "focus": "Yang-Mills Ayar Teorisi, Higgs Mekanizması, AdS/CFT Uyuşumu",
         "path": "fen_fakultesi/fizik/04_Arastirma_ve_Bitirme/arastirma_standart_model_ve_sicim_teorisi_ufuklari.md",
@@ -8527,7 +8527,7 @@
     "path": "fen_fakultesi/kimya",
     "research_papers": [
       {
-        "bytes": 4348,
+        "bytes": 4409,
         "filename": "arastirma_kuantum_kimyasi_ve_dft_molekuler_dinamik.md",
         "focus": "Kohn-Sham DFT, Car-Parrinello AIMD, Yapay Zeka Kuvvet Alanları",
         "path": "fen_fakultesi/kimya/04_Arastirma_ve_Bitirme/arastirma_kuantum_kimyasi_ve_dft_molekuler_dinamik.md",
@@ -8700,7 +8700,7 @@
     "path": "fen_fakultesi/matematik",
     "research_papers": [
       {
-        "bytes": 5029,
+        "bytes": 5131,
         "filename": "arastirma_kategori_teorisi_ve_formal_ispat_sistemleri.md",
         "focus": "Functor/Doğal Dönüşüm, Curry-Howard Eşbiçimliliği, Lean 4",
         "path": "fen_fakultesi/matematik/04_Arastirma_ve_Bitirme/arastirma_kategori_teorisi_ve_formal_ispat_sistemleri.md",
@@ -8888,7 +8888,7 @@
     "path": "fen_fakultesi/molekuler_biyoloji_ve_genetik",
     "research_papers": [
       {
-        "bytes": 8378,
+        "bytes": 8468,
         "filename": "arastirma_crispr_baz_duzenleme_ve_tek_hucre_multiomik.md",
         "focus": "CRISPR-Cas9 Çift Zincir Kırıkları, Sitozin/Adenin Baz Düzenleyiciler (CBE/ABE), Prime Editing (pegRNA), Epigenetik Düzenleme (dCas9) ve Tek Hücre Multi-Omik (scRNA-seq / scATAC-seq)",
         "path": "fen_fakultesi/molekuler_biyoloji_ve_genetik/04_Arastirma_ve_Bitirme/arastirma_crispr_baz_duzenleme_ve_tek_hucre_multiomik.md",
@@ -10998,7 +10998,7 @@
     "path": "edebiyat_fakultesi/felsefe",
     "research_papers": [
       {
-        "bytes": 5237,
+        "bytes": 5316,
         "filename": "arastirma_bilinc_felsefesi_ve_agi_ontolojisi.md",
         "focus": "Entegre Bilgi Kuramı ($\\Phi$), İkili Varlık Kuramı, Semantik vs Sentaks",
         "path": "edebiyat_fakultesi/felsefe/04_Arastirma_ve_Bitirme/arastirma_bilinc_felsefesi_ve_agi_ontolojisi.md",
@@ -12677,7 +12677,7 @@
     "path": "edebiyat_fakultesi/psikoloji",
     "research_papers": [
       {
-        "bytes": 4709,
+        "bytes": 4783,
         "filename": "arastirma_bilissel_mimari_ve_davranissal_karar_kurami.md",
         "focus": "Prospect Theory Değer Fonksiyonu, Aktif Çıkarım, ACT-R",
         "path": "edebiyat_fakultesi/psikoloji/04_Arastirma_ve_Bitirme/arastirma_bilissel_mimari_ve_davranissal_karar_kurami.md",
@@ -13149,7 +13149,7 @@
     "path": "edebiyat_fakultesi/sosyoloji",
     "research_papers": [
       {
-        "bytes": 7965,
+        "bytes": 8069,
         "filename": "arastirma_algoritmik_toplum_ve_hesaplamali_sosyal_bilimler.md",
         "focus": "Hesaplamalı Sosyal Bilimler (CSS), Homofili ve Yankı Odaları, DeGroot / Friedkin–Johnsen Görüş Dinamikleri, Gözetim Kapitalizmi ve Algoritmik Tabakalaşma",
         "path": "edebiyat_fakultesi/sosyoloji/04_Arastirma_ve_Bitirme/arastirma_algoritmik_toplum_ve_hesaplamali_sosyal_bilimler.md",
@@ -13322,7 +13322,7 @@
     "path": "edebiyat_fakultesi/sumeroloji",
     "research_papers": [
       {
-        "bytes": 11335,
+        "bytes": 11494,
         "filename": "arastirma_civi_yazisi_epigrafisi_ve_derin_ogrenme_ile_desifrasyon.md",
         "focus": "Çivi Yazısı Epigrafisi, Nöral İşaret Tanıma, Bayesçi Dizi Hizalama, Çizge Tabanlı Kırık Tamamlama",
         "path": "edebiyat_fakultesi/sumeroloji/04_Arastirma_ve_Bitirme/arastirma_civi_yazisi_epigrafisi_ve_derin_ogrenme_ile_desifrasyon.md",
@@ -13644,7 +13644,7 @@
     "path": "edebiyat_fakultesi/turk_dili_ve_edebiyati",
     "research_papers": [
       {
-        "bytes": 12768,
+        "bytes": 12956,
         "filename": "arastirma_hesaplamali_turkoloji_ve_stilometrik_analiz.md",
         "focus": "Hesaplamalı Türkoloji, Burrows Delta Stilometrisi, Jensen-Shannon Iraksaması, Morfolojik Ağırlıklı N-Gram Modelleri",
         "path": "edebiyat_fakultesi/turk_dili_ve_edebiyati/04_Arastirma_ve_Bitirme/arastirma_hesaplamali_turkoloji_ve_stilometrik_analiz.md",
@@ -14883,7 +14883,7 @@
     "path": "iktisadi_ve_idari_bilimler_fakultesi/iktisat",
     "research_papers": [
       {
-        "bytes": 4883,
+        "bytes": 4967,
         "filename": "arastirma_makroekonomik_kaldirac_ve_merkez_bankaciligi.md",
         "focus": "IS-LM-PC Dengesi, Taylor Kuralı, İki Kademeli CBDC",
         "path": "iktisadi_ve_idari_bilimler_fakultesi/iktisat/04_Arastirma_ve_Bitirme/arastirma_makroekonomik_kaldirac_ve_merkez_bankaciligi.md",
@@ -16279,7 +16279,7 @@
     "path": "iktisadi_ve_idari_bilimler_fakultesi/uluslararasi_iliskiler",
     "research_papers": [
       {
-        "bytes": 8000,
+        "bytes": 8081,
         "filename": "arastirma_jeopolitik_oyun_teorisi_ve_teknolojik_egemenlik.md",
         "focus": "Güvenlik İkilemi ve Caydırıcılık Oyun Teorisi, Silahlaştırılmış Karşılıklı Bağımlılık (Weaponized Interdependence), Yarı İletken Darboğazları (EUV / Foundry), Teknolojik Egemenlik ve Çok Kutuplu Sistem İstikrarı",
         "path": "iktisadi_ve_idari_bilimler_fakultesi/uluslararasi_iliskiler/04_Arastirma_ve_Bitirme/arastirma_jeopolitik_oyun_teorisi_ve_teknolojik_egemenlik.md",
@@ -17055,7 +17055,7 @@
     "path": "hukuk_fakultesi/hukuk",
     "research_papers": [
       {
-        "bytes": 5248,
+        "bytes": 5313,
         "filename": "arastirma_yapay_zeka_hukuku_ve_algoritmik_sorumluluk.md",
         "focus": "Otonom Ajan Sorumluluğu, AB AI Act, Kusursuz Sorumluluk",
         "path": "hukuk_fakultesi/hukuk/04_Arastirma_ve_Bitirme/arastirma_yapay_zeka_hukuku_ve_algoritmik_sorumluluk.md",
@@ -17393,7 +17393,7 @@
     "path": "egitim_fakultesi/bilgisayar_ve_ogretim_teknolojileri_egitimi",
     "research_papers": [
       {
-        "bytes": 10744,
+        "bytes": 10933,
         "filename": "arastirma_uyarlanabilir_ogrenme_sistemleri_ve_bilgi_izleme_modelleri.md",
         "focus": "Bayesyen Bilgi İzleme (BKT), Derin Bilgi İzleme (DKT), Madde Tepki Kuramı (IRT), Bilgisayarlı Uyarlamalı Test (CAT)",
         "path": "egitim_fakultesi/bilgisayar_ve_ogretim_teknolojileri_egitimi/04_Arastirma_ve_Bitirme/arastirma_uyarlanabilir_ogrenme_sistemleri_ve_bilgi_izleme_modelleri.md",
@@ -18633,7 +18633,7 @@
     "path": "egitim_fakultesi/ozel_egitim_ogretmenligi",
     "research_papers": [
       {
-        "bytes": 10843,
+        "bytes": 11023,
         "filename": "arastirma_norocesitlilik_yardimci_teknolojiler_ve_evrensel_ogrenme_tasarimi.md",
         "focus": "Evrensel Öğrenme Tasarımı (UDL), Çok Modlu AAC Çözümleme, Uyarlamalı Fitts Yasası, Bilişsel Yük Optimizasyonu",
         "path": "egitim_fakultesi/ozel_egitim_ogretmenligi/04_Arastirma_ve_Bitirme/arastirma_norocesitlilik_yardimci_teknolojiler_ve_evrensel_ogrenme_tasarimi.md",
@@ -19699,7 +19699,7 @@
     "path": "tip_ve_saglik_bilimleri/acil_yardim_ve_afet_yonetimi",
     "research_papers": [
       {
-        "bytes": 11288,
+        "bytes": 11463,
         "filename": "arastirma_erken_uyari_sistemleri_ve_afet_lojistigi_optimizasyonu.md",
         "focus": "Deprem Erken Uyarı (EEW), İki Aşamalı Stokastik Programlama, İnsani Yardım Rotalama (VRP), CVaR Adalet Kısıtları",
         "path": "tip_ve_saglik_bilimleri/acil_yardim_ve_afet_yonetimi/04_Arastirma_ve_Bitirme/arastirma_erken_uyari_sistemleri_ve_afet_lojistigi_optimizasyonu.md",
@@ -20644,7 +20644,7 @@
     "path": "tip_ve_saglik_bilimleri/eczacilik",
     "research_papers": [
       {
-        "bytes": 7880,
+        "bytes": 7983,
         "filename": "arastirma_yapay_zeka_destekli_ilac_kesfi_ve_farmakokinetik.md",
         "focus": "AlphaFold3 / Difüzyon Tabanlı De Novo Molekül Tasarımı, Serbest Bağlanma Enerjisi (FEP), ADMET Tahmini ve Fizyoloji Tabanlı Farmakokinetik (PBPK) Modelleme",
         "path": "tip_ve_saglik_bilimleri/eczacilik/04_Arastirma_ve_Bitirme/arastirma_yapay_zeka_destekli_ilac_kesfi_ve_farmakokinetik.md",
@@ -22152,7 +22152,7 @@
     "path": "tip_ve_saglik_bilimleri/tip",
     "research_papers": [
       {
-        "bytes": 5540,
+        "bytes": 5634,
         "filename": "arastirma_hassas_tip_ve_mrna_gen_tedavileri.md",
         "focus": "CRISPR-Cas9 DSB Mekanizması, LNP Taşınımı, Hedefe Yönelik Tedavi",
         "path": "tip_ve_saglik_bilimleri/tip/04_Arastirma_ve_Bitirme/arastirma_hassas_tip_ve_mrna_gen_tedavileri.md",
@@ -22936,7 +22936,7 @@
     "path": "mimarlik_fakultesi/mimarlik",
     "research_papers": [
       {
-        "bytes": 4987,
+        "bytes": 5082,
         "filename": "arastirma_hesaplamali_tasarim_ve_biyomimetik_mimari.md",
         "focus": "Topolojik Optimizasyon (SIMP), Parametrik Voronoi Ağları",
         "path": "mimarlik_fakultesi/mimarlik/04_Arastirma_ve_Bitirme/arastirma_hesaplamali_tasarim_ve_biyomimetik_mimari.md",
@@ -23275,7 +23275,7 @@
     "path": "mimarlik_fakultesi/sehir_ve_bolge_planlama",
     "research_papers": [
       {
-        "bytes": 7396,
+        "bytes": 7490,
         "filename": "arastirma_iklim_direncli_akilli_kentler_ve_kentsel_morfoloji.md",
         "focus": "Kentsel Isı Adası (UHI) Enerji Dengesi, Sünger Şehir (Sponge City) Hidrolojisi, 15 Dakikalık Şehir Erişilebilirlik Metrikleri, Mekan Dizimi (Space Syntax) ve Kentsel Ölçekleme Yasaları",
         "path": "mimarlik_fakultesi/sehir_ve_bolge_planlama/04_Arastirma_ve_Bitirme/arastirma_iklim_direncli_akilli_kentler_ve_kentsel_morfoloji.md",
@@ -23607,7 +23607,7 @@
     "path": "guzel_sanatlar_fakultesi/dijital_tiyatro",
     "research_papers": [
       {
-        "bytes": 12281,
+        "bytes": 12470,
         "filename": "arastirma_uretken_sahne_sanatlari_ve_mekansal_etkilesim_mimarisi.md",
         "focus": "Üretken Sahne Sanatları, Kinematik Durum Uzayı, Mekansal Ses (Ambisonics), Düşük Gecikmeli OSC/DMX Kontrolü",
         "path": "guzel_sanatlar_fakultesi/dijital_tiyatro/04_Arastirma_ve_Bitirme/arastirma_uretken_sahne_sanatlari_ve_mekansal_etkilesim_mimarisi.md",
@@ -23927,7 +23927,7 @@
     "path": "guzel_sanatlar_fakultesi/fotograf",
     "research_papers": [
       {
-        "bytes": 11711,
+        "bytes": 11896,
         "filename": "arastirma_hesaplamali_fotografcilik_ve_isik_alani_goruntuleme.md",
         "focus": "Plenoptik Fonksiyon, Işık Alanı Sentezi, Nöral Işınım Alanları (NeRF), 3D Gaussian Splatting, Diferansiyellenebilir İşleme",
         "path": "guzel_sanatlar_fakultesi/fotograf/04_Arastirma_ve_Bitirme/arastirma_hesaplamali_fotografcilik_ve_isik_alani_goruntuleme.md",
@@ -26489,7 +26489,7 @@
     "path": "iletisim_fakultesi/yeni_medya_ve_iletisim",
     "research_papers": [
       {
-        "bytes": 11157,
+        "bytes": 11312,
         "filename": "arastirma_algoritmik_kamusal_alan_bilgi_kaskadlari_ve_dezenformasyon.md",
         "focus": "Bilgi Kaskadları, Hawkes Nokta Süreçleri, SIR Salgın Ağları, Algoritmik Kutuplaşma",
         "path": "iletisim_fakultesi/yeni_medya_ve_iletisim/04_Arastirma_ve_Bitirme/arastirma_algoritmik_kamusal_alan_bilgi_kaskadlari_ve_dezenformasyon.md",
@@ -26686,7 +26686,7 @@
     "path": "ilahiyat_fakultesi/ilahiyat",
     "research_papers": [
       {
-        "bytes": 11148,
+        "bytes": 11307,
         "filename": "arastirma_islam_felsefesi_kelam_epistemolojisi_ve_mantik_modelleri.md",
         "focus": "Kelam Epistemolojisi, Zamansal-Kiplik Mantık, Bayesçi İstidlal, Müteahhirin Mantık Biçimselleştirmesi",
         "path": "ilahiyat_fakultesi/ilahiyat/04_Arastirma_ve_Bitirme/arastirma_islam_felsefesi_kelam_epistemolojisi_ve_mantik_modelleri.md",
@@ -27175,7 +27175,7 @@
     "path": "ziraat_fakultesi/biyolojik_islah_teknolojisi",
     "research_papers": [
       {
-        "bytes": 10271,
+        "bytes": 10419,
         "filename": "arastirma_genomik_seleksiyon_ve_crispr_ile_iklime_dayanikli_islah.md",
         "focus": "Genomik Seleksiyon (GBLUP), Bayesyen Bütün Genom Tahmini, CRISPR-Cas9/Cas12a Hedef Dışı Termodinamik Skorlama, Hızlandırılmış Islah",
         "path": "ziraat_fakultesi/biyolojik_islah_teknolojisi/04_Arastirma_ve_Bitirme/arastirma_genomik_seleksiyon_ve_crispr_ile_iklime_dayanikli_islah.md",
@@ -28114,7 +28114,7 @@
     "path": "ziraat_fakultesi/toprak_bilimi_ve_bitki_besleme",
     "research_papers": [
       {
-        "bytes": 8980,
+        "bytes": 9117,
         "filename": "arastirma_toprak_mikrobiyomu_karbon_tutulumu_ve_hassas_tarim.md",
         "focus": "Toprak Organik Karbonu (RothC/CENTURY), Rizosfer Mikrobiyom Ağları, Değişken Oranlı Gübreleme (VRA), Hiperspektral NDVI Optimizasyonu",
         "path": "ziraat_fakultesi/toprak_bilimi_ve_bitki_besleme/04_Arastirma_ve_Bitirme/arastirma_toprak_mikrobiyomu_karbon_tutulumu_ve_hassas_tarim.md",
@@ -28732,7 +28732,7 @@
     "path": "spor_bilimleri_fakultesi/antrenorluk_egitimi",
     "research_papers": [
       {
-        "bytes": 8768,
+        "bytes": 8905,
         "filename": "arastirma_biyomekanik_performans_modelleme_ve_periyodizasyon.md",
         "focus": "Banister Impulse-Response Modeli, Akut:Kronik İş Yükü Oranı (ACWR), Ters Dinamik Biyomekanik, Doğrusal Olmayan Periyodizasyon",
         "path": "spor_bilimleri_fakultesi/antrenorluk_egitimi/04_Arastirma_ve_Bitirme/arastirma_biyomekanik_performans_modelleme_ve_periyodizasyon.md",
@@ -29208,7 +29208,7 @@
     "path": "spor_bilimleri_fakultesi/futbol_bilimi",
     "research_papers": [
       {
-        "bytes": 9294,
+        "bytes": 9446,
         "filename": "arastirma_futbol_analitigi_beklenen_gol_xg_ve_mekansal_kontrol.md",
         "focus": "Beklenen Gol (xG), Pitch Control (Mekânsal Kontrol), Expected Possession Value (EPV), Takip Verisi Modellemesi",
         "path": "spor_bilimleri_fakultesi/futbol_bilimi/04_Arastirma_ve_Bitirme/arastirma_futbol_analitigi_beklenen_gol_xg_ve_mekansal_kontrol.md",
@@ -30003,7 +30003,7 @@
     "path": "turizm_fakultesi/gastronomi_ve_mutfak_sanatlari",
     "research_papers": [
       {
-        "bytes": 8932,
+        "bytes": 9074,
         "filename": "arastirma_molekuler_gastronomi_maillard_kinetigi_ve_fermantasyon.md",
         "focus": "Maillard Reaksiyon Kinetiği, Fourier Isı Difüzyonu, Monod Fermantasyon Dinamiği, Enzimatik Lezzet Tasarımı",
         "path": "turizm_fakultesi/gastronomi_ve_mutfak_sanatlari/04_Arastirma_ve_Bitirme/arastirma_molekuler_gastronomi_maillard_kinetigi_ve_fermantasyon.md",
@@ -33008,7 +33008,7 @@
     "path": "meslek_yuksekokullari/bilgisayar_programciligi",
     "research_papers": [
       {
-        "bytes": 11032,
+        "bytes": 11201,
         "filename": "arastirma_yuksek_verimli_sistem_programlama_ve_bellek_guvenligi.md",
         "focus": "Afin Sahiplik (Ownership), Ömür Analizi, Kilitsiz (Lock-Free) Yapılar, Önbellek Hizalaması, io_uring",
         "path": "meslek_yuksekokullari/bilgisayar_programciligi/04_Arastirma_ve_Bitirme/arastirma_yuksek_verimli_sistem_programlama_ve_bellek_guvenligi.md",
@@ -36626,7 +36626,7 @@
     "path": "meslek_yuksekokullari/mekatronik",
     "research_papers": [
       {
-        "bytes": 11048,
+        "bytes": 11222,
         "filename": "arastirma_endustriyel_plc_gercek_zamanli_kontrol_ve_kestirimci_bakim.md",
         "focus": "Ayrık Zamanlı PID, Tarama Çevrimi Jitter Analizi, EtherCAT/PROFINET IRT, FFT Titreşim Analizi, Weibull RUL",
         "path": "meslek_yuksekokullari/mekatronik/04_Arastirma_ve_Bitirme/arastirma_endustriyel_plc_gercek_zamanli_kontrol_ve_kestirimci_bakim.md",
@@ -43650,7 +43650,7 @@
     "path": "savunma_ve_guvenlik_bilimleri/siber_savunma_ve_elektronik_harp",
     "research_papers": [
       {
-        "bytes": 4671,
+        "bytes": 4747,
         "filename": "arastirma_elektronik_harp_ve_bilissel_radar_karistiricilar.md",
         "focus": "DRFM, Sayısal RF Bellek, Bilişsel Jamming, ESM/ECM",
         "path": "savunma_ve_guvenlik_bilimleri/siber_savunma_ve_elektronik_harp/04_Arastirma_ve_Bitirme/arastirma_elektronik_harp_ve_bilissel_radar_karistiricilar.md",
@@ -45326,7 +45326,7 @@
     "path": "disiplinlerarasi_alanlar/beyin_bilgisayar_arayuzu",
     "research_papers": [
       {
-        "bytes": 7101,
+        "bytes": 7229,
         "filename": "arastirma_bci_sinyal_isleme_ve_noroteknoloji.md",
         "focus": "EEG Spektral Analizi, CSP Filtreleme, Nöromorfik Sinyal İşleme",
         "path": "disiplinlerarasi_alanlar/beyin_bilgisayar_arayuzu/04_Arastirma_ve_Bitirme/arastirma_bci_sinyal_isleme_ve_noroteknoloji.md",
@@ -45506,7 +45506,7 @@
     "path": "disiplinlerarasi_alanlar/biyoinformatik",
     "research_papers": [
       {
-        "bytes": 3875,
+        "bytes": 3950,
         "filename": "arastirma_sentetik_genomik_ve_metabolik_muhendislik.md",
         "focus": "Hill Kinetiği, Repressilatör, Flux Balance Analysis (FBA)",
         "path": "disiplinlerarasi_alanlar/biyoinformatik/04_Arastirma_ve_Bitirme/arastirma_sentetik_genomik_ve_metabolik_muhendislik.md",
@@ -45824,7 +45824,7 @@
     "path": "disiplinlerarasi_alanlar/blokzincir_ve_web3",
     "research_papers": [
       {
-        "bytes": 5852,
+        "bytes": 5966,
         "filename": "arastirma_sifir_bilgi_ispatlari_zk_snark_ve_rolluplar.md",
         "focus": "PLONK, KZG Polinom Taahhütleri, zk-EVM Ölçeklemesi",
         "path": "disiplinlerarasi_alanlar/blokzincir_ve_web3/04_Arastirma_ve_Bitirme/arastirma_sifir_bilgi_ispatlari_zk_snark_ve_rolluplar.md",
@@ -46294,7 +46294,7 @@
     "path": "disiplinlerarasi_alanlar/finansal_teknolojiler",
     "research_papers": [
       {
-        "bytes": 4311,
+        "bytes": 4390,
         "filename": "arastirma_algoritmik_piyasa_yapiciligi_ve_yuksek_frekansli_hft.md",
         "focus": "Avellaneda-Stoikov HJB Çözümü, LOB Mikroyapısı, FPGA/Bypass",
         "path": "disiplinlerarasi_alanlar/finansal_teknolojiler/04_Arastirma_ve_Bitirme/arastirma_algoritmik_piyasa_yapiciligi_ve_yuksek_frekansli_hft.md",
@@ -46918,7 +46918,7 @@
     "path": "disiplinlerarasi_alanlar/iklim_teknolojileri_ve_karbon_yakalama",
     "research_papers": [
       {
-        "bytes": 4203,
+        "bytes": 4272,
         "filename": "arastirma_dogrudan_hava_yakalama_ve_temiz_enerji.md",
         "focus": "Termodinamik Ayırma İşi, Katı Amin Sorpsiyonu, Mineralizasyon",
         "path": "disiplinlerarasi_alanlar/iklim_teknolojileri_ve_karbon_yakalama/04_Arastirma_ve_Bitirme/arastirma_dogrudan_hava_yakalama_ve_temiz_enerji.md",
@@ -47538,7 +47538,7 @@
     "path": "disiplinlerarasi_alanlar/kuantum_muhendisligi",
     "research_papers": [
       {
-        "bytes": 6484,
+        "bytes": 6606,
         "filename": "arastirma_kuantum_hesaplama_ve_kubit_mimarileri.md",
         "focus": "Transmon Hamiltonyeni, Yüzey Kodları (Surface Code), QEC",
         "path": "disiplinlerarasi_alanlar/kuantum_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_kuantum_hesaplama_ve_kubit_mimarileri.md",
@@ -50558,7 +50558,7 @@
     "path": "disiplinlerarasi_alanlar/uzay_madenciligi_ve_lojistigi",
     "research_papers": [
       {
-        "bytes": 4861,
+        "bytes": 4942,
         "filename": "arastirma_asteroit_madenciligi_ve_in_situ_kaynak_kullanimi.md",
         "focus": "Tsiolkovsky Roket Denklemi, Güneş Termal Ayrıştırma, Lojistik",
         "path": "disiplinlerarasi_alanlar/uzay_madenciligi_ve_lojistigi/04_Arastirma_ve_Bitirme/arastirma_asteroit_madenciligi_ve_in_situ_kaynak_kullanimi.md",
@@ -50881,7 +50881,7 @@
     "path": "disiplinlerarasi_alanlar/uzun_omur_bilimi",
     "research_papers": [
       {
-        "bytes": 6313,
+        "bytes": 6430,
         "filename": "arastirma_hucresel_yaslanma_ve_longevity_biyolojisi.md",
         "focus": "Horvath Epigenetik Saati, AMPK/mTOR Yolu, Senolitikler",
         "path": "disiplinlerarasi_alanlar/uzun_omur_bilimi/04_Arastirma_ve_Bitirme/arastirma_hucresel_yaslanma_ve_longevity_biyolojisi.md",
@@ -51514,7 +51514,7 @@
     "path": "sertifika_programlari/aws_certified_architect",
     "research_papers": [
       {
-        "bytes": 10930,
+        "bytes": 11100,
         "filename": "arastirma_cok_bolgeli_bulut_mimarisi_ve_kaos_muhendisligi.md",
         "focus": "Aktif-Aktif Çok Bölgeli Mimari, RPO/RTO Markov Modelleri, Quorum Tutarlılığı, Hücresel İzolasyon (Cell-Based), Kaos Mühendisliği",
         "path": "sertifika_programlari/aws_certified_architect/04_Arastirma_ve_Bitirme/arastirma_cok_bolgeli_bulut_mimarisi_ve_kaos_muhendisligi.md",
@@ -51710,7 +51710,7 @@
     "path": "sertifika_programlari/cfa_chartered_financial_analyst",
     "research_papers": [
       {
-        "bytes": 11684,
+        "bytes": 11864,
         "filename": "arastirma_kantitatif_portfoy_optimizasyonu_ve_faktor_modelleri.md",
         "focus": "Black-Litterman Modeli, Fama-French Çoklu Faktör, Ledoit-Wolf Kovaryans Daraltma, Risk Eşitliği, RMT",
         "path": "sertifika_programlari/cfa_chartered_financial_analyst/04_Arastirma_ve_Bitirme/arastirma_kantitatif_portfoy_optimizasyonu_ve_faktor_modelleri.md",
@@ -53983,7 +53983,7 @@
     "path": "ortak_dersler_ve_yetkinlikler/hizli_ogrenme_teknikleri",
     "research_papers": [
       {
-        "bytes": 12436,
+        "bytes": 12618,
         "filename": "arastirma_aralikli_tekrar_algoritmalari_fsrs_ve_bellek_dinamigi.md",
         "focus": "FSRS-5, DSR Bellek Modeli, Güç Yasası Unutma Eğrisi, Stokastik Optimal Kontrol, Bilişsel Çizelgeleme",
         "path": "ortak_dersler_ve_yetkinlikler/hizli_ogrenme_teknikleri/04_Arastirma_ve_Bitirme/arastirma_aralikli_tekrar_algoritmalari_fsrs_ve_bellek_dinamigi.md",
@@ -54906,7 +54906,7 @@
     "path": "ortak_dersler_ve_yetkinlikler/stoisizm_ve_mental_dayaniklilik",
     "research_papers": [
       {
-        "bytes": 11353,
+        "bytes": 11535,
         "filename": "arastirma_stoik_bilissel_mimari_ve_stres_altinda_karar_alma.md",
         "focus": "Kontrol Dikotomisi (Prohairesis), Sınırlı Rasyonellik MDP, CVaR Risk Yönetimi, Kalp Hızı Değişkenliği (HRV) Biyo-Geribildirimi",
         "path": "ortak_dersler_ve_yetkinlikler/stoisizm_ve_mental_dayaniklilik/04_Arastirma_ve_Bitirme/arastirma_stoik_bilissel_mimari_ve_stres_altinda_karar_alma.md",
@@ -55411,7 +55411,7 @@
     "path": "ortak_dersler_ve_yetkinlikler/zihin_mimarisi",
     "research_papers": [
       {
-        "bytes": 6087,
+        "bytes": 6197,
         "filename": "arastirma_polimatik_bilissel_mimari_ve_ikinci_beyin.md",
         "focus": "PKM, Zettelkasten, Bilişsel Sentez, Solopreneur Kaldıraç",
         "path": "ortak_dersler_ve_yetkinlikler/zihin_mimarisi/04_Arastirma_ve_Bitirme/arastirma_polimatik_bilissel_mimari_ve_ikinci_beyin.md",
